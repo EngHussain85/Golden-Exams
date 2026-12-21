@@ -2,7 +2,7 @@
  "title": "Chapter 4 · AC fundamentals",
  "questions": [
   {
-   "text": "For the periodic waveform of Fig. 4.7, find the period T.",
+   "text": "Problem 1(a): For the periodic waveform of Fig. 4.7, find the period T.",
    "options": [
     "10 ms",
     "5 ms",
@@ -19,7 +19,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "For the same waveform of Fig. 4.7, what is the frequency?",
+   "text": "Problem 1(c): For the same waveform of Fig. 4.7, what is the frequency?",
    "options": [
     "10 Hz",
     "100 Hz",
@@ -36,7 +36,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "For Fig. 4.7, the peak-to-peak value is:",
+   "text": "Problem 1(d): For Fig. 4.7, the peak-to-peak value is:",
    "options": [
     "5 V",
     "10 V",
@@ -53,7 +53,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "For the square wave of Fig. 4.8, the frequency is:",
+   "text": "Problem 2: For the square wave of Fig. 4.8, the frequency is:",
    "options": [
     "66.67 Hz",
     "15 kHz",
@@ -70,7 +70,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "The period of a waveform whose frequency is 55 kHz is:",
+   "text": "Problem 3(c): The period of a waveform whose frequency is 55 kHz is:",
    "options": [
     "18.18 µs",
     "18.18 ms",
@@ -87,7 +87,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "A waveform whose period is 34 ms has a frequency of:",
+   "text": "Problem 4(c): A waveform whose period is 34 ms has a frequency of:",
    "options": [
     "34 Hz",
     "29.41 Hz",
@@ -104,7 +104,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "A sinusoidal waveform completes 80 cycles in 24 ms. Its period is:",
+   "text": "Problem 5: A sinusoidal waveform completes 80 cycles in 24 ms. Its period is:",
    "options": [
     "3 ms",
     "0.24 ms",
@@ -121,7 +121,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "A periodic waveform has a frequency of 20 Hz. How long does it take to complete five cycles?",
+   "text": "Problem 6: A periodic waveform has a frequency of 20 Hz. How long does it take to complete five cycles?",
    "options": [
     "0.05 s",
     "0.1 s",
@@ -138,7 +138,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "The average value of the voltage waveform of Fig. 4.10 over one full cycle is:",
+   "text": "Problem 9(a): The average value of the voltage waveform of Fig. 4.10 over one full cycle is:",
    "options": [
     "2 V",
     "1 V",
@@ -155,7 +155,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "The average value of the current waveform of Fig. 4.10 over one full cycle is:",
+   "text": "Problem 9(b): The average value of the current waveform of Fig. 4.10 over one full cycle is:",
    "options": [
     "8 mA",
     "3 mA",
@@ -172,7 +172,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "The rms value of v = 7.07 sin 377t is:",
+   "text": "Problem 12(b): The rms value of v = 7.07 sin 377t is:",
    "options": [
     "7.07 V",
     "10 V",
@@ -189,7 +189,7 @@
    "loc": "اجابات أسئلة Chapter 4 (answer sheet)"
   },
   {
-   "text": "The rms value of v = 20 sin 754t is:",
+   "text": "Problem 12(a): The rms value of v = 20 sin 754t is:",
    "options": [
     "20 V",
     "10 V",
