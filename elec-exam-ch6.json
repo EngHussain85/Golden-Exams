@@ -1,0 +1,381 @@
+{
+ "title": "Chapter 6 · Power relations",
+ "minutes": 30,
+ "questions": [
+  {
+   "text": "The average power absorbed by an AC circuit is given by:",
+   "options": [
+    "P = V I cos θ",
+    "P = V I sin θ",
+    "P = V I",
+    "P = V I cos θ + V I sin θ"
+   ],
+   "answer": 0,
+   "why": "The chapter states the average (real) power as the rms voltage times the rms current times the cosine of the phase difference between them.",
+   "chapter": "6",
+   "topic": "Real power",
+   "pages": "Chapter 6 · §6.2-6.3 · p. 132-133",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "In a purely resistive AC circuit the phase difference between voltage and current is:",
+   "options": [
+    "90°, so the power factor is 0",
+    "0°, so the power factor is 1",
+    "45°, so the power factor is 0.707",
+    "180°, so the power factor is −1"
+   ],
+   "answer": 1,
+   "why": "Voltage and current are in phase in a resistor, so cos 0° = 1 and the power is simply V×I, consumed all the time current flows.",
+   "chapter": "6",
+   "topic": "Real power",
+   "pages": "Chapter 6 · §6.3 (AC power in a purely resistive circuit) · p. 133",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "In a purely inductive circuit:",
+   "options": [
+    "The current leads the voltage by 90° and the real power is zero",
+    "The current is in phase with the voltage",
+    "The current lags the voltage by 90° and the real power is zero",
+    "The real power equals V I"
+   ],
+   "answer": 2,
+   "why": "The chapter describes the coil current reaching its peak a quarter cycle after the voltage (ELI), so cos 90° = 0 and a pure inductor dissipates no real power; the power flows back and forth and averages to zero.",
+   "chapter": "6",
+   "topic": "Reactive power",
+   "pages": "Chapter 6 · §6.3 (AC power in a purely inductive circuit) · p. 133-134",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "In a purely capacitive circuit:",
+   "options": [
+    "The current lags the voltage by 90° and the real power is zero",
+    "The current is in phase with the voltage",
+    "The capacitor dissipates V I watts",
+    "The current leads the voltage by 90° and the real power is zero"
+   ],
+   "answer": 3,
+   "why": "The capacitor must charge before its voltage can rise (ICE), so the current leads by 90°, cos 90° = 0, and no real power is dissipated: energy is stored and returned each cycle.",
+   "chapter": "6",
+   "topic": "Reactive power",
+   "pages": "Chapter 6 · §6.3 (AC power in a purely capacitive circuit) · p. 134",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "Reactive power is measured in:",
+   "options": [
+    "Volt-amperes reactive (VAR)",
+    "Watts (W)",
+    "Volt-amperes (VA)",
+    "Joules (J)"
+   ],
+   "answer": 0,
+   "why": "The chapter defines Q as the product of voltage and the component of current 90° out of phase with it, measured in VAR, to be distinguished from real power in watts and apparent power in VA.",
+   "chapter": "6",
+   "topic": "Reactive power",
+   "pages": "Chapter 6 · §6.3 · p. 134",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "Apparent power S in the power triangle is:",
+   "options": [
+    "S = V I cos θ, measured in watts",
+    "S = V I, measured in volt-amperes",
+    "S = V I sin θ, measured in VAR",
+    "S = P² + Q²"
+   ],
+   "answer": 1,
+   "why": "The power triangle of the chapter labels S as apparent power in VA, P as real power in watts and Q as reactive power in VAR.",
+   "chapter": "6",
+   "topic": "Apparent power",
+   "pages": "Chapter 6 · §6.4 Power Factor Triangle · p. 134",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "The relation between apparent, real and reactive power is:",
+   "options": [
+    "S = P + Q",
+    "S = P − Q",
+    "S = √(P² + Q²)",
+    "S = P × Q"
+   ],
+   "answer": 2,
+   "why": "The power triangle is a right triangle with S as the hypotenuse, so S = √(P² + Q²).",
+   "chapter": "6",
+   "topic": "Apparent power",
+   "pages": "Chapter 6 · §6.4 Power Factor Triangle · p. 134",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "The power factor of an AC circuit can be written as:",
+   "options": [
+    "cos θ = Q/S only",
+    "cos θ = S/P",
+    "cos θ = P/Q",
+    "cos θ = P/S = kW/kVA = R/Z"
+   ],
+   "answer": 3,
+   "why": "The chapter gives the power factor three ways: the cosine of the angle between current and voltage, the ratio of resistance to impedance, and the ratio of active power to apparent power.",
+   "chapter": "6",
+   "topic": "Power factor",
+   "pages": "Chapter 6 · §6.4 · p. 134",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "The impedance of an AC circuit in terms of resistance and reactance is:",
+   "options": [
+    "Z = √(R² + (XL − XC)²)",
+    "Z = R + XL + XC",
+    "Z = √(R² + XL² + XC²)",
+    "Z = R² + (XL − XC)²"
+   ],
+   "answer": 0,
+   "why": "Inductive and capacitive reactances oppose each other so they subtract inside the square root; that is the impedance the chapter uses to write cos θ = R/Z.",
+   "chapter": "6",
+   "topic": "Impedance",
+   "pages": "Chapter 6 · §6.4 · p. 134",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "Instantaneous AC power contains:",
+   "options": [
+    "Only a constant term",
+    "A constant term plus a term varying at twice the supply frequency",
+    "Only a term at the supply frequency",
+    "A term at half the supply frequency"
+   ],
+   "answer": 1,
+   "why": "The product of two sinusoids gives a constant term and a 2ω term, which is why the average power is the constant term.",
+   "chapter": "6",
+   "topic": "Instantaneous power",
+   "pages": "Chapter 6 · §6.2 · p. 132",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "Power factor is improved by connecting:",
+   "options": [
+    "A resistor in series with the load",
+    "An inductor in parallel with the load",
+    "A static capacitor in parallel with the inductive load",
+    "A capacitor in series with the load"
+   ],
+   "answer": 2,
+   "why": "The chapter connects static capacitors in parallel with inductive loads so their leading current neutralises the lagging reactive component of the load current.",
+   "chapter": "6",
+   "topic": "Power factor correction",
+   "pages": "Chapter 6 · §6.5 · p. 134-135",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "After power factor improvement with a capacitor bank, the active power of the load:",
+   "options": [
+    "Increases, because the power factor is higher",
+    "Decreases, because the current falls",
+    "Becomes zero",
+    "Stays the same, because the capacitor only cancels the reactive component of current"
+   ],
+   "answer": 3,
+   "why": "The chapter states explicitly that the active component of current, and therefore the active power in watts, is the same before and after improvement; only the reactive component is eliminated.",
+   "chapter": "6",
+   "topic": "Power factor correction",
+   "pages": "Chapter 6 · §6.5 · p. 135",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "After power factor improvement, the total circuit current:",
+   "options": [
+    "Is less than the original low-power-factor current",
+    "Is greater than before",
+    "Is unchanged",
+    "Becomes purely reactive"
+   ],
+   "answer": 0,
+   "why": "Because the capacitor removes the reactive component of the line current, the resulting current is smaller for the same active power.",
+   "chapter": "6",
+   "topic": "Power factor correction",
+   "pages": "Chapter 6 · §6.5 · p. 135",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "One advantage of a static capacitor bank for power factor improvement is:",
+   "options": [
+    "It stores real power for later use",
+    "Low losses and no moving parts, so little maintenance",
+    "It increases the active power delivered",
+    "It removes the need for a supply"
+   ],
+   "answer": 1,
+   "why": "The chapter's list of advantages names low losses in static capacitors, no moving parts, low maintenance, operation in normal conditions, no foundation and light weight.",
+   "chapter": "6",
+   "topic": "Power factor correction",
+   "pages": "Chapter 6 · §6.5 (advantages) · p. 135",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 شرح و شيت",
+   "figure": null
+  },
+  {
+   "text": "In the 500 V, 50 Hz three-load problem (Load 1 is a 5 Ω resistor in series with a 50 mH inductor), what is the inductive reactance of Load 1?",
+   "options": [
+    "15.71 Ω",
+    "31.42 Ω",
+    "7.85 Ω",
+    "157.1 Ω"
+   ],
+   "answer": 0,
+   "why": "X_L = 2πfL = 2π × 50 × 50×10⁻³ = 15.71 Ω. The answer sheet works it the same way before building Z₁ = 5 + j15.71 Ω.",
+   "topic": "Reactance of a load",
+   "difficulty": "Easy",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "In the same 500 V, 50 Hz problem, Load 2 is a 10 Ω resistor in series with a 500 µF capacitor. What is its capacitive reactance?",
+   "options": [
+    "−j6.366 Ω",
+    "−j3.183 Ω",
+    "−j15.71 Ω",
+    "−j12.73 Ω"
+   ],
+   "answer": 0,
+   "why": "X_C = 1/(2πfC) = 1/(2π × 50 × 500×10⁻⁶) = 6.366 Ω, and it enters the impedance as −j6.366 Ω, so Z₂ = 10 − j6.366 Ω.",
+   "topic": "Reactance of a load",
+   "difficulty": "Easy",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "Using the answer sheet's currents, what is the complex power of Load 1 (5 Ω + 50 mH at 500 V, 50 Hz)?",
+   "options": [
+    "4.6 kW + j14.45 kVAR",
+    "4.6 kW − j14.45 kVAR",
+    "15.2 kW + j4.6 kVAR",
+    "4.6 kVA at unity power factor"
+   ],
+   "answer": 0,
+   "why": "I₁ = V/Z₁ = 500∠0° / (5 + j15.71) = 30.33∠−72.35° A. Then S₁ = V I₁* = 500 × 30.33∠72.35° = 4.6 kW + j14.45 kVAR: real power absorbed and reactive power taken by the inductance.",
+   "topic": "Complex power of a load",
+   "difficulty": "Medium",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "What is the complex power of Load 2 (10 Ω + 500 µF at 500 V, 50 Hz)?",
+   "options": [
+    "17.8 kW − j11.33 kVAR",
+    "17.8 kW + j11.33 kVAR",
+    "11.33 kW − j17.8 kVAR",
+    "21.1 kW at unity power factor"
+   ],
+   "answer": 0,
+   "why": "I₂ = 500∠0° / (10 − j6.366) = 42.18∠32.48° A, so S₂ = V I₂* = 500 × 42.18∠−32.48° = 17.8 kW − j11.33 kVAR. The negative reactive part is the capacitor supplying reactive power.",
+   "topic": "Complex power of a load",
+   "difficulty": "Medium",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "Load 3 is a single-phase motor rated 5 kVA at 0.8 power factor lagging. What is its complex power?",
+   "options": [
+    "4 kW + j3 kVAR",
+    "4 kW − j3 kVAR",
+    "5 kW + j4 kVAR",
+    "3 kW + j4 kVAR"
+   ],
+   "answer": 0,
+   "why": "P = S cos φ = 5 × 0.8 = 4 kW and Q = √(S² − P²) = √(25 − 16) = 3 kVAR. Lagging means the motor absorbs reactive power, so S₃ = 4 + j3 kVA.",
+   "topic": "Complex power from kVA and pf",
+   "difficulty": "Easy",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "What is the total complex power drawn from the 500 V supply by the three loads together?",
+   "options": [
+    "26.4 kW + j6.125 kVAR",
+    "26.4 kW − j6.125 kVAR",
+    "31.4 kW + j6.125 kVAR",
+    "26.4 kVA at unity power factor"
+   ],
+   "answer": 0,
+   "why": "Add the three complex powers: (4.6 + 17.8 + 4) kW + j(14.45 − 11.33 + 3) kVAR = 26.4 kW + j6.125 kVAR, which is 27.1 kVA at 13.06°.",
+   "topic": "Total complex power",
+   "difficulty": "Medium",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "What is the overall supply power factor of the three parallel loads?",
+   "options": [
+    "0.974 lagging",
+    "0.974 leading",
+    "0.80 lagging",
+    "0.886 lagging"
+   ],
+   "answer": 0,
+   "why": "The total apparent power is √(26.4² + 6.125²) = 27.1 kVA, so cos φ = 26.4/27.1 = 0.974. The total reactive power is still positive (inductive), so the power factor is lagging.",
+   "topic": "Overall power factor",
+   "difficulty": "Medium",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  },
+  {
+   "text": "A capacitor is connected in parallel with the three loads so that the source supplies only active power. What capacitance is needed at 500 V, 50 Hz?",
+   "options": [
+    "About 78 µF",
+    "About 39 µF",
+    "About 156 µF",
+    "About 6.4 µF"
+   ],
+   "answer": 0,
+   "why": "The capacitor must supply the whole 6.125 kVAR: X_C = V²/Q_C = 500²/6125 = 40.82 Ω, and C = 1/(2π × 50 × 40.82) = 78 µF. The answer sheet lands on the same 78 µF.",
+   "topic": "Power factor correction",
+   "difficulty": "Hard",
+   "chapter": "6",
+   "pages": "Final 2019 answers · p. 5",
+   "loc": "Final 2019/2020 · Q5",
+   "figure": null
+  }
+ ],
+ "kid": "elec-ch6"
+}
