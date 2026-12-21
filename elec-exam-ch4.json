@@ -323,6 +323,102 @@
    "difficulty": "Medium",
    "figure": null,
    "loc": "Lecture 7 · slide 34"
+  },
+  {
+   "text": "In a pure capacitor connected to an AC supply, how does the current behave relative to the voltage?",
+   "options": [
+    "It leads the voltage by 90°",
+    "It lags the voltage by 90°",
+    "It is in phase with the voltage",
+    "It leads the voltage by 45°"
+   ],
+   "answer": 0,
+   "why": "With v = Vm sin 2πft across a capacitor, i = C dv/dt = 2πfCVm cos 2πft = 2πfCVm sin(2πft + 90°). The cosine leads the sine by a quarter cycle, so the current leads the voltage by 90° (slide 35).",
+   "topic": "R, L and C in AC",
+   "difficulty": "Easy",
+   "loc": "Lecture 7 · slide 35",
+   "pages": "Lecture 7 · slide 35 «Capacitance connected to an AC supply»",
+   "figure": null
+  },
+  {
+   "text": "In a pure resistor connected to an AC supply, the current and the voltage are:",
+   "options": [
+    "In phase",
+    "90° out of phase",
+    "180° out of phase",
+    "45° out of phase"
+   ],
+   "answer": 0,
+   "why": "i = v/R, so i = (Vm/R) sin 2πft = Im sin 2πft. The current follows the voltage with no phase shift: in a resistance the two are in phase (slide 33).",
+   "topic": "R, L and C in AC",
+   "difficulty": "Easy",
+   "loc": "Lecture 7 · slide 33",
+   "pages": "Lecture 7 · slide 33 «Resistance connected to an AC supply»",
+   "figure": null
+  },
+  {
+   "text": "A capacitor has a reactance of 80 Ω at 50 Hz. What is its reactance at 100 Hz?",
+   "options": [
+    "40 Ω",
+    "160 Ω",
+    "80 Ω",
+    "20 Ω"
+   ],
+   "answer": 0,
+   "why": "X_C = 1/(2πfC) is inversely proportional to frequency. Doubling the frequency halves the reactance: 80/2 = 40 Ω.",
+   "topic": "Reactance",
+   "difficulty": "Easy",
+   "loc": "Lecture 7 · slide 35",
+   "pages": "Lecture 7 · slide 35 «Capacitance reactance X_C = 1/2πfC»",
+   "figure": null
+  },
+  {
+   "text": "Three inductors of 6 mH, 3 mH and 1 mH are connected in parallel. What is the equivalent inductance?",
+   "options": [
+    "0.67 mH",
+    "10 mH",
+    "1.5 mH",
+    "2 mH"
+   ],
+   "answer": 0,
+   "why": "For parallel inductors 1/L_eq = 1/L1 + 1/L2 + 1/L3 = 1/6 + 1/3 + 1/1 = 1.5, so L_eq = 1/1.5 = 0.67 mH. Parallel inductors combine the way parallel resistors do (slide 29).",
+   "topic": "Inductors",
+   "difficulty": "Medium",
+   "loc": "Lecture 7 · slide 29",
+   "pages": "Lecture 7 · slide 29 «Parallel inductors»",
+   "figure": null
+  },
+  {
+   "text": "A half-wave rectified sine wave has a peak value of 100 V. What is its average (mean) value?",
+   "options": [
+    "31.8 V",
+    "63.7 V",
+    "70.7 V",
+    "100 V"
+   ],
+   "answer": 0,
+   "why": "For a half-wave rectified sine the average value is Vm/π = 100/3.1416 = 31.8 V. The full-wave rectified sine is the one that gives 2Vm/π = 63.7 V (slides 13-14).",
+   "topic": "Average value",
+   "difficulty": "Medium",
+   "loc": "Lecture 7 · slide 13-14",
+   "pages": "Lecture 7 · slides 13-14 «Average value of half- and fully rectified sine waves»",
+   "figure": null
+  },
+  {
+   "text": "In the final paper a periodic waveform has a period of 40 ms. Its rms value is 26.83 V and its average value is zero. What is its frequency?",
+   "options": [
+    "25 Hz",
+    "40 Hz",
+    "2.5 Hz",
+    "50 Hz"
+   ],
+   "answer": 0,
+   "why": "f = 1/T = 1/(40 × 10⁻³) = 25 Hz. The paper's own answer sheet gives T = 40 ms, f = 25 Hz, V_rms = 26.83 V and V_avg = 0 for this waveform.",
+   "topic": "Period and frequency",
+   "difficulty": "Easy",
+   "loc": "Final 2019/2020 · Q1",
+   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "figure": null
   }
  ],
  "minutes": 35,
