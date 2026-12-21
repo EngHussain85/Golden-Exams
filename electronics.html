@@ -704,9 +704,9 @@ const tests=[{"title":"Chapter 1","minutes":60,"kid":"exam-1-chapter-1","count":
 {"title":"Chapter 2","minutes":60,"kid":"exam-2-chapter-2","count":25,"questions":[],"url":"/elec-exam-2.json"},
 {"title":"Chapter 3","minutes":60,"kid":"exam-3-chapter-3","count":25,"questions":[],"url":"/elec-exam-3.json"},
 {"title":"Chapter 4","minutes":35,"kid":"chapter-4","count":19,"questions":[],"url":"/elec-exam-ch4.json"},
-{"title":"Exam 4 · General Review I","minutes":60,"kid":"exam-4-general-review-i","count":25,"questions":[],"url":"/elec-exam-4.json"},
-{"title":"Exam 5 · General Review II","minutes":60,"kid":"exam-5-general-review-ii","count":25,"questions":[],"url":"/elec-exam-5.json"},
-{"title":"Exam 6 · General Review III","minutes":60,"kid":"exam-6-general-review-iii","count":25,"questions":[],"url":"/elec-exam-6.json"}];const $=id=>document.getElementById(id),select=$('testSelect'),quiz=$('quiz'),scoreBox=$('score'),timer=$('timer'),startBtn=$('startTimer'),KEY='el-dc-v1-',darkKey=KEY+'dark';let active=0,done=false,tick=null;
+{"title":"General Review I","minutes":60,"kid":"exam-4-general-review-i","count":25,"questions":[],"url":"/elec-exam-4.json"},
+{"title":"General Review II","minutes":60,"kid":"exam-5-general-review-ii","count":25,"questions":[],"url":"/elec-exam-5.json"},
+{"title":"General Review III","minutes":60,"kid":"exam-6-general-review-iii","count":25,"questions":[],"url":"/elec-exam-6.json"}];const $=id=>document.getElementById(id),select=$('testSelect'),quiz=$('quiz'),scoreBox=$('score'),timer=$('timer'),startBtn=$('startTimer'),KEY='el-dc-v1-',darkKey=KEY+'dark';let active=0,done=false,tick=null;
 const safeGet=k=>{try{return localStorage.getItem(k)}catch{return null}},safeSet=(k,v)=>{try{localStorage.setItem(k,v)}catch{}},safeRemove=k=>{try{localStorage.removeItem(k)}catch{}},read=(k,d={})=>{try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch{return d}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const answerKey=i=>KEY+'answers-'+(tests[i].kid??i),remainingKey=i=>KEY+'remaining-'+(tests[i].kid??i),startedAtKey=i=>KEY+'timer-start-'+(tests[i].kid??i),legacyDeadlineKey=i=>KEY+'deadline-'+(tests[i].kid??i),submittedKey=i=>KEY+'submitted-'+(tests[i].kid??i),revealedKey=i=>KEY+'revealed-'+(tests[i].kid??i),TIMER_MS=3600000,minutesFor=i=>(tests[i]&&tests[i].minutes)||60,testMs=i=>minutesFor(i)*60000;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
