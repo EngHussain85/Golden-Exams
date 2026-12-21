@@ -1,0 +1,245 @@
+{
+ "title": "Chapter 7 · Diodes and transistors",
+ "minutes": 30,
+ "questions": [
+  {
+   "text": "A square wave of 10 V peak-to-peak with zero average is applied through an ideal diode to a 100 Ω resistor (Fig. 7.16). The peak output voltage is:",
+   "options": [
+    "5 V",
+    "10 V",
+    "2.5 V",
+    "0 V"
+   ],
+   "answer": 0,
+   "why": "The diode conducts on the positive half only, so the output follows the +5 V half of the ±5 V input. The chapter's solution gives vom = 5 V.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "figure": null
+  },
+  {
+   "text": "For the same circuit, the average output voltage is:",
+   "options": [
+    "5 V",
+    "2.5 V",
+    "3.18 V",
+    "1.59 V"
+   ],
+   "answer": 1,
+   "why": "The output is 5 V for half the period and 0 for the other half, so its average is 5/2 = 2.5 V, which is the value the chapter's solution states.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "figure": null
+  },
+  {
+   "text": "For the same circuit, the peak diode current is:",
+   "options": [
+    "25 mA",
+    "5 mA",
+    "50 mA",
+    "100 mA"
+   ],
+   "answer": 2,
+   "why": "Im = vom/R = 5 V / 100 Ω = 50 mA.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "figure": null
+  },
+  {
+   "text": "For the same circuit, the average diode current is:",
+   "options": [
+    "50 mA",
+    "100 mA",
+    "2.5 mA",
+    "25 mA"
+   ],
+   "answer": 3,
+   "why": "Iavg = vo-avg/R = 2.5 V / 100 Ω = 25 mA, half the peak current because the diode conducts for half the cycle.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "figure": null
+  },
+  {
+   "text": "For the same circuit, the maximum reverse voltage across the diode is:",
+   "options": [
+    "5 V",
+    "10 V",
+    "0.7 V",
+    "2.5 V"
+   ],
+   "answer": 0,
+   "why": "During the negative half the diode is off and the full reverse input, 5 V, appears across it; the chapter's solution states 5 V.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 1 · p. 145-146",
+   "figure": null
+  },
+  {
+   "text": "In the complementary-output rectifier example, each output is to average 15 V with a 0.7 V drop per conducting diode. The required amplitude across the entire secondary winding is:",
+   "options": [
+    "24.66 V",
+    "49.32 V",
+    "48.6 V",
+    "73 V"
+   ],
+   "answer": 1,
+   "why": "The chapter solves 2(vs − 0.7)/π = 15 to get vs = 24.66 V per half secondary, so the entire winding must supply 2 × 24.66 = 49.32 V.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 2 · p. 146",
+   "difficulty": "Hard",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 2 · p. 146",
+   "figure": null
+  },
+  {
+   "text": "For that rectifier, the diode rating the chapter recommends is a PIV of:",
+   "options": [
+    "48.6 V",
+    "49.32 V",
+    "73 V",
+    "24.66 V"
+   ],
+   "answer": 2,
+   "why": "The maximum reverse bias is 2vs − 0.7 = 48.6 V, and the chapter takes a safety factor of 1.5, giving 1.5 × 48.6 ≈ 73 V.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 شرح و شيت · Solved examples · Example 2 · p. 146",
+   "difficulty": "Hard",
+   "loc": "Chapter 7 شرح و شيت · Solved examples · Example 2 · p. 146",
+   "figure": null
+  },
+  {
+   "text": "A diode is forward biased when:",
+   "options": [
+    "The cathode voltage is greater than the anode voltage",
+    "The anode and cathode are at the same potential",
+    "The diode is broken down",
+    "The anode voltage is greater than the cathode voltage"
+   ],
+   "answer": 3,
+   "why": "The chapter states the condition directly: forward biased when Vanode > Vcathode, reverse biased when Vanode < Vcathode.",
+   "chapter": "7",
+   "topic": "Diode operation",
+   "pages": "Chapter 7 · §7.3 Diode characteristics · p. 140",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.3",
+   "figure": null
+  },
+  {
+   "text": "A silicon diode starts to conduct appreciably when the forward voltage reaches about:",
+   "options": [
+    "0.7 V",
+    "0 V",
+    "5 V",
+    "0.1 V"
+   ],
+   "answer": 0,
+   "why": "The chapter uses a 0.7 V drop for a conducting silicon diode, both in the bias discussion and in the rectifier examples.",
+   "chapter": "7",
+   "topic": "Diode operation",
+   "pages": "Chapter 7 · §7.3 · p. 140",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.3",
+   "figure": null
+  },
+  {
+   "text": "A half-wave rectifier uses:",
+   "options": [
+    "Two diodes and passes both halves",
+    "One diode and passes one half of each cycle",
+    "Four diodes in a bridge",
+    "A capacitor only"
+   ],
+   "answer": 1,
+   "why": "The chapter shows the half-wave rectifier with a single diode in Fig. 7.9, and full-wave rectification with two diodes (Fig. 7.11) or a four-diode bridge (Fig. 7.12).",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 · §7.4 Diode applications · p. 141",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.4",
+   "figure": null
+  },
+  {
+   "text": "Ripple in a rectifier output is reduced by:",
+   "options": [
+    "Adding a second diode in series",
+    "Removing the load resistor",
+    "Connecting a capacitor across the load resistor",
+    "Increasing the input frequency only"
+   ],
+   "answer": 2,
+   "why": "The chapter says the circuit has a lot of ripple and that a capacitor across the load resistor reduces it, showing the effect in Fig. 7.10.",
+   "chapter": "7",
+   "topic": "Rectifiers",
+   "pages": "Chapter 7 · §7.4 · p. 141",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.4",
+   "figure": null
+  },
+  {
+   "text": "A Zener diode is used:",
+   "options": [
+    "In forward bias only, as a rectifier",
+    "As an amplifier",
+    "As a transformer",
+    "In reverse bias, as a voltage reference"
+   ],
+   "answer": 3,
+   "why": "The chapter's list of diode types describes the Zener as a special junction diode used reverse biased.",
+   "chapter": "7",
+   "topic": "Diode types",
+   "pages": "Chapter 7 · §7.5 Types of diodes · p. 142",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.5",
+   "figure": null
+  },
+  {
+   "text": "When a BJT is used as an electronic switch it is operated:",
+   "options": [
+    "Alternately in cutoff and saturation",
+    "Always in the active region",
+    "Always in cutoff",
+    "Always in saturation"
+   ],
+   "answer": 0,
+   "why": "The chapter states that a transistor used as a switch is operated alternately in cutoff and saturation, with the ideal switching action shown in Fig. 7.23.",
+   "chapter": "7",
+   "topic": "Transistors",
+   "pages": "Chapter 7 · §7.6.2 The BJT as a Switch · p. 148",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.6.2",
+   "figure": null
+  },
+  {
+   "text": "In a BJT, the transistor is constructed with:",
+   "options": [
+    "Two doped regions and one pn junction",
+    "Three doped regions and two pn junctions",
+    "Four regions and three junctions",
+    "One region only"
+   ],
+   "answer": 1,
+   "why": "The chapter describes the BJT as three doped semiconductor regions (emitter, base, collector) separated by two pn junctions.",
+   "chapter": "7",
+   "topic": "Transistors",
+   "pages": "Chapter 7 · §7.6.1 Junction Transistors (BJTs) · p. 147",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.6.1",
+   "figure": null
+  }
+ ],
+ "kid": "elec-ch7"
+}
