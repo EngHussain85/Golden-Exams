@@ -375,6 +375,54 @@
    "chapter": "6",
    "pages": "Final 2024 · Q3(c) · answer p. 4",
    "figure": null
+  },
+  {
+   "text": "Which formula gives the apparent power S of an AC circuit?",
+   "options": [
+    "S = √(P² + Q²)",
+    "S = P + Q",
+    "S = P/Q",
+    "S = √(P × Q)"
+   ],
+   "answer": 0,
+   "why": "Apparent power is S = VI and, because P and Q are 90° apart, S = √(P² + Q²) = √(kW² + kVAR²). In a purely resistive circuit S equals P, but with reactance present S is larger than the real power.",
+   "topic": "Apparent power",
+   "difficulty": "Easy",
+   "loc": "Chapter 6 · §6.3",
+   "pages": "Chapter 6 · §6.3 «Apparent power» · p. 11",
+   "figure": null
+  },
+  {
+   "text": "In what unit is reactive power measured, and why is it not given in watts?",
+   "options": [
+    "Volt-amperes reactive (VAR), because it is the product of volts and amperes 90° out of phase",
+    "Watts, because it heats the load",
+    "Volt-amperes (VA), because it is the total power",
+    "Joules, because it is energy"
+   ],
+   "answer": 0,
+   "why": "Reactive power Q is measured in volt-amperes reactive (VAR), not watts. VAR is the product of the volts and amperes that are 90° out of phase, and a pure inductor or capacitor returns this energy to the source rather than dissipating it, so calling it watts would be wrong.",
+   "topic": "Reactive power",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 · §6.2",
+   "pages": "Chapter 6 · §6.2 «Reactive power» · p. 7",
+   "figure": null
+  },
+  {
+   "text": "The power factor of an AC circuit can be written as:",
+   "options": [
+    "cos θ = P/S, which is also R/|Z|",
+    "cos θ = Q/P",
+    "cos θ = S/P",
+    "cos θ = |Z|/R"
+   ],
+   "answer": 0,
+   "why": "The chapter gives three equivalent forms: cos θ = P/(VI), cos θ = R/|Z|, and cos θ = active power/apparent power = P/S. They are the same ratio seen from the power side and from the impedance side.",
+   "topic": "Power factor",
+   "difficulty": "Medium",
+   "loc": "Chapter 6 · §6.4",
+   "pages": "Chapter 6 · §6.4 «Power factor» · p. 13-14",
+   "figure": null
   }
  ],
  "kid": "elec-ch6"
