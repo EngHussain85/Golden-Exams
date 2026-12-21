@@ -239,6 +239,182 @@
    "difficulty": "Easy",
    "loc": "Chapter 7 · §7.6.1",
    "figure": null
+  },
+  {
+   "text": "Adding phosphorus, arsenic or antimony (five valence electrons) to silicon produces:",
+   "options": [
+    "N-type silicon, where the majority carriers are electrons",
+    "P-type silicon, where the majority carriers are holes",
+    "An intrinsic semiconductor with no carriers",
+    "A diode with no junction"
+   ],
+   "answer": 0,
+   "why": "Atoms with five valence electrons donate an extra electron, so the silicon becomes N-type and the majority carriers are electrons. Atoms with three valence electrons (boron, aluminium, indium) make P-type silicon, where the majority carriers are holes.",
+   "topic": "Semiconductor doping",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.2",
+   "pages": "Chapter 7 · §7.2 «N type and P type silicon» · p. 3",
+   "figure": null
+  },
+  {
+   "text": "What is the effective resistance of a reverse-biased diode?",
+   "options": [
+    "Very large, so the current is only the tiny reverse saturation current",
+    "Very small, so it behaves as a short circuit",
+    "Exactly 25 Ω",
+    "Equal to the forward resistance"
+   ],
+   "answer": 0,
+   "why": "In reverse bias the diode's effective resistance is very large and only the reverse saturation current I_s flows, typically below a microamp. That is why a reverse-biased diode can stand in for an open circuit in most analyses.",
+   "topic": "Diode operation",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.3",
+   "pages": "Chapter 7 · §7.3 «Reverse biased diode» · p. 5",
+   "figure": null
+  },
+  {
+   "text": "A Schottky diode is chosen mainly because it has:",
+   "options": [
+    "High switching speed and a low turn-on voltage",
+    "The highest reverse breakdown voltage of any diode",
+    "A junction capacitance that varies with voltage",
+    "The ability to emit light"
+   ],
+   "answer": 0,
+   "why": "The chapter lists the Schottky diode as a high-speed switch with a low turn-on voltage (aluminium on silicon). The variable junction capacitance belongs to the varactor, and light emission is not what the Schottky does.",
+   "topic": "Diode types",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.5",
+   "pages": "Chapter 7 · §7.5 «Types of diodes» · p. 6",
+   "figure": null
+  },
+  {
+   "text": "What does the smoothing capacitor do in a half-wave rectifier?",
+   "options": [
+    "It charges near the peak and discharges through the load, reducing the ripple",
+    "It blocks the DC and passes only the AC",
+    "It doubles the output voltage",
+    "It reverses the diode's direction"
+   ],
+   "answer": 0,
+   "why": "The capacitor charges up to the peak of the rectified wave and then discharges slowly through the load while the diode is off, so the output stays near the peak and the ripple is much smaller. This is the smoothing action the chapter shows in Fig. 7.10.",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.4",
+   "pages": "Chapter 7 · §7.4 «Half-wave rectifier with smoothing capacitor» · p. 7",
+   "figure": null
+  },
+  {
+   "text": "In a bridge rectifier, how many diodes conduct during each half cycle of the input?",
+   "options": [
+    "Two, in opposite pairs",
+    "One",
+    "Three",
+    "All four"
+   ],
+   "answer": 0,
+   "why": "In the positive half of the input one opposite pair conducts (diodes A and B in the chapter's Fig. 7.12) and in the negative half the other pair conducts, so two diodes are on at a time and the load current keeps the same direction.",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.4",
+   "pages": "Chapter 7 · §7.4 «Full-wave bridge rectifier» · p. 8",
+   "figure": null
+  },
+  {
+   "text": "What is the difference between a clipping circuit and a clamping circuit?",
+   "options": [
+    "A clipper removes part of the waveform, a clamper shifts the whole waveform to a different DC level",
+    "A clipper shifts the DC level, a clamper removes part of the waveform",
+    "Both do the same thing",
+    "A clipper only works on square waves"
+   ],
+   "answer": 0,
+   "why": "Clipping protects a circuit by cutting off the part of the wave beyond a set level: in the chapter's example D1 conducts once V_in passes about 1.2 V and D2 once it drops below about −0.95 V. Clamping moves the whole waveform up or down to a new DC level without changing its shape.",
+   "topic": "Diode applications",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.5",
+   "pages": "Chapter 7 · §7.5 «Diode protection: clipping and clamping» · p. 9",
+   "figure": null
+  },
+  {
+   "text": "A bipolar junction transistor is constructed with:",
+   "options": [
+    "Three doped regions forming two junctions",
+    "Two doped regions forming one junction",
+    "Four doped regions forming three junctions",
+    "One doped region with two terminals"
+   ],
+   "answer": 0,
+   "why": "The BJT has three doped regions, emitter, base and collector, which make two junctions: the base-emitter junction and the base-collector junction. The two arrangements give the npn and pnp types.",
+   "topic": "Transistors",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.6.1",
+   "pages": "Chapter 7 · §7.6.1 «Junction transistors» · p. 13-14",
+   "figure": null
+  },
+  {
+   "text": "A transistor has β_DC = 100 and a base current of 20 µA. What is the collector current?",
+   "options": [
+    "2 mA",
+    "0.2 mA",
+    "20 mA",
+    "200 µA"
+   ],
+   "answer": 0,
+   "why": "I_C = β_DC × I_B = 100 × 20 µA = 2000 µA = 2 mA. Since α_DC = I_C/I_E is close to 1, the emitter current is then about 2.02 mA.",
+   "topic": "Transistors",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.6.1",
+   "pages": "Chapter 7 · §7.6.1 «I_C = β_DC I_B» · p. 15",
+   "figure": null
+  },
+  {
+   "text": "In a class A amplifier the transistor conducts for:",
+   "options": [
+    "The full 360° of the input cycle",
+    "180° of the input cycle",
+    "Less than 180° of the input cycle",
+    "Only during the peaks"
+   ],
+   "answer": 0,
+   "why": "Class A conducts over the whole cycle, 360°, and is used in low-power applications. Class B conducts for 180° and needs two devices in push-pull to cover the full wave.",
+   "topic": "Amplifiers",
+   "difficulty": "Easy",
+   "loc": "Chapter 7 · §7.6.3",
+   "pages": "Chapter 7 · §7.6.3 «Class A amplifiers» · p. 16",
+   "figure": null
+  },
+  {
+   "text": "What causes crossover distortion in a class B push-pull amplifier?",
+   "options": [
+    "The handover between the two transistors around the zero crossing, where neither is properly on",
+    "Too much base current in one transistor",
+    "The smoothing capacitor discharging",
+    "The flywheel diode conducting"
+   ],
+   "answer": 0,
+   "why": "Each device conducts for half the cycle, and near the zero crossing the signal passes from one to the other where the base-emitter voltage is below the turn-on value, so the output flattens. The chapter shows this and then shows biasing the pair to remove it.",
+   "topic": "Amplifiers",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.7.1",
+   "pages": "Chapter 7 · §7.7.1 «Class B push-pull operation» · p. 19-20",
+   "figure": null
+  },
+  {
+   "text": "Why is a flywheel (freewheeling) diode used with an inductive load driven by a transistor switch?",
+   "options": [
+    "It gives the coil current a path when the transistor turns off, so the back EMF cannot damage the transistor",
+    "It increases the coil current",
+    "It speeds up the transistor switching",
+    "It rectifies the supply"
+   ],
+   "answer": 0,
+   "why": "When the transistor turns off, the collapsing magnetic field tries to keep the coil current flowing and the voltage across the coil spikes, possibly to hundreds of volts. The flywheel diode is connected in reverse bias across the load so that this current has a path and the transistor is protected.",
+   "topic": "Transistors",
+   "difficulty": "Medium",
+   "loc": "Chapter 7 · §7.8",
+   "pages": "Chapter 7 · §7.8 «Transistor as a switch» · p. 21",
+   "figure": null
   }
  ],
  "kid": "elec-ch7"
