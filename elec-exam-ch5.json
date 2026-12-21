@@ -273,6 +273,150 @@
    "difficulty": "Medium",
    "loc": "Chapter 5 · §5.3",
    "figure": null
+  },
+  {
+   "text": "Which expression gives the impedance of a capacitor?",
+   "options": [
+    "−j/(ωC)",
+    "jωC",
+    "ωC",
+    "jωL"
+   ],
+   "answer": 0,
+   "why": "In the element table of §5.2 the resistor has impedance R with no reactance, the inductor has reactance ωL, and the capacitor has reactance 1/(ωC). As an impedance that is Z_C = 1/(jωC) = −j/(ωC), so it sits on the negative imaginary axis.",
+   "topic": "Impedance",
+   "difficulty": "Easy",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Element impedance table» · p. 7",
+   "figure": null
+  },
+  {
+   "text": "In a series RLC circuit carrying current I, how is the supply voltage found from V_R, V_L and V_C?",
+   "options": [
+    "As the phasor (vector) sum of the three",
+    "As V_R + V_L + V_C added arithmetically",
+    "As V_R + (V_L − V_C) added arithmetically",
+    "As the largest of the three"
+   ],
+   "answer": 0,
+   "why": "The three voltages point in different directions relative to the current vector, so they cannot be added arithmetically. The chapter finds V_S as the phasor sum of the component voltages, which is why the magnitude comes out as √(V_R² + (V_L − V_C)²).",
+   "topic": "Series RLC",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Individual voltage vectors» · p. 9",
+   "figure": null
+  },
+  {
+   "text": "The phase angle between the supply voltage and the current in a series RLC circuit is given by:",
+   "options": [
+    "θ = arctan((X_L − X_C)/R)",
+    "θ = arctan(R/(X_L − X_C))",
+    "θ = arctan(X_L/X_C)",
+    "θ = arctan((X_L + X_C)/R)"
+   ],
+   "answer": 0,
+   "why": "The phase angle is the same as the angle between Z and R in the impedance triangle, so tan θ = (X_L − X_C)/R and θ = arctan of that. Its sign shows whether the supply voltage leads or lags the current.",
+   "topic": "Phase angle",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Phase angle of a series RLC circuit» · p. 13",
+   "figure": null
+  },
+  {
+   "text": "In a series RLC circuit the inductive reactance is larger than the capacitive reactance. What does that mean for the circuit?",
+   "options": [
+    "It is inductive overall, and the current lags the supply voltage",
+    "It is capacitive overall, and the current leads the supply voltage",
+    "It is purely resistive, with no phase shift",
+    "The current and voltage are 180° apart"
+   ],
+   "answer": 0,
+   "why": "With X_L > X_C the net reactance (X_L − X_C) is positive, so the impedance has a positive angle and the circuit behaves inductively: the current lags the supply voltage. When X_C > X_L the opposite holds and the current leads.",
+   "topic": "Series RLC",
+   "difficulty": "Easy",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Inductive and capacitive circuits» · p. 15",
+   "figure": null
+  },
+  {
+   "text": "In a parallel RLC circuit across an AC supply, how is the total supply current related to the branch currents?",
+   "options": [
+    "It is the vector sum of I_R, I_L and I_C",
+    "It is the arithmetic sum of I_R, I_L and I_C",
+    "It equals the largest branch current",
+    "It equals I_R only"
+   ],
+   "answer": 0,
+   "why": "The supply voltage is common to all three branches, but the branch currents are out of phase with each other, so the supply current is their vector sum, not their arithmetic sum. The phasor diagram uses the voltage as the reference and plots the three currents against it.",
+   "topic": "Parallel RLC",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Parallel RLC circuit» · p. 17",
+   "figure": null
+  },
+  {
+   "text": "Which statement about conductance G and susceptance B is correct?",
+   "options": [
+    "G = 1/R, and capacitive susceptance is positive while inductive susceptance is negative",
+    "G = 1/X, and inductive susceptance is positive",
+    "G = R, and B has the same sign as X",
+    "G = 1/R, and B has the same sign as X"
+   ],
+   "answer": 0,
+   "why": "Conductance is the reciprocal of resistance, G = 1/R, and susceptance is the reciprocal of a pure reactance, B = 1/X. Susceptance takes the opposite sign to reactance, so capacitive susceptance is positive and inductive susceptance is negative.",
+   "topic": "Admittance",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Conductance and susceptance» · p. 21",
+   "figure": null
+  },
+  {
+   "text": "A parallel circuit has conductance G = 0.02 S and susceptance B = −0.015 S. What is the magnitude of its admittance?",
+   "options": [
+    "0.025 S",
+    "0.005 S",
+    "0.035 S",
+    "0.0003 S"
+   ],
+   "answer": 0,
+   "why": "The admittance triangle gives |Y| = √(G² + B²) = √(0.02² + 0.015²) = √(0.0004 + 0.000225) = √0.000625 = 0.025 S, and the impedance is Z = 1/Y = 40 Ω.",
+   "topic": "Admittance",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Admittance triangle» · p. 22",
+   "figure": null
+  },
+  {
+   "text": "In the chapter's series RLC example (R = 12 Ω, L = 0.15 H, C = 100 µF on a 100 V, 50 Hz supply), what is the total impedance?",
+   "options": [
+    "About 19.4 Ω",
+    "About 12 Ω",
+    "About 15.3 Ω",
+    "About 47.1 Ω"
+   ],
+   "answer": 0,
+   "why": "X_L = 2π × 50 × 0.15 = 47.12 Ω and X_C = 1/(2π × 50 × 100 × 10⁻⁶) = 31.83 Ω, so the net reactance is 15.29 Ω. Then Z = √(12² + 15.29²) = 19.4 Ω.",
+   "topic": "Impedance",
+   "difficulty": "Hard",
+   "loc": "Chapter 5 · §5.2 Example No.1",
+   "pages": "Chapter 5 · §5.2 «Series RLC circuit Example No.1» · p. 13-15",
+   "figure": null
+  },
+  {
+   "text": "For that same series RLC example, what are the circuit current and power factor?",
+   "options": [
+    "About 5.14 A at 0.617 lagging",
+    "About 8.33 A at 0.8 lagging",
+    "About 5.14 A at 0.617 leading",
+    "About 2.13 A at 0.98 lagging"
+   ],
+   "answer": 0,
+   "why": "I = V/Z = 100/19.4 = 5.14 A. The power factor is cos θ = R/Z = 12/19.4 = 0.617, and because X_L > X_C the circuit is inductive, so the current lags and the power factor is lagging.",
+   "topic": "Power factor",
+   "difficulty": "Hard",
+   "loc": "Chapter 5 · §5.2 Example No.1",
+   "pages": "Chapter 5 · §5.2 «Series RLC circuit Example No.1» · p. 13-15",
+   "figure": null
   }
  ],
  "kid": "elec-ch5"
