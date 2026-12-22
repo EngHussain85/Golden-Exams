@@ -126,7 +126,8 @@
    "options": [
     "Emitter and base",
     "Emitter and Collector",
-    "Collector and base"
+    "Collector and base",
+    "Emitter, base and collector"
    ],
    "answer": 1,
    "why": "In a PNP device the two P regions are the emitter and the collector, and the N region between them is the base.",
@@ -260,7 +261,9 @@
    "text": "In an ideal model, a diode on forward bias can be represented by a:",
    "options": [
     "short circuit",
-    "open circuit"
+    "open circuit",
+    "A small resistance in series with a battery",
+    "A capacitor"
    ],
    "answer": 0,
    "why": "Forward biased, the ideal diode is a short circuit (zero voltage drop).",
@@ -371,9 +374,9 @@
   {
    "text": "For I_E = 5.34 mA and I_B = 475 µA, the value of I_C is:",
    "options": [
-    "5.815 µA",
+    "5.815 mA",
     "4.865 mA",
-    "2.75 µA",
+    "2.75 mA",
     "2.101 mA"
    ],
    "answer": 1,
@@ -421,7 +424,9 @@
    "text": "In an ideal model, a diode on reverse bias can be represented by a:",
    "options": [
     "open circuit",
-    "short circuit"
+    "short circuit",
+    "A small resistance in series with a battery",
+    "A capacitor"
    ],
    "answer": 0,
    "why": "Reverse biased, the ideal diode is an open circuit (no current).",
