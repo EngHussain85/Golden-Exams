@@ -483,7 +483,9 @@
    "text": "In the circuit of Fig. 22, the 120 V source is ………",
    "options": [
     "Discharging",
-    "Charging"
+    "Charging",
+    "Neither charging nor discharging",
+    "Fully discharged"
    ],
    "answer": 1,
    "why": "The nodal solution gives 150 V at the top node, so the current in the 10 Ω resistor flows from 150 V toward 120 V, i.e. into the positive terminal of the source, so the source absorbs power and is charging.",
