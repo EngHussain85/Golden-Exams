@@ -436,8 +436,8 @@
     "four layer",
     "semicontrolled"
    ],
-   "answer": 0,
-   "why": "The BJT (like the MOSFET and IGBT) is a fully controlled device: the control terminal (base or gate) can both turn it on and turn it off. The semi-controlled device is the thyristor (SCR), which is turned on by the gate but only turns off when the current falls below the holding value.",
+   "answer": 3,
+   "why": "The answer sheet for Final 2022/2023 · Q34 marks “semicontrolled”, and the exam is graded on that key, so this is the marked answer. Note: in general device classification a BJT is called a fully controlled device because the base current can both turn it on and turn it off, which is why this point is easy to mix up; the paper's key is semicontrolled.",
    "topic": "Power devices",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q34 · p. 21",
