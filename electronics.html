@@ -577,34 +577,43 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
 
 
 /* ===== header row: brand | gold badge | telegram on one line ===== */
+/* ===== header row: brand left | home badge center | telegram right, one slim row ===== */
 @media (min-width:720px){
-  .site-top .hdr-inner{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:16px}
+  .site-top .hdr-inner{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:16px;padding:0 24px}
   .site-top .hdr-row{flex-wrap:nowrap;justify-content:flex-start;min-width:0}
-  .site-top .hdr-ribbon-wrap{justify-self:center;padding:0;min-width:0}
+  .site-top .hdr-ribbon-wrap{justify-self:center;align-items:center;height:60px;min-width:0;padding:0;flex:0 0 auto}
   .site-top .hdr-contact{justify-self:end;justify-content:flex-end;align-items:center;flex-wrap:nowrap;min-width:0}
+  .site-top .hdr-ribbon{transform:scale(.88);transform-origin:center center}
 }
 @media (max-width:719.98px){
-  .site-top .hdr-inner{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .site-top .hdr-inner{display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 12px}
   .site-top .hdr-row,.site-top .hdr-ribbon-wrap,.site-top .hdr-contact{width:100%;justify-content:center;min-width:0;padding:0}
 }
-/* compact gold badge (same gold as the home page badge) */
-.site-top .hdr-ribbon{min-height:0;min-width:0;width:auto;padding:6px 14px;border-radius:999px;gap:8px;
-  border:1px solid rgba(180,130,30,.55);
-  background:linear-gradient(135deg,#fdf1c4 0%,#f0d489 42%,#d9ae4a 100%);
-  box-shadow:0 6px 18px rgba(2,6,23,.35),inset 0 1px 0 rgba(255,255,255,.65)}
-.site-top .hdr-ribbon .hdr-web{display:none}
-.site-top .hdr-ribbon-logo{width:22px;height:22px;border-width:1px;border-color:rgba(120,84,10,.45);box-shadow:none;background:#fff}
-.site-top .hdr-ribbon-txt{flex-direction:row;align-items:center;gap:0;white-space:nowrap;text-align:left}
-.site-top .hdr-ribbon-kicker{display:none}
-.site-top .hdr-ribbon-name{font-size:12.5px;font-weight:700;color:#3a2a05;letter-spacing:.01em}
-.site-top .hdr-ribbon-mail{font-size:11.5px;color:#5b4715;opacity:.92}
-.site-top .hdr-ribbon-mail:before{content:"\00B7";margin:0 7px;color:#8a6a1c;font-weight:700}
-@media (max-width:980px){.site-top .hdr-ribbon-mail{display:none}}
+/* ===== home page badge, copied verbatim from index.html ===== */
+.hdr-ribbon-wrap{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-width:0;padding:0 6px}
+.hdr-ribbon{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:11px;
+ min-height:52px;min-width:238px;padding:7px 18px;border-radius:14px;border:1px solid rgba(251,191,36,.62);
+ background:linear-gradient(135deg,rgba(15,23,42,.94) 0%,rgba(46,36,14,.80) 55%,rgba(72,52,10,.82) 100%);
+ -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+ box-shadow:0 6px 20px rgba(2,6,23,.45),inset 0 1px 0 rgba(255,255,255,.12),0 0 16px rgba(251,191,36,.20);text-align:center}
+.hdr-ribbon-txt{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left}
+.hdr-ribbon-kicker{display:inline-block;align-self:flex-start;font-size:8px;font-weight:800;line-height:1.25;letter-spacing:.19em;text-transform:uppercase;white-space:nowrap;
+ color:#f7d98a;background:rgba(251,191,36,.14);border:1px solid rgba(251,191,36,.34);border-radius:20px;padding:2px 7px 2px 6px;margin:0 0 3px -6px}
+.hdr-ribbon-logo{position:relative;z-index:2;flex:0 0 auto;width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;background:#0f172a;
+ border:2px solid rgba(251,191,36,.78);box-shadow:0 0 14px rgba(251,191,36,.45),0 2px 8px rgba(2,6,23,.55)}
+.hdr-ribbon-name{font-size:16px;font-weight:800;line-height:1.15;letter-spacing:-.005em;color:#f8fafc;white-space:nowrap;text-shadow:0 1px 3px rgba(2,6,23,.55)}
+.hdr-ribbon-meta{position:relative;z-index:2;display:flex;flex-direction:row;align-items:center;gap:6px;white-space:nowrap;margin-top:1px}
+.hdr-ribbon-role{font-size:10.5px;font-weight:600;line-height:1.2;color:#bae6fd;white-space:nowrap}
+@media(max-width:639px){
+  .hdr-ribbon-wrap{flex:1 1 100%;min-width:0;padding:0}
+  .hdr-ribbon{width:100%;min-width:0;min-height:44px;padding:5px 12px;border-radius:12px;gap:8px}
+  .hdr-ribbon-kicker{font-size:7px;letter-spacing:.19em;padding:1px 5px 1px 4px;margin:0 0 2px -4px}
+  .hdr-ribbon-name{font-size:13.5px}
+  .hdr-ribbon-role{font-size:9px}
+  .hdr-ribbon-logo{width:32px;height:32px;border-width:1.5px}
+}
 .site-top .hdr-contact .telegram-suggestion{width:auto;max-width:100%}
 .site-top .hdr-contact .telegram-suggestion .tg-txt{white-space:normal}
-</style>
-
-<style>
 /* ===== dev badge: GitHub / LinkedIn split halves (same behaviour as the platform) ===== */
 .hdr-ribbon-wrap{position:relative}
 .hdr-ribbon{position:relative}
@@ -660,14 +669,14 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
 </style>
 </head>
 <body><header class="site-top" role="banner"><div class="hdr-inner"><div class="hdr-row"><a class="site-brand" href="/" style="text-decoration:none;color:inherit" aria-label="Golden Exams home"><span class="site-brand-ico" aria-hidden="true"><svg class="w-6 h-6 text-slate-950" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .495v14.455c.938-.315 1.948-.495 3-.495 2.184 0 4.207.779 5.778 2.08M12 6.042c0-1.115.9-2.042 2.042-2.042h.458a2.25 2.25 0 012.25 2.25v13.5"/></svg></span><span class="site-brand-txt">Electronics &middot; Practice Tests</span></a></div><div class="hdr-ribbon-wrap">
-          <div class="hdr-ribbon" dir="ltr" aria-label="Eng. Hussain Spider — hsen.mohamed85@gmail.com">
+          <div class="hdr-ribbon" dir="ltr" aria-label="Eng. Hussain Spider — @engHussain85">
             <svg class="hdr-web" viewBox="0 0 420 74" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="wg" d="M210.0 37.0L210.0 -283.0"/><path d="M210.0 37.0L348.8 -251.3"/><path d="M210.0 37.0L460.2 -162.5"/><path d="M210.0 37.0L522.0 -34.2"/><path class="wg" d="M210.0 37.0L522.0 108.2"/><path d="M210.0 37.0L460.2 236.5"/><path d="M210.0 37.0L348.8 325.3"/><path d="M210.0 37.0L210.0 357.0"/><path class="wg" d="M210.0 37.0L71.2 325.3"/><path d="M210.0 37.0L-40.2 236.5"/><path d="M210.0 37.0L-102.0 108.2"/><path d="M210.0 37.0L-102.0 -34.2"/><path class="wg" d="M210.0 37.0L-40.2 -162.5"/><path d="M210.0 37.0L71.2 -251.3"/><path d="M210.0 24.0Q212.5 25.8 215.6 25.3Q217.1 28.1 220.2 28.9Q220.3 32.0 222.7 34.1Q221.4 37.0 222.7 39.9Q220.3 42.0 220.2 45.1Q217.1 45.9 215.6 48.7Q212.5 48.2 210.0 50.0Q207.5 48.2 204.4 48.7Q202.9 45.9 199.8 45.1Q199.7 42.0 197.3 39.9Q198.6 37.0 197.3 34.1Q199.7 32.0 199.8 28.9Q202.9 28.1 204.4 25.3Q207.5 25.8 210.0 24.0"/><path class="wg" d="M210.0 13.0Q214.7 16.4 220.4 15.4Q223.2 20.5 228.8 22.0Q229.0 27.8 233.4 31.7Q231.1 37.0 233.4 42.3Q229.0 46.2 228.8 52.0Q223.2 53.5 220.4 58.6Q214.7 57.6 210.0 61.0Q205.3 57.6 199.6 58.6Q196.8 53.5 191.2 52.0Q191.0 46.2 186.6 42.3Q188.9 37.0 186.6 31.7Q191.0 27.8 191.2 22.0Q196.8 20.5 199.6 15.4Q205.3 16.4 210.0 13.0"/><path d="M210.0 0.0Q217.2 5.3 226.1 3.7Q230.3 11.5 238.9 13.9Q239.3 22.9 246.1 28.8Q242.6 37.0 246.1 45.2Q239.3 51.1 238.9 60.1Q230.3 62.5 226.1 70.3Q217.2 68.7 210.0 74.0Q202.8 68.7 193.9 70.3Q189.7 62.5 181.1 60.1Q180.7 51.1 173.9 45.2Q177.4 37.0 173.9 28.8Q180.7 22.9 181.1 13.9Q189.7 11.5 193.9 3.7Q202.8 5.3 210.0 0.0"/><path d="M210.0 -16.0Q220.4 -8.5 233.0 -10.8Q239.1 0.5 251.4 4.0Q252.0 16.8 261.7 25.2Q256.6 37.0 261.7 48.8Q252.0 57.2 251.4 70.0Q239.1 73.5 233.0 84.8Q220.4 82.5 210.0 90.0Q199.6 82.5 187.0 84.8Q180.9 73.5 168.6 70.0Q168.0 57.2 158.3 48.8Q163.4 37.0 158.3 25.2Q168.0 16.8 168.6 4.0Q180.9 0.5 187.0 -10.8Q199.6 -8.5 210.0 -16.0"/><path class="wg" d="M210.0 -35.0Q224.1 -24.8 241.2 -27.9Q249.5 -12.5 266.3 -7.9Q267.1 9.5 280.2 21.0Q273.4 37.0 280.2 53.0Q267.1 64.5 266.3 81.9Q249.5 86.5 241.2 101.9Q224.1 98.8 210.0 109.0Q195.9 98.8 178.8 101.9Q170.5 86.5 153.7 81.9Q152.9 64.5 139.8 53.0Q146.6 37.0 139.8 21.0Q152.9 9.5 153.7 -7.9Q170.5 -12.5 178.8 -27.9Q195.9 -24.8 210.0 -35.0"/><path d="M210.0 -58.0Q228.6 -44.5 251.2 -48.6Q262.1 -28.4 284.3 -22.2Q285.3 0.7 302.6 15.9Q293.6 37.0 302.6 58.1Q285.3 73.3 284.3 96.2Q262.1 102.4 251.2 122.6Q228.6 118.5 210.0 132.0Q191.4 118.5 168.8 122.6Q157.9 102.4 135.7 96.2Q134.7 73.3 117.4 58.1Q126.4 37.0 117.4 15.9Q134.7 0.7 135.7 -22.2Q157.9 -28.4 168.8 -48.6Q191.4 -44.5 210.0 -58.0"/><path d="M210.0 -85.0Q233.9 -67.7 262.9 -72.9Q276.9 -46.9 305.4 -39.1Q306.7 -9.6 328.9 9.9Q317.4 37.0 328.9 64.1Q306.7 83.6 305.4 113.1Q276.9 120.9 262.9 146.9Q233.9 141.7 210.0 159.0Q186.1 141.7 157.1 146.9Q143.1 120.9 114.6 113.1Q113.3 83.6 91.1 64.1Q102.6 37.0 91.1 9.9Q113.3 -9.6 114.6 -39.1Q143.1 -46.9 157.1 -72.9Q186.1 -67.7 210.0 -85.0"/><path class="wg" d="M210.0 -117.0Q240.2 -95.1 276.8 -101.7Q294.5 -69.0 330.4 -59.0Q332.1 -21.8 360.1 2.7Q345.5 37.0 360.1 71.3Q332.1 95.8 330.4 133.0Q294.5 143.0 276.8 175.7Q240.2 169.1 210.0 191.0Q179.8 169.1 143.2 175.7Q125.5 143.0 89.6 133.0Q87.9 95.8 59.9 71.3Q74.5 37.0 59.9 2.7Q87.9 -21.8 89.6 -59.0Q125.5 -69.0 143.2 -101.7Q179.8 -95.1 210.0 -117.0"/><path d="M210.0 -155.0Q247.6 -127.7 293.3 -136.0Q315.3 -95.1 360.1 -82.7Q362.2 -36.3 397.2 -5.7Q379.0 37.0 397.2 79.7Q362.2 110.3 360.1 156.7Q315.3 169.1 293.3 210.0Q247.6 201.7 210.0 229.0Q172.4 201.7 126.7 210.0Q104.7 169.1 59.9 156.7Q57.8 110.3 22.8 79.7Q41.0 37.0 22.8 -5.7Q57.8 -36.3 59.9 -82.7Q104.7 -95.1 126.7 -136.0Q172.4 -127.7 210.0 -155.0"/><path d="M210.0 -201.0Q256.6 -167.2 313.3 -177.4Q340.6 -126.7 396.1 -111.4Q398.7 -53.9 442.0 -16.0Q419.4 37.0 442.0 90.0Q398.7 127.9 396.1 185.4Q340.6 200.7 313.3 251.4Q256.6 241.2 210.0 275.0Q163.4 241.2 106.7 251.4Q79.4 200.7 23.9 185.4Q21.3 127.9 -22.0 90.0Q0.6 37.0 -22.0 -16.0Q21.3 -53.9 23.9 -111.4Q79.4 -126.7 106.7 -177.4Q163.4 -167.2 210.0 -201.0"/></svg>
-            <img class="hdr-ribbon-logo" width="40" height="40" loading="lazy" decoding="async" src="/elec-fig-avatar.webp" width="40" height="40" alt="Eng. Hussain Spider" loading="lazy" decoding="async">
+            <img class="hdr-ribbon-logo" width="40" height="40" loading="lazy" decoding="async" src="/elec-fig-avatar.webp" alt="Eng. Hussain Spider">
             <div class="hdr-ribbon-txt">
-              <span class="hdr-ribbon-kicker">Developed &amp; Designed by</span>
-              <span class="hdr-ribbon-name">Eng. Hussain Spider</span>
-              <span class="hdr-ribbon-mail">hsen.mohamed85@gmail.com</span>
-            </div>
+                <span class="hdr-ribbon-kicker">Developed &amp; Designed by</span>
+                <span class="hdr-ribbon-name">Eng. Hussain Spider</span>
+                <span class="hdr-ribbon-meta"><span class="hdr-ribbon-role">Same username everywhere: @engHussain85</span></span>
+              </div>
             <div class="hdr-split" dir="ltr" aria-hidden="true"><a class="hdr-split-half hdr-split-github" href="https://github.com/EngHussain85" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile - Eng. Hussain Spider"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.41-5.26 5.7.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg><span>GitHub Profile</span></a><a class="hdr-split-half hdr-split-linkedin" href="https://www.linkedin.com/in/engHussain85/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile - Eng. Hussain Spider"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06C20.6 8.58 22 10.9 22 14.36V21h-4v-5.9c0-1.41-.03-3.22-1.96-3.22-1.96 0-2.26 1.53-2.26 3.11V21H9V9Z"/></svg><span>LinkedIn Profile</span></a></div>
           </div>
         </div><script>
