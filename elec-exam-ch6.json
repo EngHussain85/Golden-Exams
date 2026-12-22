@@ -312,7 +312,9 @@
    "text": "A unity power factor means that the complex power in magnitude is equal to the ……… power",
    "options": [
     "average",
-    "reactive"
+    "reactive",
+    "apparent",
+    "zero"
    ],
    "answer": 0,
    "why": "At unity power factor the reactive power is zero, so |S| = P, the average power.",
@@ -429,7 +431,9 @@
    "text": "A zero power factor means that the complex power in magnitude is equal to the ……… power",
    "options": [
     "average",
-    "reactive"
+    "reactive",
+    "apparent",
+    "zero"
    ],
    "answer": 1,
    "why": "At zero power factor the average power is zero, so |S| = Q, the reactive power.",
