@@ -17,7 +17,7 @@
    "difficulty": "Easy",
    "loc": "Final 2024 · Q1(i) · answer p. 1",
    "pages": "Final 2024 · Q1(i) · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "A conductor has resistance R. Its length is doubled and its diameter is halved. Its new resistance is:",
@@ -33,7 +33,7 @@
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(ii) · answer p. 1",
    "pages": "Final 2024 · Q1(ii) · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In a half-wave diode rectifier the AC supply is 220 V, 50 Hz. The absolute value of the reverse breakdown voltage the diode must stand is about:",
@@ -49,7 +49,7 @@
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(iii) · answer p. 1",
    "pages": "Final 2024 · Q1(iii) · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the circuit of Figure 1 (6 V source, 1 A source, 2 Ω and 2 Ω, with R in parallel), the voltage across R is 5 V. The value of R is:",
@@ -65,7 +65,7 @@
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(iv) · answer p. 1",
    "pages": "Final 2024 · Q1(iv) · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "Five 220 V, 2 A lamps are connected on the same switch. If three lamps burn out, the equivalent resistance of the circuit becomes:",
@@ -81,7 +81,7 @@
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(v) · answer p. 1",
    "pages": "Final 2024 · Q1(v) · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For the circuit of Figure 2 in the 2024 paper (80 V, 50 V and 120 V sources with 4, 8, 2 and 10 Ω resistors), the Thevenin resistance seen at the terminals is:",
@@ -97,7 +97,7 @@
    "difficulty": "Hard",
    "loc": "Final 2024 · Q2(b) · answer p. 3",
    "pages": "Final 2024 · Q2(b) · answer p. 3",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2024 circuit, the Thevenin voltage is:",
@@ -113,7 +113,7 @@
    "difficulty": "Hard",
    "loc": "Final 2024 · Q2(b) · answer p. 3",
    "pages": "Final 2024 · Q2(b) · answer p. 3",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the 2019 nodal problem (50 V, 65 V and 100 V sources with 4, 10, 5 and 8.5 Ω resistors), the node voltage Va is:",
@@ -129,7 +129,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019 · Q2 · answer p. 1",
    "pages": "Final 2019 · Q2 · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the node voltage Vb is:",
@@ -145,7 +145,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019 · Q2 · answer p. 1",
    "pages": "Final 2019 · Q2 · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the node voltage Vc is:",
@@ -161,7 +161,7 @@
    "difficulty": "Easy",
    "loc": "Final 2019 · Q2 · answer p. 1",
    "pages": "Final 2019 · Q2 · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the current I_CB is:",
@@ -177,7 +177,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
    "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the current I1 is:",
@@ -193,7 +193,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
    "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the current I2 is:",
@@ -209,7 +209,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
    "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the power dissipated in the 4 Ω resistor is:",
@@ -225,7 +225,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
    "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the power dissipated in the 8.5 Ω resistor is:",
@@ -241,7 +241,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
    "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 nodal problem, the total power dissipated in the four resistors is:",
@@ -257,7 +257,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
    "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the 2019 Thevenin problem (50 V source, 10 A source, 10 Ω and 5 Ω), the Thevenin resistance is:",
@@ -273,7 +273,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019 · Q3 · answer p. 2",
    "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019 problem, the Thevenin voltage is:",
@@ -289,7 +289,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019 · Q3 · answer p. 2",
    "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For maximum power transfer to the load in that 2019 problem, the load resistance should be:",
@@ -305,7 +305,7 @@
    "difficulty": "Easy",
    "loc": "Final 2019 · Q3 · answer p. 2",
    "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "With that load connected, the maximum power delivered is:",
@@ -321,7 +321,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019 · Q3 · answer p. 2",
    "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the 2019/2020 Thevenin problem (9 V source, 1.8 A source, 20, 5, 25, 10 and 60 Ω), the Thevenin resistance is:",
@@ -337,7 +337,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
    "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019/2020 problem, the Thevenin voltage is:",
@@ -353,7 +353,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
    "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2019/2020 problem, the current I1 in the 70 Ω path used in the solution is:",
@@ -369,7 +369,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
    "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "The 2019/2020 paper shows a square wave of ±50 V with each half lasting 5 ms. Its period is:",
@@ -385,7 +385,7 @@
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
    "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that ±50 V square wave, the frequency is:",
@@ -401,7 +401,7 @@
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
    "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that ±50 V square wave, the rms value is:",
@@ -417,7 +417,7 @@
    "difficulty": "Medium",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
    "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that ±50 V square wave, the average value is:",
@@ -433,7 +433,7 @@
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
    "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the 2019/2020 maximum-power problem (12 V supply, 500 Ω potentiometer, 100 Ω load), the potentiometer setting that gives maximum power in the load is:",
@@ -449,7 +449,7 @@
    "difficulty": "Hard",
    "loc": "Final 2019/2020 · Q4 · answer p. 2",
    "pages": "Final 2019/2020 · Q4 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the March 2021 nodal problem (90 V and 80 V sources, 5, 10, 20, 10 and 10 Ω resistors), the node voltage V1 is:",
@@ -465,7 +465,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 problem, the node voltage V2 is:",
@@ -481,7 +481,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 problem, the node voltage V3 is:",
@@ -497,7 +497,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 problem, the branch current I1 is:",
@@ -513,7 +513,7 @@
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 problem, the branch current I4 is:",
@@ -529,7 +529,7 @@
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 problem, the branch current I5 is:",
@@ -545,7 +545,7 @@
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 problem, the branch current I6 is:",
@@ -561,7 +561,7 @@
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
    "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the March 2021 problem with the bridge network (4 Ω, 2 Ω, 300 Ω, 2 V and 6 V sources), the Thevenin resistance between a and b is:",
@@ -577,7 +577,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q3 · answer p. 3",
    "pages": "Final 2020/2021 · Q3 · answer p. 3",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 bridge problem, the Norton current is:",
@@ -593,7 +593,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q3 · answer p. 3",
    "pages": "Final 2020/2021 · Q3 · answer p. 3",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same March 2021 bridge problem, the maximum power that can be delivered is:",
@@ -609,7 +609,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q3 · answer p. 3",
    "pages": "Final 2020/2021 · Q3 · answer p. 3",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "In the 2021/2022 nodal problem (30 V and 1 A sources, 4 A source, 1, 2, 15, 50 and 31.25 Ω), the node voltage V1 is:",
@@ -625,7 +625,7 @@
    "difficulty": "Hard",
    "loc": "Final 2021/2022 · Q3 · answer p. 5",
    "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2021/2022 problem, the node voltage V2 is:",
@@ -641,7 +641,7 @@
    "difficulty": "Hard",
    "loc": "Final 2021/2022 · Q3 · answer p. 5",
    "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2021/2022 problem, the current I1 in the 1 Ω branch is:",
@@ -657,7 +657,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q3 · answer p. 5",
    "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2021/2022 problem, the current I2 in the 31.25 Ω branch is:",
@@ -673,7 +673,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q3 · answer p. 5",
    "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2021/2022 problem, the current I3 in the 2 Ω branch is:",
@@ -689,7 +689,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q3 · answer p. 5",
    "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For that same 2021/2022 problem, the current I4 is:",
@@ -705,7 +705,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q3 · answer p. 5",
    "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": "None"
+   "figure": null
   },
   {
    "text": "For the March 2021 nodal problem, the branch current I2 is:",
