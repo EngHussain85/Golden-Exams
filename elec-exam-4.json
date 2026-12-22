@@ -36,19 +36,19 @@
    "figure": null
   },
   {
-   "text": "In a half-wave diode rectifier the AC supply is 220 V, 50 Hz. The absolute value of the reverse breakdown voltage the diode must stand is about:",
+   "text": "In the full-wave bridge rectifier of the 2024 paper (v_s = 230√2 sin 377t, R_L = 20 Ω, each conducting diode drops 0.7 V), the average load voltage is:",
    "options": [
-    "311 V",
-    "200 V",
-    "400 V",
-    "350 V"
+    "206.18 V",
+    "229 V",
+    "207.07 V",
+    "146 V"
    ],
-   "answer": 3,
-   "why": "The diode must stand the peak reverse voltage, which is the peak of the supply: 220 × √2 = 311 V. A diode rated at 350 V covers it, which is why the answer sheet picks (c).",
+   "answer": 0,
+   "why": "V_m = 230√2 = 325.27 V. With two diodes in the conducting path the peak load voltage is 325.27 − 1.4 = 323.87 V, so V_avg = 2(323.87)/π = 206.18 V (answer sheet: 206.18 V).",
    "topic": "Rectifiers",
    "difficulty": "Medium",
-   "loc": "Final 2024 · Q1(iii) · answer p. 1",
-   "pages": "Final 2024 · Q1(iii) · answer p. 1",
+   "loc": "Final 2024 · Q5(d) · answer p. 7",
+   "pages": "Final 2024 · Q5(d) · answer p. 7",
    "figure": null
   },
   {
@@ -84,19 +84,19 @@
    "figure": null
   },
   {
-   "text": "For the circuit of Figure 2 in the 2024 paper (80 V, 50 V and 120 V sources with 4, 8, 2 and 10 Ω resistors), the Thevenin resistance seen at the terminals is:",
+   "text": "In the circuit of Figure 2 in the 2024 paper (80 V, 50 V and 120 V sources with 4, 8, 2 and 10 Ω resistors), the node voltage V_a is:",
    "options": [
-    "2 Ω",
-    "10 Ω",
-    "5.145 Ω",
-    "8 Ω"
+    "74.64 V",
+    "63.9 V",
+    "120 V",
+    "101.8 V"
    ],
-   "answer": 2,
-   "why": "The answer sheet reduces the network to its Thevenin equivalent and gives R_th = 5.145 Ω.",
-   "topic": "Thevenin",
+   "answer": 0,
+   "why": "KCL at a gives 3V_a − V_b = 160 and KCL at b gives −5V_a + 29V_b = 1480, so V_a = 74.64 V and V_b = 63.9 V (answer sheet: V_a = 74.64 V).",
+   "topic": "Nodal analysis",
    "difficulty": "Hard",
-   "loc": "Final 2024 · Q2(b) · answer p. 3",
-   "pages": "Final 2024 · Q2(b) · answer p. 3",
+   "loc": "Final 2024 · Q2(a) · answer p. 2",
+   "pages": "Final 2024 · Q2(a) · answer p. 2",
    "figure": null
   },
   {
@@ -612,99 +612,99 @@
    "figure": null
   },
   {
-   "text": "In the 2021/2022 nodal problem (30 V and 1 A sources, 4 A source, 1, 2, 15, 50 and 31.25 Ω), the node voltage V1 is:",
+   "text": "For that same 2024 circuit (Figure 2), the node voltage V_b is:",
    "options": [
-    "30 V",
-    "-26.2 V",
-    "35.7 V",
-    "25 V"
-   ],
-   "answer": 2,
-   "why": "The answer sheet's nodal equations 0.1387V1 - 0.04V2 = 6 and -0.04V1 + 0.06V2 = -3 give V1 = 35.7 V and V2 = -26.2 V.",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2021/2022 · Q3 · answer p. 5",
-   "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": null
-  },
-  {
-   "text": "For that same 2021/2022 problem, the node voltage V2 is:",
-   "options": [
-    "-26.2 V",
-    "-3 V",
-    "26.2 V",
-    "35.7 V"
-   ],
-   "answer": 0,
-   "why": "V2 = -26.2 V from the same pair of nodal equations.",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2021/2022 · Q3 · answer p. 5",
-   "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": null
-  },
-  {
-   "text": "For that same 2021/2022 problem, the current I1 in the 1 Ω branch is:",
-   "options": [
-    "2.48 A",
-    "1.14 A",
-    "0.38 A",
-    "-0.524 A"
-   ],
-   "answer": 2,
-   "why": "I1 = (V1 - 30)/1 = 35.7 - 30 = 0.38 A.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2021/2022 · Q3 · answer p. 5",
-   "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": null
-  },
-  {
-   "text": "For that same 2021/2022 problem, the current I2 in the 31.25 Ω branch is:",
-   "options": [
-    "0.38 A",
-    "1.14 A",
-    "2.48 A",
-    "-0.524 A"
+    "74.64 V",
+    "63.9 V",
+    "101.8 V",
+    "50 V"
    ],
    "answer": 1,
-   "why": "I2 = V1/31.25 = 35.7/31.25 = 1.14 A.",
+   "why": "With V_a = 74.64 V in 3V_a − V_b = 160, V_b = 3(74.64) − 160 = 63.9 V (answer sheet: 63.9 V).",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
-   "loc": "Final 2021/2022 · Q3 · answer p. 5",
-   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "loc": "Final 2024 · Q2(a) · answer p. 2",
+   "pages": "Final 2024 · Q2(a) · answer p. 2",
    "figure": null
   },
   {
-   "text": "For that same 2021/2022 problem, the current I3 in the 2 Ω branch is:",
+   "text": "In the 2024 paper's two-load problem, load 1 draws 2 kW at 0.8 lagging power factor. Its reactive power is:",
    "options": [
-    "-0.524 A",
-    "1.14 A",
-    "0.38 A",
-    "2.48 A"
+    "1.2 kVAR",
+    "1.5 kVAR",
+    "1.6 kVAR",
+    "2.5 kVAR"
+   ],
+   "answer": 1,
+   "why": "φ1 = cos⁻¹0.8 = 36.87°, so Q1 = P1 tanφ1 = 2000 × 0.75 = 1500 VAR = 1.5 kVAR (answer sheet: 1.5 kVAR).",
+   "topic": "Reactive power",
+   "difficulty": "Easy",
+   "loc": "Final 2024 · Q4(a) · answer p. 5",
+   "pages": "Final 2024 · Q4(a) · answer p. 5",
+   "figure": null
+  },
+  {
+   "text": "For that same 2024 two-load problem, load 2 is a 2 hp motor with 0.91 efficiency and 0.75 lagging power factor. The input power of the motor is:",
+   "options": [
+    "1492 W",
+    "1343 W",
+    "1640 W",
+    "1863 W"
+   ],
+   "answer": 2,
+   "why": "2 hp = 2 × 746 = 1492 W of mechanical output, so P_in = 1492/0.91 = 1639.6 ≈ 1640 W (answer sheet: 1640 W).",
+   "topic": "Electric power",
+   "difficulty": "Medium",
+   "loc": "Final 2024 · Q4(a) · answer p. 5",
+   "pages": "Final 2024 · Q4(a) · answer p. 5",
+   "figure": null
+  },
+  {
+   "text": "For that same 2024 two-load problem (loads 2000 + j1500 VA and 1640 + j1446.34 VA fed from 240 V), the total load current is:",
+   "options": [
+    "12.28 A",
+    "15.17 A",
+    "19.51 A",
+    "23.4 A"
+   ],
+   "answer": 2,
+   "why": "S_load = 3640 + j2946.34 VA, so |S| = 4683 VA and I = |S|/V = 4683/240 = 19.51 A (answer sheet: 19.51 A).",
+   "topic": "Apparent power",
+   "difficulty": "Hard",
+   "loc": "Final 2024 · Q4(a) · answer p. 5",
+   "pages": "Final 2024 · Q4(a) · answer p. 5",
+   "figure": null
+  },
+  {
+   "text": "For that same 2024 two-load problem, the line between the supply and the loads has 80% efficiency and delivers 3640 W to the loads. The real power supplied by the source is:",
+   "options": [
+    "2912 W",
+    "3640 W",
+    "4550 W",
+    "4683 W"
+   ],
+   "answer": 2,
+   "why": "P_supply = P_load/η = 3640/0.8 = 4550 W (answer sheet: 4550 W).",
+   "topic": "Electric power",
+   "difficulty": "Medium",
+   "loc": "Final 2024 · Q4(a) · answer p. 5",
+   "pages": "Final 2024 · Q4(a) · answer p. 5",
+   "figure": null
+  },
+  {
+   "text": "For that same 2024 two-load problem (240 V, 50 Hz, total reactive power 2946.34 VAR), the capacitance needed to correct the supply power factor to unity is:",
+   "options": [
+    "19.55 µF",
+    "97.3 µF",
+    "325.6 µF",
+    "162.82 µF"
    ],
    "answer": 3,
-   "why": "I3 = (V1 - V2)/2 = (35.7 + 26.2)/2 = 2.48 A.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2021/2022 · Q3 · answer p. 5",
-   "pages": "Final 2021/2022 · Q3 · answer p. 5",
-   "figure": null
-  },
-  {
-   "text": "For that same 2021/2022 problem, the current I4 is:",
-   "options": [
-    "-0.524 A",
-    "2.48 A",
-    "1.14 A",
-    "0.524 A"
-   ],
-   "answer": 0,
-   "why": "I4 = (0 + 26.2)/50 = 0.524 A in the direction the answer sheet marks negative, so I4 = -0.524 A.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2021/2022 · Q3 · answer p. 5",
-   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "why": "Q_C = 2946.34 VAR, so X_C = V²/Q_C = 240²/2946.34 = 19.55 Ω and C = 1/(2π × 50 × 19.55) = 162.82 µF (answer sheet: 162.82 µF).",
+   "topic": "Power factor correction",
+   "difficulty": "Hard",
+   "loc": "Final 2024 · Q4(b) · answer p. 6",
+   "pages": "Final 2024 · Q4(b) · answer p. 6",
    "figure": null
   },
   {
@@ -788,19 +788,19 @@
    "figure": null
   },
   {
-   "text": "For that same 2019/2020 problem, the voltage V1 at the node fed by the 9 V source is:",
+   "text": "For that same 2024 two-load problem (3640 W and 2946.34 VAR), the total apparent power of the loads is:",
    "options": [
-    "35 V",
-    "9 V",
-    "2 V",
-    "1.8 V"
+    "3640 VA",
+    "2946 VA",
+    "4550 VA",
+    "4683 VA"
    ],
-   "answer": 2,
-   "why": "V1(1/5 + 1/25) - 9/5 = -1.8 reduces to 0.24 V1 = 0, so V1 = 2 V in the answer sheet's working.",
-   "topic": "Thevenin",
+   "answer": 3,
+   "why": "|S| = √(3640² + 2946.34²) = 4683 VA, which also gives I = 4683/240 = 19.51 A (answer sheet: 4683 VA).",
+   "topic": "Apparent power",
    "difficulty": "Medium",
-   "loc": "Final 2019/2020 · Q1 · answer p. 1",
-   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "loc": "Final 2024 · Q4(a) · answer p. 5",
+   "pages": "Final 2024 · Q4(a) · answer p. 5",
    "figure": null
   }
  ]
