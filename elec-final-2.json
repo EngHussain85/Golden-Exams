@@ -701,15 +701,15 @@
    "chapter": "7"
   },
   {
-   "text": "For that same full-wave bridge at 50 Hz, the period of conduction of one diode pair is ……… ms.",
+   "text": "For that same full-wave bridge of the 2021/2022 paper (v_s = 230√2 sin 377t, so ω = 377 rad/s and f = 60 Hz), the period of conduction of one diode pair is ……… ms.",
    "options": [
-    "20",
-    "10",
-    "5",
-    "40"
+    "16.7",
+    "8.33",
+    "4.17",
+    "33.3"
    ],
    "answer": 1,
-   "why": "T = 1/50 = 20 ms for the whole cycle, so each diode pair conducts for half of it, 10 ms.",
+   "why": "The paper gives v_s = 230√2 sin 377t, so ω = 377 rad/s and f = ω/2π = 60 Hz. The period is T = 1/60 = 16.7 ms, and each diode pair conducts for one half cycle: 16.7/2 = 8.33 ms (equivalent to 180°).",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
