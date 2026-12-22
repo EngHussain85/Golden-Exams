@@ -572,8 +572,8 @@
     "Subtracting amplifier",
     "inverting amplifier"
    ],
-   "answer": 0,
-   "why": "The signal drives the non-inverting input while R_f feeds back to the inverting input, which is the non-inverting amplifier configuration (answer sheet: non-inverting).",
+   "answer": 2,
+   "why": "The figure drives both inputs: v_n reaches the inverting input through R_s with R_f as the feedback resistor, while v_g reaches the non-inverting input through R_g. The output is therefore proportional to the difference of the two signals, which is the subtracting (difference) amplifier.",
    "topic": "Op-amps",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q42 · p. 29",
@@ -752,15 +752,15 @@
    "chapter": "7"
   },
   {
-   "text": "In the full-wave rectifier of the 2020 paper (v_s = 230√2 sin 377t, R_L = 10 Ω), the average value of the current of diode d1 is ……… A.",
+   "text": "In the full-wave rectifier of the 2020 paper (v_s = 230√2 sin 377t, R_L = 10 Ω, each conducting diode drops 0.7 V), the average value of the current of diode d1 is ……… A.",
    "options": [
-    "10.35",
+    "10.315",
     "5.18",
     "14.6",
     "20.7"
    ],
    "answer": 0,
-   "why": "I_dc = V_dc/R_L = 207.07/10 = 20.7 A flows through the load, and each diode carries it for half the cycle, so the average diode current is 20.7/2 = 10.35 A.",
+   "why": "With two diodes in the conducting path the peak load voltage is 230√2 − 1.4 = 323.9 V, so the peak load current is 323.9/10 = 32.4 A. Each diode carries that current for half the cycle, so its average is I_dmax/π = 32.4/π = 10.315 A.",
    "topic": "Rectifiers",
    "difficulty": "Hard",
    "loc": "Final 2020 · Q5(6) · p. 2",
@@ -769,15 +769,15 @@
    "chapter": "7"
   },
   {
-   "text": "A parallel R-L load (R = 10 Ω in series with X_L = j5 Ω) is fed from a 100∠0 V rms, 50 Hz source through a line of 5 Ω + j5 Ω. The capacitor to be added in parallel with the load so that the line losses are minimum has the value ……… µF.",
+   "text": "A load of 10 Ω in series with j5 Ω is fed through a line of 5 Ω + j5 Ω from a 120∠5° V rms, 50 Hz supply, and the voltage at the load terminals is 100∠0° V. The capacitor to be added in parallel with the load so that the line losses are minimum has the value ……… µF.",
    "options": [
-    "212",
-    "106",
-    "80",
-    "53"
+    "22.3",
+    "44.56",
+    "71.43",
+    "89.1"
    ],
    "answer": 1,
-   "why": "Minimum line current means unity power factor at the load terminals. The load admittance is 0.08 − j0.04 S, so the capacitor must supply +j0.04 S: X_C = 1/0.04 = 25 Ω and C = 1/(377 × 25) = 106 µF.",
+   "why": "The line current is (120∠5° − 100∠0°)/(5 + j5) = 3.135 ∠ −16.85° A, so the power is 350 W with 140 VAR reactive (φ1 = 21.85°). Minimum line loss means unity power factor, so the capacitor must supply Q_C = P(tan φ1 − tan 0) = 140 VAR. With V_L = 100 V, X_C = V_L²/Q_C = 100²/140 = 71.43 Ω, and C = 1/(2π × 50 × 71.43) = 44.56 µF.",
    "topic": "Power factor correction",
    "difficulty": "Hard",
    "loc": "Final 2020 · Q6(1) · p. 2",
@@ -805,13 +805,13 @@
   {
    "text": "For that same circuit after the capacitor is added, the supply power factor is ………",
    "options": [
-    "1.0",
+    "1.0 unity",
     "0.96 leading",
     "0.832 lagging",
     "0.962 lagging"
    ],
-   "answer": 3,
-   "why": "With the capacitor the load terminals see 12.5 Ω pure resistance, so the total is 17.5 + j5 Ω, angle 15.95°, and pf = cos 15.95° = 0.962 lagging.",
+   "answer": 0,
+   "why": "Adding the 140 VAR capacitor cancels the 140 VAR reactive part exactly, so the total apparent power becomes 350 W + j0 VAR and the supply power factor is cos 0° = 1.0 (unity).",
    "topic": "Power factor correction",
    "difficulty": "Medium",
    "loc": "Final 2020 · Q6(2) · p. 2",
