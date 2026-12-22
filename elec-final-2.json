@@ -1,0 +1,857 @@
+{
+ "title": "Final 2",
+ "kid": "elec-review-2",
+ "minutes": 60,
+ "questions": [
+  {
+   "text": "Two lamps are supplied from 100 V and connected in series. Lamp #1 is 15 Ω and lamp #2 is 10 Ω. If lamp #1 is burnt, the power of lamp #2 is ……… W.",
+   "options": [
+    "160",
+    "60",
+    "0",
+    "1000"
+   ],
+   "answer": 2,
+   "why": "With lamp #1 burnt the series path is open, so no current flows and lamp #2 dissipates 0 W (answer sheet: 0).",
+   "topic": "Series circuits",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q8 · p. 4",
+   "pages": "Final 2022/2023 · Q8 · p. 4",
+   "figure": "None",
+   "chapter": "2"
+  },
+  {
+   "text": "The BJT transistor has three terminals: collector, emitter and ………",
+   "options": [
+    "Base",
+    "Anode",
+    "Cathode",
+    "Gate"
+   ],
+   "answer": 0,
+   "why": "A BJT has collector, base and emitter (answer sheet: Base). Anode/cathode belong to a diode, gate to a FET/thyristor.",
+   "topic": "BJT construction",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q9 · p. 4",
+   "pages": "Final 2022/2023 · Q9 · p. 4",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "A 220 V, 60 Hz single-phase supply is connected to a 20 Ω inductive reactance. The rms current in the circuit is ……… A.",
+   "options": [
+    "30",
+    "50",
+    "14",
+    "11"
+   ],
+   "answer": 3,
+   "why": "I = V/X_L = 220/20 = 11 A rms (answer sheet: 11).",
+   "topic": "AC reactance",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q10 · p. 5",
+   "pages": "Final 2022/2023 · Q10 · p. 5",
+   "figure": "None",
+   "chapter": "4"
+  },
+  {
+   "text": "Semiconductors are elements of group ………",
+   "options": [
+    "Third",
+    "Fourth",
+    "First",
+    "Second"
+   ],
+   "answer": 1,
+   "why": "Silicon and germanium are group IV elements, four valence electrons (answer sheet: Fourth).",
+   "topic": "Semiconductor physics",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q11 · p. 5",
+   "pages": "Final 2022/2023 · Q11 · p. 5",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The value of R_o such that the 6 Ω resistor receives maximum energy is ……… Ω. (The circuit is a 30 V source in series with the variable R_o and the 6 Ω resistor.)",
+   "options": [
+    "20",
+    "6",
+    "30",
+    "0"
+   ],
+   "answer": 3,
+   "why": "The 30 V source is ideal, so the power in the 6 Ω is 6·(30/(6+R_o))², which is largest when R_o = 0, giving the full 30 V across the 6 Ω (answer sheet: 0).",
+   "topic": "Maximum power transfer",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q12 · p. 6",
+   "pages": "Final 2022/2023 · Q12 · p. 6",
+   "figure": "s2q12",
+   "chapter": "3"
+  },
+  {
+   "text": "One of the diode types is ………",
+   "options": [
+    "MOSFET",
+    "IGBT",
+    "LED",
+    "GTO"
+   ],
+   "answer": 2,
+   "why": "An LED is a pn-junction diode; IGBT, MOSFET and GTO are transistor/thyristor devices (answer sheet: LED).",
+   "topic": "Diodes",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q14 · p. 8",
+   "pages": "Final 2022/2023 · Q14 · p. 8",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "For a capacitor in an AC circuit, its voltage lags its current by ……… degree.",
+   "options": [
+    "90",
+    "270",
+    "45",
+    "180"
+   ],
+   "answer": 0,
+   "why": "In a capacitor the current leads the voltage by 90°, so the voltage lags the current by 90° (answer sheet: 90).",
+   "topic": "Capacitors in AC",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q15 · p. 8",
+   "pages": "Final 2022/2023 · Q15 · p. 8",
+   "figure": "None",
+   "chapter": "4"
+  },
+  {
+   "text": "20 Ω, 30 Ω and 10 Ω resistors are connected in series. The total resistance is ……… Ω.",
+   "options": [
+    "20",
+    "60",
+    "10",
+    "30"
+   ],
+   "answer": 1,
+   "why": "Series resistances add: 20 + 30 + 10 = 60 Ω (answer sheet: 60).",
+   "topic": "Series circuits",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q16 · p. 9",
+   "pages": "Final 2022/2023 · Q16 · p. 9",
+   "figure": "None",
+   "chapter": "2"
+  },
+  {
+   "text": "In the half-wave rectifier circuit shown (series diode feeding R_L from v_s = V_m sin ωt), the diode is on for ……… degree.",
+   "options": [
+    "0",
+    "180",
+    "90",
+    "360"
+   ],
+   "answer": 1,
+   "why": "The diode conducts only while the source is positive, one half of the cycle, which is 180° (answer sheet: 180).",
+   "topic": "Diode rectifiers",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q17 · p. 10",
+   "pages": "Final 2022/2023 · Q17 · p. 10",
+   "figure": "s2q17",
+   "chapter": "7"
+  },
+  {
+   "text": "The minority charge carrier in P-type material is ………",
+   "options": [
+    "electron",
+    "positive ion",
+    "negative ion",
+    "hole"
+   ],
+   "answer": 0,
+   "why": "In p-type material holes are the majority carriers and electrons are the minority carriers (answer sheet: electron).",
+   "topic": "Semiconductor physics",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q18 · p. 11",
+   "pages": "Final 2022/2023 · Q18 · p. 11",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "v_s = 230√2 sin(314t). The rms voltage and the frequency are ………",
+   "options": [
+    "230 V, 60 Hz",
+    "310 V, 50 Hz",
+    "310, 60 Hz",
+    "230 V, 50 Hz"
+   ],
+   "answer": 3,
+   "why": "The peak is 230√2, so V_rms = 230 V, and ω = 314 rad/s gives f = 314/(2π) = 50 Hz (answer sheet: 230 V, 50 Hz).",
+   "topic": "AC fundamentals",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q19 · p. 11",
+   "pages": "Final 2022/2023 · Q19 · p. 11",
+   "figure": "None",
+   "chapter": "4"
+  },
+  {
+   "text": "If v_s = 10 V in the op-amp circuit shown (inverting amplifier, R_in = 1 kΩ, R_f = 12 kΩ, supplies ±15 V), the output voltage is ……… V.",
+   "options": [
+    "-120",
+    "120",
+    "-15",
+    "15"
+   ],
+   "answer": 2,
+   "why": "Ideal gain = −R_f/R_in = −12, so the ideal output is −120 V, but that exceeds the −15 V rail, so the op-amp saturates at −15 V (answer sheet: −15).",
+   "topic": "Op-amps",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q20 · p. 12",
+   "pages": "Final 2022/2023 · Q20 · p. 12",
+   "figure": "s2q20",
+   "chapter": "7"
+  },
+  {
+   "text": "The current i_o in the circuit shown (120 V source through 10 Ω, a 50 Ω in parallel, and a 6 A source) is ……… A.",
+   "options": [
+    "2",
+    "3",
+    "-3",
+    "5"
+   ],
+   "answer": 2,
+   "why": "Nodal at the top node: (V − 120)/10 + V/50 = 6, so 5V − 600 + V = 300, V = 150 V. Then i_o = (120 − 150)/10 = −3 A, i.e. it flows opposite to the marked direction (answer sheet: −3).",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q21 · p. 13",
+   "pages": "Final 2022/2023 · Q21 · p. 13",
+   "figure": "s2q21",
+   "chapter": "2"
+  },
+  {
+   "text": "The Thevenin resistance for the circuit shown, with the load R_L identified by the rectangle, is ……… Ω.",
+   "options": [
+    "2",
+    "1.333",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "why": "Kill the sources: the 10 V and 6 V sources become shorts and the 2 A source opens, which ties both load terminals to the ends of the top 2 Ω. The remaining path is the top 2 Ω in parallel with (2 Ω + 2 Ω) = 4 Ω, so R_th = 2 ∥ 4 = 1.333 Ω (answer sheet: 1.333).",
+   "topic": "Thevenin's theorem",
+   "difficulty": "Hard",
+   "loc": "Final 2022/2023 · Q22 · p. 14",
+   "pages": "Final 2022/2023 · Q22 · p. 14",
+   "figure": "s2q22",
+   "chapter": "3"
+  },
+  {
+   "text": "If silicon Si is doped with boron B, the result is ………",
+   "options": [
+    "Dielectric",
+    "Metal",
+    "N type",
+    "P type"
+   ],
+   "answer": 3,
+   "why": "Boron is trivalent (acceptor), so doping silicon with it gives p-type material (answer sheet: P type).",
+   "topic": "Semiconductor physics",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q23 · p. 15",
+   "pages": "Final 2022/2023 · Q23 · p. 15",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The electric current flowing by 100 coulomb of charge through a conductor in 20 seconds is ……… A.",
+   "options": [
+    "5",
+    "100",
+    "30",
+    "20"
+   ],
+   "answer": 0,
+   "why": "I = Q/t = 100/20 = 5 A (answer sheet: 5).",
+   "topic": "Current and charge",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q24 · p. 15",
+   "pages": "Final 2022/2023 · Q24 · p. 15",
+   "figure": "None",
+   "chapter": "1"
+  },
+  {
+   "text": "……… is a conductor.",
+   "options": [
+    "Silver",
+    "Rubber",
+    "Wood",
+    "Plastic"
+   ],
+   "answer": 0,
+   "why": "Silver is a metal with free electrons; plastic, wood and rubber are insulators (answer sheet: Silver).",
+   "topic": "Materials",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q25 · p. 16",
+   "pages": "Final 2022/2023 · Q25 · p. 16",
+   "figure": "None",
+   "chapter": "1"
+  },
+  {
+   "text": "The diode is ……… device.",
+   "options": [
+    "Three layers, two junctions",
+    "Two layers, one junction",
+    "One layer, two junctions",
+    "Four layer, three junctions"
+   ],
+   "answer": 1,
+   "why": "A diode is a pn junction: two layers (p and n) forming one junction (answer sheet: two layers, one junction).",
+   "topic": "Diodes",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q26 · p. 16",
+   "pages": "Final 2022/2023 · Q26 · p. 16",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "For a constant-power load, the load voltage is ……… related to the load current.",
+   "options": [
+    "constant",
+    "linearly",
+    "inversely",
+    "square"
+   ],
+   "answer": 2,
+   "why": "P = V·I is constant, so V is inversely proportional to I (answer sheet: inversely).",
+   "topic": "Power",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q27 · p. 17",
+   "pages": "Final 2022/2023 · Q27 · p. 17",
+   "figure": "None",
+   "chapter": "1"
+  },
+  {
+   "text": "The resistance of a conductor varies linearly with ………",
+   "options": [
+    "cross section area",
+    "diameter",
+    "electron charge",
+    "length"
+   ],
+   "answer": 3,
+   "why": "R = ρL/A, so R is directly proportional to the length (answer sheet: length).",
+   "topic": "Resistance",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q28 · p. 17",
+   "pages": "Final 2022/2023 · Q28 · p. 17",
+   "figure": "None",
+   "chapter": "1"
+  },
+  {
+   "text": "Three equal resistors of 30 Ω are connected in parallel. The total resistance is ……… Ω.",
+   "options": [
+    "50",
+    "30",
+    "10",
+    "90"
+   ],
+   "answer": 2,
+   "why": "For n equal resistors in parallel R_eq = R/n = 30/3 = 10 Ω (answer sheet: 10).",
+   "topic": "Parallel circuits",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q29 · p. 18",
+   "pages": "Final 2022/2023 · Q29 · p. 18",
+   "figure": "None",
+   "chapter": "2"
+  },
+  {
+   "text": "In some applications an anti-parallel diode is connected across the transistor. This protects the transistor from ……… and allows bidirectional current flow.",
+   "options": [
+    "high di/dt",
+    "free wheeling",
+    "High positive voltage",
+    "Negative voltage"
+   ],
+   "answer": 3,
+   "why": "The anti-parallel (freewheeling) diode clamps the reverse voltage across the device when the load current is interrupted, protecting it from negative voltage (answer sheet: Negative voltage).",
+   "topic": "Power devices",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q30 · p. 18",
+   "pages": "Final 2022/2023 · Q30 · p. 18",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The voltage v_o in the circuit shown (18 mA source, 10 kΩ and 15 kΩ on one side, 3 kΩ and 12 kΩ on the other, v_o taken between the two mid-nodes through 2 kΩ and 4 kΩ) is ……… V.",
+   "options": [
+    "168.75",
+    "-33.75",
+    "33.75",
+    "-168.75"
+   ],
+   "answer": 1,
+   "why": "The two branches in parallel give 18 mA × (25 kΩ ∥ 15 kΩ) = 168.75 V across the source. With no current in the 2 kΩ and 4 kΩ, V_left = 168.75 × 15/25 = 101.25 V and V_right = 168.75 × 12/15 = 135 V, so v_o = 101.25 − 135 = −33.75 V (answer sheet: −33.75).",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2022/2023 · Q31 · p. 19",
+   "pages": "Final 2022/2023 · Q31 · p. 19",
+   "figure": "s2q31",
+   "chapter": "2"
+  },
+  {
+   "text": "If the current I is 1 A in the circuit shown (6 V source, resistor R, and two 2 Ω resistors in parallel), the resistor R is ……… Ω.",
+   "options": [
+    "5",
+    "4",
+    "20",
+    "3"
+   ],
+   "answer": 0,
+   "why": "The two 2 Ω in parallel give 1 Ω, so the loop total is 6 V / 1 A = 6 Ω, and R = 6 − 1 = 5 Ω (answer sheet: 5).",
+   "topic": "Series and parallel",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q32 · p. 20",
+   "pages": "Final 2022/2023 · Q32 · p. 20",
+   "figure": "s2q32",
+   "chapter": "2"
+  },
+  {
+   "text": "In the external characteristics of the BJT, the relation between collector current and collector-emitter voltage has ……… region(s).",
+   "options": [
+    "four",
+    "Three",
+    "One",
+    "two"
+   ],
+   "answer": 1,
+   "why": "The output characteristics have three regions: cutoff, active (linear) and saturation (answer sheet: Three).",
+   "topic": "BJT characteristics",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q33 · p. 21",
+   "pages": "Final 2022/2023 · Q33 · p. 21",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The transistor is ……… device.",
+   "options": [
+    "fully controlled",
+    "uncontrolled",
+    "four layer",
+    "semicontrolled"
+   ],
+   "answer": 3,
+   "why": "A BJT is a semi-controlled device: base current can turn it on but cannot turn it off directly (answer sheet: semicontrolled).",
+   "topic": "Power devices",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q34 · p. 21",
+   "pages": "Final 2022/2023 · Q34 · p. 21",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "In the circuit shown (v_I is a ±5 V square wave, series diode, R = 5 Ω), the average diode current is ……… A.",
+   "options": [
+    "2",
+    "10",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "why": "The diode conducts only on the positive half cycle, where i = 5 V / 5 Ω = 1 A. Over a full cycle the average is 1 × 0.5 = 0.5 A (answer sheet: 0.5).",
+   "topic": "Diode rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q35 · p. 22",
+   "pages": "Final 2022/2023 · Q35 · p. 22",
+   "figure": "s2q35",
+   "chapter": "7"
+  },
+  {
+   "text": "A PN junction is called ………",
+   "options": [
+    "diode",
+    "Transistor",
+    "Thyristor",
+    "Op-amp"
+   ],
+   "answer": 0,
+   "why": "A single pn junction forms a diode (answer sheet: diode).",
+   "topic": "Diodes",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q36 · p. 23",
+   "pages": "Final 2022/2023 · Q36 · p. 23",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The time axis is in seconds. The average value of the current waveform shown (−10 A for 0-2 s, +4 A for 2-4 s, 0 for 4-6 s, −2 A for 6-8 s, 0 for 8-10 s) is ……… A.",
+   "options": [
+    "-1.6",
+    "4",
+    "-4",
+    "-20"
+   ],
+   "answer": 0,
+   "why": "Area = (−10)(2) + (4)(2) + 0 + (−2)(2) + 0 = −16 A·s over 10 s, so the average is −1.6 A (answer sheet: −1.6).",
+   "topic": "Average value",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q37 · p. 24",
+   "pages": "Final 2022/2023 · Q37 · p. 24",
+   "figure": "s2q37",
+   "chapter": "4"
+  },
+  {
+   "text": "If T = 1.25 s and V_peak = 20 V in the waveform shown (a square pulse train: 0 for 0-T, -V_peak for T-2T, 0 for 2T-3T, +V_peak for 3T-5T, 0 for 5T-7T, -V_peak for 7T-8T), the rms value of the voltage is ……… V.",
+   "options": [
+    "20",
+    "-20",
+    "14.14",
+    "0"
+   ],
+   "answer": 2,
+   "why": "Over one 8T cycle the waveform sits at ±V_peak for 4T in total and at zero for 4T, so the mean square is V_peak²/2 and V_rms = 20/√2 = 14.14 V (answer sheet: 14.14).",
+   "topic": "RMS value",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q38 · p. 25",
+   "pages": "Final 2022/2023 · Q38 · p. 25",
+   "figure": "s2q38",
+   "chapter": "4"
+  },
+  {
+   "text": "A power saw has a 15 A motor. Its resistance when plugged into a 150 V outlet is ……… Ω.",
+   "options": [
+    "30",
+    "3",
+    "7.33",
+    "10"
+   ],
+   "answer": 3,
+   "why": "R = V/I = 150/15 = 10 Ω (answer sheet: 10).",
+   "topic": "Ohm's law",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q39 · p. 26",
+   "pages": "Final 2022/2023 · Q39 · p. 26",
+   "figure": "None",
+   "chapter": "1"
+  },
+  {
+   "text": "The average value of the voltage waveform shown (10 V for 0-25 µs, 20 V for 25-50 µs, −20 V for 50-75 µs, −10 V for 75-100 µs, repeating) is ……… V.",
+   "options": [
+    "20",
+    "0",
+    "-20",
+    "10"
+   ],
+   "answer": 1,
+   "why": "Each quarter lasts 25 µs, so the average is (10 + 20 − 20 − 10)/4 = 0 V (answer sheet: 0).",
+   "topic": "Average value",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q40 · p. 27",
+   "pages": "Final 2022/2023 · Q40 · p. 27",
+   "figure": "s2q40",
+   "chapter": "4"
+  },
+  {
+   "text": "The conductivity of doped silicon is ……… plastic.",
+   "options": [
+    "nearly the same",
+    "higher",
+    "lower",
+    "equal"
+   ],
+   "answer": 1,
+   "why": "Doped silicon is a semiconductor whose conductivity is many orders of magnitude higher than that of an insulator like plastic (answer sheet: higher).",
+   "topic": "Materials",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q41 · p. 28",
+   "pages": "Final 2022/2023 · Q41 · p. 28",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The op-amp circuit shown (input through R_s to the inverting input with feedback R_f, and the source v_g through R_g to the non-inverting input) is ………",
+   "options": [
+    "non-inverting amplifier",
+    "summing amplifier",
+    "Subtracting amplifier",
+    "inverting amplifier"
+   ],
+   "answer": 0,
+   "why": "The signal drives the non-inverting input while R_f feeds back to the inverting input, which is the non-inverting amplifier configuration (answer sheet: non-inverting).",
+   "topic": "Op-amps",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q42 · p. 29",
+   "pages": "Final 2022/2023 · Q42 · p. 29",
+   "figure": "s2q42",
+   "chapter": "7"
+  },
+  {
+   "text": "……… is a semiconductor.",
+   "options": [
+    "Cupper",
+    "Iron",
+    "Gold",
+    "Silicon"
+   ],
+   "answer": 3,
+   "why": "Silicon is a group-IV semiconductor; iron, copper and gold are metals (answer sheet: Silicon).",
+   "topic": "Materials",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q43 · p. 30",
+   "pages": "Final 2022/2023 · Q43 · p. 30",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "The Thevenin resistance for the circuit shown, with the resistance R under concern surrounded by the rectangle, is ……… Ω.",
+   "options": [
+    "80",
+    "60",
+    "120",
+    "40"
+   ],
+   "answer": 2,
+   "why": "Kill the 20 A source (open circuit). From the R terminals the only path is the 40 Ω in series with the 80 Ω, so R_th = 40 + 80 = 120 Ω (answer sheet: 120).",
+   "topic": "Thevenin's theorem",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q44 · p. 31",
+   "pages": "Final 2022/2023 · Q44 · p. 31",
+   "figure": "s2q44",
+   "chapter": "3"
+  },
+  {
+   "text": "The current of the 30 V battery in the circuit shown (30 V source, 10 V source and an 8 A current source in one loop) is ……… A.",
+   "options": [
+    "50",
+    "-8",
+    "8",
+    "20"
+   ],
+   "answer": 1,
+   "why": "The 8 A source fixes the loop current at 8 A, and it enters the positive terminal of the 30 V battery, so by the battery's own sign convention its current is −8 A (answer sheet: −8).",
+   "topic": "Sources and loops",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q45 · p. 32",
+   "pages": "Final 2022/2023 · Q45 · p. 32",
+   "figure": "s2q45",
+   "chapter": "2"
+  },
+  {
+   "text": "If T is 10 ms in the waveform shown (one full cycle spans 8T), the frequency is ………",
+   "options": [
+    "1000",
+    "100",
+    "125",
+    "12.5"
+   ],
+   "answer": 3,
+   "why": "The figure shows one cycle occupying 8T, so the period is 8 × 10 ms = 80 ms and f = 1/0.08 = 12.5 Hz (answer sheet: 12.5).",
+   "topic": "Frequency",
+   "difficulty": "Medium",
+   "loc": "Final 2022/2023 · Q46 · p. 33",
+   "pages": "Final 2022/2023 · Q46 · p. 33",
+   "figure": "s2q46",
+   "chapter": "4"
+  },
+  {
+   "text": "The inverting input of an op-amp is connected to ………",
+   "options": [
+    "+V_cc",
+    "positive terminal",
+    "Negative terminal",
+    "-V_cc"
+   ],
+   "answer": 2,
+   "why": "The inverting input is the negative (−) input terminal of the op-amp (answer sheet: Negative terminal).",
+   "topic": "Op-amps",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q47 · p. 34",
+   "pages": "Final 2022/2023 · Q47 · p. 34",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "In the single-phase full-wave bridge rectifier of the 2021/2022 paper (v_s = 230√2 sin 377t, R_L = 10 Ω, ideal diodes), the average value of the load voltage is ……… V.",
+   "options": [
+    "207 V",
+    "325 V",
+    "146 V",
+    "230 V"
+   ],
+   "answer": 0,
+   "why": "V_m = 230√2 = 325.27 V, so V_dc = 2V_m/π = 2(325.27)/3.1416 = 207.07 V.",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q5(a) · p. 2",
+   "pages": "Final 2021/2022 · Q5(a) · p. 2",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "For that same full-wave bridge (v_s = 230√2 sin 377t), the angle for which a diode conducts is ……… degree.",
+   "options": [
+    "360",
+    "90",
+    "180",
+    "270"
+   ],
+   "answer": 2,
+   "why": "Each diode pair conducts for one half cycle, i.e. 180°, and the two pairs alternate.",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q5(b) · p. 2",
+   "pages": "Final 2021/2022 · Q5(b) · p. 2",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "For that same full-wave bridge at 50 Hz, the period of conduction of one diode pair is ……… ms.",
+   "options": [
+    "20",
+    "10",
+    "5",
+    "40"
+   ],
+   "answer": 1,
+   "why": "T = 1/50 = 20 ms for the whole cycle, so each diode pair conducts for half of it, 10 ms.",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q5(b) · p. 2",
+   "pages": "Final 2021/2022 · Q5(b) · p. 2",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "For that same full-wave bridge (V_rms = 230 V, R_L = 10 Ω, ideal diodes), the load power is ……… kW.",
+   "options": [
+    "10.6 kW",
+    "4.28 kW",
+    "2.65 kW",
+    "5.29 kW"
+   ],
+   "answer": 3,
+   "why": "P = V_rms²/R_L = 230²/10 = 5290 W = 5.29 kW.",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q5(f) · p. 2",
+   "pages": "Final 2021/2022 · Q5(f) · p. 2",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "For that same full-wave bridge (v_s = 230√2 sin 377t, R_L = 10 Ω), the rms value of the load voltage is ……… V.",
+   "options": [
+    "230",
+    "325",
+    "163",
+    "207"
+   ],
+   "answer": 0,
+   "why": "A full-wave rectified sine keeps the same rms value as the original sine: V_rms = 230 V (V_dc = 207 V is the average, not the rms).",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q5(g) · p. 2",
+   "pages": "Final 2021/2022 · Q5(g) · p. 2",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "In the full-wave rectifier of the 2020 paper (v_s = 230√2 sin 377t, R_L = 10 Ω), the average value of the current of diode d1 is ……… A.",
+   "options": [
+    "10.35",
+    "5.18",
+    "14.6",
+    "20.7"
+   ],
+   "answer": 0,
+   "why": "I_dc = V_dc/R_L = 207.07/10 = 20.7 A flows through the load, and each diode carries it for half the cycle, so the average diode current is 20.7/2 = 10.35 A.",
+   "topic": "Rectifiers",
+   "difficulty": "Hard",
+   "loc": "Final 2020 · Q5(6) · p. 2",
+   "pages": "Final 2020 · Q5(6) · p. 2",
+   "figure": "None",
+   "chapter": "7"
+  },
+  {
+   "text": "A parallel R-L load (R = 10 Ω in series with X_L = j5 Ω) is fed from a 100∠0 V rms, 50 Hz source through a line of 5 Ω + j5 Ω. The capacitor to be added in parallel with the load so that the line losses are minimum has the value ……… µF.",
+   "options": [
+    "212",
+    "106",
+    "80",
+    "53"
+   ],
+   "answer": 1,
+   "why": "Minimum line current means unity power factor at the load terminals. The load admittance is 0.08 − j0.04 S, so the capacitor must supply +j0.04 S: X_C = 1/0.04 = 25 Ω and C = 1/(377 × 25) = 106 µF.",
+   "topic": "Power factor correction",
+   "difficulty": "Hard",
+   "loc": "Final 2020 · Q6(1) · p. 2",
+   "pages": "Final 2020 · Q6(1) · p. 2",
+   "figure": "None",
+   "chapter": "6"
+  },
+  {
+   "text": "For that same circuit (10 + j5 Ω load through 5 + j5 Ω line), the supply power factor before adding the capacitor is ………",
+   "options": [
+    "0.60 leading",
+    "0.95 lagging",
+    "0.832 lagging",
+    "0.707 lagging"
+   ],
+   "answer": 2,
+   "why": "Total impedance = 15 + j10 Ω, angle 33.69°, so pf = cos 33.69° = 0.832 lagging.",
+   "topic": "Power factor",
+   "difficulty": "Medium",
+   "loc": "Final 2020 · Q6(2) · p. 2",
+   "pages": "Final 2020 · Q6(2) · p. 2",
+   "figure": "None",
+   "chapter": "6"
+  },
+  {
+   "text": "For that same circuit after the capacitor is added, the supply power factor is ………",
+   "options": [
+    "1.0",
+    "0.96 leading",
+    "0.832 lagging",
+    "0.962 lagging"
+   ],
+   "answer": 3,
+   "why": "With the capacitor the load terminals see 12.5 Ω pure resistance, so the total is 17.5 + j5 Ω, angle 15.95°, and pf = cos 15.95° = 0.962 lagging.",
+   "topic": "Power factor correction",
+   "difficulty": "Medium",
+   "loc": "Final 2020 · Q6(2) · p. 2",
+   "pages": "Final 2020 · Q6(2) · p. 2",
+   "figure": "None",
+   "chapter": "6"
+  },
+  {
+   "text": "In the two-port network of the 2021/2022 paper, if R_in = R_L and R = 3R_L, then V_o/V_i = 1/3. With a load power of 1 kW and V_i = 100 V, the output voltage V_o is ……… V.",
+   "options": [
+    "50",
+    "25",
+    "100",
+    "33.3"
+   ],
+   "answer": 3,
+   "why": "V_o = V_i/3 = 100/3 = 33.33 V.",
+   "topic": "Two-port networks",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q4(b) · p. 2",
+   "pages": "Final 2021/2022 · Q4(b) · p. 2",
+   "figure": "None",
+   "chapter": "4"
+  },
+  {
+   "text": "For that same two-port (R_in = R_L, V_o/V_i = 1/3, load power 1 kW, V_i = 100 V), the input power is ……… kW.",
+   "options": [
+    "3 kW",
+    "1 kW",
+    "9 kW",
+    "1.33 kW"
+   ],
+   "answer": 2,
+   "why": "With R_in = R_L, P_in/P_out = (V_i/V_o)² = 9, so P_in = 9 × 1 kW = 9 kW.",
+   "topic": "Two-port networks",
+   "difficulty": "Hard",
+   "loc": "Final 2021/2022 · Q4(b) · p. 2",
+   "pages": "Final 2021/2022 · Q4(b) · p. 2",
+   "figure": "None",
+   "chapter": "4"
+  }
+ ]
+}
