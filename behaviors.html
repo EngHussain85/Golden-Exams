@@ -743,7 +743,7 @@ const cols=['#ffd27a','#7fb2ff','#ff8fa3','#7ee0b4','#c3a6ff'],B=[];let raf=0,t0
 function spawn(x,y){
  const r=7+Math.random()*8,el=document.createElement('i');el.style.cssText='width:'+2*r+'px;height:'+2*r+'px;background:radial-gradient(circle at 35% 30%,#fff9,'+cols[Math.random()*cols.length|0]+' 55%)';
  layer.appendChild(el);B.push({el,r,x,y,vx:(Math.random()-.5)*320,vy:-Math.random()*260,age:0,rest:0});
- if(B.length>28){const o=B.shift();o.el.remove()}
+ if(B.length>56){const o=B.shift();o.el.remove()}
  if(!raf){t0=performance.now();raf=requestAnimationFrame(step)}
 }
 function step(t){
