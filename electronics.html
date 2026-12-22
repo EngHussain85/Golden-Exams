@@ -575,6 +575,33 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
 .feedback.show{animation:fbin .3s cubic-bezier(.2,.8,.2,1) both}
 @media(prefers-reduced-motion:reduce){#quiz>.question,.feedback.show{animation:none!important}}
 
+
+/* ===== header row: brand | gold badge | telegram on one line ===== */
+@media (min-width:720px){
+  .site-top .hdr-inner{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:16px}
+  .site-top .hdr-row{flex-wrap:nowrap;justify-content:flex-start;min-width:0}
+  .site-top .hdr-ribbon-wrap{justify-self:center;padding:0;min-width:0}
+  .site-top .hdr-contact{justify-self:end;justify-content:flex-end;align-items:center;flex-wrap:nowrap;min-width:0}
+}
+@media (max-width:719.98px){
+  .site-top .hdr-inner{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .site-top .hdr-row,.site-top .hdr-ribbon-wrap,.site-top .hdr-contact{width:100%;justify-content:center;min-width:0;padding:0}
+}
+/* compact gold badge (same gold as the home page badge) */
+.site-top .hdr-ribbon{min-height:0;min-width:0;width:auto;padding:6px 14px;border-radius:999px;gap:8px;
+  border:1px solid rgba(180,130,30,.55);
+  background:linear-gradient(135deg,#fdf1c4 0%,#f0d489 42%,#d9ae4a 100%);
+  box-shadow:0 6px 18px rgba(2,6,23,.35),inset 0 1px 0 rgba(255,255,255,.65)}
+.site-top .hdr-ribbon .hdr-web{display:none}
+.site-top .hdr-ribbon-logo{width:22px;height:22px;border-width:1px;border-color:rgba(120,84,10,.45);box-shadow:none;background:#fff}
+.site-top .hdr-ribbon-txt{flex-direction:row;align-items:center;gap:0;white-space:nowrap;text-align:left}
+.site-top .hdr-ribbon-kicker{display:none}
+.site-top .hdr-ribbon-name{font-size:12.5px;font-weight:700;color:#3a2a05;letter-spacing:.01em}
+.site-top .hdr-ribbon-mail{font-size:11.5px;color:#5b4715;opacity:.92}
+.site-top .hdr-ribbon-mail:before{content:"\00B7";margin:0 7px;color:#8a6a1c;font-weight:700}
+@media (max-width:980px){.site-top .hdr-ribbon-mail{display:none}}
+.site-top .hdr-contact .telegram-suggestion{width:auto;max-width:100%}
+.site-top .hdr-contact .telegram-suggestion .tg-txt{white-space:normal}
 </style>
 
 <style>
