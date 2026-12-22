@@ -1,11 +1,12 @@
 /* Golden Exams service worker.
-   Pages always come from the network, never from the HTTP cache, so an installed app
-   opens on the current build. Exam JSON and figure images are network-first too: a
-   redeployed test file or a replaced figure shows on the very first load after a deploy.
-   Icons and other static files are cache-first but revalidated in the background.
+   Every branch always answers with a Response: a failed request must never come back as
+   undefined, or the browser drops the asset and the page renders without its CSS.
+   Pages, exam JSON, figures and CSS/JS come from the network first (8s timeout) with the
+   cache as the offline fallback, so a redeploy shows on the first load.
+   Icons and fonts are cache-first but revalidated in the background.
    No clients.claim(): a new version takes over on the next navigation, so the page never
    reloads itself under the user. Bump CACHE on every deploy. */
-var CACHE = 'golden-exams-v5';
+var CACHE = 'golden-exams-v6';
 var NET_TIMEOUT = 8000;
 
 var OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' +
@@ -36,23 +37,24 @@ function isDocument(req, url) {
   return url.pathname === '/' || /\.html$/.test(url.pathname) || /\.webmanifest$/.test(url.pathname);
 }
 
-/* Exam data and figures: ask the network first, keep the copy as the offline fallback. */
-function isLiveData(url) {
-  return /\.json$/.test(url.pathname) || /\.(webp|png|jpg|jpeg|svg)$/.test(url.pathname);
+/* Anything that changes when the site is redeployed: exam data, figures, styles, scripts. */
+function isFresh(url) {
+  return /\.json$/.test(url.pathname) ||
+    /\.(webp|png|jpg|jpeg|svg|gif|ico|css|js|woff|woff2|ttf)$/.test(url.pathname);
 }
 
 function putInCache(req, res) {
+  if (!res || !res.ok) return Promise.resolve();
   return caches.open(CACHE).then(function (c) { return c.put(req, res); }).catch(function () {});
 }
 
-function timedFetch(req, init) {
+function timedFetch(req) {
+  var init = { cache: 'no-cache' };
   if (!self.AbortController) return fetch(req, init);
   var ctrl = new AbortController();
   var timer = setTimeout(function () { ctrl.abort(); }, NET_TIMEOUT);
-  var opts = {};
-  for (var k in init) { if (Object.prototype.hasOwnProperty.call(init, k)) opts[k] = init[k]; }
-  opts.signal = ctrl.signal;
-  return fetch(req, opts).then(function (res) {
+  init.signal = ctrl.signal;
+  return fetch(req, init).then(function (res) {
     clearTimeout(timer);
     return res;
   }, function (err) {
@@ -68,6 +70,63 @@ function offlineDocument() {
   });
 }
 
+function empty504() {
+  return new Response('', { status: 504, statusText: 'offline' });
+}
+
+/* Network first, cache second, a real Response last. Never resolves to undefined. */
+function networkFirst(req, e, doc) {
+  var writes = null;
+  var net = timedFetch(req).then(function (res) {
+    if (res && res.ok) {
+      writes = putInCache(req, res.clone());
+      if (doc && new URL(req.url).pathname === '/') {
+        writes = Promise.all([writes, putInCache(new Request(self.location.origin + '/'), res.clone())]);
+      }
+      return res;
+    }
+    return null;
+  }).catch(function () { return null; });
+
+  e.respondWith(net.then(function (res) {
+    if (res) return res;
+    return caches.match(req).then(function (hit) {
+      if (hit) return hit;
+      if (!doc) return empty504();
+      return caches.match('/').then(function (root) {
+        return root || offlineDocument();
+      }).catch(function () { return offlineDocument(); });
+    }).catch(function () {
+      return doc ? offlineDocument() : empty504();
+    });
+  }));
+
+  e.waitUntil(net.then(function () { return writes; }).catch(function () {}));
+}
+
+/* Cache first with a background refresh. Always a Response, never undefined. */
+function cacheFirst(req, e) {
+  var writes = null;
+  e.respondWith(caches.match(req).then(function (hit) {
+    if (hit) {
+      e.waitUntil(caches.open(CACHE).then(function (c) {
+        return fetch(req).then(function (res) {
+          if (res && res.ok) return c.put(req, res.clone());
+        }).catch(function () {});
+      }).catch(function () {}));
+      return hit;
+    }
+    return timedFetch(req).then(function (res) {
+      if (!res) return empty504();
+      if (res.ok) {
+        writes = putInCache(req, res.clone());
+        e.waitUntil(writes.catch(function () {}));
+      }
+      return res;
+    }).catch(function () { return empty504(); });
+  }).catch(function () { return empty504(); }));
+}
+
 self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
@@ -76,47 +135,9 @@ self.addEventListener('fetch', function (e) {
   if (url.origin !== self.location.origin) return;
 
   var doc = isDocument(req, url);
-
-  if (doc || isLiveData(url)) {
-    var writes = null;
-    var net = timedFetch(req, { cache: 'no-cache' }).then(function (res) {
-      if (res && res.ok) {
-        writes = putInCache(req, res.clone());
-        if (url.pathname === '/') {
-          writes = Promise.all([writes, putInCache(new Request(self.location.origin + '/'), res.clone())]);
-        }
-        return res;
-      }
-      return null;
-    }).catch(function () { return null; });
-
-    e.respondWith(net.then(function (res) {
-      if (res) return res;
-      return caches.match(req).then(function (hit) {
-        if (hit) return hit;
-        if (!doc) return new Response('', { status: 503, statusText: 'offline' });
-        return caches.match('/').then(function (root) {
-          return root || offlineDocument();
-        });
-      }).catch(function () {
-        return doc ? offlineDocument() : new Response('', { status: 503, statusText: 'offline' });
-      });
-    }));
-
-    e.waitUntil(net.then(function () { return writes; }).catch(function () {}));
+  if (doc || isFresh(url)) {
+    networkFirst(req, e, doc);
     return;
   }
-
-  e.respondWith(
-    caches.match(req).then(function (hit) {
-      var net = timedFetch(req, { cache: 'no-cache' }).then(function (res) {
-        if (res && res.ok) {
-          var p = putInCache(req, res.clone());
-          e.waitUntil(p);
-        }
-        return res;
-      }).catch(function () { return hit; });
-      return hit || net;
-    })
-  );
+  cacheFirst(req, e);
 });
