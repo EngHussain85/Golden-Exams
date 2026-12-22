@@ -667,10 +667,8 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
           var easeOut=function(t){return 1-Math.pow(1-t,3);};
           var easeInOut=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;};
           var raf=0, t0=null, live=true;
-          var _rk=0;
           function frame(now){
             if(!live) return;
-            if((++_rk)&1){raf=requestAnimationFrame(frame);return}
             if(t0===null) t0=now;
             var t=(((now-t0)%T)+T)%T/T;
             for(var k=0;k<n;k++){
@@ -694,13 +692,6 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
             raf=requestAnimationFrame(frame);
           }
           raf=requestAnimationFrame(frame);
-          if('IntersectionObserver' in window){
-            new IntersectionObserver(function(es){
-              var v=es[0].isIntersecting;
-              if(!v){live=false;cancelAnimationFrame(raf);}
-              else if(!(mq&&mq.matches)){live=true;t0=null;raf=requestAnimationFrame(frame);}
-            },{threshold:0}).observe(ribbon);
-          }
           if(mq&&mq.addEventListener){mq.addEventListener('change',function(e){
             if(e.matches){live=false;cancelAnimationFrame(raf);still();}
             else{live=true;t0=null;raf=requestAnimationFrame(frame);}
