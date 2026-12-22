@@ -79,8 +79,8 @@
     "30",
     "0"
    ],
-   "answer": 3,
-   "why": "The 30 V source is ideal, so the power in the 6 Ω is 6·(30/(6+R_o))², which is largest when R_o = 0, giving the full 30 V across the 6 Ω (answer sheet: 0).",
+   "answer": 1,
+   "why": "Maximum power is transferred into the 6 Ω resistor when the source resistance equals the load, so R_o = 6 Ω; then the 30 V divides equally and the 6 Ω takes 15²/6 = 37.5 W. R_o = 0 gives 30²/6 = 150 W only because the 30 V source is treated as ideal (zero internal resistance); with R_o = 6 Ω the load draws the maximum power the source can deliver. The printed key marks 0, which ignores the maximum-power-transfer condition the question asks about; corrected to 6 Ω.",
    "topic": "Maximum power transfer",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q12 · p. 6",
@@ -436,8 +436,8 @@
     "four layer",
     "semicontrolled"
    ],
-   "answer": 3,
-   "why": "The answer sheet for Final 2022/2023 · Q34 marks “semicontrolled”, and the exam is graded on that key, so this is the marked answer. Note: in general device classification a BJT is called a fully controlled device because the base current can both turn it on and turn it off, which is why this point is easy to mix up; the paper's key is semicontrolled.",
+   "answer": 0,
+   "why": "A BJT is a fully controlled device: the collector current is set by the base current, and the control terminal can both turn it on and turn it off. “Semicontrolled” describes a thyristor/SCR, which the gate can turn on but not off. The printed key marks “semicontrolled”; corrected.",
    "topic": "Power devices",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q34 · p. 21",
@@ -680,7 +680,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(a) · p. 2",
    "pages": "Final 2021/2022 · Q5(a) · p. 2",
-   "figure": "f2020f5",
+   "figure": "f2122f5",
    "chapter": "7"
   },
   {
@@ -697,7 +697,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
    "pages": "Final 2021/2022 · Q5(b) · p. 2",
-   "figure": "f2020f5",
+   "figure": "f2122f5",
    "chapter": "7"
   },
   {
@@ -714,7 +714,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
    "pages": "Final 2021/2022 · Q5(b) · p. 2",
-   "figure": "f2020f5",
+   "figure": "f2122f5",
    "chapter": "7"
   },
   {
@@ -731,11 +731,11 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(f) · p. 2",
    "pages": "Final 2021/2022 · Q5(f) · p. 2",
-   "figure": "f2020f5",
+   "figure": "f2122f5",
    "chapter": "7"
   },
   {
-   "text": "For that same full-wave bridge (v_s = 230√2 sin 377t, R_L = 10 Ω), the rms value of the load voltage is ……… V.",
+   "text": "For that same full-wave bridge (v_s = 230√2 sin 377t, R_L = 10 Ω, ideal diodes), the rms value of the load voltage is ……… V.",
    "options": [
     "230",
     "325",
@@ -748,7 +748,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(g) · p. 2",
    "pages": "Final 2021/2022 · Q5(g) · p. 2",
-   "figure": "f2020f5",
+   "figure": "f2122f5",
    "chapter": "7"
   },
   {

@@ -36,7 +36,7 @@
    "figure": null
   },
   {
-   "text": "In the full-wave bridge rectifier of the 2024 paper (v_s = 230√2 sin 377t, R_L = 20 Ω, each conducting diode drops 0.7 V), the average load voltage is:",
+   "text": "In the full-wave bridge rectifier of the 2024 paper (v_s = 230√2 sin 377t, load current assumed ripple-free at a constant 20 A, each conducting diode drops 0.7 V), the average load voltage is:",
    "options": [
     "206.18 V",
     "229 V",
@@ -44,7 +44,7 @@
     "146 V"
    ],
    "answer": 0,
-   "why": "V_m = 230√2 = 325.27 V. With two diodes in the conducting path the peak load voltage is 325.27 − 1.4 = 323.87 V, so V_avg = 2(323.87)/π = 206.18 V (answer sheet: 206.18 V).",
+   "why": "V_m = 230√2 = 325.27 V. With two diodes in the conducting path the peak load voltage is 325.27 − 1.4 = 323.87 V, so V_avg = 2(323.87)/π = 206.18 V (answer sheet: 206.18 V). The paper specifies a constant ripple-free load current of 20 A, so the same average-voltage relation applies.",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q5(d) · answer p. 7",
