@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hussain-spider-golden-exams.pages.dev/sitemap.xml
