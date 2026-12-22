@@ -1,0 +1,807 @@
+{
+ "title": "Review I · DC circuits and network theorems",
+ "kid": "elec-review-1",
+ "minutes": 60,
+ "questions": [
+  {
+   "text": "In a three-phase balanced and symmetrical power system, the phase shift between phase A and phase B is:",
+   "options": [
+    "0°",
+    "-120°",
+    "120°",
+    "180°"
+   ],
+   "answer": 2,
+   "why": "In a balanced three-phase system the three phases are 120° apart, so phase B lags phase A by 120° (the answer sheet marks (d), 120°).",
+   "topic": "Three-phase systems",
+   "difficulty": "Easy",
+   "loc": "Final 2024 · Q1(i) · answer p. 1",
+   "pages": "Final 2024 · Q1(i) · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "A conductor has resistance R. Its length is doubled and its diameter is halved. Its new resistance is:",
+   "options": [
+    "8R",
+    "2R",
+    "4R",
+    "R/8"
+   ],
+   "answer": 0,
+   "why": "R = ρL/A, so doubling L doubles R, and halving the diameter cuts the area to a quarter (A = πd²/4), which multiplies R by 4 again. Total: R₂ = ρ(2L)/(A/4) = 8R.",
+   "topic": "Resistance",
+   "difficulty": "Medium",
+   "loc": "Final 2024 · Q1(ii) · answer p. 1",
+   "pages": "Final 2024 · Q1(ii) · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "In a half-wave diode rectifier the AC supply is 220 V, 50 Hz. The absolute value of the reverse breakdown voltage the diode must stand is about:",
+   "options": [
+    "311 V",
+    "200 V",
+    "400 V",
+    "350 V"
+   ],
+   "answer": 3,
+   "why": "The diode must stand the peak reverse voltage, which is the peak of the supply: 220 × √2 = 311 V. A diode rated at 350 V covers it, which is why the answer sheet picks (c).",
+   "topic": "Rectifiers",
+   "difficulty": "Medium",
+   "loc": "Final 2024 · Q1(iii) · answer p. 1",
+   "pages": "Final 2024 · Q1(iii) · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "In the circuit of Figure 1 (6 V source, 1 A source, 2 Ω and 2 Ω, with R in parallel), the voltage across R is 5 V. The value of R is:",
+   "options": [
+    "3 Ω",
+    "5 Ω",
+    "1 Ω",
+    "2 Ω"
+   ],
+   "answer": 1,
+   "why": "From the answer sheet: V_R = 6R/(R + 1) = 5, so 5R + 5 = 6R and R = 5 Ω.",
+   "topic": "Circuit analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2024 · Q1(iv) · answer p. 1",
+   "pages": "Final 2024 · Q1(iv) · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "Five 220 V, 2 A lamps are connected on the same switch. If three lamps burn out, the equivalent resistance of the circuit becomes:",
+   "options": [
+    "22 Ω",
+    "110 Ω",
+    "27.5 Ω",
+    "55 Ω"
+   ],
+   "answer": 3,
+   "why": "Each lamp is 220/2 = 110 Ω. With three burnt out only two remain in parallel, so R = 110/2 = 55 Ω.",
+   "topic": "Parallel resistors",
+   "difficulty": "Medium",
+   "loc": "Final 2024 · Q1(v) · answer p. 1",
+   "pages": "Final 2024 · Q1(v) · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "For the circuit of Figure 2 in the 2024 paper (80 V, 50 V and 120 V sources with 4, 8, 2 and 10 Ω resistors), the Thevenin resistance seen at the terminals is:",
+   "options": [
+    "2 Ω",
+    "10 Ω",
+    "5.145 Ω",
+    "8 Ω"
+   ],
+   "answer": 2,
+   "why": "The answer sheet reduces the network to its Thevenin equivalent and gives R_th = 5.145 Ω.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2024 · Q2(b) · answer p. 3",
+   "pages": "Final 2024 · Q2(b) · answer p. 3",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2024 circuit, the Thevenin voltage is:",
+   "options": [
+    "101.8 V",
+    "50 V",
+    "80 V",
+    "120 V"
+   ],
+   "answer": 0,
+   "why": "The answer sheet's Thevenin equivalent for Fig. 2 gives V_th = 101.8 V, found from the mesh/nodal solution of the network.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2024 · Q2(b) · answer p. 3",
+   "pages": "Final 2024 · Q2(b) · answer p. 3",
+   "figure": "None"
+  },
+  {
+   "text": "In the 2019 nodal problem (50 V, 65 V and 100 V sources with 4, 10, 5 and 8.5 Ω resistors), the node voltage Va is:",
+   "options": [
+    "72.8288 V",
+    "56.5225 V",
+    "50 V",
+    "100 V"
+   ],
+   "answer": 1,
+   "why": "The answer sheet's nodal solution gives V_a = 56.5225 V, with V_b = 72.8288 V and V_c = 100 V fixed by the source.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2019 · Q2 · answer p. 1",
+   "pages": "Final 2019 · Q2 · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the node voltage Vb is:",
+   "options": [
+    "56.5225 V",
+    "72.8288 V",
+    "65 V",
+    "100 V"
+   ],
+   "answer": 1,
+   "why": "V_b = 72.8288 V according to the answer sheet.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2019 · Q2 · answer p. 1",
+   "pages": "Final 2019 · Q2 · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the node voltage Vc is:",
+   "options": [
+    "100 V",
+    "72.8288 V",
+    "56.5225 V",
+    "65 V"
+   ],
+   "answer": 0,
+   "why": "Node c sits directly on the 100 V source, so V_c = 100 V.",
+   "topic": "Nodal analysis",
+   "difficulty": "Easy",
+   "loc": "Final 2019 · Q2 · answer p. 1",
+   "pages": "Final 2019 · Q2 · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the current I_CB is:",
+   "options": [
+    "1.63 A",
+    "1.57 A",
+    "0.5 A",
+    "3.2 A"
+   ],
+   "answer": 3,
+   "why": "The answer sheet gives I_CB = 3.2 A for the branch between nodes c and b.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the current I1 is:",
+   "options": [
+    "3.2 A",
+    "1.57 A",
+    "-1.63 A",
+    "1.63 A"
+   ],
+   "answer": 2,
+   "why": "The answer sheet gives I1 = -1.63 A, so this branch current flows opposite to the assumed direction.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the current I2 is:",
+   "options": [
+    "-1.63 A",
+    "3.2 A",
+    "1.57 A",
+    "0.63 A"
+   ],
+   "answer": 2,
+   "why": "The answer sheet gives I2 = 1.57 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the power dissipated in the 4 Ω resistor is:",
+   "options": [
+    "12.32 W",
+    "10.63 W",
+    "87.04 W",
+    "26.57 W"
+   ],
+   "answer": 1,
+   "why": "The answer sheet lists P_4Ω = 10.6276 W ≈ 10.63 W, alongside 26.569 W in the 10 Ω, 12.3245 W in the 5 Ω and 87.04 W in the 8.5 Ω.",
+   "topic": "Power",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the power dissipated in the 8.5 Ω resistor is:",
+   "options": [
+    "12.32 W",
+    "26.57 W",
+    "10.63 W",
+    "87.04 W"
+   ],
+   "answer": 3,
+   "why": "The answer sheet gives 87.04 W in the 8.5 Ω resistor, the largest of the four.",
+   "topic": "Power",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 nodal problem, the total power dissipated in the four resistors is:",
+   "options": [
+    "About 136.6 W",
+    "About 50 W",
+    "About 200 W",
+    "About 87 W"
+   ],
+   "answer": 0,
+   "why": "Adding the four values the answer sheet gives: 10.63 + 26.57 + 12.32 + 87.04 = 136.56 W.",
+   "topic": "Power",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "In the 2019 Thevenin problem (50 V source, 10 A source, 10 Ω and 5 Ω), the Thevenin resistance is:",
+   "options": [
+    "15 Ω",
+    "20 Ω",
+    "10 Ω",
+    "5 Ω"
+   ],
+   "answer": 0,
+   "why": "The answer sheet gives R_th = 15 Ω for this network.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2019 · Q3 · answer p. 2",
+   "pages": "Final 2019 · Q3 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019 problem, the Thevenin voltage is:",
+   "options": [
+    "100 V",
+    "150 V",
+    "50 V",
+    "15 V"
+   ],
+   "answer": 1,
+   "why": "The answer sheet gives V_th = 150 V.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2019 · Q3 · answer p. 2",
+   "pages": "Final 2019 · Q3 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For maximum power transfer to the load in that 2019 problem, the load resistance should be:",
+   "options": [
+    "5 Ω",
+    "150 Ω",
+    "15 Ω",
+    "10 Ω"
+   ],
+   "answer": 2,
+   "why": "Maximum power transfer needs R_L = R_th, and R_th = 15 Ω.",
+   "topic": "Maximum power transfer",
+   "difficulty": "Easy",
+   "loc": "Final 2019 · Q3 · answer p. 2",
+   "pages": "Final 2019 · Q3 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "With that load connected, the maximum power delivered is:",
+   "options": [
+    "150 W",
+    "37.5 W",
+    "750 W",
+    "375 W"
+   ],
+   "answer": 3,
+   "why": "P_max = V_th²/(4R_th) = 150²/(4 × 15) = 22500/60 = 375 W, the value the answer sheet gives.",
+   "topic": "Maximum power transfer",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q3 · answer p. 2",
+   "pages": "Final 2019 · Q3 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "In the 2019/2020 Thevenin problem (9 V source, 1.8 A source, 20, 5, 25, 10 and 60 Ω), the Thevenin resistance is:",
+   "options": [
+    "60 Ω",
+    "30 Ω",
+    "20 Ω",
+    "15 Ω"
+   ],
+   "answer": 2,
+   "why": "The answer sheet reduces the network (the 30 Ω combination is shorted by the current source) to R_th = 30 × 60/(30 + 60) = 20 Ω.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2019/2020 · Q1 · answer p. 1",
+   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019/2020 problem, the Thevenin voltage is:",
+   "options": [
+    "9 V",
+    "60 V",
+    "35 V",
+    "30 V"
+   ],
+   "answer": 3,
+   "why": "The answer sheet finds V_a = 35 V with nodal analysis and then V_th = 60 × I1 = 60 × 0.5 = 30 V.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2019/2020 · Q1 · answer p. 1",
+   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2019/2020 problem, the current I1 in the 70 Ω path used in the solution is:",
+   "options": [
+    "1.8 A",
+    "0.5 A",
+    "0.24 A",
+    "2 A"
+   ],
+   "answer": 1,
+   "why": "I1 = 35/70 = 0.5 A, which is the value the answer sheet uses to get V_th.",
+   "topic": "Thevenin",
+   "difficulty": "Medium",
+   "loc": "Final 2019/2020 · Q1 · answer p. 1",
+   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "figure": "None"
+  },
+  {
+   "text": "The 2019/2020 paper shows a square wave of ±50 V with each half lasting 5 ms. Its period is:",
+   "options": [
+    "10 ms",
+    "2.5 ms",
+    "5 ms",
+    "20 ms"
+   ],
+   "answer": 0,
+   "why": "One full cycle is one positive half plus one negative half: 5 + 5 = 10 ms (the answer sheet writes T = 10 ms).",
+   "topic": "Period and frequency",
+   "difficulty": "Easy",
+   "loc": "Final 2019/2020 · Q2 · answer p. 2",
+   "pages": "Final 2019/2020 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that ±50 V square wave, the frequency is:",
+   "options": [
+    "10 Hz",
+    "100 Hz",
+    "25 Hz",
+    "50 Hz"
+   ],
+   "answer": 1,
+   "why": "f = 1/T = 1/(10 × 10⁻³) = 100 Hz.",
+   "topic": "Period and frequency",
+   "difficulty": "Easy",
+   "loc": "Final 2019/2020 · Q2 · answer p. 2",
+   "pages": "Final 2019/2020 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that ±50 V square wave, the rms value is:",
+   "options": [
+    "35.4 V",
+    "25 V",
+    "100 V",
+    "50 V"
+   ],
+   "answer": 3,
+   "why": "V_rms = √(area under v²/T) = √((50² × 5 + (−50)² × 5)/10) = 50 V. A square wave's rms value equals its peak.",
+   "topic": "RMS value",
+   "difficulty": "Medium",
+   "loc": "Final 2019/2020 · Q2 · answer p. 2",
+   "pages": "Final 2019/2020 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that ±50 V square wave, the average value is:",
+   "options": [
+    "35.4 V",
+    "25 V",
+    "0 V",
+    "50 V"
+   ],
+   "answer": 2,
+   "why": "V_avg = (50 × 5 − 50 × 5)/10 = 0 V: the positive and negative halves cancel.",
+   "topic": "Average value",
+   "difficulty": "Easy",
+   "loc": "Final 2019/2020 · Q2 · answer p. 2",
+   "pages": "Final 2019/2020 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "In the 2019/2020 maximum-power problem (12 V supply, 500 Ω potentiometer, 100 Ω load), the potentiometer setting that gives maximum power in the load is:",
+   "options": [
+    "R = 500 Ω",
+    "R = 100 Ω",
+    "R = 250 Ω",
+    "R = 0 Ω"
+   ],
+   "answer": 0,
+   "why": "The answer sheet reasons that the voltage across R_L is largest when the potentiometer is set to its full 500 Ω, so R = 500 Ω gives the maximum power in the 100 Ω load.",
+   "topic": "Maximum power transfer",
+   "difficulty": "Hard",
+   "loc": "Final 2019/2020 · Q4 · answer p. 2",
+   "pages": "Final 2019/2020 · Q4 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "In the March 2021 nodal problem (90 V and 80 V sources, 5, 10, 20, 10 and 10 Ω resistors), the node voltage V1 is:",
+   "options": [
+    "74.05 V",
+    "90 V",
+    "65.41 V",
+    "46.5 V"
+   ],
+   "answer": 0,
+   "why": "The answer sheet's nodal solution gives V1 = 74.05 V, V2 = 46.5 V and V3 = 65.41 V.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 problem, the node voltage V2 is:",
+   "options": [
+    "74.05 V",
+    "80 V",
+    "46.5 V",
+    "65.41 V"
+   ],
+   "answer": 2,
+   "why": "V2 = 46.5 V per the answer sheet.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 problem, the node voltage V3 is:",
+   "options": [
+    "74.05 V",
+    "70 V",
+    "46.5 V",
+    "65.41 V"
+   ],
+   "answer": 3,
+   "why": "V3 = 65.41 V per the answer sheet.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 problem, the branch current I1 is:",
+   "options": [
+    "2.755 A",
+    "3.19 A",
+    "0.432 A",
+    "4.65 A"
+   ],
+   "answer": 1,
+   "why": "The answer sheet gives I1 = 3.19 A; the full set is I1 = 3.19, I2 = 2.755, I3 = 0.432, I4 = 4.65, I5 = -1.891 and I6 = -1.459 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 problem, the branch current I4 is:",
+   "options": [
+    "-1.891 A",
+    "4.65 A",
+    "3.19 A",
+    "2.755 A"
+   ],
+   "answer": 1,
+   "why": "I4 = 4.65 A per the answer sheet.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 problem, the branch current I5 is:",
+   "options": [
+    "-1.891 A",
+    "-1.459 A",
+    "0.432 A",
+    "1.891 A"
+   ],
+   "answer": 0,
+   "why": "I5 = -1.891 A, so it flows opposite to the assumed direction.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 problem, the branch current I6 is:",
+   "options": [
+    "1.459 A",
+    "-1.891 A",
+    "4.65 A",
+    "-1.459 A"
+   ],
+   "answer": 3,
+   "why": "I6 = -1.459 A per the answer sheet.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": "None"
+  },
+  {
+   "text": "In the March 2021 problem with the bridge network (4 Ω, 2 Ω, 300 Ω, 2 V and 6 V sources), the Thevenin resistance between a and b is:",
+   "options": [
+    "300 Ω",
+    "0.75 Ω",
+    "2 Ω",
+    "4 Ω"
+   ],
+   "answer": 2,
+   "why": "The answer sheet gives R_th = 2 Ω for the network seen between a and b.",
+   "topic": "Thevenin",
+   "difficulty": "Hard",
+   "loc": "Final 2020/2021 · Q3 · answer p. 3",
+   "pages": "Final 2020/2021 · Q3 · answer p. 3",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 bridge problem, the Norton current is:",
+   "options": [
+    "2 A",
+    "0.75 A",
+    "1.5 A",
+    "0.375 A"
+   ],
+   "answer": 1,
+   "why": "The answer sheet gives I_N = 0.75 A, which with R_th = 2 Ω gives V_th = 1.5 V.",
+   "topic": "Norton",
+   "difficulty": "Hard",
+   "loc": "Final 2020/2021 · Q3 · answer p. 3",
+   "pages": "Final 2020/2021 · Q3 · answer p. 3",
+   "figure": "None"
+  },
+  {
+   "text": "For that same March 2021 bridge problem, the maximum power that can be delivered is:",
+   "options": [
+    "0.0296 W",
+    "0.75 W",
+    "1.5 W",
+    "0.28125 W"
+   ],
+   "answer": 3,
+   "why": "P_max = V_th²/(4R_th) = 1.5²/(4 × 2) = 2.25/8 = 0.28125 W, the value in the answer sheet.",
+   "topic": "Maximum power transfer",
+   "difficulty": "Hard",
+   "loc": "Final 2020/2021 · Q3 · answer p. 3",
+   "pages": "Final 2020/2021 · Q3 · answer p. 3",
+   "figure": "None"
+  },
+  {
+   "text": "In the 2021/2022 nodal problem (30 V and 1 A sources, 4 A source, 1, 2, 15, 50 and 31.25 Ω), the node voltage V1 is:",
+   "options": [
+    "30 V",
+    "-26.2 V",
+    "35.7 V",
+    "25 V"
+   ],
+   "answer": 2,
+   "why": "The answer sheet's nodal equations 0.1387V1 - 0.04V2 = 6 and -0.04V1 + 0.06V2 = -3 give V1 = 35.7 V and V2 = -26.2 V.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2021/2022 · Q3 · answer p. 5",
+   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2021/2022 problem, the node voltage V2 is:",
+   "options": [
+    "-26.2 V",
+    "-3 V",
+    "26.2 V",
+    "35.7 V"
+   ],
+   "answer": 0,
+   "why": "V2 = -26.2 V from the same pair of nodal equations.",
+   "topic": "Nodal analysis",
+   "difficulty": "Hard",
+   "loc": "Final 2021/2022 · Q3 · answer p. 5",
+   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2021/2022 problem, the current I1 in the 1 Ω branch is:",
+   "options": [
+    "2.48 A",
+    "1.14 A",
+    "0.38 A",
+    "-0.524 A"
+   ],
+   "answer": 2,
+   "why": "I1 = (V1 - 30)/1 = 35.7 - 30 = 0.38 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q3 · answer p. 5",
+   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2021/2022 problem, the current I2 in the 31.25 Ω branch is:",
+   "options": [
+    "0.38 A",
+    "1.14 A",
+    "2.48 A",
+    "-0.524 A"
+   ],
+   "answer": 1,
+   "why": "I2 = V1/31.25 = 35.7/31.25 = 1.14 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q3 · answer p. 5",
+   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2021/2022 problem, the current I3 in the 2 Ω branch is:",
+   "options": [
+    "-0.524 A",
+    "1.14 A",
+    "0.38 A",
+    "2.48 A"
+   ],
+   "answer": 3,
+   "why": "I3 = (V1 - V2)/2 = (35.7 + 26.2)/2 = 2.48 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q3 · answer p. 5",
+   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "figure": "None"
+  },
+  {
+   "text": "For that same 2021/2022 problem, the current I4 is:",
+   "options": [
+    "-0.524 A",
+    "2.48 A",
+    "1.14 A",
+    "0.524 A"
+   ],
+   "answer": 0,
+   "why": "I4 = (0 + 26.2)/50 = 0.524 A in the direction the answer sheet marks negative, so I4 = -0.524 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2021/2022 · Q3 · answer p. 5",
+   "pages": "Final 2021/2022 · Q3 · answer p. 5",
+   "figure": "None"
+  },
+  {
+   "text": "For the March 2021 nodal problem, the branch current I2 is:",
+   "options": [
+    "2.755 A",
+    "0.432 A",
+    "1.459 A",
+    "3.19 A"
+   ],
+   "answer": 0,
+   "why": "The answer sheet gives I2 = 2.755 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": null
+  },
+  {
+   "text": "For the March 2021 nodal problem, the branch current I3 is:",
+   "options": [
+    "3.19 A",
+    "0.432 A",
+    "4.65 A",
+    "2.755 A"
+   ],
+   "answer": 1,
+   "why": "The answer sheet gives I3 = 0.432 A.",
+   "topic": "Nodal analysis",
+   "difficulty": "Medium",
+   "loc": "Final 2020/2021 · Q2 · answer p. 2",
+   "pages": "Final 2020/2021 · Q2 · answer p. 2",
+   "figure": null
+  },
+  {
+   "text": "For the 2019 nodal problem, the power dissipated in the 10 Ω resistor is:",
+   "options": [
+    "87.04 W",
+    "12.32 W",
+    "26.57 W",
+    "10.63 W"
+   ],
+   "answer": 2,
+   "why": "The answer sheet gives 26.569 W ≈ 26.57 W for the 10 Ω resistor.",
+   "topic": "Power",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": null
+  },
+  {
+   "text": "For the 2019 nodal problem, the power dissipated in the 5 Ω resistor is:",
+   "options": [
+    "26.57 W",
+    "87.04 W",
+    "10.63 W",
+    "12.32 W"
+   ],
+   "answer": 3,
+   "why": "The answer sheet gives 12.3245 W ≈ 12.32 W for the 5 Ω resistor.",
+   "topic": "Power",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q2 · answer p. 2",
+   "pages": "Final 2019 · Q2 · answer p. 2",
+   "figure": null
+  },
+  {
+   "text": "For the 2019/2020 Thevenin problem, the node voltage Va used in the solution is:",
+   "options": [
+    "9 V",
+    "2 V",
+    "30 V",
+    "35 V"
+   ],
+   "answer": 3,
+   "why": "The answer sheet solves Va[1/20 + 1/70] - 9/20 = 1.8 and gets Va = 35 V, then Vth = 60 I1 = 30 V.",
+   "topic": "Thevenin",
+   "difficulty": "Medium",
+   "loc": "Final 2019/2020 · Q1 · answer p. 1",
+   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "figure": null
+  },
+  {
+   "text": "For that same 2019/2020 problem, the voltage V1 at the node fed by the 9 V source is:",
+   "options": [
+    "35 V",
+    "9 V",
+    "2 V",
+    "1.8 V"
+   ],
+   "answer": 2,
+   "why": "V1(1/5 + 1/25) - 9/5 = -1.8 reduces to 0.24 V1 = 0, so V1 = 2 V in the answer sheet's working.",
+   "topic": "Thevenin",
+   "difficulty": "Medium",
+   "loc": "Final 2019/2020 · Q1 · answer p. 1",
+   "pages": "Final 2019/2020 · Q1 · answer p. 1",
+   "figure": null
+  }
+ ]
+}
