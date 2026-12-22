@@ -1,0 +1,440 @@
+{
+ "title": "Chapter 5",
+ "minutes": 35,
+ "questions": [
+  {
+   "text": "In the series RLC circuit of Fig. 5.4 with R = 10 Ω, L = 0.02 H, C = 5 µF and a 110 V supply, the equivalent impedance at f = 0 Hz is:",
+   "options": [
+    "Infinite (the capacitor is an open circuit)",
+    "Zero (a short circuit)",
+    "10 Ω",
+    "5 µF"
+   ],
+   "answer": 0,
+   "why": "At f = 0, ω = 0, so ZL = jωL = 0 and ZC = 1/(jωC) tends to infinity. The capacitor blocks direct current, so the impedance is infinite and no current flows.",
+   "chapter": "5",
+   "topic": "Impedance",
+   "pages": "Worksheet · Chapter 5 · Problem 1 · Fig. 5.4 · p. 118",
+   "difficulty": "Easy",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_series4"
+  },
+  {
+   "text": "For the same series RLC circuit (R = 10 Ω, L = 0.02 H, C = 5 µF), the equivalent impedance at 50 Hz is:",
+   "options": [
+    "630.42 ∠ +1.55° Ω",
+    "630.42 ∠ −1.55° Ω",
+    "636.62 ∠ −90° Ω",
+    "10 ∠ 0° Ω"
+   ],
+   "answer": 1,
+   "why": "ZL = j2π×50×0.02 = j6.283 Ω and ZC = 1/(j2π×50×5×10⁻⁶) = −j636.62 Ω, so Zt = 10 − j630.34 = 630.42∠−1.55° Ω (the capacitive reactance dominates).",
+   "chapter": "5",
+   "topic": "Impedance",
+   "pages": "Worksheet · Chapter 5 · Problem 1 · Fig. 5.4 · p. 118",
+   "difficulty": "Medium",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_series4"
+  },
+  {
+   "text": "For the same series RLC circuit, the equivalent impedance at 1000 Hz is:",
+   "options": [
+    "94.36 ∠ −1.46° Ω",
+    "125.66 ∠ 90° Ω",
+    "94.36 ∠ 1.46° Ω",
+    "31.83 ∠ −90° Ω"
+   ],
+   "answer": 2,
+   "why": "ZL = j2π×1000×0.02 = j125.66 Ω and ZC = 1/(j2π×1000×5×10⁻⁶) = −j31.83 Ω, so Zt = 10 + j93.83 = 94.36∠1.46° Ω. Above resonance the circuit turns inductive.",
+   "chapter": "5",
+   "topic": "Impedance",
+   "pages": "Worksheet · Chapter 5 · Problem 1 · Fig. 5.4 · p. 118",
+   "difficulty": "Medium",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_series4"
+  },
+  {
+   "text": "In the circuit of Fig. 5.5 (220 V, 50 Hz), the total impedance seen by the source is:",
+   "options": [
+    "13.78 ∠ −0.81° Ω",
+    "30 ∠ 0° Ω",
+    "19 ∠ −90° Ω",
+    "21.90 ∠ −0.47° Ω"
+   ],
+   "answer": 3,
+   "why": "The parallel part is 20 ∥ (j1 − j20) = 20 ∥ (−j19) = (20×−j19)/(20−j19) = 13.775∠−0.81° Ω, and the total is 10 + 13.775∠−0.81° = 21.90∠−0.47° Ω.",
+   "chapter": "5",
+   "topic": "Impedance",
+   "pages": "Worksheet · Chapter 5 · Problem 2 · Fig. 5.5 · p. 118",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "For the circuit of Fig. 5.5, the current i from the 220 V source is:",
+   "options": [
+    "10.05 ∠ 0.47° A",
+    "13.78 ∠ −0.81° A",
+    "22 ∠ 0° A",
+    "6.92 ∠ −0.34° A"
+   ],
+   "answer": 0,
+   "why": "I = V/Zt = 220∠0° / 21.8975∠−0.47° = 10.05∠0.47° A.",
+   "chapter": "5",
+   "topic": "Source current",
+   "pages": "Worksheet · Chapter 5 · Problem 2 · Fig. 5.5 · p. 118",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "For the circuit of Fig. 5.5, the current in the 20 Ω resistor is:",
+   "options": [
+    "7.29 ∠ 1.23° A",
+    "6.92 ∠ −0.34° A",
+    "10.05 ∠ 0.47° A",
+    "11 ∠ 0° A"
+   ],
+   "answer": 1,
+   "why": "Current division in the parallel pair: I1 = I × (−j19)/(20 − j19) = 10.05∠0.47° × 0.6896∠−0.81° = 6.92∠−0.34° A.",
+   "chapter": "5",
+   "topic": "Current division",
+   "pages": "Worksheet · Chapter 5 · Problem 3 · Fig. 5.5 · p. 118",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "For the circuit of Fig. 5.5, the current in the series j1 Ω and −j20 Ω branch is:",
+   "options": [
+    "6.92 ∠ −0.34° A",
+    "10.05 ∠ 0.47° A",
+    "7.29 ∠ 1.23° A",
+    "3.05 ∠ −90° A"
+   ],
+   "answer": 2,
+   "why": "I2 = I × 20/(20 − j19) = 10.05∠0.47° × 0.7249∠0.76° = 7.29∠1.23° A. KCL checks: 6.92∠−0.34° + 7.29∠1.23° = 10.06∠0.47° A, the source current.",
+   "chapter": "5",
+   "topic": "Current division",
+   "pages": "Worksheet · Chapter 5 · Problem 3 · Fig. 5.5 · p. 118",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "Using Thevenin's theorem on Fig. 5.5, the Thevenin impedance seen by the 20 Ω resistor is:",
+   "options": [
+    "13.78 ∠ −0.81° Ω",
+    "21.90 ∠ −0.47° Ω",
+    "10 ∠ 0° Ω",
+    "8.85 ∠ −0.48° Ω"
+   ],
+   "answer": 3,
+   "why": "Kill the source and look into the terminals: Zth = 10 ∥ (−j19) = (10×−j19)/(10−j19) = 8.85∠−0.48° Ω.",
+   "chapter": "5",
+   "topic": "Thevenin",
+   "pages": "Worksheet · Chapter 5 · Problem 5 · Fig. 5.5 · p. 118-119",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "Using Thevenin's theorem on Fig. 5.5, the Thevenin voltage across the 20 Ω resistor terminals is:",
+   "options": [
+    "194.68 ∠ −0.48° V",
+    "220 ∠ 0° V",
+    "22 ∠ 0° V",
+    "110 ∠ 0° V"
+   ],
+   "answer": 0,
+   "why": "With the 20 Ω removed, Vth = 220∠0° × (−j19)/(10 − j19) = 194.68∠−0.48° V.",
+   "chapter": "5",
+   "topic": "Thevenin",
+   "pages": "Worksheet · Chapter 5 · Problem 5 · Fig. 5.5 · p. 118-119",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "Using Norton's theorem on Fig. 5.5, the Norton current is:",
+   "options": [
+    "10.05 ∠ 0.47° A",
+    "22 ∠ 0° A",
+    "6.92 ∠ −0.34° A",
+    "194.68 ∠ −0.48° A"
+   ],
+   "answer": 1,
+   "why": "Short the 20 Ω branch: the whole 220 V then appears across the 10 Ω resistor, so IN = 220∠0°/10 = 22∠0° A.",
+   "chapter": "5",
+   "topic": "Norton",
+   "pages": "Worksheet · Chapter 5 · Problem 6 · Fig. 5.5 · p. 119",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "The current through the 20 Ω resistor of Fig. 5.5, found from the Thevenin equivalent, is:",
+   "options": [
+    "22 ∠ 0° A",
+    "10.05 ∠ 0.47° A",
+    "6.92 ∠ −0.34° A",
+    "7.29 ∠ 1.23° A"
+   ],
+   "answer": 2,
+   "why": "I = Vth/(Zth + 20) = 194.68∠−0.48° / (20 + 8.85∠−0.48°) = 6.92∠−0.34° A, the same current the Norton equivalent gives and the same one the current-division method gave.",
+   "chapter": "5",
+   "topic": "Thevenin",
+   "pages": "Worksheet · Chapter 5 · Problem 5 and 6 · Fig. 5.5 · p. 119",
+   "difficulty": "Hard",
+   "loc": "اجابات أسئلة Chapter 5 (answer sheet)",
+   "figure": "s5_circuit5"
+  },
+  {
+   "text": "The impedance of an inductor of inductance L at angular frequency ω is:",
+   "options": [
+    "1/(jωL)",
+    "R + jωL only",
+    "ωL ∠ 0°",
+    "jωL"
+   ],
+   "answer": 3,
+   "why": "The voltage across an inductor leads its current by 90°, which in phasor form gives Z = jωL; the capacitor is the one with 1/(jωL).",
+   "chapter": "5",
+   "topic": "Reactance",
+   "pages": "Lecture 7 · slide 34 (inductance in an AC supply) and the impedance table in Chapter 5 §5.2",
+   "difficulty": "Easy",
+   "loc": "Lecture 7 · slide 34",
+   "figure": null
+  },
+  {
+   "text": "At a frequency of 0 Hz (direct current), a capacitor behaves as:",
+   "options": [
+    "An open circuit",
+    "A short circuit",
+    "A pure resistance",
+    "An inductance"
+   ],
+   "answer": 0,
+   "why": "ZC = 1/(jωC) tends to infinity as ω tends to zero, so no steady current passes; that is why the RLC circuit of Problem 1 has infinite impedance at 0 Hz.",
+   "chapter": "5",
+   "topic": "Reactance",
+   "pages": "Lecture 7 · slide 23 (capacitors) and Chapter 5 §5.2",
+   "difficulty": "Easy",
+   "loc": "Lecture 7 · slide 23",
+   "figure": null
+  },
+  {
+   "text": "In a series R-L circuit, the voltage across the resistor is 3 V and across the inductor is 4 V. The applied voltage is ……… V",
+   "options": [
+    "7 V",
+    "4 V",
+    "5 V",
+    "3 V"
+   ],
+   "answer": 2,
+   "why": "The two voltages are 90° apart, so V = √(3² + 4²) = 5 V.",
+   "chapter": "5",
+   "topic": "Series RLC",
+   "pages": "Bank 2 · AC test bank · p. 5 · Q28",
+   "difficulty": "Medium",
+   "figure": null,
+   "loc": "Bank 2 · AC test bank · p. 5 · Q28"
+  },
+  {
+   "text": "Admittance Y of an impedance Z = R + jX is:",
+   "options": [
+    "Y = Z = R + jX",
+    "Y = 1/Z = R/(R²+X²) − jX/(R²+X²)",
+    "Y = 1/R only",
+    "Y = R² + X²"
+   ],
+   "answer": 1,
+   "why": "Multiply by the complex conjugate: 1/(R+jX) = (R−jX)/(R²+X²), so the conductance is R/(R²+X²) and the susceptance is −X/(R²+X²).",
+   "chapter": "5",
+   "topic": "Admittance",
+   "pages": "Chapter 5 · §5.2 Phasor analysis · p. 117",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2 Phasor analysis",
+   "figure": null
+  },
+  {
+   "text": "In a series RLC circuit the total reactance is:",
+   "options": [
+    "XT = XL + XC",
+    "XT = R + XL + XC",
+    "XT = XL − XC",
+    "XT = 1/(XL − XC)"
+   ],
+   "answer": 2,
+   "why": "Inductive and capacitive reactances oppose each other, so they subtract; whichever is larger decides whether the circuit behaves inductively or capacitively. In Problem 1 that is why the 50 Hz case is capacitive and the 1000 Hz case is inductive.",
+   "chapter": "5",
+   "topic": "Reactance",
+   "pages": "Chapter 5 · §5.2 · and Lecture 7 · slide 34",
+   "difficulty": "Easy",
+   "loc": "Chapter 5 · §5.2 Phasor analysis",
+   "figure": null
+  },
+  {
+   "text": "In an AC circuit the Thevenin impedance is found by:",
+   "options": [
+    "Doubling the load resistance",
+    "Measuring the open-circuit voltage",
+    "Replacing every impedance by its magnitude",
+    "Turning off the sources (voltage sources shorted, current sources opened) and looking into the terminals"
+   ],
+   "answer": 3,
+   "why": "That is the same procedure as in DC networks, with resistances replaced by impedances; Problem 5 uses it to get Zth = 10 ∥ (−j19).",
+   "chapter": "5",
+   "topic": "Thevenin",
+   "pages": "Chapter 5 · §5.3 (Thevenin and Norton in AC) · p. 118",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.3",
+   "figure": null
+  },
+  {
+   "text": "Which expression gives the impedance of a capacitor?",
+   "options": [
+    "−j/(ωC)",
+    "jωC",
+    "ωC",
+    "jωL"
+   ],
+   "answer": 0,
+   "why": "In the element table of §5.2 the resistor has impedance R with no reactance, the inductor has reactance ωL, and the capacitor has reactance 1/(ωC). As an impedance that is Z_C = 1/(jωC) = −j/(ωC), so it sits on the negative imaginary axis.",
+   "topic": "Impedance",
+   "difficulty": "Easy",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Element impedance table» · p. 7",
+   "figure": null
+  },
+  {
+   "text": "In a series RLC circuit carrying current I, how is the supply voltage found from V_R, V_L and V_C?",
+   "options": [
+    "As the phasor (vector) sum of the three",
+    "As V_R + V_L + V_C added arithmetically",
+    "As V_R + (V_L − V_C) added arithmetically",
+    "As the largest of the three"
+   ],
+   "answer": 0,
+   "why": "The three voltages point in different directions relative to the current vector, so they cannot be added arithmetically. The chapter finds V_S as the phasor sum of the component voltages, which is why the magnitude comes out as √(V_R² + (V_L − V_C)²).",
+   "topic": "Series RLC",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Individual voltage vectors» · p. 9",
+   "figure": null
+  },
+  {
+   "text": "The phase angle between the supply voltage and the current in a series RLC circuit is given by:",
+   "options": [
+    "θ = arctan((X_L − X_C)/R)",
+    "θ = arctan(R/(X_L − X_C))",
+    "θ = arctan(X_L/X_C)",
+    "θ = arctan((X_L + X_C)/R)"
+   ],
+   "answer": 0,
+   "why": "The phase angle is the same as the angle between Z and R in the impedance triangle, so tan θ = (X_L − X_C)/R and θ = arctan of that. Its sign shows whether the supply voltage leads or lags the current.",
+   "topic": "Phase angle",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Phase angle of a series RLC circuit» · p. 13",
+   "figure": null
+  },
+  {
+   "text": "In a series RLC circuit the inductive reactance is larger than the capacitive reactance. What does that mean for the circuit?",
+   "options": [
+    "It is inductive overall, and the current lags the supply voltage",
+    "It is capacitive overall, and the current leads the supply voltage",
+    "It is purely resistive, with no phase shift",
+    "The current and voltage are 180° apart"
+   ],
+   "answer": 0,
+   "why": "With X_L > X_C the net reactance (X_L − X_C) is positive, so the impedance has a positive angle and the circuit behaves inductively: the current lags the supply voltage. When X_C > X_L the opposite holds and the current leads.",
+   "topic": "Series RLC",
+   "difficulty": "Easy",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Inductive and capacitive circuits» · p. 15",
+   "figure": null
+  },
+  {
+   "text": "In a parallel RLC circuit across an AC supply, how is the total supply current related to the branch currents?",
+   "options": [
+    "It is the vector sum of I_R, I_L and I_C",
+    "It is the arithmetic sum of I_R, I_L and I_C",
+    "It equals the largest branch current",
+    "It equals I_R only"
+   ],
+   "answer": 0,
+   "why": "The supply voltage is common to all three branches, but the branch currents are out of phase with each other, so the supply current is their vector sum, not their arithmetic sum. The phasor diagram uses the voltage as the reference and plots the three currents against it.",
+   "topic": "Parallel RLC",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Parallel RLC circuit» · p. 17",
+   "figure": null
+  },
+  {
+   "text": "Which statement about conductance G and susceptance B is correct?",
+   "options": [
+    "G = 1/R, and capacitive susceptance is positive while inductive susceptance is negative",
+    "G = 1/X, and inductive susceptance is positive",
+    "G = R, and B has the same sign as X",
+    "G = 1/R, and B has the same sign as X"
+   ],
+   "answer": 0,
+   "why": "Conductance is the reciprocal of resistance, G = 1/R, and susceptance is the reciprocal of a pure reactance, B = 1/X. Susceptance takes the opposite sign to reactance, so capacitive susceptance is positive and inductive susceptance is negative.",
+   "topic": "Admittance",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Conductance and susceptance» · p. 21",
+   "figure": null
+  },
+  {
+   "text": "A parallel circuit has conductance G = 0.02 S and susceptance B = −0.015 S. What is the magnitude of its admittance?",
+   "options": [
+    "0.025 S",
+    "0.005 S",
+    "0.035 S",
+    "0.0003 S"
+   ],
+   "answer": 0,
+   "why": "The admittance triangle gives |Y| = √(G² + B²) = √(0.02² + 0.015²) = √(0.0004 + 0.000225) = √0.000625 = 0.025 S, and the impedance is Z = 1/Y = 40 Ω.",
+   "topic": "Admittance",
+   "difficulty": "Medium",
+   "loc": "Chapter 5 · §5.2",
+   "pages": "Chapter 5 · §5.2 «Admittance triangle» · p. 22",
+   "figure": null
+  },
+  {
+   "text": "In the chapter's series RLC example (R = 12 Ω, L = 0.15 H, C = 100 µF on a 100 V, 50 Hz supply), what is the total impedance?",
+   "options": [
+    "About 19.4 Ω",
+    "About 12 Ω",
+    "About 15.3 Ω",
+    "About 47.1 Ω"
+   ],
+   "answer": 0,
+   "why": "X_L = 2π × 50 × 0.15 = 47.12 Ω and X_C = 1/(2π × 50 × 100 × 10⁻⁶) = 31.83 Ω, so the net reactance is 15.29 Ω. Then Z = √(12² + 15.29²) = 19.4 Ω.",
+   "topic": "Impedance",
+   "difficulty": "Hard",
+   "loc": "Chapter 5 · §5.2 Example No.1",
+   "pages": "Chapter 5 · §5.2 «Series RLC circuit Example No.1» · p. 13-15",
+   "figure": null
+  },
+  {
+   "text": "For that same series RLC example, what are the circuit current and power factor?",
+   "options": [
+    "About 5.14 A at 0.617 lagging",
+    "About 8.33 A at 0.8 lagging",
+    "About 5.14 A at 0.617 leading",
+    "About 2.13 A at 0.98 lagging"
+   ],
+   "answer": 0,
+   "why": "I = V/Z = 100/19.4 = 5.14 A. The power factor is cos θ = R/Z = 12/19.4 = 0.617, and because X_L > X_C the circuit is inductive, so the current lags and the power factor is lagging.",
+   "topic": "Power factor",
+   "difficulty": "Hard",
+   "loc": "Chapter 5 · §5.2 Example No.1",
+   "pages": "Chapter 5 · §5.2 «Series RLC circuit Example No.1» · p. 13-15",
+   "figure": null
+  }
+ ],
+ "kid": "elec-ch5"
+}
