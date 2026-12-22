@@ -17,7 +17,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q8 · p. 4",
    "pages": "Final 2022/2023 · Q8 · p. 4",
-   "figure": "None",
+   "figure": null,
    "chapter": "2"
   },
   {
@@ -34,7 +34,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q9 · p. 4",
    "pages": "Final 2022/2023 · Q9 · p. 4",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -51,7 +51,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q10 · p. 5",
    "pages": "Final 2022/2023 · Q10 · p. 5",
-   "figure": "None",
+   "figure": null,
    "chapter": "4"
   },
   {
@@ -68,7 +68,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q11 · p. 5",
    "pages": "Final 2022/2023 · Q11 · p. 5",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -102,7 +102,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q14 · p. 8",
    "pages": "Final 2022/2023 · Q14 · p. 8",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -119,7 +119,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q15 · p. 8",
    "pages": "Final 2022/2023 · Q15 · p. 8",
-   "figure": "None",
+   "figure": null,
    "chapter": "4"
   },
   {
@@ -136,7 +136,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q16 · p. 9",
    "pages": "Final 2022/2023 · Q16 · p. 9",
-   "figure": "None",
+   "figure": null,
    "chapter": "2"
   },
   {
@@ -170,7 +170,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q18 · p. 11",
    "pages": "Final 2022/2023 · Q18 · p. 11",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -187,7 +187,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q19 · p. 11",
    "pages": "Final 2022/2023 · Q19 · p. 11",
-   "figure": "None",
+   "figure": null,
    "chapter": "4"
   },
   {
@@ -255,7 +255,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q23 · p. 15",
    "pages": "Final 2022/2023 · Q23 · p. 15",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -272,7 +272,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q24 · p. 15",
    "pages": "Final 2022/2023 · Q24 · p. 15",
-   "figure": "None",
+   "figure": null,
    "chapter": "1"
   },
   {
@@ -289,7 +289,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q25 · p. 16",
    "pages": "Final 2022/2023 · Q25 · p. 16",
-   "figure": "None",
+   "figure": null,
    "chapter": "1"
   },
   {
@@ -306,7 +306,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q26 · p. 16",
    "pages": "Final 2022/2023 · Q26 · p. 16",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -323,7 +323,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q27 · p. 17",
    "pages": "Final 2022/2023 · Q27 · p. 17",
-   "figure": "None",
+   "figure": null,
    "chapter": "1"
   },
   {
@@ -340,7 +340,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q28 · p. 17",
    "pages": "Final 2022/2023 · Q28 · p. 17",
-   "figure": "None",
+   "figure": null,
    "chapter": "1"
   },
   {
@@ -357,7 +357,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q29 · p. 18",
    "pages": "Final 2022/2023 · Q29 · p. 18",
-   "figure": "None",
+   "figure": null,
    "chapter": "2"
   },
   {
@@ -374,7 +374,7 @@
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q30 · p. 18",
    "pages": "Final 2022/2023 · Q30 · p. 18",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -425,7 +425,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q33 · p. 21",
    "pages": "Final 2022/2023 · Q33 · p. 21",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -442,7 +442,7 @@
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q34 · p. 21",
    "pages": "Final 2022/2023 · Q34 · p. 21",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -476,7 +476,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q36 · p. 23",
    "pages": "Final 2022/2023 · Q36 · p. 23",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -527,7 +527,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q39 · p. 26",
    "pages": "Final 2022/2023 · Q39 · p. 26",
-   "figure": "None",
+   "figure": null,
    "chapter": "1"
   },
   {
@@ -561,7 +561,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q41 · p. 28",
    "pages": "Final 2022/2023 · Q41 · p. 28",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -595,7 +595,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q43 · p. 30",
    "pages": "Final 2022/2023 · Q43 · p. 30",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -663,7 +663,7 @@
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q47 · p. 34",
    "pages": "Final 2022/2023 · Q47 · p. 34",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -680,7 +680,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(a) · p. 2",
    "pages": "Final 2021/2022 · Q5(a) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -697,7 +697,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
    "pages": "Final 2021/2022 · Q5(b) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -714,7 +714,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
    "pages": "Final 2021/2022 · Q5(b) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -731,7 +731,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(f) · p. 2",
    "pages": "Final 2021/2022 · Q5(f) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -748,7 +748,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(g) · p. 2",
    "pages": "Final 2021/2022 · Q5(g) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -765,7 +765,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020 · Q5(6) · p. 2",
    "pages": "Final 2020 · Q5(6) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "7"
   },
   {
@@ -782,7 +782,7 @@
    "difficulty": "Hard",
    "loc": "Final 2020 · Q6(1) · p. 2",
    "pages": "Final 2020 · Q6(1) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "6"
   },
   {
@@ -799,7 +799,7 @@
    "difficulty": "Medium",
    "loc": "Final 2020 · Q6(2) · p. 2",
    "pages": "Final 2020 · Q6(2) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "6"
   },
   {
@@ -816,7 +816,7 @@
    "difficulty": "Medium",
    "loc": "Final 2020 · Q6(2) · p. 2",
    "pages": "Final 2020 · Q6(2) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "6"
   },
   {
@@ -833,7 +833,7 @@
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q4(b) · p. 2",
    "pages": "Final 2021/2022 · Q4(b) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "4"
   },
   {
@@ -850,7 +850,7 @@
    "difficulty": "Hard",
    "loc": "Final 2021/2022 · Q4(b) · p. 2",
    "pages": "Final 2021/2022 · Q4(b) · p. 2",
-   "figure": "None",
+   "figure": null,
    "chapter": "4"
   }
  ]
