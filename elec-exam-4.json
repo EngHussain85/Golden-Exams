@@ -12,7 +12,7 @@
     "180°"
    ],
    "answer": 2,
-   "why": "In a balanced three-phase system the three phases are 120° apart, so phase B lags phase A by 120° (the answer sheet marks (d), 120°).",
+   "why": "في النظام الثلاثي المتماثل الأطوار متزحزحة 120° عن بعضها، فالطور B متأخر عن A بـ120° (وورق الإجابة كمان 120°).",
    "topic": "Three-phase systems",
    "difficulty": "Easy",
    "loc": "Final 2024 · Q1(i) · answer p. 1",
@@ -28,7 +28,7 @@
     "R/8"
    ],
    "answer": 0,
-   "why": "R = ρL/A, so doubling L doubles R, and halving the diameter cuts the area to a quarter (A = πd²/4), which multiplies R by 4 again. Total: R₂ = ρ(2L)/(A/4) = 8R.",
+   "why": "من R = ρL/A: مضاعفة الطول تضاعف المقاومة، ونص القطر يخلّي المساحة ربع (A = πd²/4) فتتضاعف 4 مرات كمان.\nR2 = ρ(2L)/(A/4) = 8R",
    "topic": "Resistance",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(ii) · answer p. 1",
@@ -44,7 +44,7 @@
     "146 V"
    ],
    "answer": 0,
-   "why": "V_m = 230√2 = 325.27 V. With two diodes in the conducting path the peak load voltage is 325.27 − 1.4 = 323.87 V, so V_avg = 2(323.87)/π = 206.18 V (answer sheet: 206.18 V). The paper specifies a constant ripple-free load current of 20 A, so the same average-voltage relation applies.",
+   "why": "قمة الجهد 230√2 = 325.27 V، وناقص 1.4 V لأن دايودين في مسار التوصيل، فالمتوسط = 2 × 323.87/π = 206.18 V (زي ورق الإجابة).",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q5(d) · answer p. 7",
@@ -60,7 +60,7 @@
     "2 Ω"
    ],
    "answer": 1,
-   "why": "From the answer sheet: V_R = 6R/(R + 1) = 5, so 5R + 5 = 6R and R = 5 Ω.",
+   "why": "من ورق الإجابة: مقسّم الجهد بيدي V_R = 6R/(R+1) = 5، ومنها 5R + 5 = 6R، إذن R = 5 Ω.",
    "topic": "Circuit analysis",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(iv) · answer p. 1",
@@ -76,7 +76,7 @@
     "55 Ω"
    ],
    "answer": 3,
-   "why": "Each lamp is 220/2 = 110 Ω. With three burnt out only two remain in parallel, so R = 110/2 = 55 Ω.",
+   "why": "كل لمبة 220/2 = 110 Ω، وفضل لمبتين بس على التوازي، فالمكافئة = 110/2 = 55 Ω.",
    "topic": "Parallel resistors",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q1(v) · answer p. 1",
@@ -92,7 +92,7 @@
     "101.8 V"
    ],
    "answer": 0,
-   "why": "KCL at a gives 3V_a − V_b = 160 and KCL at b gives −5V_a + 29V_b = 1480, so V_a = 74.64 V and V_b = 63.9 V (answer sheet: V_a = 74.64 V).",
+   "why": "KCL عند a و b بيدي معادلتين، وحلهما V_a = 74.64 V و V_b = 63.9 V (زي ورق الإجابة).",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2024 · Q2(a) · answer p. 2",
@@ -108,7 +108,7 @@
     "120 V"
    ],
    "answer": 0,
-   "why": "The answer sheet's Thevenin equivalent for Fig. 2 gives V_th = 101.8 V, found from the mesh/nodal solution of the network.",
+   "why": "من حل الشبكة في ورق الإجابة، الدايرة المكافئة لـFig. 2 بيدي V_th = 101.8 V.",
    "topic": "Thevenin",
    "difficulty": "Hard",
    "loc": "Final 2024 · Q2(b) · answer p. 3",
@@ -124,7 +124,7 @@
     "100 V"
    ],
    "answer": 1,
-   "why": "The answer sheet's nodal solution gives V_a = 56.5225 V, with V_b = 72.8288 V and V_c = 100 V fixed by the source.",
+   "why": "من حل الـnodal في ورق الإجابة: V_a = 56.5225 V (و V_b = 72.8288 V و V_c = 100 V لأنها على المصدر مباشرة).",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2019 · Q2 · answer p. 1",
@@ -140,7 +140,7 @@
     "100 V"
    ],
    "answer": 1,
-   "why": "V_b = 72.8288 V according to the answer sheet.",
+   "why": "V_b = 72.8288 V حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2019 · Q2 · answer p. 1",
@@ -156,7 +156,7 @@
     "65 V"
    ],
    "answer": 0,
-   "why": "Node c sits directly on the 100 V source, so V_c = 100 V.",
+   "why": "العقدة c واقعة على مصدر 100 V مباشرة، فجهدها = 100 V.",
    "topic": "Nodal analysis",
    "difficulty": "Easy",
    "loc": "Final 2019 · Q2 · answer p. 1",
@@ -172,7 +172,7 @@
     "3.2 A"
    ],
    "answer": 3,
-   "why": "The answer sheet gives I_CB = 3.2 A for the branch between nodes c and b.",
+   "why": "التيار بين c و b زي ورق الإجابة: I_CB = 3.2 A.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -188,7 +188,7 @@
     "1.63 A"
    ],
    "answer": 2,
-   "why": "The answer sheet gives I1 = -1.63 A, so this branch current flows opposite to the assumed direction.",
+   "why": "I1 = −1.63 A، والإشارة السالبة معناها إن التيار عكس الاتجاه المفروض.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -204,7 +204,7 @@
     "0.63 A"
    ],
    "answer": 2,
-   "why": "The answer sheet gives I2 = 1.57 A.",
+   "why": "I2 = 1.57 A حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -220,7 +220,7 @@
     "26.57 W"
    ],
    "answer": 1,
-   "why": "The answer sheet lists P_4Ω = 10.6276 W ≈ 10.63 W, alongside 26.569 W in the 10 Ω, 12.3245 W in the 5 Ω and 87.04 W in the 8.5 Ω.",
+   "why": "القدرة في 4 Ω = 10.63 W حسب ورق الإجابة (والباقي: 26.569 W في 10 Ω و12.3245 W في 5 Ω و87.04 W في 8.5 Ω).",
    "topic": "Power",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -236,7 +236,7 @@
     "87.04 W"
    ],
    "answer": 3,
-   "why": "The answer sheet gives 87.04 W in the 8.5 Ω resistor, the largest of the four.",
+   "why": "القدرة في 8.5 Ω = 87.04 W، وهي أكبر قدرة في المقاومات الأربعة.",
    "topic": "Power",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -252,7 +252,7 @@
     "About 87 W"
    ],
    "answer": 0,
-   "why": "Adding the four values the answer sheet gives: 10.63 + 26.57 + 12.32 + 87.04 = 136.56 W.",
+   "why": "بنجمع القدرات الأربعة: 10.63 + 26.57 + 12.32 + 87.04 ≈ 136.6 W.",
    "topic": "Power",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -268,7 +268,7 @@
     "5 Ω"
    ],
    "answer": 0,
-   "why": "The answer sheet gives R_th = 15 Ω for this network.",
+   "why": "من ورق الإجابة: مقاومة الـThevenin للشبكة = 15 Ω.",
    "topic": "Thevenin",
    "difficulty": "Hard",
    "loc": "Final 2019 · Q3 · answer p. 2",
@@ -284,7 +284,7 @@
     "15 V"
    ],
    "answer": 1,
-   "why": "The answer sheet gives V_th = 150 V.",
+   "why": "من ورق الإجابة: جهد الـThevenin = 150 V.",
    "topic": "Thevenin",
    "difficulty": "Hard",
    "loc": "Final 2019 · Q3 · answer p. 2",
@@ -300,7 +300,7 @@
     "10 Ω"
    ],
    "answer": 2,
-   "why": "Maximum power transfer needs R_L = R_th, and R_th = 15 Ω.",
+   "why": "أقصى نقل قدرة عند R_L = R_th، وبما إن R_th = 15 Ω فالحمل = 15 Ω.",
    "topic": "Maximum power transfer",
    "difficulty": "Easy",
    "loc": "Final 2019 · Q3 · answer p. 2",
@@ -316,7 +316,7 @@
     "375 W"
    ],
    "answer": 3,
-   "why": "P_max = V_th²/(4R_th) = 150²/(4 × 15) = 22500/60 = 375 W, the value the answer sheet gives.",
+   "why": "P_max = V_th²/(4R_th) = 150²/(4×15) = 375 W، وزي ما ورق الإجابة.",
    "topic": "Maximum power transfer",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q3 · answer p. 2",
@@ -332,7 +332,7 @@
     "15 Ω"
    ],
    "answer": 2,
-   "why": "The answer sheet reduces the network (the 30 Ω combination is shorted by the current source) to R_th = 30 × 60/(30 + 60) = 20 Ω.",
+   "why": "المصدر التياري بيعمل short لمجموعة 30 Ω، فباقي الشبكة 30 ∥ 60 = 20 Ω (ورق الإجابة).",
    "topic": "Thevenin",
    "difficulty": "Hard",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
@@ -348,7 +348,7 @@
     "30 V"
    ],
    "answer": 3,
-   "why": "The answer sheet finds V_a = 35 V with nodal analysis and then V_th = 60 × I1 = 60 × 0.5 = 30 V.",
+   "why": "بعد V_a = 35 V، الجهد V_th = 60 × I1 = 60 × 0.5 = 30 V (ورق الإجابة).",
    "topic": "Thevenin",
    "difficulty": "Hard",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
@@ -364,7 +364,7 @@
     "2 A"
    ],
    "answer": 1,
-   "why": "I1 = 35/70 = 0.5 A, which is the value the answer sheet uses to get V_th.",
+   "why": "I1 = 35/70 = 0.5 A، وهي القيمة اللي ورق الإجابة بيستخدمها لحساب V_th.",
    "topic": "Thevenin",
    "difficulty": "Medium",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
@@ -380,7 +380,7 @@
     "20 ms"
    ],
    "answer": 0,
-   "why": "One full cycle is one positive half plus one negative half: 5 + 5 = 10 ms (the answer sheet writes T = 10 ms).",
+   "why": "الدورة الكاملة = نص موجب + نص سالب: 5 + 5 = 10 ms.",
    "topic": "Period and frequency",
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
@@ -396,7 +396,7 @@
     "50 Hz"
    ],
    "answer": 1,
-   "why": "f = 1/T = 1/(10 × 10⁻³) = 100 Hz.",
+   "why": "التردد مقلوب الدورة: f = 1/(10×10⁻³) = 100 Hz.",
    "topic": "Period and frequency",
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
@@ -412,7 +412,7 @@
     "50 V"
    ],
    "answer": 3,
-   "why": "V_rms = √(area under v²/T) = √((50² × 5 + (−50)² × 5)/10) = 50 V. A square wave's rms value equals its peak.",
+   "why": "القيمة الفعالة للموجة المربعة = قيمة القمة نفسها، فـ V_rms = 50 V.",
    "topic": "RMS value",
    "difficulty": "Medium",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
@@ -428,7 +428,7 @@
     "50 V"
    ],
    "answer": 2,
-   "why": "V_avg = (50 × 5 − 50 × 5)/10 = 0 V: the positive and negative halves cancel.",
+   "why": "المتوسط = (50×5 − 50×5)/10 = 0 V، لأن النص الموجب بيلغي السالب.",
    "topic": "Average value",
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q2 · answer p. 2",
@@ -444,7 +444,7 @@
     "R = 0 Ω"
    ],
    "answer": 0,
-   "why": "The answer sheet reasons that the voltage across R_L is largest when the potentiometer is set to its full 500 Ω, so R = 500 Ω gives the maximum power in the 100 Ω load.",
+   "why": "جهد الحمل أكبر ما يمكن لما البوتنشيومتر على أقصى قيمة (500 Ω)، فالقدرة في 100 Ω تبقى أقصى (ورق الإجابة).",
    "topic": "Maximum power transfer",
    "difficulty": "Hard",
    "loc": "Final 2019/2020 · Q4 · answer p. 2",
@@ -460,7 +460,7 @@
     "46.5 V"
    ],
    "answer": 0,
-   "why": "The answer sheet's nodal solution gives V1 = 74.05 V, V2 = 46.5 V and V3 = 65.41 V.",
+   "why": "من حل الـnodal في ورق الإجابة: V1 = 74.05 V (و V2 = 46.5 V و V3 = 65.41 V).",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -476,7 +476,7 @@
     "65.41 V"
    ],
    "answer": 2,
-   "why": "V2 = 46.5 V per the answer sheet.",
+   "why": "V2 = 46.5 V حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -492,7 +492,7 @@
     "65.41 V"
    ],
    "answer": 3,
-   "why": "V3 = 65.41 V per the answer sheet.",
+   "why": "V3 = 65.41 V حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -508,7 +508,7 @@
     "4.65 A"
    ],
    "answer": 1,
-   "why": "The answer sheet gives I1 = 3.19 A; the full set is I1 = 3.19, I2 = 2.755, I3 = 0.432, I4 = 4.65, I5 = -1.891 and I6 = -1.459 A.",
+   "why": "I1 = 3.19 A (والباقي: I2 = 2.755 و I3 = 0.432 و I4 = 4.65 و I5 = −1.891 و I6 = −1.459 A).",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -524,7 +524,7 @@
     "2.755 A"
    ],
    "answer": 1,
-   "why": "I4 = 4.65 A per the answer sheet.",
+   "why": "I4 = 4.65 A حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -540,7 +540,7 @@
     "1.891 A"
    ],
    "answer": 0,
-   "why": "I5 = -1.891 A, so it flows opposite to the assumed direction.",
+   "why": "I5 = −1.891 A، والإشارة السالبة معناها عكس الاتجاه المفروض.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -556,7 +556,7 @@
     "-1.459 A"
    ],
    "answer": 3,
-   "why": "I6 = -1.459 A per the answer sheet.",
+   "why": "I6 = −1.459 A حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -572,7 +572,7 @@
     "4 Ω"
    ],
    "answer": 2,
-   "why": "The answer sheet gives R_th = 2 Ω for the network seen between a and b.",
+   "why": "من ورق الإجابة: مقاومة الـThevenin بين a و b = 2 Ω.",
    "topic": "Thevenin",
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q3 · answer p. 3",
@@ -588,7 +588,7 @@
     "0.375 A"
    ],
    "answer": 1,
-   "why": "The answer sheet gives I_N = 0.75 A, which with R_th = 2 Ω gives V_th = 1.5 V.",
+   "why": "I_N = 0.75 A، ومع R_th = 2 Ω يبقى V_th = 1.5 V.",
    "topic": "Norton",
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q3 · answer p. 3",
@@ -604,7 +604,7 @@
     "0.28125 W"
    ],
    "answer": 3,
-   "why": "P_max = V_th²/(4R_th) = 1.5²/(4 × 2) = 2.25/8 = 0.28125 W, the value in the answer sheet.",
+   "why": "P_max = V_th²/(4R_th) = 1.5²/(4×2) = 0.28125 W (ورق الإجابة).",
    "topic": "Maximum power transfer",
    "difficulty": "Hard",
    "loc": "Final 2020/2021 · Q3 · answer p. 3",
@@ -620,7 +620,7 @@
     "50 V"
    ],
    "answer": 1,
-   "why": "With V_a = 74.64 V in 3V_a − V_b = 160, V_b = 3(74.64) − 160 = 63.9 V (answer sheet: 63.9 V).",
+   "why": "من معادلة الـnodal 3V_a − V_b = 160 ومع V_a = 74.64 V، يطلع V_b = 63.9 V.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q2(a) · answer p. 2",
@@ -636,7 +636,7 @@
     "2.5 kVAR"
    ],
    "answer": 1,
-   "why": "φ1 = cos⁻¹0.8 = 36.87°, so Q1 = P1 tanφ1 = 2000 × 0.75 = 1500 VAR = 1.5 kVAR (answer sheet: 1.5 kVAR).",
+   "why": "زاوية الحمل φ = cos⁻¹0.8 = 36.87°، فـ Q1 = P tanφ = 2000 × 0.75 = 1.5 kVAR.",
    "topic": "Reactive power",
    "difficulty": "Easy",
    "loc": "Final 2024 · Q4(a) · answer p. 5",
@@ -652,7 +652,7 @@
     "1863 W"
    ],
    "answer": 2,
-   "why": "2 hp = 2 × 746 = 1492 W of mechanical output, so P_in = 1492/0.91 = 1639.6 ≈ 1640 W (answer sheet: 1640 W).",
+   "why": "2 hp = 2 × 746 = 1492 W ميكانيكي، والقدرة الداخلة = 1492/0.91 ≈ 1640 W.",
    "topic": "Electric power",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q4(a) · answer p. 5",
@@ -668,7 +668,7 @@
     "23.4 A"
    ],
    "answer": 2,
-   "why": "S_load = 3640 + j2946.34 VA, so |S| = 4683 VA and I = |S|/V = 4683/240 = 19.51 A (answer sheet: 19.51 A).",
+   "why": "القدرة الكلية 3640 + j2946.34 VA، فمقدارها 4683 VA، والتيار = 4683/240 = 19.51 A.",
    "topic": "Apparent power",
    "difficulty": "Hard",
    "loc": "Final 2024 · Q4(a) · answer p. 5",
@@ -684,7 +684,7 @@
     "4683 W"
    ],
    "answer": 2,
-   "why": "P_supply = P_load/η = 3640/0.8 = 4550 W (answer sheet: 4550 W).",
+   "why": "قدرة المصدر = قدرة الحمل ÷ الكفاءة = 3640/0.8 = 4550 W.",
    "topic": "Electric power",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q4(a) · answer p. 5",
@@ -700,7 +700,7 @@
     "162.82 µF"
    ],
    "answer": 3,
-   "why": "Q_C = 2946.34 VAR, so X_C = V²/Q_C = 240²/2946.34 = 19.55 Ω and C = 1/(2π × 50 × 19.55) = 162.82 µF (answer sheet: 162.82 µF).",
+   "why": "المكثف لازم يدي Q_C = 2946.34 VAR، فـ X_C = 240²/2946.34 = 19.55 Ω، و C = 1/(2π×50×19.55) ≈ 162.82 µF.",
    "topic": "Power factor correction",
    "difficulty": "Hard",
    "loc": "Final 2024 · Q4(b) · answer p. 6",
@@ -716,7 +716,7 @@
     "3.19 A"
    ],
    "answer": 0,
-   "why": "The answer sheet gives I2 = 2.755 A.",
+   "why": "I2 = 2.755 A حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -732,7 +732,7 @@
     "2.755 A"
    ],
    "answer": 1,
-   "why": "The answer sheet gives I3 = 0.432 A.",
+   "why": "I3 = 0.432 A حسب ورق الإجابة.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2020/2021 · Q2 · answer p. 2",
@@ -748,7 +748,7 @@
     "10.63 W"
    ],
    "answer": 2,
-   "why": "The answer sheet gives 26.569 W ≈ 26.57 W for the 10 Ω resistor.",
+   "why": "القدرة في 10 Ω = 26.57 W حسب ورق الإجابة.",
    "topic": "Power",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -764,7 +764,7 @@
     "12.32 W"
    ],
    "answer": 3,
-   "why": "The answer sheet gives 12.3245 W ≈ 12.32 W for the 5 Ω resistor.",
+   "why": "القدرة في 5 Ω = 12.32 W حسب ورق الإجابة.",
    "topic": "Power",
    "difficulty": "Medium",
    "loc": "Final 2019 · Q2 · answer p. 2",
@@ -780,7 +780,7 @@
     "35 V"
    ],
    "answer": 3,
-   "why": "The answer sheet solves Va[1/20 + 1/70] - 9/20 = 1.8 and gets Va = 35 V, then Vth = 60 I1 = 30 V.",
+   "why": "من معادلة الـnodal في ورق الإجابة: V_a = 35 V، وبعدها V_th = 60 I1 = 30 V.",
    "topic": "Thevenin",
    "difficulty": "Medium",
    "loc": "Final 2019/2020 · Q1 · answer p. 1",
@@ -796,7 +796,7 @@
     "4683 VA"
    ],
    "answer": 3,
-   "why": "|S| = √(3640² + 2946.34²) = 4683 VA, which also gives I = 4683/240 = 19.51 A (answer sheet: 4683 VA).",
+   "why": "مقدار القدرة الظاهرية = √(3640² + 2946.34²) = 4683 VA، ومنها I = 4683/240 = 19.51 A.",
    "topic": "Apparent power",
    "difficulty": "Medium",
    "loc": "Final 2024 · Q4(a) · answer p. 5",
