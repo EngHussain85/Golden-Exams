@@ -10,7 +10,7 @@
     "9 V"
    ],
    "answer": 2,
-   "why": "من حل الشيت: جهد الـThevenin للشبكة الخارجية بالنسبة للمقاومة R هو V_th = 6 V.",
+   "why": "جهد الـThevenin هو جهد الطرف المفتوح للشبكة الخارجية.\nV_th = 6 V",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -26,7 +26,7 @@
     "12 Ω"
    ],
    "answer": 0,
-   "why": "بنطفئ المصادر المستقلة ونبص من الطرفين، فمقاومة الشبكة الشمال R_th = 14 Ω.",
+   "why": "بنطفئ المصادر ونبص من الطرفين.\nR_th = 14 Ω",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(I) · p. 18",
@@ -42,7 +42,7 @@
     "6 Ω"
    ],
    "answer": 3,
-   "why": "R_th للشبكة الشمال = 6 Ω حسب حل الشيت، وهي نفس قيمة الحمل اللي بتدي أقصى قدرة.",
+   "why": "من حل الشيت.\nR_th = 6 Ω",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -58,7 +58,7 @@
     "Open circuit and short circuit voltage"
    ],
    "answer": 1,
-   "why": "جهد الـThevenin هو الجهد على الطرفين والحمل مشيل خالص (open circuit)، مش جهد تحت حمل.",
+   "why": "جهد الـThevenin = جهد الدايرة المفتوحة، يعني والحمل مشيل.",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Bank 1 · Circuits test bank · p. 19 · Q115",
@@ -75,7 +75,7 @@
     "6 Ω"
    ],
    "answer": 1,
-   "why": "الإجابة الصح: 0 Ω\n\nالفكرة: قاعدة أقصى نقل قدرة (R_L = R_th) بتحسب أقصى قدرة في المقاومة اللي إحنا بنغيّرها. هنا اللي بنغيّره هو Ro، والسؤال بيسأل عن القدرة في الـ6 Ω الثابتة، فالشرط مختلف.\n\nالخطوات:\n1) التيار في الدايرة: I = 30 / (Ro + 6)\n2) القدرة في الـ6 Ω: P = I² × 6 = 6 × (30 / (Ro + 6))²\n3) الـP بتزيد كل ما المقام يقل، يعني Ro = 0، وساعتها الجهد على الـ6 Ω يبقى 30 V كاملة.\n4) القدرة العظمى: P = V²/R = 30²/6 = 150 W\n\nالغلطة الشائعة: تحط Ro = 6 Ω على طول لأن \"أقصى قدرة يعني R_load = R_th\". ده صح لو المطلوب أكبر قدرة في Ro نفسها، لكن هنا المطلوب في الـ6 Ω، وده اللي مفتاح البنك عمله.",
+   "why": "الـ6 Ω ثابتة و Ro هي المتغيرة، فقاعدة R_L = R_th متتطبقش عليها.\nP = 6×(30/(Ro+6))²، وأكبرها عند Ro = 0 → P = 30²/6 = 150 W",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 3 · Q19 · p. 7",
@@ -92,7 +92,7 @@
     "3.00 A"
    ],
    "answer": 2,
-   "why": "بعد ما طلع V_th = 6 V و R_th = 6 Ω: I_L = V_th/(R_th + R_L) = 6/(6 + 2) = 0.75 A.",
+   "why": "قانون أوم على دايرة الـThevenin.\nI_L = 6/(6+2) = 0.75 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -108,7 +108,7 @@
     "18 V"
    ],
    "answer": 0,
-   "why": "حسب القطبية المرسومة (الطرف العلوي − الطرف السفلي) الجهد = −36 V، والإشارة السالبة جزء من الإجابة مش غلطة.",
+   "why": "حسب القطبية المرسومة (العلوي − السفلي).\nV_th = −36 V",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(I) · p. 18",
@@ -124,7 +124,7 @@
     "1.00 A"
    ],
    "answer": 1,
-   "why": "بناخد القيمة المطلقة: |I_L| = 36/(14 + 2) = 2.25 A.",
+   "why": "بالقيمة المطلقة.\n|I_L| = 36/(14+2) = 2.25 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(I) · p. 18",
@@ -140,7 +140,7 @@
     "0.750 A"
    ],
    "answer": 1,
-   "why": "بعد V_th = 6 V و R_th = 6 Ω: I_L = 6/(6 + 30) = 0.1667 A ≈ 0.167 A.",
+   "why": "قانون أوم على دايرة الـThevenin.\nI_L = 6/(6+30) ≈ 0.167 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -156,7 +156,7 @@
     "3 Ω"
    ],
    "answer": 0,
-   "why": "شرط أقصى نقل قدرة إن R_L = R_th، وبما إن R_th = 6 Ω فالحمل الأمثل 6 Ω.",
+   "why": "أقصى نقل قدرة عند R_L = R_th.\nR_L = 6 Ω",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -172,7 +172,7 @@
     "Shorting all voltage sources and opening all current sources"
    ],
    "answer": 3,
-   "why": "لحساب R_th بنقتل المصادر المستقلة: مصادر الجهد تتقفل (short) ومصادر التيار تتفتح (open)، وبعدها نقيس المقاومة بين الطرفين.",
+   "why": "بنطفئ المصادر: الجهد short والتيار open، وبعدها نقيس من الطرفين.",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Bank 1 · Circuits test bank · p. 19 · Q116",
@@ -189,7 +189,7 @@
     "20 V"
    ],
    "answer": 2,
-   "why": "من حل الشيت: V_th للشبكة اليمين = 10 V.",
+   "why": "من حل الشيت.\nV_th = 10 V",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(II) · p. 18",
@@ -205,7 +205,7 @@
     "15 Ω"
    ],
    "answer": 2,
-   "why": "من حل الشيت: R_th للشبكة اليمين = 7.5 Ω.",
+   "why": "من حل الشيت.\nR_th = 7.5 Ω",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(II) · p. 18",
@@ -221,7 +221,7 @@
     "0.526 A"
    ],
    "answer": 1,
-   "why": "بعد V_th = 10 V و R_th = 7.5 Ω: I_L = 10/(7.5 + 2) ≈ 1.053 A.",
+   "why": "قانون أوم على دايرة الـThevenin.\nI_L = 10/(7.5+2) ≈ 1.053 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(II) · p. 18",
@@ -237,7 +237,7 @@
     "2.22 W"
    ],
    "answer": 3,
-   "why": "القدرة على الحمل: P_L = I² R_L = (10/9.5)² × 2 ≈ 2.22 W.",
+   "why": "القدرة على الحمل.\nP = I²R = (10/9.5)²×2 ≈ 2.22 W",
    "chapter": "3",
    "topic": "Load power",
    "pages": "Worksheet · Chapter 3 · Problem 6(II) · p. 18",
@@ -253,7 +253,7 @@
     "−1.33 A"
    ],
    "answer": 0,
-   "why": "I_N = V_th/R_th = −36/14 ≈ −2.57 A، والإشارة سالبة حسب اتجاه التعريف المطلوب (من الطرف العلوي للسفلي).",
+   "why": "تيار الـNorton من الـThevenin.\nI_N = −36/14 ≈ −2.57 A",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 13 · p. 19",
@@ -269,7 +269,7 @@
     "71.5 V"
    ],
    "answer": 0,
-   "why": "حل الـnodal بيدي جهد الطرف المفتوح Va = 64.8 V (مصدر 72 V مع مقاومات 5 و12 و8 و20 Ω)، وده هو V_th.",
+   "why": "جهد الطرف المفتوح من حل الـnodal.\nV_th = 64.8 V",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 3 · Q23 · p. 9",
@@ -286,7 +286,7 @@
     "Neither open circuit nor short circuit current"
    ],
    "answer": 1,
-   "why": "تيار Norton هو التيار اللي بيمر في short موضوع بين الطرفين.",
+   "why": "تيار Norton هو التيار في short بين الطرفين.",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Bank 1 · Circuits test bank · p. 19 · Q117",
@@ -303,7 +303,7 @@
     "28 Ω"
    ],
    "answer": 2,
-   "why": "أقصى قدرة لما R_L = R_th = 14 Ω.",
+   "why": "أقصى قدرة عند R_L = R_th = 14 Ω.",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Worksheet · Chapter 3 · Problem 19 · p. 20",
@@ -319,7 +319,7 @@
     "0.093 A"
    ],
    "answer": 3,
-   "why": "بنفس الـThevenin: I_L = 10/(7.5 + 100) ≈ 0.093 A.",
+   "why": "I_L = 10/(7.5+100) ≈ 0.093 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(II) · p. 18",
@@ -335,7 +335,7 @@
     "8.65 W"
    ],
    "answer": 2,
-   "why": "القدرة على الحمل: P_L = I² R_L ≈ (0.093)² × 100 ≈ 0.865 W.",
+   "why": "P = I²R ≈ 0.093² × 100 ≈ 0.865 W",
    "chapter": "3",
    "topic": "Load power",
    "pages": "Worksheet · Chapter 3 · Problem 6(II) · p. 18",
@@ -351,7 +351,7 @@
     "1.333 A"
    ],
    "answer": 3,
-   "why": "تيار الـNorton من الـThevenin: I_N = V_th/R_th = 10/7.5 = 1.333 A.",
+   "why": "I_N = V_th/R_th = 10/7.5 = 1.333 A",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 13 · p. 19",
@@ -367,7 +367,7 @@
     "2.57 A"
    ],
    "answer": 1,
-   "why": "بالقيمة المطلقة: |I_L| = 36/(14 + 100) ≈ 0.316 A.",
+   "why": "بالقيمة المطلقة.\n|I_L| = 36/(14+100) ≈ 0.316 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 6(I) · p. 18",
@@ -383,7 +383,7 @@
     "Opening all current sources"
    ],
    "answer": 0,
-   "why": "R_N = R_th بالظبط: بنقتل المصادر (جهد short وتيار open) ونبص من الطرفين.",
+   "why": "R_N = R_th: بنطفئ المصادر ونبص من الطرفين.",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Bank 1 · Circuits test bank · p. 20 · Q118",
@@ -400,7 +400,7 @@
     "8 Ω"
    ],
    "answer": 1,
-   "why": "بعد قتل مصدر 72 V: R_th = 12 ∥ (8 + 20 ∥ 5) = 12 ∥ 12 = 6 Ω.",
+   "why": "بعد إطفاء مصدر 72 V.\nR_th = 12∥(8 + 20∥5) = 12∥12 = 6 Ω",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 3 · Q24 · p. 9",
@@ -417,7 +417,7 @@
     "10.0 W"
    ],
    "answer": 3,
-   "why": "القدرة على الحمل: P_L = I² R_L = (36/114)² × 100 ≈ 10.0 W.",
+   "why": "P = I²R = (36/114)² × 100 ≈ 10.0 W",
    "chapter": "3",
    "topic": "Load power",
    "pages": "Worksheet · Chapter 3 · Problem 6(I) · p. 18",
@@ -433,7 +433,7 @@
     "0.167 A"
    ],
    "answer": 2,
-   "why": "تيار الحمل: I_L = 6/(6 + 100) = 0.0566 A.",
+   "why": "I_L = 6/(6+100) = 0.0566 A",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -449,7 +449,7 @@
     "6.00 W"
    ],
    "answer": 0,
-   "why": "أقصى قدرة عند التطابق: P_max = V_th²/(4 R_th) = 6²/(4 × 6) = 1.50 W.",
+   "why": "أقصى قدرة عند التطابق.\nP_max = V_th²/(4R_th) = 36/24 = 1.50 W",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -465,7 +465,7 @@
     "0.167 A"
    ],
    "answer": 0,
-   "why": "عند R_L = R_th = 6 Ω: I_L = 6/(6 + 6) = 0.500 A.",
+   "why": "عند R_L = R_th = 6 Ω.\nI_L = 6/12 = 0.500 A",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Worksheet · Chapter 3 · Problem 5 · p. 18",
@@ -481,7 +481,7 @@
     "4.50 W"
    ],
    "answer": 2,
-   "why": "من |I_L| = 2.25 A: P_L = I² R_L = 2.25² × 2 = 10.125 W.",
+   "why": "P = I²R = 2.25² × 2 = 10.125 W",
    "chapter": "3",
    "topic": "Load power",
    "pages": "Worksheet · Chapter 3 · Problem 6 · p. 18",
@@ -497,7 +497,7 @@
     "Current source in parallel with a resistor"
    ],
    "answer": 3,
-   "why": "تحويل المصادر: مصدر جهد على التوالي مع مقاومة بيتحوّل لمصدر تيار I = V/R على التوازي مع نفس المقاومة.",
+   "why": "تحويل المصادر: مصدر جهد على التوالي مع مقاومة يبقى مصدر تيار على التوازي مع نفس المقاومة.",
    "chapter": "3",
    "topic": "Source transformation",
    "pages": "Bank 1 · Circuits test bank · p. 20 · Q122",
@@ -514,7 +514,7 @@
     "9 A"
    ],
    "answer": 1,
-   "why": "لما نقفل الطرفين a-b، التيار اللي بيمر في الـshort هو 6 A في اتجاه a، وده I_N.",
+   "why": "التيار في الـshort بين a و b.\nI_N = 6 A",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 3 · Q25 · p. 10",
@@ -531,7 +531,7 @@
     "5 Ω"
    ],
    "answer": 1,
-   "why": "شرط أقصى قدرة: R_L = R_th = 7.5 Ω.",
+   "why": "أقصى قدرة عند R_L = R_th = 7.5 Ω.",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Worksheet · Chapter 3 · Problem 19 · p. 20",
@@ -547,7 +547,7 @@
     "1.33 W"
    ],
    "answer": 0,
-   "why": "أقصى قدرة: P_max = V_th²/(4 R_th) = 100/(4 × 7.5) = 3.33 W.",
+   "why": "P_max = V_th²/(4R_th) = 100/30 = 3.33 W",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Worksheet · Chapter 3 · Problem 19 · p. 20",
@@ -563,7 +563,7 @@
     "5 A"
    ],
    "answer": 3,
-   "why": "تيار الـNorton: I_N = V_th/R_th = 25/5 = 5 A.",
+   "why": "I_N = V_th/R_th = 25/5 = 5 A",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Written from the chapter text · Chapter 3 · p. 9",
@@ -580,7 +580,7 @@
     "30 Ω"
    ],
    "answer": 2,
-   "why": "أقصى نقل قدرة بيحصل عند R_L = R_th، فالحمل المطلوب = 15 Ω.",
+   "why": "أقصى نقل قدرة عند R_L = R_th.\nR_L = 15 Ω",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Written from the chapter text · Chapter 3 · p. 13",
@@ -597,7 +597,7 @@
     "Use the open-circuit voltage alone"
    ],
    "answer": 1,
-   "why": "R_th هي المقاومة المدخلة للشبكة بعد إطفاء المصادر المستقلة بين الطرفين: جهد short وتيار open، وبعدها نقيس من الطرفين.",
+   "why": "R_th = المقاومة المدخلة من الطرفين بعد إطفاء المصادر المستقلة.",
    "topic": "Thevenin equivalent",
    "difficulty": "Easy",
    "loc": "Lecture 6 · slide 5 «How to find R_Th»",
@@ -613,7 +613,7 @@
     "Resistances remain the same"
    ],
    "answer": 3,
-   "why": "في تحويل المصادر المقاومة بتفضل زي ما هي؛ اللي بيتغير هو المصدر وطريقة توصيله.",
+   "why": "المقاومة بتفضل زي ما هي، اللي بيتغير هو المصدر.",
    "chapter": "3",
    "topic": "Source transformation",
    "pages": "Bank 1 · Circuits test bank · p. 21 · Q126",
@@ -630,7 +630,7 @@
     "4.5 Ω"
    ],
    "answer": 2,
-   "why": "بعد قتل مصدر 15 A: R_N = 7.5 Ω بين a-b.",
+   "why": "بعد إطفاء مصدر 15 A.\nR_N = 7.5 Ω",
    "chapter": "3",
    "topic": "Norton equivalent",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 3 · Q26 · p. 10",
@@ -647,7 +647,7 @@
     "A current source in parallel with a resistance"
    ],
    "answer": 0,
-   "why": "نظرية Thevenin بتستبدل الشبكة الخطية بمصدر جهد V_Th على التوالي مع R_Th، حيث V_Th جهد الطرف المفتوح و R_Th المقاومة المدخلة من الطرفين.",
+   "why": "نظرية Thevenin بتستبدل الشبكة بمصدر جهد V_Th على التوالي مع R_Th.",
    "topic": "Thevenin equivalent",
    "difficulty": "Easy",
    "loc": "Lecture 6 · slide 2 «Thevenin's theorem»",
@@ -663,7 +663,7 @@
     "I_L = V_Th/(R_Th − R_L)"
    ],
    "answer": 2,
-   "why": "الدايرة المكافئة بتبقى loop واحد، إذن I_L = V_Th/(R_Th + R_L)، ومنها كمان V_L بمقسّم الجهد.",
+   "why": "الدايرة المكافئة loop واحد.\nI_L = V_Th/(R_Th + R_L)",
    "topic": "Thevenin equivalent",
    "difficulty": "Easy",
    "loc": "Lecture 6 · slide 6 «Load current from the equivalent circuit»",
