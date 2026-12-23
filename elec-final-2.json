@@ -12,7 +12,7 @@
     "1000"
    ],
    "answer": 2,
-   "why": "With lamp #1 burnt the series path is open, so no current flows and lamp #2 dissipates 0 W (answer sheet: 0).",
+   "why": "لمبة #1 محروقة فالمسار على التوالي مفتوح، فمفيش تيار وبالتالي القدرة في اللمبة #2 = 0 W.",
    "topic": "Series circuits",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q8 · p. 4",
@@ -29,7 +29,7 @@
     "Gate"
    ],
    "answer": 0,
-   "why": "A BJT has collector, base and emitter (answer sheet: Base). Anode/cathode belong to a diode, gate to a FET/thyristor.",
+   "why": "الـBJT له ثلاثة أطراف: collector و emitter و base.",
    "topic": "BJT construction",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q9 · p. 4",
@@ -46,7 +46,7 @@
     "11"
    ],
    "answer": 3,
-   "why": "I = V/X_L = 220/20 = 11 A rms (answer sheet: 11).",
+   "why": "التيار = الجهد ÷ الـreactance: I = 220/20 = 11 A (قيمة فعالة).",
    "topic": "AC reactance",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q10 · p. 5",
@@ -63,7 +63,7 @@
     "Second"
    ],
    "answer": 1,
-   "why": "Silicon and germanium are group IV elements, four valence electrons (answer sheet: Fourth).",
+   "why": "السيليكون والجرمانيوم من المجموعة الرابعة، وعندهم 4 إلكترونات تكافؤ.",
    "topic": "Semiconductor physics",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q11 · p. 5",
@@ -80,7 +80,7 @@
     "0"
    ],
    "answer": 1,
-   "why": "Maximum power is transferred into the 6 Ω resistor when the source resistance equals the load, so R_o = 6 Ω; then the 30 V divides equally and the 6 Ω takes 15²/6 = 37.5 W. R_o = 0 gives 30²/6 = 150 W only because the 30 V source is treated as ideal (zero internal resistance); with R_o = 6 Ω the load draws the maximum power the source can deliver. The printed key marks 0, which ignores the maximum-power-transfer condition the question asks about; corrected to 6 Ω.",
+   "why": "أقصى قدرة تنتقل للـ6 Ω لما مقاومة المصدر تساوي الحمل، فـ R_o = 6 Ω وساعتها الجهد بيتقسم بالتساوي والقدرة = 15²/6 = 37.5 W. أما R_o = 0 فبيدي 150 W لأن مصدر 30 V بيتعامل كأنه مثالي، والمفتاح المطبوع حاطط 0 وده بيتجاهل شرط أقصى نقل قدرة، فاتصحح لـ6 Ω.",
    "topic": "Maximum power transfer",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q12 · p. 6",
@@ -97,7 +97,7 @@
     "GTO"
    ],
    "answer": 2,
-   "why": "An LED is a pn-junction diode; IGBT, MOSFET and GTO are transistor/thyristor devices (answer sheet: LED).",
+   "why": "الـLED دايود وصلة pn، أما IGBT وMOSFET وGTO فأجهزة ترانزستور أو ثايرستور.",
    "topic": "Diodes",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q14 · p. 8",
@@ -114,7 +114,7 @@
     "180"
    ],
    "answer": 0,
-   "why": "In a capacitor the current leads the voltage by 90°, so the voltage lags the current by 90° (answer sheet: 90).",
+   "why": "في المكثف التيار بيقود الجهد 90°، يعني الجهد متأخر عن التيار 90°.",
    "topic": "Capacitors in AC",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q15 · p. 8",
@@ -131,7 +131,7 @@
     "30"
    ],
    "answer": 1,
-   "why": "Series resistances add: 20 + 30 + 10 = 60 Ω (answer sheet: 60).",
+   "why": "مقاومات الـseries بتتجمع: 20 + 30 + 10 = 60 Ω.",
    "topic": "Series circuits",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q16 · p. 9",
@@ -148,7 +148,7 @@
     "360"
    ],
    "answer": 1,
-   "why": "The diode conducts only while the source is positive, one half of the cycle, which is 180° (answer sheet: 180).",
+   "why": "الدايود بيوصّل وقت ما المصدر موجب، يعني نص الدورة = 180°.",
    "topic": "Diode rectifiers",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q17 · p. 10",
@@ -165,7 +165,7 @@
     "hole"
    ],
    "answer": 0,
-   "why": "In p-type material holes are the majority carriers and electrons are the minority carriers (answer sheet: electron).",
+   "why": "في مادة p-type الـholes هي الـmajority والإلكترونات هي الـminority.",
    "topic": "Semiconductor physics",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q18 · p. 11",
@@ -182,7 +182,7 @@
     "230 V, 50 Hz"
    ],
    "answer": 3,
-   "why": "The peak is 230√2, so V_rms = 230 V, and ω = 314 rad/s gives f = 314/(2π) = 50 Hz (answer sheet: 230 V, 50 Hz).",
+   "why": "القمة 230√2 يعني V_rms = 230 V، و ω = 314 بيدي f = 314/2π = 50 Hz.",
    "topic": "AC fundamentals",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q19 · p. 11",
@@ -199,7 +199,7 @@
     "15"
    ],
    "answer": 2,
-   "why": "Ideal gain = −R_f/R_in = −12, so the ideal output is −120 V, but that exceeds the −15 V rail, so the op-amp saturates at −15 V (answer sheet: −15).",
+   "why": "الكسب المثالي = −R_f/R_in = −12، فالخرج المثالي −120 V، لكن ده أكبر من rail −15 V فالـop-amp بيتشبع عند −15 V.",
    "topic": "Op-amps",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q20 · p. 12",
@@ -216,7 +216,7 @@
     "5"
    ],
    "answer": 2,
-   "why": "Nodal at the top node: (V − 120)/10 + V/50 = 6, so 5V − 600 + V = 300, V = 150 V. Then i_o = (120 − 150)/10 = −3 A, i.e. it flows opposite to the marked direction (answer sheet: −3).",
+   "why": "KCL عند العقدة العلوية بيدي V = 150 V، والتيار = (120 − 150)/10 = −3 A، يعني عكس الاتجاه المرسوم.",
    "topic": "Nodal analysis",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q21 · p. 13",
@@ -233,7 +233,7 @@
     "4"
    ],
    "answer": 1,
-   "why": "Kill the sources: the 10 V and 6 V sources become shorts and the 2 A source opens, which ties both load terminals to the ends of the top 2 Ω. The remaining path is the top 2 Ω in parallel with (2 Ω + 2 Ω) = 4 Ω, so R_th = 2 ∥ 4 = 1.333 Ω (answer sheet: 1.333).",
+   "why": "بنطفئ المصادر (جهد short وتيار open)، فيتبقى 2 Ω على التوازي مع (2 + 2) = 4 Ω، فـ R_th = 2∥4 = 1.333 Ω.",
    "topic": "Thevenin's theorem",
    "difficulty": "Hard",
    "loc": "Final 2022/2023 · Q22 · p. 14",
@@ -250,7 +250,7 @@
     "P type"
    ],
    "answer": 3,
-   "why": "Boron is trivalent (acceptor), so doping silicon with it gives p-type material (answer sheet: P type).",
+   "why": "البورون ثلاثي التكافؤ (acceptor)، فتطعيم السيليكون بيه بيدي مادة p-type.",
    "topic": "Semiconductor physics",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q23 · p. 15",
@@ -267,7 +267,7 @@
     "20"
    ],
    "answer": 0,
-   "why": "I = Q/t = 100/20 = 5 A (answer sheet: 5).",
+   "why": "قانون التيار: I = Q/t = 100/20 = 5 A.",
    "topic": "Current and charge",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q24 · p. 15",
@@ -284,7 +284,7 @@
     "Plastic"
    ],
    "answer": 0,
-   "why": "Silver is a metal with free electrons; plastic, wood and rubber are insulators (answer sheet: Silver).",
+   "why": "الفضة معدن فيها إلكترونات حرة، أما الـplastic والخشب والـrubber فعوازل.",
    "topic": "Materials",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q25 · p. 16",
@@ -301,7 +301,7 @@
     "Four layer, three junctions"
    ],
    "answer": 1,
-   "why": "A diode is a pn junction: two layers (p and n) forming one junction (answer sheet: two layers, one junction).",
+   "why": "الدايود وصلة pn: طبقتين ووصلة واحدة.",
    "topic": "Diodes",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q26 · p. 16",
@@ -318,7 +318,7 @@
     "square"
    ],
    "answer": 2,
-   "why": "P = V·I is constant, so V is inversely proportional to I (answer sheet: inversely).",
+   "why": "عند قدرة ثابتة P = V I، فالجهد عكسي مع التيار.",
    "topic": "Power",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q27 · p. 17",
@@ -335,7 +335,7 @@
     "length"
    ],
    "answer": 3,
-   "why": "R = ρL/A, so R is directly proportional to the length (answer sheet: length).",
+   "why": "من R = ρL/A المقاومة بتتناسب طرديًا مع الطول.",
    "topic": "Resistance",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q28 · p. 17",
@@ -352,7 +352,7 @@
     "90"
    ],
    "answer": 2,
-   "why": "For n equal resistors in parallel R_eq = R/n = 30/3 = 10 Ω (answer sheet: 10).",
+   "why": "لمقاومات متساوية على التوازي: R_eq = R/n = 30/3 = 10 Ω.",
    "topic": "Parallel circuits",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q29 · p. 18",
@@ -369,7 +369,7 @@
     "Negative voltage"
    ],
    "answer": 3,
-   "why": "The anti-parallel (freewheeling) diode clamps the reverse voltage across the device when the load current is interrupted, protecting it from negative voltage (answer sheet: Negative voltage).",
+   "why": "الدايود العكسي (flywheel) بيمنع الجهد السالب اللي بيظهر على الترانزستور وقت قطع تيار الحمل.",
    "topic": "Power devices",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q30 · p. 18",
@@ -386,7 +386,7 @@
     "-168.75"
    ],
    "answer": 1,
-   "why": "The two branches in parallel give 18 mA × (25 kΩ ∥ 15 kΩ) = 168.75 V across the source. With no current in the 2 kΩ and 4 kΩ, V_left = 168.75 × 15/25 = 101.25 V and V_right = 168.75 × 12/15 = 135 V, so v_o = 101.25 − 135 = −33.75 V (answer sheet: −33.75).",
+   "why": "الفرعين على التوازي بيدوا 18 mA × (25k ∥ 15k) = 168.75 V، وبعدها v_o = 101.25 − 135 = −33.75 V.",
    "topic": "Nodal analysis",
    "difficulty": "Hard",
    "loc": "Final 2022/2023 · Q31 · p. 19",
@@ -403,7 +403,7 @@
     "3"
    ],
    "answer": 0,
-   "why": "The two 2 Ω in parallel give 1 Ω, so the loop total is 6 V / 1 A = 6 Ω, and R = 6 − 1 = 5 Ω (answer sheet: 5).",
+   "why": "المقاومتين 2 Ω على التوازي = 1 Ω، فالمقاومة الكلية = 6/1 = 6 Ω، و R = 6 − 1 = 5 Ω.",
    "topic": "Series and parallel",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q32 · p. 20",
@@ -420,7 +420,7 @@
     "two"
    ],
    "answer": 1,
-   "why": "The output characteristics have three regions: cutoff, active (linear) and saturation (answer sheet: Three).",
+   "why": "خصائص الخرج للـBJT فيها تلات مناطق: cutoff و active و saturation.",
    "topic": "BJT characteristics",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q33 · p. 21",
@@ -437,7 +437,7 @@
     "semicontrolled"
    ],
    "answer": 0,
-   "why": "A BJT is a fully controlled device: the collector current is set by the base current, and the control terminal can both turn it on and turn it off. “Semicontrolled” describes a thyristor/SCR, which the gate can turn on but not off. The printed key marks “semicontrolled”; corrected.",
+   "why": "الترانزستور جهاز fully controlled: تيار القاعدة بيتحكم في تيار الكوليكتور ويقدر يشغّله ويفصله، أما semicontrolled فده وصف الـthyristor/SCR اللي البوابة بتشغّله بس مش بتفصله — والمفتاح المطبوع كان فيه semicontrolled فاتصحح.",
    "topic": "Power devices",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q34 · p. 21",
@@ -454,7 +454,7 @@
     "1"
    ],
    "answer": 2,
-   "why": "The diode conducts only on the positive half cycle, where i = 5 V / 5 Ω = 1 A. Over a full cycle the average is 1 × 0.5 = 0.5 A (answer sheet: 0.5).",
+   "why": "الدايود بيوصّل نص الدورة الموجب بس، والتيار ساعتها 5/5 = 1 A، فالمتوسط على الدورة = 0.5 A.",
    "topic": "Diode rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q35 · p. 22",
@@ -471,7 +471,7 @@
     "Op-amp"
    ],
    "answer": 0,
-   "why": "A single pn junction forms a diode (answer sheet: diode).",
+   "why": "وصلة pn واحدة بتكوّن دايود.",
    "topic": "Diodes",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q36 · p. 23",
@@ -488,7 +488,7 @@
     "-20"
    ],
    "answer": 0,
-   "why": "Area = (−10)(2) + (4)(2) + 0 + (−2)(2) + 0 = −16 A·s over 10 s, so the average is −1.6 A (answer sheet: −1.6).",
+   "why": "المساحة = (−10)(2) + (4)(2) + (−2)(2) = −16 A·s على 10 s، فالمتوسط = −1.6 A.",
    "topic": "Average value",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q37 · p. 24",
@@ -505,7 +505,7 @@
     "0"
    ],
    "answer": 2,
-   "why": "Over one 8T cycle the waveform sits at ±V_peak for 4T in total and at zero for 4T, so the mean square is V_peak²/2 and V_rms = 20/√2 = 14.14 V (answer sheet: 14.14).",
+   "why": "الموجة بتقعد عند ±V_peak لمدة 4T وعند صفر لمدة 4T، فمتوسط المربع = V_peak²/2، و V_rms = 20/√2 = 14.14 V.",
    "topic": "RMS value",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q38 · p. 25",
@@ -522,7 +522,7 @@
     "10"
    ],
    "answer": 3,
-   "why": "R = V/I = 150/15 = 10 Ω (answer sheet: 10).",
+   "why": "قانون أوم: R = V/I = 150/15 = 10 Ω.",
    "topic": "Ohm's law",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q39 · p. 26",
@@ -539,7 +539,7 @@
     "10"
    ],
    "answer": 1,
-   "why": "Each quarter lasts 25 µs, so the average is (10 + 20 − 20 − 10)/4 = 0 V (answer sheet: 0).",
+   "why": "كل ربع 25 µs، فالمتوسط = (10 + 20 − 20 − 10)/4 = 0 V.",
    "topic": "Average value",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q40 · p. 27",
@@ -556,7 +556,7 @@
     "equal"
    ],
    "answer": 1,
-   "why": "Doped silicon is a semiconductor whose conductivity is many orders of magnitude higher than that of an insulator like plastic (answer sheet: higher).",
+   "why": "السيليكون المطعم موصليته أعلى بكتير من العازل زي الـplastic.",
    "topic": "Materials",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q41 · p. 28",
@@ -573,7 +573,7 @@
     "inverting amplifier"
    ],
    "answer": 2,
-   "why": "The figure drives both inputs: v_n reaches the inverting input through R_s with R_f as the feedback resistor, while v_g reaches the non-inverting input through R_g. The output is therefore proportional to the difference of the two signals, which is the subtracting (difference) amplifier.",
+   "why": "الدخلين بيتغذوا: v_n على الطرف السالب و v_g على الطرف الموجب، فالخرج بيتناسب مع الفرق بينهم — وده amplifier طرح (difference).",
    "topic": "Op-amps",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q42 · p. 29",
@@ -590,7 +590,7 @@
     "Silicon"
    ],
    "answer": 3,
-   "why": "Silicon is a group-IV semiconductor; iron, copper and gold are metals (answer sheet: Silicon).",
+   "why": "السيليكون من المجموعة الرابعة وهو شبه موصل، والحديد والنحاس والدهب معادن.",
    "topic": "Materials",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q43 · p. 30",
@@ -607,7 +607,7 @@
     "40"
    ],
    "answer": 2,
-   "why": "Kill the 20 A source (open circuit). From the R terminals the only path is the 40 Ω in series with the 80 Ω, so R_th = 40 + 80 = 120 Ω (answer sheet: 120).",
+   "why": "بنفتح مصدر 20 A، فالمسار من طرفي R هو 40 Ω على التوالي مع 80 Ω، إذن R_th = 120 Ω.",
    "topic": "Thevenin's theorem",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q44 · p. 31",
@@ -624,7 +624,7 @@
     "20"
    ],
    "answer": 1,
-   "why": "The 8 A source fixes the loop current at 8 A, and it enters the positive terminal of the 30 V battery, so by the battery's own sign convention its current is −8 A (answer sheet: −8).",
+   "why": "مصدر 8 A بيثبّت تيار الـloop عند 8 A، وهو داخل في الطرف الموجب لبطارية 30 V، فتيار البطارية = −8 A.",
    "topic": "Sources and loops",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q45 · p. 32",
@@ -641,7 +641,7 @@
     "12.5"
    ],
    "answer": 3,
-   "why": "The figure shows one cycle occupying 8T, so the period is 8 × 10 ms = 80 ms and f = 1/0.08 = 12.5 Hz (answer sheet: 12.5).",
+   "why": "الدورة = 8T = 8 × 10 ms = 80 ms، إذن f = 1/0.08 = 12.5 Hz.",
    "topic": "Frequency",
    "difficulty": "Medium",
    "loc": "Final 2022/2023 · Q46 · p. 33",
@@ -658,7 +658,7 @@
     "-V_cc"
    ],
    "answer": 2,
-   "why": "The inverting input is the negative (−) input terminal of the op-amp (answer sheet: Negative terminal).",
+   "why": "الطرف السالب هو الـinverting input.",
    "topic": "Op-amps",
    "difficulty": "Easy",
    "loc": "Final 2022/2023 · Q47 · p. 34",
@@ -675,7 +675,7 @@
     "230 V"
    ],
    "answer": 0,
-   "why": "V_m = 230√2 = 325.27 V, so V_dc = 2V_m/π = 2(325.27)/3.1416 = 207.07 V.",
+   "why": "V_m = 230√2 = 325.27 V، فمتوسط الخرج = 2V_m/π = 207.07 V.",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(a) · p. 2",
@@ -692,7 +692,7 @@
     "270"
    ],
    "answer": 2,
-   "why": "Each diode pair conducts for one half cycle, i.e. 180°, and the two pairs alternate.",
+   "why": "كل زوج دايودات بيوصّل نص دورة = 180°، والزوجين بيتبادلوا.",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
@@ -709,7 +709,7 @@
     "33.3"
    ],
    "answer": 1,
-   "why": "The paper gives v_s = 230√2 sin 377t, so ω = 377 rad/s and f = ω/2π = 60 Hz. The period is T = 1/60 = 16.7 ms, and each diode pair conducts for one half cycle: 16.7/2 = 8.33 ms (equivalent to 180°).",
+   "why": "ω = 377 يعني f = 60 Hz، فالدورة 16.7 ms، وكل زوج بيوصّل نصها = 8.33 ms.",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(b) · p. 2",
@@ -726,7 +726,7 @@
     "5.29 kW"
    ],
    "answer": 3,
-   "why": "P = V_rms²/R_L = 230²/10 = 5290 W = 5.29 kW.",
+   "why": "القدرة = V_rms²/R_L = 230²/10 = 5290 W = 5.29 kW.",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(f) · p. 2",
@@ -743,7 +743,7 @@
     "207"
    ],
    "answer": 0,
-   "why": "A full-wave rectified sine keeps the same rms value as the original sine: V_rms = 230 V (V_dc = 207 V is the average, not the rms).",
+   "why": "الموجة الكاملة المقيّمة بتحافظ على نفس القيمة الفعالة، فـ V_rms = 230 V (و 207 V هو المتوسط مش الفعالة).",
    "topic": "Rectifiers",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q5(g) · p. 2",
@@ -760,7 +760,7 @@
     "20.7"
    ],
    "answer": 0,
-   "why": "With two diodes in the conducting path the peak load voltage is 230√2 − 1.4 = 323.9 V, so the peak load current is 323.9/10 = 32.4 A. Each diode carries that current for half the cycle, so its average is I_dmax/π = 32.4/π = 10.315 A.",
+   "why": "قمة جهد الحمل = 230√2 − 1.4 = 323.9 V، فقمة تيار الحمل = 32.4 A، ومتوسط تيار الدايود = 32.4/π = 10.315 A.",
    "topic": "Rectifiers",
    "difficulty": "Hard",
    "loc": "Final 2020 · Q5(6) · p. 2",
@@ -777,7 +777,7 @@
     "89.1"
    ],
    "answer": 1,
-   "why": "The line current is (120∠5° − 100∠0°)/(5 + j5) = 3.135 ∠ −16.85° A, so the power is 350 W with 140 VAR reactive (φ1 = 21.85°). Minimum line loss means unity power factor, so the capacitor must supply Q_C = P(tan φ1 − tan 0) = 140 VAR. With V_L = 100 V, X_C = V_L²/Q_C = 100²/140 = 71.43 Ω, and C = 1/(2π × 50 × 71.43) = 44.56 µF.",
+   "why": "تيار الخط = (120∠5° − 100∠0°)/(5 + j5) = 3.135∠−16.85° A، فالقدرة 350 W و 140 VAR. وعند unity pf المكثف لازم يدي 140 VAR، فـ X_C = 100²/140 = 71.43 Ω، و C = 1/(2π×50×71.43) ≈ 44.56 µF.",
    "topic": "Power factor correction",
    "difficulty": "Hard",
    "loc": "Final 2020 · Q6(1) · p. 2",
@@ -794,7 +794,7 @@
     "0.707 lagging"
    ],
    "answer": 2,
-   "why": "Total impedance = 15 + j10 Ω, angle 33.69°, so pf = cos 33.69° = 0.832 lagging.",
+   "why": "المعاوقة الكلية 15 + j10 Ω بزاوية 33.69°، فمعامل القدرة = cos 33.69° = 0.832 متأخر.",
    "topic": "Power factor",
    "difficulty": "Medium",
    "loc": "Final 2020 · Q6(2) · p. 2",
@@ -811,7 +811,7 @@
     "0.962 lagging"
    ],
    "answer": 0,
-   "why": "Adding the 140 VAR capacitor cancels the 140 VAR reactive part exactly, so the total apparent power becomes 350 W + j0 VAR and the supply power factor is cos 0° = 1.0 (unity).",
+   "why": "المكثف بيلغي 140 VAR بالظبط، فالقدرة تبقى 350 W + j0، ومعامل القدرة = 1 (unity).",
    "topic": "Power factor correction",
    "difficulty": "Medium",
    "loc": "Final 2020 · Q6(2) · p. 2",
@@ -828,7 +828,7 @@
     "33.3"
    ],
    "answer": 3,
-   "why": "V_o = V_i/3 = 100/3 = 33.33 V.",
+   "why": "من النسبة V_o = V_i/3 = 100/3 = 33.33 V.",
    "topic": "Two-port networks",
    "difficulty": "Medium",
    "loc": "Final 2021/2022 · Q4(b) · p. 2",
@@ -845,7 +845,7 @@
     "1.33 kW"
    ],
    "answer": 2,
-   "why": "With R_in = R_L, P_in/P_out = (V_i/V_o)² = 9, so P_in = 9 × 1 kW = 9 kW.",
+   "why": "بما إن R_in = R_L، فنسبة القدرة = (V_i/V_o)² = 9، إذن P_in = 9 × 1 = 9 kW.",
    "topic": "Two-port networks",
    "difficulty": "Hard",
    "loc": "Final 2021/2022 · Q4(b) · p. 2",

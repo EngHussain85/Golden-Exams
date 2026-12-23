@@ -1,1 +1,407 @@
-{"title":"Exam 5 · General Review II","questions":[{"text":"A current transfers 240 C of charge in 5 s. What is the current?","options":["48 A","51 A","96 A","46 A"],"answer":0,"why":"I = Q/t = 240/5 = 48 A.","chapter":"1","topic":"Current and charge","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"How much charge passes when a 9 A current flows for 4 s?","options":["36 C","44 C","18 C","40 C"],"answer":0,"why":"Q = It = 9×4 = 36 C.","chapter":"1","topic":"Current and charge","pages":"General Review · Original practice question","difficulty":"Hard","figure":null},{"text":"For a single mesh with a 45 V source and 3 Ω total resistance, what is the clockwise mesh current?","options":["15 A","17 A","7.5 A","30 A"],"answer":0,"why":"By KVL, 45 - 3I = 0, so I = 45/3 = 15 A.","chapter":"2","topic":"Mesh analysis","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"A 90 V source feeds 5 kΩ in series with 5 kΩ to ground. What is the open-circuit voltage across the 5 kΩ terminals?","options":["45 V","50 V","30 V","90 V"],"answer":0,"why":"With the output open, the divider gives Vth = 90×5/(5+5) = 45 V.","chapter":"3","topic":"Thevenin equivalent","pages":"General Review · Original practice question","difficulty":"Hard","figure":null},{"text":"Midterm #1 (2024), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 40 V and 60 V sources, a 0.5 A current source, 1.0 kΩ, 8.2 kΩ, and 560 Ω resistors, and RL = 1.5 kΩ. Find Vth across terminals A and B.","options":["30 V","45 V","60 V","90 V"],"answer":2,"why":"The open-circuit terminal voltage of the original circuit is 60 V.","chapter":"Midterm","topic":"Thevenin equivalent","pages":"Midterm #1 · 2024 · original circuit figure","difficulty":"Easy","figure":"theorem2024"},{"text":"Midterm #1 (2024), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 40 V and 60 V sources, a 0.5 A current source, 1.0 kΩ, 8.2 kΩ, and 560 Ω resistors, and RL = 1.5 kΩ. Find Rth seen from terminals A and B.","options":["280 Ω","560 Ω","1.12 kΩ","2.24 kΩ"],"answer":1,"why":"Deactivate independent sources and find the resistance seen at the load terminals: 560 Ω.","chapter":"Midterm","topic":"Thevenin equivalent","pages":"Midterm #1 · 2024 · original circuit figure","difficulty":"Easy","figure":"theorem2024"},{"text":"Midterm #1 (2023), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 10 mA and 3 mA current sources, a 30 V source, 10 kΩ and 5 kΩ shunt resistors, and a 15 kΩ series resistor. Find Vth = V_ab (terminal a relative to terminal b).","options":["−3.75 V","0 V","3.75 V","7.50 V"],"answer":0,"why":"The original open-circuit voltage with the shown terminal polarity is −3.75 V.","chapter":"Midterm","topic":"Thevenin equivalent","pages":"Midterm #1 · 2023 · original circuit figure","difficulty":"Easy","figure":"theorem2023"},{"text":"A charge of 6 C gains 600 J of energy. What is the voltage?","options":["100 V","50 V","110 V","200 V"],"answer":0,"why":"V = W/Q = 600/6 = 100 V.","chapter":"1","topic":"Voltage and energy","pages":"General Review · Original practice question","difficulty":"Easy","figure":null},{"text":"What current flows through a 6 Ω resistor connected to 132 V?","options":["22 A","24 A","11 A","44 A"],"answer":0,"why":"I = V/R = 132/6 = 22 A.","chapter":"1","topic":"Ohm’s law","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"A 4 A current flows through a resistor with 168 V across it. What is its resistance?","options":["42 Ω","46 Ω","21 Ω","84 Ω"],"answer":0,"why":"R = V/I = 168/4 = 42 Ω.","chapter":"1","topic":"Ohm’s law","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"At a node, 12 A and 11 A enter while 10 A leaves. What additional current must leave the node?","options":["13 A","15 A","23 A","10 A"],"answer":0,"why":"By KCL, total current entering equals total current leaving: 12+11-10 = 13 A.","chapter":"2","topic":"KCL","pages":"General Review · Original practice question","difficulty":"Hard","figure":null},{"text":"A 66 V source feeds 2 kΩ and 1 kΩ in series. What is the voltage across the 1 kΩ resistor?","options":["22 V","28 V","44 V","33 V"],"answer":0,"why":"Vout = Vs×R2/(R1+R2) = 66×1/3 = 22 V.","chapter":"2","topic":"Voltage divider","pages":"General Review · Original practice question","difficulty":"Easy","figure":null},{"text":"With independent sources deactivated, 20 Ω and 18 Ω are in parallel at the output terminals. What is the Thevenin resistance?","options":["9.47 Ω","38 Ω","18 Ω","20 Ω"],"answer":0,"why":"Rth = R1R2/(R1+R2) = 20×18/(20+18) = 9.47 Ω.","chapter":"3","topic":"Thevenin resistance","pages":"General Review · Original practice question","difficulty":"Easy","figure":null},{"text":"A 66 V Thevenin source with 2 Ω series resistance supplies a 4 Ω load. What load current flows?","options":["11 A","16.5 A","33 A","5.5 A"],"answer":0,"why":"IL = Vth/(Rth+RL) = 66/(2+4) = 11 A.","chapter":"3","topic":"Thevenin equivalent","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"Midterm #1 (2023), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 10 mA and 3 mA current sources, a 30 V source, 10 kΩ and 5 kΩ shunt resistors, and a 15 kΩ series resistor. Find Rth seen from terminals A and B.","options":["1.25 kΩ","2.50 kΩ","3.75 kΩ","7.50 kΩ"],"answer":2,"why":"The original circuit reduces to R_th = 3.75 kΩ.","chapter":"Midterm","topic":"Thevenin equivalent","pages":"Midterm #1 · 2023 · original circuit figure","difficulty":"Medium","figure":"theorem2023"},{"text":"Midterm #1 (2023), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 10 mA and 3 mA current sources, a 30 V source, 10 kΩ and 5 kΩ shunt resistors, and a 15 kΩ series resistor. Find the Norton current, taken as positive when flowing from a to b through the short circuit.","options":["−1 mA","−0.5 mA","0.5 mA","1 mA"],"answer":0,"why":"I_N = V_th/R_th = −3.75 V/3.75 kΩ = −1 mA in the indicated reference direction.","chapter":"Midterm","topic":"Norton equivalent","pages":"Midterm #1 · 2023 · original circuit figure","difficulty":"Medium","figure":"theorem2023"},{"text":"A device draws 2 A from a 17 V supply. How much electrical power does it use?","options":["34 W","40 W","17 W","68 W"],"answer":0,"why":"P = VI = 17×2 = 34 W.","chapter":"1","topic":"Power in DC circuits","pages":"General Review · Original practice question","difficulty":"Hard","figure":null},{"text":"A loop has opposing sources of 70 V and 5 V and total resistance 5 Ω. What is the current?","options":["13 A","15 A","11 A","6.5 A"],"answer":0,"why":"The net emf is 70-5 = 65 V, so I = 65/5 = 13 A.","chapter":"2","topic":"KVL","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"Two parallel branches of 6 Ω and 3 Ω are connected to 72 V. What is the total source current?","options":["36 A","8 A","18 A","38 A"],"answer":0,"why":"The branch currents are 72/6 A and 72/3 A; their sum is 36 A.","chapter":"2","topic":"Parallel circuit","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"A 65 V source is connected to a series network with total resistance 5 Ω. What current flows?","options":["13 A","14 A","6.5 A","26 A"],"answer":0,"why":"I = V/Rtotal = 65/5 = 13 A.","chapter":"2","topic":"Series circuit","pages":"General Review · Original practice question","difficulty":"Hard","figure":null},{"text":"A node is at 56 V relative to ground. What current flows from the node through a 4 kΩ resistor to ground?","options":["14 mA","16 mA","7 mA","28 mA"],"answer":0,"why":"I = V/R = 56/4 = 14 mA.","chapter":"2","topic":"Nodal analysis","pages":"General Review · Original practice question","difficulty":"Easy","figure":null},{"text":"A network has a 60 V Thevenin voltage and 5 Ω Thevenin resistance. What is its Norton current?","options":["12 A","6 A","14 A","300 A"],"answer":0,"why":"IN = Vth/Rth = 60/5 = 12 A.","chapter":"3","topic":"Norton equivalent","pages":"General Review · Original practice question","difficulty":"Medium","figure":null},{"text":"A Thevenin source has Vth = 15 V and Rth = 2 Ω. What maximum power can it deliver to a matched load?","options":["28.13 W","112.5 W","14.06 W","56.25 W"],"answer":0,"why":"For a matched load, Pmax = Vth²/(4Rth) = 15²/(4×2) = 28.13 W.","chapter":"3","topic":"Maximum power transfer","pages":"General Review · Original practice question","difficulty":"Hard","figure":null},{"text":"A 2 Ω load carries 13 A. How much power does the load absorb?","options":["338 W","26 W","169 W","340 W"],"answer":0,"why":"PL = I²RL = 13²×2 = 338 W.","chapter":"3","topic":"Load power","pages":"General Review · Original practice question","difficulty":"Easy","figure":null},{"text":"Midterm #1 (2023), Fig. 2: Each resistor in the symmetric network is 3.3 kΩ. Find the equivalent resistance between terminals A and B.","options":["0.66 kΩ","1.32 kΩ","2.64 kΩ","4.00 kΩ"],"answer":1,"why":"The network reduction gives 1.32 kΩ between A and B.","chapter":"Midterm","topic":"Equivalent resistance","pages":"Midterm · original equal-resistance figure","difficulty":"Hard","figure":"equalK"}],"minutes":60,"kid":"exam-5-general-review-ii"}
+{
+ "title": "Exam 5 · General Review II",
+ "questions": [
+  {
+   "text": "A current transfers 240 C of charge in 5 s. What is the current?",
+   "options": [
+    "48 A",
+    "51 A",
+    "96 A",
+    "46 A"
+   ],
+   "answer": 0,
+   "why": "قانون التيار: I = Q/t = 240/5 = 48 A.",
+   "chapter": "1",
+   "topic": "Current and charge",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "How much charge passes when a 9 A current flows for 4 s?",
+   "options": [
+    "36 C",
+    "44 C",
+    "18 C",
+    "40 C"
+   ],
+   "answer": 0,
+   "why": "الشحنة = التيار × الزمن: Q = I t = 9 × 4 = 36 C.",
+   "chapter": "1",
+   "topic": "Current and charge",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Hard",
+   "figure": null
+  },
+  {
+   "text": "For a single mesh with a 45 V source and 3 Ω total resistance, what is the clockwise mesh current?",
+   "options": [
+    "15 A",
+    "17 A",
+    "7.5 A",
+    "30 A"
+   ],
+   "answer": 0,
+   "why": "KVL على الـmesh: 45 − 3I = 0، إذن I = 15 A.",
+   "chapter": "2",
+   "topic": "Mesh analysis",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "A 90 V source feeds 5 kΩ in series with 5 kΩ to ground. What is the open-circuit voltage across the 5 kΩ terminals?",
+   "options": [
+    "45 V",
+    "50 V",
+    "30 V",
+    "90 V"
+   ],
+   "answer": 0,
+   "why": "الحمل مفتوح فالمقسّم بيدي نص الجهد: V_th = 90 × 5/10 = 45 V.",
+   "chapter": "3",
+   "topic": "Thevenin equivalent",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Hard",
+   "figure": null
+  },
+  {
+   "text": "Midterm #1 (2024), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 40 V and 60 V sources, a 0.5 A current source, 1.0 kΩ, 8.2 kΩ, and 560 Ω resistors, and RL = 1.5 kΩ. Find Vth across terminals A and B.",
+   "options": [
+    "30 V",
+    "45 V",
+    "60 V",
+    "90 V"
+   ],
+   "answer": 2,
+   "why": "جهد الطرفين والحمل مشيل هو 60 V، وده V_th.",
+   "chapter": "Midterm",
+   "topic": "Thevenin equivalent",
+   "pages": "Midterm #1 · 2024 · original circuit figure",
+   "difficulty": "Easy",
+   "figure": "theorem2024"
+  },
+  {
+   "text": "Midterm #1 (2024), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 40 V and 60 V sources, a 0.5 A current source, 1.0 kΩ, 8.2 kΩ, and 560 Ω resistors, and RL = 1.5 kΩ. Find Rth seen from terminals A and B.",
+   "options": [
+    "280 Ω",
+    "560 Ω",
+    "1.12 kΩ",
+    "2.24 kΩ"
+   ],
+   "answer": 1,
+   "why": "بنطفي المصادر المستقلة ونقيس المقاومة من طرفي الحمل، فبتطلع 560 Ω.",
+   "chapter": "Midterm",
+   "topic": "Thevenin equivalent",
+   "pages": "Midterm #1 · 2024 · original circuit figure",
+   "difficulty": "Easy",
+   "figure": "theorem2024"
+  },
+  {
+   "text": "Midterm #1 (2023), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 10 mA and 3 mA current sources, a 30 V source, 10 kΩ and 5 kΩ shunt resistors, and a 15 kΩ series resistor. Find Vth = V_ab (terminal a relative to terminal b).",
+   "options": [
+    "−3.75 V",
+    "0 V",
+    "3.75 V",
+    "7.50 V"
+   ],
+   "answer": 0,
+   "why": "حسب قطبية الطرفين المرسومة، جهد الدايرة المفتوحة = −3.75 V.",
+   "chapter": "Midterm",
+   "topic": "Thevenin equivalent",
+   "pages": "Midterm #1 · 2023 · original circuit figure",
+   "difficulty": "Easy",
+   "figure": "theorem2023"
+  },
+  {
+   "text": "A charge of 6 C gains 600 J of energy. What is the voltage?",
+   "options": [
+    "100 V",
+    "50 V",
+    "110 V",
+    "200 V"
+   ],
+   "answer": 0,
+   "why": "الفولت = الشغل ÷ الشحنة: V = 600/6 = 100 V.",
+   "chapter": "1",
+   "topic": "Voltage and energy",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Easy",
+   "figure": null
+  },
+  {
+   "text": "What current flows through a 6 Ω resistor connected to 132 V?",
+   "options": [
+    "22 A",
+    "24 A",
+    "11 A",
+    "44 A"
+   ],
+   "answer": 0,
+   "why": "قانون أوم: I = V/R = 132/6 = 22 A.",
+   "chapter": "1",
+   "topic": "Ohm’s law",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "A 4 A current flows through a resistor with 168 V across it. What is its resistance?",
+   "options": [
+    "42 Ω",
+    "46 Ω",
+    "21 Ω",
+    "84 Ω"
+   ],
+   "answer": 0,
+   "why": "من قانون أوم: R = V/I = 168/4 = 42 Ω.",
+   "chapter": "1",
+   "topic": "Ohm’s law",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "At a node, 12 A and 11 A enter while 10 A leaves. What additional current must leave the node?",
+   "options": [
+    "13 A",
+    "15 A",
+    "23 A",
+    "10 A"
+   ],
+   "answer": 0,
+   "why": "KCL: الداخل 12 + 11 = 23 A والخارج 10 A، فالباقي = 13 A.",
+   "chapter": "2",
+   "topic": "KCL",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Hard",
+   "figure": null
+  },
+  {
+   "text": "A 66 V source feeds 2 kΩ and 1 kΩ in series. What is the voltage across the 1 kΩ resistor?",
+   "options": [
+    "22 V",
+    "28 V",
+    "44 V",
+    "33 V"
+   ],
+   "answer": 0,
+   "why": "مقسّم الجهد: 66 × 1/(2+1) = 22 V.",
+   "chapter": "2",
+   "topic": "Voltage divider",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Easy",
+   "figure": null
+  },
+  {
+   "text": "With independent sources deactivated, 20 Ω and 18 Ω are in parallel at the output terminals. What is the Thevenin resistance?",
+   "options": [
+    "9.47 Ω",
+    "38 Ω",
+    "18 Ω",
+    "20 Ω"
+   ],
+   "answer": 0,
+   "why": "المقاومتين على التوازي: R_th = (20×18)/(20+18) ≈ 9.47 Ω.",
+   "chapter": "3",
+   "topic": "Thevenin resistance",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Easy",
+   "figure": null
+  },
+  {
+   "text": "A 66 V Thevenin source with 2 Ω series resistance supplies a 4 Ω load. What load current flows?",
+   "options": [
+    "11 A",
+    "16.5 A",
+    "33 A",
+    "5.5 A"
+   ],
+   "answer": 0,
+   "why": "قانون أوم على دايرة الـThevenin: I_L = 66/(2+4) = 11 A.",
+   "chapter": "3",
+   "topic": "Thevenin equivalent",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "Midterm #1 (2023), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 10 mA and 3 mA current sources, a 30 V source, 10 kΩ and 5 kΩ shunt resistors, and a 15 kΩ series resistor. Find Rth seen from terminals A and B.",
+   "options": [
+    "1.25 kΩ",
+    "2.50 kΩ",
+    "3.75 kΩ",
+    "7.50 kΩ"
+   ],
+   "answer": 2,
+   "why": "بعد إطفاء المصادر، المقاومة المكافئة من طرفي الحمل = 3.75 kΩ.",
+   "chapter": "Midterm",
+   "topic": "Thevenin equivalent",
+   "pages": "Midterm #1 · 2023 · original circuit figure",
+   "difficulty": "Medium",
+   "figure": "theorem2023"
+  },
+  {
+   "text": "Midterm #1 (2023), Question 3, Fig. 5: (a) Use superposition to find the current through RL between terminals A and B. (b) Find the Thevenin equivalent external to A and B and use it to find the current in RL. (c) Find the resistance that absorbs maximum power between A and B and the value of that maximum power. The figure shows 10 mA and 3 mA current sources, a 30 V source, 10 kΩ and 5 kΩ shunt resistors, and a 15 kΩ series resistor. Find the Norton current, taken as positive when flowing from a to b through the short circuit.",
+   "options": [
+    "−1 mA",
+    "−0.5 mA",
+    "0.5 mA",
+    "1 mA"
+   ],
+   "answer": 0,
+   "why": "تيار الـNorton = V_th/R_th = −3.75/3750 = −1 mA في الاتجاه المرجعي المرسوم.",
+   "chapter": "Midterm",
+   "topic": "Norton equivalent",
+   "pages": "Midterm #1 · 2023 · original circuit figure",
+   "difficulty": "Medium",
+   "figure": "theorem2023"
+  },
+  {
+   "text": "A device draws 2 A from a 17 V supply. How much electrical power does it use?",
+   "options": [
+    "34 W",
+    "40 W",
+    "17 W",
+    "68 W"
+   ],
+   "answer": 0,
+   "why": "القدرة = الجهد × التيار: P = 17 × 2 = 34 W.",
+   "chapter": "1",
+   "topic": "Power in DC circuits",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Hard",
+   "figure": null
+  },
+  {
+   "text": "A loop has opposing sources of 70 V and 5 V and total resistance 5 Ω. What is the current?",
+   "options": [
+    "13 A",
+    "15 A",
+    "11 A",
+    "6.5 A"
+   ],
+   "answer": 0,
+   "why": "الـnet emf = 70 − 5 = 65 V، و I = 65/5 = 13 A.",
+   "chapter": "2",
+   "topic": "KVL",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "Two parallel branches of 6 Ω and 3 Ω are connected to 72 V. What is the total source current?",
+   "options": [
+    "36 A",
+    "8 A",
+    "18 A",
+    "38 A"
+   ],
+   "answer": 0,
+   "why": "كل فرع على 72 V: I1 = 12 A و I2 = 24 A، فالإجمالي 36 A.",
+   "chapter": "2",
+   "topic": "Parallel circuit",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "A 65 V source is connected to a series network with total resistance 5 Ω. What current flows?",
+   "options": [
+    "13 A",
+    "14 A",
+    "6.5 A",
+    "26 A"
+   ],
+   "answer": 0,
+   "why": "قانون أوم: I = 65/5 = 13 A.",
+   "chapter": "2",
+   "topic": "Series circuit",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Hard",
+   "figure": null
+  },
+  {
+   "text": "A node is at 56 V relative to ground. What current flows from the node through a 4 kΩ resistor to ground?",
+   "options": [
+    "14 mA",
+    "16 mA",
+    "7 mA",
+    "28 mA"
+   ],
+   "answer": 0,
+   "why": "قانون أوم: I = 56/4000 = 0.014 A = 14 mA.",
+   "chapter": "2",
+   "topic": "Nodal analysis",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Easy",
+   "figure": null
+  },
+  {
+   "text": "A network has a 60 V Thevenin voltage and 5 Ω Thevenin resistance. What is its Norton current?",
+   "options": [
+    "12 A",
+    "6 A",
+    "14 A",
+    "300 A"
+   ],
+   "answer": 0,
+   "why": "تيار الـNorton = V_th/R_th = 60/5 = 12 A.",
+   "chapter": "3",
+   "topic": "Norton equivalent",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Medium",
+   "figure": null
+  },
+  {
+   "text": "A Thevenin source has Vth = 15 V and Rth = 2 Ω. What maximum power can it deliver to a matched load?",
+   "options": [
+    "28.13 W",
+    "112.5 W",
+    "14.06 W",
+    "56.25 W"
+   ],
+   "answer": 0,
+   "why": "أقصى قدرة عند التطابق: P_max = V_th²/(4R_th) = 225/8 ≈ 28.13 W.",
+   "chapter": "3",
+   "topic": "Maximum power transfer",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Hard",
+   "figure": null
+  },
+  {
+   "text": "A 2 Ω load carries 13 A. How much power does the load absorb?",
+   "options": [
+    "338 W",
+    "26 W",
+    "169 W",
+    "340 W"
+   ],
+   "answer": 0,
+   "why": "القدرة في الحمل: P_L = I²R = 169 × 2 = 338 W.",
+   "chapter": "3",
+   "topic": "Load power",
+   "pages": "General Review · Original practice question",
+   "difficulty": "Easy",
+   "figure": null
+  },
+  {
+   "text": "Midterm #1 (2023), Fig. 2: Each resistor in the symmetric network is 3.3 kΩ. Find the equivalent resistance between terminals A and B.",
+   "options": [
+    "0.66 kΩ",
+    "1.32 kΩ",
+    "2.64 kΩ",
+    "4.00 kΩ"
+   ],
+   "answer": 1,
+   "why": "بتبسيط الشبكة المتماثلة بين A و B تطلع 1.32 kΩ.",
+   "chapter": "Midterm",
+   "topic": "Equivalent resistance",
+   "pages": "Midterm · original equal-resistance figure",
+   "difficulty": "Hard",
+   "figure": "equalK"
+  }
+ ],
+ "minutes": 60,
+ "kid": "exam-5-general-review-ii"
+}
