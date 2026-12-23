@@ -10,7 +10,7 @@
     "144 Ω"
    ],
    "answer": 2,
-   "why": "Series resistances add: 2 + 6 + 12 = 20 Ω.",
+   "why": "في الـseries المقاومات بتتجمع مباشرة: R_eq = 2 + 6 + 12 = 20 Ω.",
    "chapter": "2",
    "topic": "Series resistors",
    "pages": "Worksheet · Chapter 2 · Problem 1(a) · p. 21",
@@ -26,7 +26,7 @@
     "Neither loop nor node"
    ],
    "answer": 0,
-   "why": "Kirchhoff's current law sums the currents leaving a node.",
+   "why": "KCL (قانون كيرشوف للتيار) بيتطبّق على الـnode: مجموع التيارات الخارجة من العقدة = صفر.",
    "chapter": "2",
    "topic": "KCL",
    "pages": "Bank 1 · Circuits test bank · p. 9 · Q48",
@@ -43,7 +43,7 @@
     "3 A"
    ],
    "answer": 3,
-   "why": "I = V/R = 60/20 = 3 A.",
+   "why": "بعد ما طلع R_eq = 20 Ω: I = V/R = 60/20 = 3 A.",
    "chapter": "2",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 2 · Problem 1(a) · p. 21",
@@ -59,7 +59,7 @@
     "R1, R2 and R3 in series"
    ],
    "answer": 1,
-   "why": "R1 ∥ R2 = 15 Ω, and 15 + 15 = 30 Ω in series with R3.",
+   "why": "جرّب التوصيلة: R1 ∥ R2 = 30 ∥ 30 = 15 Ω، وبعدها 15 + 15 (R3) = 30 Ω. يعني R1 وR2 على التوازي ومجموعهم على التوالي مع R3.",
    "chapter": "2",
    "topic": "Series and parallel",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q1 · p. 5",
@@ -76,7 +76,7 @@
     "0.012 A"
    ],
    "answer": 3,
-   "why": "I = 120/10,000 = 0.012 A (12 mA).",
+   "why": "حوّل kΩ لأوم الأول: 10 kΩ = 10,000 Ω، إذن I = 120/10,000 = 0.012 A = 12 mA.",
    "chapter": "2",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 2 · Problem 1(d) · p. 21",
@@ -92,7 +92,7 @@
     "27.5"
    ],
    "answer": 2,
-   "why": "Each lamp is R = V/I = 220/2 = 110 Ω. Two remaining lamps in parallel give 110/2 = 55 Ω.",
+   "why": "كل لمبة مقاومتها R = V/I = 220/2 = 110 Ω. فضلت لمبتين بس شغالين على نفس المفتاح (متوازيتين)، فـ R_eq = 110/2 = 55 Ω. الغلطة الشائعة: تحسب الخمسة لامبات كلهم.",
    "chapter": "2",
    "topic": "Parallel circuit",
    "pages": "Bank 2 · AC test bank · p. 8 · Q61",
@@ -109,7 +109,7 @@
     "Infinity"
    ],
    "answer": 0,
-   "why": "That is Kirchhoff's voltage law: the algebraic sum of the voltages around a closed loop is zero.",
+   "why": "ده KVL: المجموع الجبري للجهود حول أي loop مقفول = صفر.",
    "chapter": "2",
    "topic": "KVL",
    "pages": "Bank 1 · Circuits test bank · p. 10 · Q53",
@@ -126,7 +126,7 @@
     "3.88 A"
    ],
    "answer": 1,
-   "why": "The worksheet sources combine to 4 V and the series resistances total 10.3 Ω; I = 4/10.3 ≈ 0.388 A.",
+   "why": "المصادر في الـloop بتتجمع جبريًا فتبقى 4 V، والمقاومات على التوالي مجموعها 10.3 Ω، إذن I = 4/10.3 ≈ 0.388 A.",
    "chapter": "2",
    "topic": "KVL",
    "pages": "Worksheet · Chapter 2 · Problem 2 · p. 21",
@@ -142,7 +142,7 @@
     "32.8 mA"
    ],
    "answer": 1,
-   "why": "The worksheet sources combine to 13 V; I = 13/3960 ≈ 3.28 mA.",
+   "why": "نفس الفكرة: الـnet emf = 13 V، والمقاومة 3.96 kΩ = 3960 Ω، إذن I = 13/3960 ≈ 3.28 mA.",
    "chapter": "2",
    "topic": "KVL",
    "pages": "Worksheet · Chapter 2 · Problem 3 · p. 21",
@@ -158,7 +158,7 @@
     "Loop, mesh, loop, mesh"
    ],
    "answer": 0,
-   "why": "Every mesh is a loop, but a loop that encloses other elements is not a mesh.",
+   "why": "كل mesh هو loop، بس مش كل loop mesh: الـloop اللي جواه عناصر تانية مش mesh.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Bank 1 · Circuits test bank · p. 10 · Q54",
@@ -175,7 +175,7 @@
     "1.25 A"
    ],
    "answer": 3,
-   "why": "Mesh currents are I1=1 A and I2=−0.25 A; their branch combination gives I4=1.25 A.",
+   "why": "الـmesh currents طلعت I1 = 1 A و I2 = −0.25 A، وتيار الفرع المطلوب هو تجميعهم الجبري: I4 = 1.25 A.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 7 · p. 22",
@@ -191,7 +191,7 @@
     "48 Ω"
    ],
    "answer": 2,
-   "why": "18 Ω in series with 48 ∥ (10 + 6) = 12 Ω gives 30 Ω, and that 30 Ω is in parallel with the 15 Ω connected straight across a-b → 10 Ω.",
+   "why": "بسّط من الداخل للخارج: (10 + 6) = 16 Ω، و 48 ∥ 16 = (48×16)/64 = 12 Ω، بعدها 18 + 12 = 30 Ω، وأخيرًا 30 ∥ 15 = 10 Ω.",
    "chapter": "2",
    "topic": "Series and parallel",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q2 · p. 5",
@@ -208,7 +208,7 @@
     "2.00 A"
    ],
    "answer": 2,
-   "why": "The Chapter 2 answer key gives I1 = 1.00 A.",
+   "why": "من حل الـmesh للدايرة: I1 = 1.00 A (تيار الـmesh الشمال).",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 7 · p. 23",
@@ -224,7 +224,7 @@
     "Both mesh and nodal"
    ],
    "answer": 1,
-   "why": "Mesh analysis writes KVL around each mesh.",
+   "why": "KVL (قانون كيرشوف للجهد) هو أساس الـmesh analysis: بنكتب معادلة جهد حول كل mesh.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Bank 1 · Circuits test bank · p. 11 · Q57",
@@ -241,7 +241,7 @@
     "−0.25 A"
    ],
    "answer": 3,
-   "why": "The answer key gives I2 = −0.25 A; the negative sign indicates a direction opposite to the assumed mesh arrow.",
+   "why": "I2 = −0.25 A؛ الإشارة السالبة معناها إن التيار فعليًا ماشي عكس اتجاه سهم الـmesh المفروض.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 7 · p. 23",
@@ -257,7 +257,7 @@
     "0.00 A"
    ],
    "answer": 0,
-   "why": "The Chapter 2 answer key gives I3 = 0.25 A.",
+   "why": "من حل الـmesh: I3 = 0.25 A (تيار الـmesh العلوي).",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 7 · p. 23",
@@ -273,7 +273,7 @@
     "Power"
    ],
    "answer": 0,
-   "why": "Nodal analysis solves for the node voltages.",
+   "why": "الـnodal analysis بيحل مجاهيل جهود العقد (node voltages)، مش التيارات.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 1 · Circuits test bank · p. 15 · Q87",
@@ -290,7 +290,7 @@
     "3"
    ],
    "answer": 1,
-   "why": "Nodal analysis at the top node: (V − 120)/10 + V/50 = 6, so V = 150 V and i = (120 − 150)/10 = −3 A.",
+   "why": "KCL عند العقدة العلوية: (V − 120)/10 + V/50 = 6، ومنها V = 150 V، إذن i = (120 − 150)/10 = −3 A.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 2 · AC test bank · p. 10 · Q77",
@@ -307,7 +307,7 @@
     "100 V"
    ],
    "answer": 2,
-   "why": "vo = 100 × 100k/(25k + 100k) = 80 V.",
+   "why": "مقسّم الجهد: vo = 100 × 100k/(25k + 100k) = 80 V.",
    "chapter": "2",
    "topic": "Voltage divider",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q3 · p. 5",
@@ -324,7 +324,7 @@
     "90 V"
    ],
    "answer": 3,
-   "why": "Node 1 is directly fixed by the ideal 90 V source, so V1 = 90 V.",
+   "why": "العقدة V1 متصلة مباشرة بمصدر مثالي 90 V، فجهدها ثابت V1 = 90 V من غير أي حساب.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 9 · p. 23",
@@ -340,7 +340,7 @@
     "1.46 A"
    ],
    "answer": 2,
-   "why": "The answer-key mesh solution gives I2 = 8.54 A.",
+   "why": "من حل الـmesh للمسألة 8: I2 = 8.54 A.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 8 · p. 23",
@@ -356,7 +356,7 @@
     "Current"
    ],
    "answer": 3,
-   "why": "Mesh analysis solves for the mesh currents.",
+   "why": "الـmesh analysis بيحل مجاهيل تيارات الـmesh، والـnodal هو اللي بيحل الجهود.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Bank 1 · Circuits test bank · p. 15 · Q88",
@@ -373,7 +373,7 @@
     "90 V"
    ],
    "answer": 1,
-   "why": "The answer-key nodal solution gives V2 = 79.65 V.",
+   "why": "من حل الـnodal للدايرة: V2 = 79.65 V.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 9 · p. 23",
@@ -389,7 +389,7 @@
     "−5.8 A"
    ],
    "answer": 0,
-   "why": "Using the node voltage, I = (V3−50 V)/1 Ω = 5.8 A, flowing from V3 down into the 50 V source.",
+   "why": "من جهود العقد: I = (V3 − 50)/1 = 5.8 A، نازل من V3 في اتجاه المصدر 50 V (وده الاتجاه الموجب المطلوب).",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 9 · p. 23",
@@ -405,7 +405,7 @@
     "Both mesh and nodal"
    ],
    "answer": 1,
-   "why": "KVL gives the mesh equations.",
+   "why": "KVL هو اللي بيدي معادلات الـmesh، فبيترتبط بالـmesh analysis.",
    "chapter": "2",
    "topic": "KVL",
    "pages": "Bank 1 · Circuits test bank · p. 15 · Q90",
@@ -422,7 +422,7 @@
     "60 Ω, 60 Ω"
    ],
    "answer": 3,
-   "why": "All three in parallel: 1/30 + 1/60 + 1/60 = 1/15 → 15 Ω.",
+   "why": "لو التلاتة على التوازي: 1/30 + 1/60 + 1/60 = 1/15، إذن R_eq = 15 Ω.",
    "chapter": "2",
    "topic": "Series and parallel",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q4 · p. 6",
@@ -439,7 +439,7 @@
     "90 V"
    ],
    "answer": 2,
-   "why": "The answer-key nodal solution gives V1 = 74.05 V.",
+   "why": "من حل الـnodal للمسألة 10: V1 = 74.05 V.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 10 · p. 24",
@@ -455,7 +455,7 @@
     "24 A"
    ],
    "answer": 0,
-   "why": "The worksheet sources combine to 24 V and the series resistances total 11.5 Ω; I = 24/11.5 ≈ 2.087 A.",
+   "why": "الـnet emf = 24 V والمقاومة الكلية 11.5 Ω، إذن I = 24/11.5 ≈ 2.087 A.",
    "chapter": "2",
    "topic": "KVL",
    "pages": "Worksheet · Chapter 2 · Problem 2(b) · p. 21",
@@ -471,7 +471,7 @@
     "Neither mesh nor nodal"
    ],
    "answer": 0,
-   "why": "KCL gives the nodal equations.",
+   "why": "KCL بيدي معادلات العقد، فبيترتبط بالـnodal analysis.",
    "chapter": "2",
    "topic": "KCL",
    "pages": "Bank 1 · Circuits test bank · p. 15 · Q91",
@@ -488,7 +488,7 @@
     "Fully discharged"
    ],
    "answer": 1,
-   "why": "The nodal solution gives 150 V at the top node, so the current in the 10 Ω resistor flows from 150 V toward 120 V, i.e. into the positive terminal of the source, so the source absorbs power and is charging.",
+   "why": "جهد العقدة العلوية 150 V، فتيار الـ10 Ω بيمشي من 150 V ناحية 120 V، يعني داخل في الطرف الموجب للمصدر، فالمصدر بيستقبل قدرة (charging) مش بيغذّي.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 2 · AC test bank · p. 10 · Q82",
@@ -505,7 +505,7 @@
     "450"
    ],
    "answer": 3,
-   "why": "V = 150 V across the 50 Ω resistor, so P = 150²/50 = 450 W.",
+   "why": "الجهد على 50 Ω هو 150 V، إذن P = V²/R = 150²/50 = 450 W.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 2 · AC test bank · p. 10 · Q78",
@@ -522,7 +522,7 @@
     "2.90 A"
    ],
    "answer": 2,
-   "why": "R_T = 5 + 1 + [6 ∥ (2 + (2 ∥ (3+1)) + 3)] + 3 ≈ 12.08 Ω, so I_source ≈ 70/12.08 ≈ 5.8 A.",
+   "why": "بسّط تدريجيًا: (3+1) = 4 Ω، و 2 ∥ 4 = 1.333 Ω، بعدها 2 + 1.333 + 3 = 6.333 Ω، و 6 ∥ 6.333 ≈ 3.08 Ω، والكل على التوالي مع 5 و1 و3 → R_T ≈ 12.08 Ω، إذن I = 70/12.08 ≈ 5.8 A.",
    "chapter": "2",
    "topic": "Circuit reduction",
    "pages": "Worksheet · Chapter 2 · Problem 5 · p. 22",
@@ -538,7 +538,7 @@
     "−1.891 A"
    ],
    "answer": 3,
-   "why": "I = (V2−V3)/10 = (46.49−65.41)/10 = −1.891 A; the negative sign means the actual current flows from V3 to V2.",
+   "why": "I = (V2 − V3)/10 = (46.49 − 65.41)/10 = −1.891 A؛ الإشارة السالبة معناها إن التيار فعليًا من V3 لـV2.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 10 · p. 24",
@@ -554,7 +554,7 @@
     "20 Ω"
    ],
    "answer": 2,
-   "why": "R_delta = 3 R_star = 45 Ω.",
+   "why": "في delta متساوية: R_delta = 3 R_star = 3 × 15 = 45 Ω.",
    "chapter": "2",
    "topic": "Wye-Delta",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q5 · p. 6",
@@ -571,7 +571,7 @@
     "Both KVL and KCL"
    ],
    "answer": 1,
-   "why": "Each mesh equation is a KVL equation around that mesh.",
+   "why": "كل معادلة mesh هي معادلة KVL حول الـmesh بتاعها.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Bank 1 · Circuits test bank · p. 16 · Q95",
@@ -588,7 +588,7 @@
     "8.54 A"
    ],
    "answer": 0,
-   "why": "The Chapter 2 answer key gives I1 = 8.93 A.",
+   "why": "من حل الـmesh للمسألة 8: I1 = 8.93 A.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 8 · p. 23",
@@ -604,7 +604,7 @@
     "8.54 A"
    ],
    "answer": 1,
-   "why": "The Chapter 2 answer key gives I4 = 0.39 A.",
+   "why": "من حل الـmesh للمسألة 8: I4 = 0.39 A.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 8 · p. 23",
@@ -620,7 +620,7 @@
     "7"
    ],
    "answer": 2,
-   "why": "One node is taken as the reference, so 10 nodes give 9 equations.",
+   "why": "بنختار عقدة مرجعية واحدة، فعدد معادلات الـnodal = عدد العقد − 1 = 10 − 1 = 9.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 1 · Circuits test bank · p. 17 · Q101",
@@ -637,7 +637,7 @@
     "1.46 A"
    ],
    "answer": 0,
-   "why": "The Chapter 2 answer key gives I5 = −1.46 A; the sign indicates the opposite direction to the reference arrow.",
+   "why": "I5 = −1.46 A؛ الإشارة السالبة معناها إن الاتجاه الفعلي عكس سهم المرجع.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Worksheet · Chapter 2 · Problem 8 · p. 23",
@@ -653,7 +653,7 @@
     "55.8 V"
    ],
    "answer": 3,
-   "why": "The answer key gives V3 = 55.8 V.",
+   "why": "من حل الـnodal للدايرة: V3 = 55.8 V.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 9 · p. 23",
@@ -669,7 +669,7 @@
     "45 Ω"
    ],
    "answer": 1,
-   "why": "R_star = R_delta/3 = 20 Ω.",
+   "why": "في star متساوية: R_star = R_delta/3 = 60/3 = 20 Ω.",
    "chapter": "2",
    "topic": "Wye-Delta",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q6 · p. 6",
@@ -686,7 +686,7 @@
     "90"
    ],
    "answer": 3,
-   "why": "3 A flows through the 10 Ω resistor, so P = 3² × 10 = 90 W.",
+   "why": "التيار في الـ10 Ω هو 3 A، إذن P = I²R = 3² × 10 = 90 W.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 2 · AC test bank · p. 10 · Q79",
@@ -703,7 +703,7 @@
     "4"
    ],
    "answer": 2,
-   "why": "One reference node is chosen; all other node voltages are measured with respect to it.",
+   "why": "بنختار عقدة مرجعية واحدة بس، وكل جهود العقد بتتقاس بالنسبة لها.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 1 · Circuits test bank · p. 17 · Q102",
@@ -720,7 +720,7 @@
     "79.65 A"
    ],
    "answer": 0,
-   "why": "Using the answer-key node voltages, I = (90−79.65)/1 = 10.35 A.",
+   "why": "من جهود العقد: I = (V1 − V2)/1 = (90 − 79.65)/1 = 10.35 A.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 9 · p. 23",
@@ -736,7 +736,7 @@
     "23.85 A"
    ],
    "answer": 1,
-   "why": "Using the answer-key node voltages, I = (79.65−55.8)/10 = 2.385 A.",
+   "why": "من جهود العقد: I = (V2 − V3)/10 = (79.65 − 55.8)/10 = 2.385 A.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 9 · p. 23",
@@ -752,7 +752,7 @@
     "Removed"
    ],
    "answer": 0,
-   "why": "An unused voltage source is replaced by a short circuit (zero volts).",
+   "why": "في الـsuperposition، المصدر الجهدي اللي مش بنشتغل عليه بيتقفل (short)، لأن جهده يبقى صفر.",
    "chapter": "2",
    "topic": "Superposition",
    "pages": "Bank 1 · Circuits test bank · p. 17 · Q103",
@@ -769,7 +769,7 @@
     "74.05 V"
    ],
    "answer": 2,
-   "why": "The answer key gives V2 = 46.5 V.",
+   "why": "من حل الـnodal للمسألة 10: V2 = 46.5 V.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 10 · p. 24",
@@ -785,7 +785,7 @@
     "Parallel"
    ],
    "answer": 3,
-   "why": "Elements in parallel share the same voltage and take current in proportion to their conductance.",
+   "why": "العناصر على التوازي بيبقى عليها نفس الجهد، والتيار بيتوزّع حسب الـconductance بتاعة كل فرع.",
    "chapter": "2",
    "topic": "Series and parallel",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 2 · Q7 · p. 6",
@@ -802,7 +802,7 @@
     "80 V"
    ],
    "answer": 0,
-   "why": "The answer key gives V3 = 65.41 V.",
+   "why": "من حل الـnodal للمسألة 10: V3 = 65.41 V.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Worksheet · Chapter 2 · Problem 10 · p. 24",
@@ -818,7 +818,7 @@
     "Undisturbed"
    ],
    "answer": 2,
-   "why": "Whatever the source being considered, every other voltage source is shorted.",
+   "why": "سواء المصدر اللي بنشتغل عليه جهدي أو تياري، باقي المصادر الجهدية بتتقفل (short).",
    "chapter": "2",
    "topic": "Superposition",
    "pages": "Bank 1 · Circuits test bank · p. 17 · Q104",
@@ -835,7 +835,7 @@
     "4V_A − V_B − V_C = 24"
    ],
    "answer": 3,
-   "why": "KCL at A with all resistors 1 kΩ: (VA−24)+(VA−VB)+VA+(VA−VC)=0, so 4VA − VB − VC = 24.",
+   "why": "KCL عند العقدة A وكل المقاومات 1 kΩ: (VA − 24) + (VA − VB) + VA + (VA − VC) = 0، إذن 4VA − VB − VC = 24.",
    "chapter": "Midterm",
    "topic": "Nodal analysis",
    "pages": "Midterm · original nodal figure",
@@ -851,7 +851,7 @@
     "53.33 A"
    ],
    "answer": 1,
-   "why": "By KVL, 80 - 3I = 0, so I = 80/3 = 26.67 A.",
+   "why": "KVL على الـmesh: 80 − 3I = 0، إذن I = 80/3 = 26.67 A.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Written from the chapter text · Chapter 2 · p. 12",
@@ -868,7 +868,7 @@
     "Opened"
    ],
    "answer": 3,
-   "why": "An unused current source is replaced by an open circuit (zero current).",
+   "why": "المصادر التيارية اللي مش بنشتغل عليها بتتفتح (open)، لأن تيارها يبقى صفر.",
    "chapter": "2",
    "topic": "Superposition",
    "pages": "Bank 1 · Circuits test bank · p. 17 · Q105",
@@ -885,7 +885,7 @@
     "4"
    ],
    "answer": 2,
-   "why": "The current source sits between the top node (150 V) and ground, so the voltage across it is 150 V.",
+   "why": "المصدر التياري واصل بين العقدة العلوية (150 V) والأرضي، فالجهد عليه 150 V.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Bank 2 · AC test bank · p. 10 · Q80",
@@ -902,7 +902,7 @@
     "One for each resistor"
    ],
    "answer": 0,
-   "why": "Mesh analysis writes one KVL equation per window of a planar network, so the number of equations equals the number of meshes (Lecture 5, slides 2-4).",
+   "why": "في الـmesh analysis بنكتب معادلة KVL واحدة لكل نافذة (mesh) في دايرة مستوية، فعدد المعادلات = عدد الـmeshes.",
    "topic": "Mesh analysis",
    "difficulty": "Easy",
    "loc": "Lecture 5 · slides 2-4 «Mesh analysis»",
@@ -918,7 +918,7 @@
     "500 W"
    ],
    "answer": 1,
-   "why": "The mesh equations give 5 A leaving the 80 V source (3 A in the 5 Ω branch and 2 A in the 30 Ω branch), so P = 80 × 5 = 400 W.",
+   "why": "من معادلات الـmesh: التيار الخارج من مصدر 80 V هو 5 A (3 A في فرع 5 Ω و2 A في فرع 30 Ω)، إذن P = 80 × 5 = 400 W.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 3 · Q22 · p. 8",
@@ -935,7 +935,7 @@
     "The source fixes the difference between the two mesh currents, so a supermesh equation is written around both meshes"
    ],
    "answer": 3,
-   "why": "A current source between two meshes makes the two mesh currents differ by exactly the source current. The chapter's method writes one KVL equation around the two meshes together (a supermesh) and adds that current constraint (Lecture 5, slides 8-9).",
+   "why": "المصدر التياري بين mesh-ين بيثبّت الفرق بين تياراتهم = قيمة المصدر؛ فبنكتب معادلة KVL واحدة حول الـmesh-ين مع بعض (supermesh) ونضيف قيد التيار ده.",
    "topic": "Mesh analysis",
    "difficulty": "Hard",
    "loc": "Lecture 5 · slides 8-9 «Mesh analysis with current sources»",
@@ -951,7 +951,7 @@
     "Works for all: current, voltage and power"
    ],
    "answer": 2,
-   "why": "Power is not linear (P = I²R), so superposition applies to voltages and currents only.",
+   "why": "الـsuperposition بيمشي على العناصر الخطية بس (جهد وتيار)؛ القدرة P = I²R مش خطية فمينفعش نجمعها.",
    "chapter": "2",
    "topic": "Superposition",
    "pages": "Bank 1 · Circuits test bank · p. 19 · Q111",
@@ -968,7 +968,7 @@
     "The source voltage in that mesh"
    ],
    "answer": 1,
-   "why": "The diagonal term is the total resistance around that mesh, and the off-diagonal term is the resistance common to the two meshes (Lecture 5, slide 5).",
+   "why": "في صيغة معادلات الـmesh: معامل التيار على القطر = مجموع مقاومات الـmesh، والمعاملات بره القطر = المقاومة المشتركة بين الـmesh-ين.",
    "topic": "Mesh analysis",
    "difficulty": "Medium",
    "loc": "Lecture 5 · slide 5 «Standard equation form»",
