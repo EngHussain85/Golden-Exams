@@ -11,7 +11,7 @@
     "10 Ω"
    ],
    "answer": 2,
-   "why": "At f = 0, ω = 0, so ZL = jωL = 0 and ZC = 1/(jωC) tends to infinity. The capacitor blocks direct current, so the impedance is infinite and no current flows.",
+   "why": "عند f = 0: ω = 0 فـ Z_L = 0 و Z_C = 1/(jωC) بتقرب من ∞، يعني المكثف open circuit والمعاوقة الكلية لا نهائية.",
    "chapter": "5",
    "topic": "Impedance",
    "pages": "Worksheet · Chapter 5 · Problem 1 · Fig. 5.4 · p. 118",
@@ -28,7 +28,7 @@
     "636.62 ∠ −90° Ω"
    ],
    "answer": 0,
-   "why": "ZL = j2π×50×0.02 = j6.283 Ω and ZC = 1/(j2π×50×5×10⁻⁶) = −j636.62 Ω, so Zt = 10 − j630.34 = 630.42 ∠ −89.09° Ω (the capacitive reactance dominates).",
+   "why": "Z_L = j2π×50×0.02 = j6.283 Ω و Z_C = 1/(j2π×50×5×10⁻⁶) = −j636.62 Ω، إذن Z_t = 10 − j630.34 = 630.42 ∠ −89.09° Ω (المكثف هو الغالب).",
    "chapter": "5",
    "topic": "Impedance",
    "pages": "Worksheet · Chapter 5 · Problem 1 · Fig. 5.4 · p. 118",
@@ -45,7 +45,7 @@
     "94.36 ∠ +83.92° Ω"
    ],
    "answer": 3,
-   "why": "ZL = j2π×1000×0.02 = j125.66 Ω and ZC = 1/(j2π×1000×5×10⁻⁶) = −j31.83 Ω, so Zt = 10 + j93.83 = 94.36 ∠ +83.92° Ω. Above resonance the circuit turns inductive.",
+   "why": "Z_L = j125.66 Ω و Z_C = −j31.83 Ω، إذن Z_t = 10 + j93.83 = 94.36 ∠ +83.92° Ω؛ فوق الرنين الدايرة بتبقى حثّية.",
    "chapter": "5",
    "topic": "Impedance",
    "pages": "Worksheet · Chapter 5 · Problem 1 · Fig. 5.4 · p. 118",
@@ -62,7 +62,7 @@
     "30 ∠ 0° Ω"
    ],
    "answer": 1,
-   "why": "The parallel part is 20 ∥ (j1 − j20) = 20 ∥ (−j19) = (20×−j19)/(20−j19) = 13.78 ∠ −46.47° Ω, and the total is 10 + 13.78 ∠ −46.47° = 21.90 ∠ −27.13° Ω.",
+   "why": "الجزء المتوازي: 20 ∥ (j1 − j20) = 20 ∥ (−j19) = 13.78 ∠ −46.47° Ω، والكلي = 10 + 13.78 ∠ −46.47° = 21.90 ∠ −27.13° Ω.",
    "chapter": "5",
    "topic": "Impedance",
    "pages": "Worksheet · Chapter 5 · Problem 2 · Fig. 5.5 · p. 118",
@@ -79,7 +79,7 @@
     "10.05 ∠ +27.13° A"
    ],
    "answer": 3,
-   "why": "I = V/Zt = 220 ∠ 0° / 21.90 ∠ −27.13° = 10.05 ∠ +27.13° A.",
+   "why": "من المعاوقة الكلية: I = V/Z_t = 220 ∠ 0° ÷ 21.90 ∠ −27.13° = 10.05 ∠ +27.13° A.",
    "chapter": "5",
    "topic": "Source current",
    "pages": "Worksheet · Chapter 5 · Problem 2 · Fig. 5.5 · p. 118",
@@ -96,7 +96,7 @@
     "11 ∠ 0° A"
    ],
    "answer": 2,
-   "why": "Current division in the parallel pair: I1 = I × (−j19)/(20 − j19) = 10.05 ∠ +27.13° × 0.6887 ∠ −46.47° = 6.92 ∠ −19.33° A.",
+   "why": "تقسيم التيار في الفرعين: I1 = I × (−j19)/(20 − j19) = 6.92 ∠ −19.33° A.",
    "chapter": "5",
    "topic": "Current division",
    "pages": "Worksheet · Chapter 5 · Problem 3 · Fig. 5.5 · p. 118",
@@ -113,7 +113,7 @@
     "10.05 ∠ +27.13° A"
    ],
    "answer": 0,
-   "why": "I2 = I × 20/(20 − j19) = 10.05 ∠ +27.13° × 0.7249 ∠ +43.53° = 7.29 ∠ +70.67° A. KCL checks: 6.92 ∠ −19.33° + 7.29 ∠ +70.67° = 10.05 ∠ +27.13° A, the source current.",
+   "why": "I2 = I × 20/(20 − j19) = 7.29 ∠ +70.67° A. تحقق KCL: 6.92 ∠ −19.33° + 7.29 ∠ +70.67° = 10.05 ∠ +27.13° A.",
    "chapter": "5",
    "topic": "Current division",
    "pages": "Worksheet · Chapter 5 · Problem 3 · Fig. 5.5 · p. 118",
@@ -130,7 +130,7 @@
     "21.90 ∠ −27.13° Ω"
    ],
    "answer": 1,
-   "why": "Kill the source and look into the terminals: Zth = 10 ∥ (−j19) = (10×−j19)/(10−j19) = 8.85 ∠ −27.76° Ω.",
+   "why": "بنقتل المصدر ونبص من الطرفين: Z_th = 10 ∥ (−j19) = 8.85 ∠ −27.76° Ω.",
    "chapter": "5",
    "topic": "Thevenin",
    "pages": "Worksheet · Chapter 5 · Problem 5 · Fig. 5.5 · p. 118-119",
@@ -147,7 +147,7 @@
     "110 ∠ 0° V"
    ],
    "answer": 1,
-   "why": "With the 20 Ω removed, Vth = 220 ∠ 0° × (−j19)/(10 − j19) = 194.68 ∠ −27.76° V.",
+   "why": "والـ20 Ω مشيلة: V_th = 220 ∠ 0° × (−j19)/(10 − j19) = 194.68 ∠ −27.76° V.",
    "chapter": "5",
    "topic": "Thevenin",
    "pages": "Worksheet · Chapter 5 · Problem 5 · Fig. 5.5 · p. 118-119",
@@ -164,7 +164,7 @@
     "10.05 ∠ +27.13° A"
    ],
    "answer": 0,
-   "why": "Vth/Zth = 194.68 ∠ −27.76° / 8.85 ∠ −27.76° = 22 ∠ 0° A (equivalently 220/10, the j terms cancel).",
+   "why": "I_N = V_th/Z_th = 194.68 ∠ −27.76° ÷ 8.85 ∠ −27.76° = 22 ∠ 0° A (نفس 220/10 لأن أجزاء j بتتلغي).",
    "chapter": "5",
    "topic": "Norton",
    "pages": "Worksheet · Chapter 5 · Problem 6 · Fig. 5.5 · p. 119",
@@ -181,7 +181,7 @@
     "6.92 ∠ −19.33° A"
    ],
    "answer": 3,
-   "why": "I = Vth/(Zth + 20) = 194.68 ∠ −27.76° / (20 + 8.85 ∠ −27.76°) = 6.92 ∠ −19.33° A, the same current the current-division method gave.",
+   "why": "I = V_th/(Z_th + 20) = 194.68 ∠ −27.76° ÷ (20 + 8.85 ∠ −27.76°) = 6.92 ∠ −19.33° A، نفس نتيجة تقسيم التيار.",
    "chapter": "5",
    "topic": "Thevenin",
    "pages": "Worksheet · Chapter 5 · Problem 5 and 6 · Fig. 5.5 · p. 119",
@@ -198,7 +198,7 @@
     "ωL ∠ 0°"
    ],
    "answer": 2,
-   "why": "The voltage across an inductor leads its current by 90°, which in phasor form gives Z = jωL; the capacitor is the one with 1/(jωL).",
+   "why": "الجهد على الملف بيسبق التيار بـ90°، وده اللي بيدي Z = jωL في صورة الـphasor؛ والمكثف هو اللي 1/(jωC).",
    "chapter": "5",
    "topic": "Reactance",
    "pages": "Lecture 7 · slide 34 (inductance in an AC supply) and the impedance table in Chapter 5 §5.2",
@@ -215,7 +215,7 @@
     "An inductance"
    ],
    "answer": 2,
-   "why": "ZC = 1/(jωC) tends to infinity as ω tends to zero, so no steady current passes; that is why the RLC circuit of Problem 1 has infinite impedance at 0 Hz.",
+   "why": "Z_C = 1/(jωC) بتقرب من ∞ لما ω تقرب من صفر، فمفيش تيار مستمر بيعدي — وده سبب إن معاوقة دايرة المسألة 1 لا نهائية عند 0 Hz.",
    "chapter": "5",
    "topic": "Reactance",
    "pages": "Lecture 7 · slide 23 (capacitors) and Chapter 5 §5.2",
@@ -232,7 +232,7 @@
     "7 V"
    ],
    "answer": 1,
-   "why": "The two voltages are 90° apart, so V = √(3² + 4²) = 5 V.",
+   "why": "الجهود الاتنين بينهم 90°، فبتتجمع اتجاهيًا: V = √(3² + 4²) = 5 V، مش 7 V.",
    "chapter": "5",
    "topic": "Series RLC",
    "pages": "Bank 2 · AC test bank · p. 5 · Q28",
@@ -249,7 +249,7 @@
     "Y = 1/Z = R/(R²+X²) − jX/(R²+X²)"
    ],
    "answer": 3,
-   "why": "Multiply by the complex conjugate: 1/(R+jX) = (R−jX)/(R²+X²), so the conductance is R/(R²+X²) and the susceptance is −X/(R²+X²).",
+   "why": "بنضرب في المرافق: 1/(R + jX) = (R − jX)/(R² + X²)، فالـconductance = R/(R² + X²) والـsusceptance = −X/(R² + X²).",
    "chapter": "5",
    "topic": "Admittance",
    "pages": "Chapter 5 · §5.2 Phasor analysis · p. 117",
@@ -266,7 +266,7 @@
     "XT = XL + XC"
    ],
    "answer": 0,
-   "why": "Inductive and capacitive reactances oppose each other, so they subtract; whichever is larger decides whether the circuit behaves inductively or capacitively. In Problem 1 that is why the 50 Hz case is capacitive and the 1000 Hz case is inductive.",
+   "why": "X_L و X_C بيعاكسوا بعض فبيتطرحوا: X_T = X_L − X_C، والأكبر هو اللي بيحدد إذا كانت الدايرة حثّية ولا سعوية.",
    "chapter": "5",
    "topic": "Reactance",
    "pages": "Chapter 5 · §5.2 · and Lecture 7 · slide 34",
@@ -283,7 +283,7 @@
     "Doubling the load resistance"
    ],
    "answer": 0,
-   "why": "That is the same procedure as in DC networks, with resistances replaced by impedances; Problem 5 uses it to get Zth = 10 ∥ (−j19).",
+   "why": "نفس خطوات الـDC: نطفي المصادر (جهد short وتيار open) ونبص من الطرفين، بس المقاومات تبقى impedances.",
    "chapter": "5",
    "topic": "Thevenin",
    "pages": "Chapter 5 · §5.3 (Thevenin and Norton in AC) · p. 118",
@@ -300,7 +300,7 @@
     "jωL"
    ],
    "answer": 1,
-   "why": "In the element table of §5.2 the resistor has impedance R with no reactance, the inductor has reactance ωL, and the capacitor has reactance 1/(ωC). As an impedance that is Z_C = 1/(jωC) = −j/(ωC), so it sits on the negative imaginary axis.",
+   "why": "Z_C = 1/(jωC) = −j/(ωC)، يعني على المحور التخيلي السالب.",
    "topic": "Impedance",
    "difficulty": "Easy",
    "loc": "Chapter 5 · §5.2",
@@ -316,7 +316,7 @@
     "As the largest of the three"
    ],
    "answer": 2,
-   "why": "The three voltages point in different directions relative to the current vector, so they cannot be added arithmetically. The chapter finds V_S as the phasor sum of the component voltages, which is why the magnitude comes out as √(V_R² + (V_L − V_C)²).",
+   "why": "الجهود التلاتة في اتجاهات مختلفة، فبتتجمع جمع اتجاهي (phasor) مش حسابي، وبيطلع منها √(V_R² + (V_L − V_C)²).",
    "topic": "Series RLC",
    "difficulty": "Medium",
    "loc": "Chapter 5 · §5.2",
@@ -332,7 +332,7 @@
     "θ = arctan((X_L − X_C)/R)"
    ],
    "answer": 3,
-   "why": "The phase angle is the same as the angle between Z and R in the impedance triangle, so tan θ = (X_L − X_C)/R and θ = arctan of that. Its sign shows whether the supply voltage leads or lags the current.",
+   "why": "الزاوية هي نفس زاوية مثلث المعاوقة: tan θ = (X_L − X_C)/R، وإشارتها بتقول الجهد بيسبق ولا بيأخر التيار.",
    "topic": "Phase angle",
    "difficulty": "Medium",
    "loc": "Chapter 5 · §5.2",
@@ -348,7 +348,7 @@
     "It is purely resistive, with no phase shift"
    ],
    "answer": 2,
-   "why": "With X_L > X_C the net reactance (X_L − X_C) is positive, so the impedance has a positive angle and the circuit behaves inductively: the current lags the supply voltage. When X_C > X_L the opposite holds and the current leads.",
+   "why": "لما X_L > X_C يبقى الـreactance الصافي موجب، فالمعاوقة زاويتها موجبة والدايرة حثّية: التيار بيأخر الجهد. ولو X_C > X_L العكس.",
    "topic": "Series RLC",
    "difficulty": "Easy",
    "loc": "Chapter 5 · §5.2",
@@ -364,7 +364,7 @@
     "It is the vector sum of I_R, I_L and I_C"
    ],
    "answer": 3,
-   "why": "The supply voltage is common to all three branches, but the branch currents are out of phase with each other, so the supply current is their vector sum, not their arithmetic sum. The phasor diagram uses the voltage as the reference and plots the three currents against it.",
+   "why": "الجهد واحد على الفروع التلاتة، لكن التيارات بينهم فرق طور، فتيار المصدر هو مجموعهم الاتجاهي مش الحسابي.",
    "topic": "Parallel RLC",
    "difficulty": "Medium",
    "loc": "Chapter 5 · §5.2",
@@ -380,7 +380,7 @@
     "G = 1/R, and B has the same sign as X"
    ],
    "answer": 1,
-   "why": "Conductance is the reciprocal of resistance, G = 1/R, and susceptance is the reciprocal of a pure reactance, B = 1/X. Susceptance takes the opposite sign to reactance, so capacitive susceptance is positive and inductive susceptance is negative.",
+   "why": "G = 1/R و B = 1/X؛ والـsusceptance بتاخد إشارة عكس الـreactance، فالسعوية موجبة والحثّية سالبة.",
    "topic": "Admittance",
    "difficulty": "Medium",
    "loc": "Chapter 5 · §5.2",
@@ -396,7 +396,7 @@
     "0.035 S"
    ],
    "answer": 0,
-   "why": "The admittance triangle gives |Y| = √(G² + B²) = √(0.02² + 0.015²) = √(0.0004 + 0.000225) = √0.000625 = 0.025 S, and the impedance is Z = 1/Y = 40 Ω.",
+   "why": "من مثلث الـadmittance: |Y| = √(G² + B²) = √(0.02² + 0.015²) = 0.025 S، و Z = 1/Y = 40 Ω.",
    "topic": "Admittance",
    "difficulty": "Medium",
    "loc": "Chapter 5 · §5.2",
@@ -412,7 +412,7 @@
     "About 12 Ω"
    ],
    "answer": 1,
-   "why": "X_L = 2π × 50 × 0.15 = 47.12 Ω and X_C = 1/(2π × 50 × 100 × 10⁻⁶) = 31.83 Ω, so the net reactance is 15.29 Ω. Then Z = √(12² + 15.29²) = 19.4 Ω.",
+   "why": "X_L = 2π × 50 × 0.15 = 47.12 Ω و X_C = 1/(2π × 50 × 100×10⁻⁶) = 31.83 Ω، فالصافي 15.29 Ω، إذن Z = √(12² + 15.29²) ≈ 19.4 Ω.",
    "topic": "Impedance",
    "difficulty": "Hard",
    "loc": "Chapter 5 · §5.2 Example No.1",
@@ -428,7 +428,7 @@
     "About 5.14 A at 0.617 lagging"
    ],
    "answer": 3,
-   "why": "I = V/Z = 100/19.4 = 5.14 A. The power factor is cos θ = R/Z = 12/19.4 = 0.617, and because X_L > X_C the circuit is inductive, so the current lags and the power factor is lagging.",
+   "why": "I = V/Z = 100/19.4 = 5.14 A، و pf = cos θ = R/Z = 12/19.4 = 0.617؛ وبما إن X_L > X_C فالدايرة حثّية والتيار متأخر (lagging).",
    "topic": "Power factor",
    "difficulty": "Hard",
    "loc": "Chapter 5 · §5.2 Example No.1",
