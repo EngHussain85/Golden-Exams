@@ -12,7 +12,7 @@
     "24 A"
    ],
    "answer": 2,
-   "why": "I = Q/t = 60/5 = 12 A.",
+   "why": "قانون التيار I = Q/t. الشحنة 60 C بتعدّي في 5 s، إذن I = 60/5 = 12 A.",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Written from the chapter text · Chapter 1 · p. 4",
@@ -29,7 +29,7 @@
     "6 C"
    ],
    "answer": 0,
-   "why": "Q = It = 3×4 = 12 C.",
+   "why": "من نفس القانون، Q = I t = 3 × 4 = 12 C.",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Written from the chapter text · Chapter 1 · p. 4",
@@ -46,7 +46,7 @@
     "6 A"
    ],
    "answer": 3,
-   "why": "By KCL, total current entering equals total current leaving: 5+4-3 = 6 A.",
+   "why": "KCL: مجموع الداخل = مجموع الخارج. الداخل 5 + 4 = 9 A والخارج 3 A، فالباقي اللي لازم يخرج = 6 A.",
    "chapter": "2",
    "topic": "KCL",
    "pages": "Written from the chapter text · Chapter 2 · p. 11",
@@ -63,7 +63,7 @@
     "5 V"
    ],
    "answer": 1,
-   "why": "With the output open, the divider gives Vth = 20×5/(5+5) = 10 V.",
+   "why": "الحمل مفتوح، فالمقاومتين بيعملوا مقسّم جهد متساوي: V_th = 20 × 5/(5+5) = 10 V.",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Written from the chapter text · Chapter 3 · p. 4",
@@ -80,7 +80,7 @@
     "0 V"
    ],
    "answer": 3,
-   "why": "C and D are joined directly by a wire, so they are at the same potential and V_CD = 0 V.",
+   "why": "النقطتين C و D موصولين بسلك مباشر، فجهدهما واحد وفرق الجهد بينهم = 0 V.",
    "chapter": "Midterm",
    "topic": "Symmetry",
    "pages": "Midterm · original equal-resistance figure",
@@ -96,7 +96,7 @@
     "70 Ω"
    ],
    "answer": 2,
-   "why": "Reducing the original series/parallel groups gives 10 Ω.",
+   "why": "بنبسّط مجموعات التوالي والتوازي في الشبكة الأصلية لحد المقاومة المكافئة، والنتيجة 10 Ω.",
    "chapter": "Midterm",
    "topic": "Equivalent resistance",
    "pages": "Midterm #1 · 2024 · original Figure 2",
@@ -112,7 +112,7 @@
     "60 Ω"
    ],
    "answer": 0,
-   "why": "The reduction of the original network gives 90 Ω.",
+   "why": "بنفس التبسيط التدريجي للشبكة، المقاومة بين a و b تطلع 90 Ω.",
    "chapter": "Midterm",
    "topic": "Equivalent resistance",
    "pages": "Midterm #1 · 2023 · original network figure",
@@ -128,7 +128,7 @@
     "5 A"
    ],
    "answer": 1,
-   "why": "I = V/R = 60/6 = 10 A.",
+   "why": "قانون أوم: I = V/R = 60/6 = 10 A.",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Written from the chapter text · Chapter 2 · p. 8",
@@ -145,7 +145,7 @@
     "48 Ω"
    ],
    "answer": 1,
-   "why": "R = V/I = 96/4 = 24 Ω.",
+   "why": "من قانون أوم، R = V/I = 96/4 = 24 Ω.",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Written from the chapter text · Chapter 2 · p. 8",
@@ -162,7 +162,7 @@
     "28 W"
    ],
    "answer": 0,
-   "why": "P = VI = 11×2 = 22 W.",
+   "why": "القدرة = الجهد × التيار: P = 11 × 2 = 22 W.",
    "chapter": "1",
    "topic": "Power in DC circuits",
    "pages": "Written from the chapter text · Chapter 1 · p. 17",
@@ -179,7 +179,7 @@
     "8 V"
    ],
    "answer": 3,
-   "why": "Vout = Vs×R2/(R1+R2) = 24×1/3 = 8 V.",
+   "why": "مقسّم الجهد: الجهد على 1 kΩ = 24 × 1/(2+1) = 8 V.",
    "chapter": "2",
    "topic": "Voltage divider",
    "pages": "Written from the chapter text · Chapter 2 · p. 8",
@@ -196,7 +196,7 @@
     "3 A"
    ],
    "answer": 2,
-   "why": "The net emf is 35-5 = 30 V, so I = 30/5 = 6 A.",
+   "why": "المصادر متعاكسة، فالـnet emf = 35 − 5 = 30 V، و I = 30/5 = 6 A.",
    "chapter": "2",
    "topic": "KVL",
    "pages": "Written from the chapter text · Chapter 2 · p. 9",
@@ -213,7 +213,7 @@
     "6 Ω"
    ],
    "answer": 2,
-   "why": "Rth = R1R2/(R1+R2) = 6×4/(6+4) = 2.4 Ω.",
+   "why": "بعد إطفاء المصادر المقاومتين على التوازي: R_th = (6×4)/(6+4) = 2.4 Ω.",
    "chapter": "3",
    "topic": "Thevenin resistance",
    "pages": "Written from the chapter text · Chapter 3 · p. 4",
@@ -230,7 +230,7 @@
     "6 A"
    ],
    "answer": 1,
-   "why": "IL = Vth/(Rth+RL) = 24/(2+4) = 4 A.",
+   "why": "قانون أوم على دايرة الـThevenin: I_L = 24/(2+4) = 4 A.",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Written from the chapter text · Chapter 3 · p. 4",
@@ -247,7 +247,7 @@
     "6 A"
    ],
    "answer": 3,
-   "why": "I = V/Rtotal = 30/5 = 6 A.",
+   "why": "قانون أوم: I = V/R_total = 30/5 = 6 A.",
    "chapter": "2",
    "topic": "Series circuit",
    "pages": "Written from the chapter text · Chapter 2 · p. 1",
@@ -264,7 +264,7 @@
     "9 mA"
    ],
    "answer": 0,
-   "why": "I = V/R = 28/4 = 7 mA.",
+   "why": "قانون أوم: I = 28/4000 = 0.007 A = 7 mA.",
    "chapter": "2",
    "topic": "Nodal analysis",
    "pages": "Written from the chapter text · Chapter 2 · p. 16",
@@ -281,7 +281,7 @@
     "32 W"
    ],
    "answer": 0,
-   "why": "For a matched load, Pmax = Vth²/(4Rth) = 8²/(4×2) = 8 W.",
+   "why": "أقصى قدرة عند تطابق الحمل: P_max = V_th²/(4R_th) = 64/8 = 8 W.",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Written from the chapter text · Chapter 3 · p. 13",
@@ -298,7 +298,7 @@
     "74 W"
    ],
    "answer": 1,
-   "why": "PL = I²RL = 6²×2 = 72 W.",
+   "why": "القدرة في الحمل: P_L = I²R = 36 × 2 = 72 W.",
    "chapter": "3",
    "topic": "Load power",
    "pages": "Written from the chapter text · Chapter 3 · p. 13",
@@ -315,7 +315,7 @@
     "9 Ω"
    ],
    "answer": 2,
-   "why": "Maximum power transfer occurs when RL = Rth, so RL = 8 Ω.",
+   "why": "شرط أقصى نقل قدرة إن R_L = R_th، فالحمل = 8 Ω.",
    "chapter": "3",
    "topic": "Maximum power transfer",
    "pages": "Written from the chapter text · Chapter 3 · p. 13",
@@ -332,7 +332,7 @@
     "48 A"
    ],
    "answer": 3,
-   "why": "I = Q/t = 240/5 = 48 A.",
+   "why": "قانون التيار: I = Q/t = 240/5 = 48 A.",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Written from the chapter text · Chapter 1 · p. 4",
@@ -349,7 +349,7 @@
     "18 C"
    ],
    "answer": 2,
-   "why": "Q = It = 9×4 = 36 C.",
+   "why": "من نفس القانون، Q = I t = 9 × 4 = 36 C.",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Written from the chapter text · Chapter 1 · p. 4",
@@ -366,7 +366,7 @@
     "15 A"
    ],
    "answer": 3,
-   "why": "By KVL, 45 - 3I = 0, so I = 45/3 = 15 A.",
+   "why": "KVL على الـmesh: 45 − 3I = 0، إذن I = 45/3 = 15 A.",
    "chapter": "2",
    "topic": "Mesh analysis",
    "pages": "Written from the chapter text · Chapter 2 · p. 12",
@@ -383,7 +383,7 @@
     "90 V"
    ],
    "answer": 1,
-   "why": "With the output open, the divider gives Vth = 90×5/(5+5) = 45 V.",
+   "why": "الحمل مفتوح فالمقسّم بيدي نص الجهد: V_th = 90 × 5/10 = 45 V.",
    "chapter": "3",
    "topic": "Thevenin equivalent",
    "pages": "Written from the chapter text · Chapter 3 · p. 4",
@@ -400,7 +400,7 @@
     "45 V"
    ],
    "answer": 0,
-   "why": "The open-circuit terminal voltage of the original circuit is 60 V.",
+   "why": "جهد الطرفين والحمل مشيل (open circuit) هو 60 V، وده V_th.",
    "chapter": "Midterm",
    "topic": "Thevenin equivalent",
    "pages": "Midterm #1 · 2024 · original circuit figure",
@@ -416,7 +416,7 @@
     "0 V"
    ],
    "answer": 1,
-   "why": "The original open-circuit voltage with the shown terminal polarity is −3.75 V.",
+   "why": "حسب قطبية الطرفين المرسومة، جهد الدايرة المفتوحة = −3.75 V، والإشارة السالبة جزء من الإجابة.",
    "chapter": "Midterm",
    "topic": "Thevenin equivalent",
    "pages": "Midterm #1 · 2023 · original circuit figure",
