@@ -10,7 +10,7 @@
     "20 ms"
    ],
    "answer": 2,
-   "why": "من الشيت، الدورة الكاملة 10 ms (دورتين = 20 ms).\nT = 10 ms",
+   "why": "من الشيت: الدورة الكاملة = 10 ms (دورتين بياخدوا 20 ms).",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 1(a) · p. 17",
@@ -27,7 +27,7 @@
     "1 kHz"
    ],
    "answer": 0,
-   "why": "التردد مقلوب الدورة.\nf = 1/(10×10⁻³) = 100 Hz",
+   "why": "التردد = مقلوب الدورة: f = 1/T = 1/(10×10⁻³) = 100 Hz.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 1(c) · p. 17",
@@ -44,7 +44,7 @@
     "Inductors offer high resistance in DC circuits"
    ],
    "answer": 3,
-   "why": "الملف مع التيار المستمر الثابت بيمثل short، مش مقاومة عالية.",
+   "why": "الملف مع التيار المستمر الثابت بيمثل short (reactance = 0) مش مقاومة عالية، وده اللي بيخلي العبارة غلط.",
    "chapter": "4",
    "topic": "R, L and C in AC",
    "pages": "Bank 2 · AC test bank · p. 5 · Q27",
@@ -61,7 +61,7 @@
     "10 V"
    ],
    "answer": 1,
-   "why": "القمة الموجبة 5 V والسالبة 1.67 V، فالمسافة بينهم هي V_pp.\nV_pp = 5 + 1.67 = 6.67 V",
+   "why": "الجزء الموجب قمته 5 V، والسالب 1.67 V (بتشابه المثلثات 5×2/6)، إذن V_pp = 5 + 1.67 = 6.67 V.",
    "chapter": "4",
    "topic": "Amplitude",
    "pages": "Worksheet · Chapter 4 · Problem 1(d) · p. 17",
@@ -78,7 +78,7 @@
     "66.67 kHz"
    ],
    "answer": 3,
-   "why": "محور الزمن بالميكروثانية، والدورة الكاملة 15 µs.\nf = 1/(15×10⁻⁶) = 66.67 kHz",
+   "why": "محور الزمن في الشكل بالميكروثانية: الدورة الكاملة = 15 µs (5 عالية + 5 منخفضة + 5 صفر)، إذن f = 1/(15×10⁻⁶) = 66.67 kHz.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 2 · Fig. 4.8 · p. 18",
@@ -95,7 +95,7 @@
     "181.8 µs"
    ],
    "answer": 2,
-   "why": "الدورة مقلوب التردد.\nT = 1/(55×10³) = 18.18 µs",
+   "why": "الدورة = مقلوب التردد: T = 1/f = 1/(55×10³) = 18.18 µs.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 3(c) · p. 18",
@@ -112,7 +112,7 @@
     "294.1 Hz"
    ],
    "answer": 0,
-   "why": "التردد مقلوب الدورة.\nf = 1/(34×10⁻³) = 29.41 Hz",
+   "why": "التردد = 1/T = 1/(34×10⁻³) = 29.41 Hz.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 4(c) · p. 18",
@@ -129,7 +129,7 @@
     "423"
    ],
    "answer": 1,
-   "why": "قيمة القمة = √2 × القيمة الفعالة.\nV_m = 1.414 × 220 = 311 V",
+   "why": "قيمة القمة = √2 × القيمة الفعالة: V_m = 1.414 × 220 = 311 V.",
    "chapter": "4",
    "topic": "RMS value",
    "pages": "Bank 2 · AC test bank · p. 5 · Q29",
@@ -146,7 +146,7 @@
     "1.92 ms"
    ],
    "answer": 1,
-   "why": "الدورة = الزمن الكلي ÷ عدد الدورات.\nT = 24 ms/80 = 0.3 ms",
+   "why": "T = الزمن الكلي ÷ عدد الدورات = 24 ms ÷ 80 = 0.3 ms.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 5 · p. 18",
@@ -163,7 +163,7 @@
     "0.05 s"
    ],
    "answer": 0,
-   "why": "نجيب الدورة الأول وبعدها نضرب في عدد الدورات.\nT = 1/20 = 0.05 s → 5 × 0.05 = 0.25 s",
+   "why": "T = 1/f = 1/20 = 0.05 s، وخمس دورات = 5 × 0.05 = 0.25 s.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Worksheet · Chapter 4 · Problem 6 · p. 18",
@@ -180,7 +180,7 @@
     "2 V"
    ],
    "answer": 3,
-   "why": "المتوسط = مجموع المساحات ÷ طول الدورة.\n(1×6 + 1×3 − 3×1)/3 = 2 V",
+   "why": "المتوسط = مجموع المساحات جبريًا ÷ طول الدورة = (1×6 + 1×3 − 3×1)/3 = 2 V.",
    "chapter": "4",
    "topic": "Average value",
    "pages": "Worksheet · Chapter 4 · Problem 9 · Fig. 4.10(a) · p. 19",
@@ -197,7 +197,7 @@
     "6 mA"
    ],
    "answer": 2,
-   "why": "نفس القانون على دورة 8 ms.\n(½×4×20 − 8×2)/8 = 3 mA",
+   "why": "المتوسط = (½×4×20 + (−8×2))/8 = 24/8 = 3 mA على دورة 8 ms.",
    "chapter": "4",
    "topic": "Average value",
    "pages": "Worksheet · Chapter 4 · Problem 9 · Fig. 4.10(b) · p. 19",
@@ -214,7 +214,7 @@
     "311"
    ],
    "answer": 2,
-   "why": "في التوازي العنصر شايف جهد المصدر نفسه.\nV_rms = 300/√2 = 212 V",
+   "why": "في التوازي المقاومة والملف عليهم نفس جهد المصدر، وقيمته الـRMS = 300/√2 = 212 V.",
    "chapter": "4",
    "topic": "RMS value",
    "pages": "Bank 2 · AC test bank · p. 5 · Q30",
@@ -231,7 +231,7 @@
     "7.07 V"
    ],
    "answer": 1,
-   "why": "القيمة الفعالة = القمة ÷ √2.\nV_rms = 7.07/1.414 = 5 V",
+   "why": "القيمة الفعالة = القمة ÷ √2: V_rms = 7.07/1.414 = 5 V.",
    "chapter": "4",
    "topic": "RMS value",
    "pages": "Worksheet · Chapter 4 · Problem 12(b) · p. 19",
@@ -248,7 +248,7 @@
     "14.14 V"
    ],
    "answer": 3,
-   "why": "القيمة الفعالة = القمة ÷ √2.\nV_rms = 20/1.414 = 14.14 V",
+   "why": "القيمة الفعالة = القمة ÷ √2، يعني V_rms = 20/1.414 = 14.14 V.",
    "chapter": "4",
    "topic": "RMS value",
    "pages": "Worksheet · Chapter 4 · Problem 12(a) · p. 19",
@@ -265,7 +265,7 @@
     "AC has a constant magnitude"
    ],
    "answer": 0,
-   "why": "الـAC بيغيّر اتجاهه دوريًا، والـDC بيفضل في اتجاه واحد.",
+   "why": "الـAC بيغيّر اتجاهه بشكل دوري، أما الـDC فبيفضل في اتجاه واحد بقيمة ثابتة.",
    "chapter": "4",
    "topic": "AC fundamentals",
    "pages": "Lecture 7 · slide 2 «Two type of Electric current»",
@@ -282,7 +282,7 @@
     "60"
    ],
    "answer": 0,
-   "why": "الثلاث أطوار متزحزحة 120° في النظام المتماثل.",
+   "why": "الثلاث أطوار متزحزحة 120° عن بعضها في النظام المتماثل.",
    "chapter": "4",
    "topic": "AC fundamentals",
    "pages": "Bank 2 · AC test bank · p. 7 · Q56",
@@ -299,7 +299,7 @@
     "a waveform that changes direction only once"
    ],
    "answer": 1,
-   "why": "الإشارة الدورية بتعيد نفس النمط كل فترة T، وده اللي بيخلي f = 1/T.",
+   "why": "الإشارة الدورية هي اللي بتعيد نفس النمط كل فترة T، وده اللي بيخلي f = 1/T ليها معنى.",
    "chapter": "4",
    "topic": "AC fundamentals",
    "pages": "Lecture 7 · slide 9 «Waveform: definitions»",
@@ -316,7 +316,7 @@
     "0.02 Hz"
    ],
    "answer": 2,
-   "why": "التردد مقلوب الدورة.\nf = 1/(20×10⁻³) = 50 Hz",
+   "why": "التردد = مقلوب الدورة: f = 1/T = 1/(20×10⁻³) = 50 Hz.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Lecture 7 · slide 10 «f = 1/T»",
@@ -333,7 +333,7 @@
     "212"
    ],
    "answer": 3,
-   "why": "الملف على التوازي مع المصدر فشايف نفس الجهد.\nV_rms = 300/√2 = 212 V",
+   "why": "الملف على التوازي مع المصدر فشايف نفس الجهد، V_rms = 300/√2 = 212 V.",
    "chapter": "4",
    "topic": "RMS value",
    "pages": "Bank 2 · AC test bank · p. 5 · Q31",
@@ -350,7 +350,7 @@
     "120 rad/s"
    ],
    "answer": 2,
-   "why": "التردد الزاوي = 2πf.\nω = 2π × 60 = 377 rad/s",
+   "why": "التردد الزاوي ω = 2πf = 2π × 60 = 377 rad/s.",
    "chapter": "4",
    "topic": "AC fundamentals",
    "pages": "Lecture 7 · slide 11 «ω = 2πf = 2π/T»",
@@ -367,7 +367,7 @@
     "70.7 A"
    ],
    "answer": 3,
-   "why": "القيمة الفعالة = القمة ÷ √2.\nV_rms = 100/1.414 = 70.7 A",
+   "why": "القيمة الفعالة = القمة ÷ √2 = 100/1.414 = 70.7 A.",
    "chapter": "4",
    "topic": "RMS value",
    "pages": "Lecture 7 · slides 17-18 (the same question appears in the doctor's self-test on slide 37)",
@@ -384,7 +384,7 @@
     "24 µF"
    ],
    "answer": 1,
-   "why": "المكثفات على التوالي بتتجمع زي المقاومات على التوازي.\n1/C = 1/4 + 1/6 = 5/12 → C = 2.4 µF",
+   "why": "المكثفات على التوالي بتتجمع زي المقاومات على التوازي: 1/C = 1/4 + 1/6 = 5/12، إذن C = 2.4 µF.",
    "chapter": "4",
    "topic": "Capacitors",
    "pages": "Lecture 7 · slide 23 «Series capacitors»",
@@ -401,7 +401,7 @@
     "is in phase with the voltage"
    ],
    "answer": 0,
-   "why": "في الملف التيار متأخر عن الجهد 90°.",
+   "why": "في الملف التيار بيأخر الجهد بـ90°؛ في المقاومة الاتنين في نفس الطور، وفي المكثف التيار بيقود.",
    "chapter": "4",
    "topic": "R, L and C in AC",
    "pages": "Lecture 7 · slide 34 «Inductance connected to an AC supply»",
@@ -418,7 +418,7 @@
     "200"
    ],
    "answer": 1,
-   "why": "من التردد الزاوي.\nf = ω/2π = 377/6.283 = 60 Hz",
+   "why": "ω = 377 rad/s، إذن f = ω/2π = 377/6.283 = 60 Hz.",
    "chapter": "4",
    "topic": "Period and frequency",
    "pages": "Bank 2 · AC test bank · p. 5 · Q34",
@@ -435,7 +435,7 @@
     "It leads the voltage by 90°"
    ],
    "answer": 3,
-   "why": "في المكثف التيار بيقود الجهد 90°.",
+   "why": "في المكثف i = C dv/dt، فالتيار بيقود الجهد بـ90°.",
    "topic": "R, L and C in AC",
    "difficulty": "Easy",
    "loc": "Lecture 7 · slide 35",
@@ -451,7 +451,7 @@
     "90° out of phase"
    ],
    "answer": 2,
-   "why": "التيار والجهد في المقاومة في نفس الطور.",
+   "why": "i = v/R، فالتيار بيتبع الجهد من غير أي إزاحة: في نفس الطور.",
    "topic": "R, L and C in AC",
    "difficulty": "Easy",
    "loc": "Lecture 7 · slide 33",
@@ -467,7 +467,7 @@
     "20 Ω"
    ],
    "answer": 0,
-   "why": "الـreactance عكسية مع التردد، فمضاعفة التردد بتنصّفها.\nX_C = 80/2 = 40 Ω",
+   "why": "X_C = 1/(2πfC) عكسية مع التردد: لو التردد اتضاعف الـreactance يبقى نصها، 80/2 = 40 Ω.",
    "topic": "Reactance",
    "difficulty": "Easy",
    "loc": "Lecture 7 · slide 35",
@@ -483,7 +483,7 @@
     "10 mH"
    ],
    "answer": 0,
-   "why": "الملفات على التوازي زي المقاومات على التوازي.\n1/L = 1/6 + 1/3 + 1 = 1.5 → L = 0.67 mH",
+   "why": "الملفات على التوازي: 1/L_eq = 1/6 + 1/3 + 1/1 = 1.5، إذن L_eq = 0.67 mH.",
    "topic": "Inductors",
    "difficulty": "Medium",
    "loc": "Lecture 7 · slide 29",
@@ -499,7 +499,7 @@
     "3 sin(377t + 90°)"
    ],
    "answer": 2,
-   "why": "تيار المقاومة في نفس طور جهدها.\nI_m = 300/100 = 3 A → i = 3 sin(377t)",
+   "why": "تيار المقاومة في نفس طور جهدها: I_m = 300/100 = 3 A، إذن i = 3 sin(377t).",
    "chapter": "4",
    "topic": "R, L and C in AC",
    "pages": "Bank 2 · AC test bank · p. 5 · Q35",
@@ -516,7 +516,7 @@
     "31.8 V"
    ],
    "answer": 3,
-   "why": "لموجة نصف مقيّمة المتوسط = V_m/π.\nV_avg = 100/3.1416 = 31.8 V",
+   "why": "لموجة نصف مقيّمة المتوسط = V_m/π = 100/3.1416 = 31.8 V (الموجة الكاملة هي اللي بتدي 2V_m/π = 63.7 V).",
    "topic": "Average value",
    "difficulty": "Medium",
    "loc": "Lecture 7 · slide 13-14",
@@ -532,7 +532,7 @@
     "50 Hz"
    ],
    "answer": 1,
-   "why": "التردد مقلوب الدورة.\nf = 1/(40×10⁻³) = 25 Hz",
+   "why": "f = 1/T = 1/(40×10⁻³) = 25 Hz؛ قيم V_rms و V_avg مش محتاجينها لحساب التردد.",
    "topic": "Period and frequency",
    "difficulty": "Easy",
    "loc": "Final 2019/2020 · Q1",
