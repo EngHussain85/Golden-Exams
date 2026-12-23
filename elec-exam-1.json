@@ -10,7 +10,7 @@
     "500 A"
    ],
    "answer": 2,
-   "why": "I = Q/t = 100/20 = 5 A.",
+   "why": "التيار هو الشحنة على الزمن.\nI = Q/t = 100/20 = 5 A",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Worksheet · Chapter 1 · Problem 1 · p. 19",
@@ -26,7 +26,7 @@
     "none of these"
    ],
    "answer": 0,
-   "why": "الـresistivity خاصية للمادة نفسها؛ مش بتعتمد على طول الموصل ولا مساحة مقطعه.",
+   "why": "الـresistivity خاصية للمادة نفسها، ومش بتتأثر بطول الموصل ولا بمساحة مقطعه.",
    "chapter": "1",
    "topic": "Materials",
    "pages": "Bank 1 · Circuits test bank · p. 1 · Q3",
@@ -43,7 +43,7 @@
     "10 A"
    ],
    "answer": 3,
-   "why": "I = Q/t = 300/30 = 10 A.",
+   "why": "لازم تحوّل نص الدقيقة لثواني الأول.\nI = Q/t = 300/30 = 10 A",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q1 · p. 2",
@@ -60,7 +60,7 @@
     "5 C"
    ],
    "answer": 1,
-   "why": "Q = I t = 10 × 2 = 20 C.",
+   "why": "الشحنة = التيار × الزمن.\nQ = I t = 10 × 2 = 20 C",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Worksheet · Chapter 1 · Problem 2 · p. 19",
@@ -76,7 +76,7 @@
     "50 V"
    ],
    "answer": 3,
-   "why": "V = W/Q = 100/2 = 50 V.",
+   "why": "الفولت = الشغل ÷ الشحنة.\nV = W/Q = 100/2 = 50 V",
    "chapter": "1",
    "topic": "Voltage and energy",
    "pages": "Worksheet · Chapter 1 · Problem 3 · p. 19",
@@ -92,7 +92,7 @@
     "Neither voltage nor current"
    ],
    "answer": 2,
-   "why": "نفس التيار بيمر في كل عنصر من عناصر دايرة الـseries.",
+   "why": "في الـseries التيار واحد في كل العناصر، والجهد هو اللي بيتوزّع.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 5 · Q22",
@@ -109,7 +109,7 @@
     "11 Ω"
    ],
    "answer": 0,
-   "why": "R = V/I = 110/11 = 10 Ω.",
+   "why": "من قانون أوم، المقاومة = الجهد ÷ التيار.\nR = 110/11 = 10 Ω",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q2 · p. 2",
@@ -126,7 +126,7 @@
     "72 A"
    ],
    "answer": 1,
-   "why": "قانون أوم بيدي I = V/R = 20/10 = 2 A.",
+   "why": "من قانون أوم، التيار = الجهد ÷ المقاومة.\nI = 20/10 = 2 A",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 1 · Problem 4(a) · p. 19",
@@ -142,7 +142,7 @@
     "The power in the circuit"
    ],
    "answer": 1,
-   "why": "في الـseries التيار مشترك، فمن v = I R الجهد على كل مقاومة بيتناسب مع قيمة مقاومتها نفسها.",
+   "why": "التيار مشترك في الـseries، فاللي بيتغير هو الجهد وبيتناسب مع قيمة كل مقاومة.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 5 · Q26",
@@ -159,7 +159,7 @@
     "16.5 Ω"
    ],
    "answer": 0,
-   "why": "R = V/I = 110/15 ≈ 7.33 Ω.",
+   "why": "المقاومة = الجهد ÷ التيار.\nR = 110/15 ≈ 7.33 Ω",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 1 · Problem 6 · p. 19",
@@ -175,7 +175,7 @@
     "137 mA"
    ],
    "answer": 3,
-   "why": "I = P/V = 30/220 = 136.4 mA ≈ 137 mA.",
+   "why": "التيار = القدرة ÷ الجهد، وبعدها نحوّل لـmA.\nI = 30/220 ≈ 0.136 A = 137 mA",
    "chapter": "1",
    "topic": "Electric power",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q3 · p. 2",
@@ -192,7 +192,7 @@
     "Reduce the power to zero"
    ],
    "answer": 2,
-   "why": "مقاومات الـseries بتتقسم عليها فولت المصدر بنسبة مقاوماتها، والتيار واحد فيهم كلهم.",
+   "why": "الـseries بتقسم فولت المصدر بين المقاومات بنسبة قيمها، والتيار واحد فيها كلها.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 6 · Q27",
@@ -209,7 +209,7 @@
     "48 Ω"
    ],
    "answer": 2,
-   "why": "R_eq = (6×8)/(6+8) = 48/14 ≈ 3.43 Ω.",
+   "why": "لمقاومتين على التوازي: حاصل ضربهم ÷ مجموعهم.\nR_eq = (6×8)/(6+8) ≈ 3.43 Ω",
    "chapter": "1",
    "topic": "Parallel resistors",
    "pages": "Worksheet · Chapter 1 · Problem 20(b) · p. 22",
@@ -225,7 +225,7 @@
     "2.00 A"
    ],
    "answer": 1,
-   "why": "R_eq = 14 Ω، إذن I = 12/14 ≈ 0.857 A.",
+   "why": "نجمع الـseries الأول، وبعدها قانون أوم.\nR_eq = 14 Ω، I = 12/14 ≈ 0.857 A",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 21(a) · p. 22",
@@ -241,7 +241,7 @@
     "1.6–2.4 kΩ"
    ],
    "answer": 3,
-   "why": "Red = 2، Black = 0، Red = ×100 → 2000 Ω؛ والمقاومة ثلاثية الشرائط ±20%، فالمدى 1.6–2.4 kΩ.",
+   "why": "ألوان المقاومة بتدي 2 kΩ، والتسامح ±20%.\n2000 Ω → 1.6–2.4 kΩ",
    "chapter": "1",
    "topic": "Resistor colour code",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q4 · p. 2",
@@ -258,7 +258,7 @@
     "The value of the source voltage"
    ],
    "answer": 0,
-   "why": "الـshort مقاومته صفر، فالجهد عليه صفر.",
+   "why": "الـshort مقاومته صفر، فالجهد عليه صفر مهما كان التيار.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 6 · Q28",
@@ -275,7 +275,7 @@
     "100 Ω"
    ],
    "answer": 0,
-   "why": "المقاومة الكلية = 12/0.36 = 33.33 Ω؛ وكل واحدة من التلاتة المتساوية = 11.11 Ω.",
+   "why": "المقاومة الكلية من قانون أوم، وبعدها نقسم على 3.\nR_total = 12/0.36 = 33.33 Ω → 11.11 Ω لكل واحدة",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 26 · p. 23",
@@ -291,7 +291,7 @@
     "4500–4900 Ω"
    ],
    "answer": 1,
-   "why": "4، 7، ×100 = 4700 Ω والـgold ±5% → 4465–4935 Ω.",
+   "why": "الألوان بتدي 4700 Ω والتسامح ±5%.\n4700 Ω → 4465–4935 Ω",
    "chapter": "1",
    "topic": "Resistor colour code",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q5 · p. 2",
@@ -308,7 +308,7 @@
     "It becomes infinity"
    ],
    "answer": 2,
-   "why": "بنفس فولت المصدر I = V/R، فمضاعفة R بتنصّف التيار.",
+   "why": "التيار عكسي مع المقاومة عند ثبات الجهد، فلو المقاومة اتضاعفت التيار ينصّف.",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Bank 1 · Circuits test bank · p. 6 · Q29",
@@ -325,7 +325,7 @@
     "12.94 A"
    ],
    "answer": 3,
-   "why": "I = V/R = 110/8.5 ≈ 12.94 A.",
+   "why": "التيار = الجهد ÷ المقاومة.\nI = 110/8.5 ≈ 12.94 A",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 1 · Problem 7 · p. 20",
@@ -341,7 +341,7 @@
     "170 V"
    ],
    "answer": 2,
-   "why": "V = IR = 0.017 × 100,000 = 1,700 V.",
+   "why": "الفولت = التيار × المقاومة، بعد تحويل mA لـA.\nV = 0.017 × 100,000 = 1,700 V",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 1 · Problem 8 · p. 20",
@@ -357,7 +357,7 @@
     "Orange, red, black, silver"
    ],
    "answer": 3,
-   "why": "النص 32 Ω = Orange (3)، Red (2)، Black (×1)؛ والـsilver بيدي ±10%، فالمدى 28.8–35.2 Ω.",
+   "why": "النص 32 Ω من 3 و2 و×1، والتسامح ±10%.\n32 Ω → 28.8–35.2 Ω",
    "chapter": "1",
    "topic": "Resistor colour code",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q6 · p. 2",
@@ -374,7 +374,7 @@
     "Zero for all resistors"
    ],
    "answer": 1,
-   "why": "كل فروع الـparallel متوصلة على نفس العقدتين، فبيشاركوا نفس الجهد.",
+   "why": "كل فروع الـparallel على نفس العقدتين، فاللي بيتساوى هو الجهد.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 6 · Q31",
@@ -391,7 +391,7 @@
     "40 kΩ"
    ],
    "answer": 0,
-   "why": "R = V/I = 1200/0.003 = 400,000 Ω = 400 kΩ.",
+   "why": "المقاومة = الجهد ÷ التيار بعد تحويل mA لـA.\nR = 1200/0.003 = 400 kΩ",
    "chapter": "1",
    "topic": "Ohm’s law",
    "pages": "Worksheet · Chapter 1 · Problem 9 · p. 20",
@@ -407,7 +407,7 @@
     "1.5 W"
    ],
    "answer": 1,
-   "why": "P = VI = 1.5 × 13 = 19.5 W.",
+   "why": "القدرة = الجهد × التيار.\nP = 1.5 × 13 = 19.5 W",
    "chapter": "1",
    "topic": "Electric power",
    "pages": "Worksheet · Chapter 1 · Problem 13 · p. 21",
@@ -423,7 +423,7 @@
     "Series"
    ],
    "answer": 3,
-   "why": "مقاومات الـseries بتتجمع، فالمجموع دايمًا أكبر من أكبر مقاومة.",
+   "why": "في الـseries المقاومات بتتجمع، فالمجموع دايمًا أكبر من أكبر مقاومة.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 8 · Q40",
@@ -440,7 +440,7 @@
     "84 V"
    ],
    "answer": 2,
-   "why": "V = W/Q = 200/5 = 40 V.",
+   "why": "الفولت = الشغل ÷ الشحنة.\nV = W/Q = 200/5 = 40 V",
    "chapter": "1",
    "topic": "Voltage and energy",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q8 · p. 3",
@@ -457,7 +457,7 @@
     "48 Ω"
    ],
    "answer": 0,
-   "why": "مقاومات الـseries بتتجمع: 6 + 8 = 14 Ω.",
+   "why": "في الـseries بنجمع مباشرة.\nR_eq = 6 + 8 = 14 Ω",
    "chapter": "1",
    "topic": "Series resistors",
    "pages": "Worksheet · Chapter 1 · Problem 20(a) · p. 22",
@@ -473,7 +473,7 @@
     "6.00 A"
    ],
    "answer": 0,
-   "why": "تيارات الفروع 12/6 = 2 A و 12/8 = 1.5 A؛ والإجمالي 3.5 A.",
+   "why": "في الـparallel الجهد واحد، فنجمع تيارات الفروع.\nI1 = 2 A، I2 = 1.5 A → 3.5 A",
    "chapter": "1",
    "topic": "Parallel circuit",
    "pages": "Worksheet · Chapter 1 · Problem 21(b) · p. 22",
@@ -489,7 +489,7 @@
     "Neither series nor parallel"
    ],
    "answer": 2,
-   "why": "الـconductances بتتجمع في الـparallel، فالمقاومة المكافئة أصغر من أصغر فرع.",
+   "why": "في الـparallel الـconductances بتتجمع، فالمكافئة أصغر من أصغر فرع.",
    "chapter": "1",
    "topic": "Series and parallel",
    "pages": "Bank 1 · Circuits test bank · p. 8 · Q41",
@@ -506,7 +506,7 @@
     "Plastic"
    ],
    "answer": 3,
-   "why": "الـplastic مفيهوش إلكترونات حرة؛ الفضة والدهب والحديد موصلات.",
+   "why": "الـplastic مفيهوش إلكترونات حرة، فهو عازل.",
    "chapter": "1",
    "topic": "Materials",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q9 · p. 3",
@@ -523,7 +523,7 @@
     "24.96 Ω"
    ],
    "answer": 1,
-   "why": "للشبكة الـseries: R_eq = 6.4 + 3.9 = 10.3 Ω.",
+   "why": "في الـseries بنجمع المقاومات.\nR_eq = 6.4 + 3.9 = 10.3 Ω",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 22 · p. 22",
@@ -539,7 +539,7 @@
     "P = V I"
    ],
    "answer": 1,
-   "why": "P = I/R مش علاقة قدرة؛ والتلاتة التانية هي الصور القياسية.",
+   "why": "صور القدرة هي P = VI و P = I²R و P = V²/R، أما P = I/R فمش صورة قدرة.",
    "chapter": "1",
    "topic": "Electric power",
    "pages": "Bank 1 · Circuits test bank · p. 11 · Q58",
@@ -556,7 +556,7 @@
     "7.50 A"
    ],
    "answer": 0,
-   "why": "I = V/R_eq = 48/10.3 ≈ 4.66 A.",
+   "why": "بعد ما طلع R_eq = 10.3 Ω، نطبّق قانون أوم.\nI = 48/10.3 ≈ 4.66 A",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 22 · p. 22",
@@ -572,7 +572,7 @@
     "Conductivity"
    ],
    "answer": 3,
-   "why": "الـconductivity σ = 1/ρ.",
+   "why": "الـconductivity هي مقلوب الـresistivity.\nσ = 1/ρ",
    "chapter": "1",
    "topic": "Materials",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q10 · p. 3",
@@ -589,7 +589,7 @@
     "Power is proportional to current only"
    ],
    "answer": 2,
-   "why": "P = V I، فالقدرة بتزيد مع الفولت والتيار.",
+   "why": "القدرة = الجهد × التيار، فبتزيد مع الاتنين.",
    "chapter": "1",
    "topic": "Electric power",
    "pages": "Bank 1 · Circuits test bank · p. 11 · Q59",
@@ -606,7 +606,7 @@
     "110 A"
    ],
    "answer": 1,
-   "why": "I = 110/22 = 5 A.",
+   "why": "التيار = الجهد ÷ المقاومة.\nI = 110/22 = 5 A",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 24 · p. 23",
@@ -622,7 +622,7 @@
     "7.03 Ω"
    ],
    "answer": 3,
-   "why": "R_A + R_B = 4R_B = 28.125 Ω، إذن R_B ≈ 7.03 Ω.",
+   "why": "R_A تلات أضعاف R_B، فالمجموع أربع أمثالها.\n4R_B = 28.125 → R_B ≈ 7.03 Ω",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 27 · p. 23",
@@ -638,7 +638,7 @@
     "20 C"
    ],
    "answer": 2,
-   "why": "Q = I t = 10 × 20 = 200 C.",
+   "why": "الشحنة = التيار × الزمن.\nQ = 10 × 20 = 200 C",
    "chapter": "1",
    "topic": "Current and charge",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q11 · p. 3",
@@ -655,7 +655,7 @@
     "Power"
    ],
    "answer": 0,
-   "why": "الـkWh = قدرة × زمن، يعني طاقة.",
+   "why": "الـkWh = قدرة × زمن، يعني وحدة طاقة.",
    "chapter": "1",
    "topic": "Energy",
    "pages": "Bank 1 · Circuits test bank · p. 11 · Q61",
@@ -672,7 +672,7 @@
     "27 W"
    ],
    "answer": 2,
-   "why": "I = 9/(2.5+3.5) = 1.5 A؛ و P = VI = 13.5 W.",
+   "why": "نجمع الـseries ونجيب التيار، وبعدها القدرة.\nI = 1.5 A، P = 9 × 1.5 = 13.5 W",
    "chapter": "1",
    "topic": "Power in series circuits",
    "pages": "Worksheet · Chapter 1 · Problem 28 · p. 23",
@@ -688,7 +688,7 @@
     "13.0 Ω"
    ],
    "answer": 1,
-   "why": "R_eq = (5×8)/(5+8) = 40/13 ≈ 3.08 Ω.",
+   "why": "لمقاومتين على التوازي: حاصل ضربهم ÷ مجموعهم.\nR_eq = 40/13 ≈ 3.08 Ω",
    "chapter": "1",
    "topic": "Parallel resistors",
    "pages": "Worksheet · Chapter 1 · Problem 29 · p. 23",
@@ -704,7 +704,7 @@
     "kWh (kilowatt-hour)"
    ],
    "answer": 3,
-   "why": "الـkilowatt-hour وحدة طاقة؛ الفولت والأوم والكولوم مش وحدات طاقة.",
+   "why": "الـkWh وحدة طاقة، مش وحدة جهد ولا مقاومة.",
    "chapter": "1",
    "topic": "Energy",
    "pages": "Bank 1 · Circuits test bank · p. 12 · Q67",
@@ -721,7 +721,7 @@
     "84 V"
    ],
    "answer": 0,
-   "why": "V = W/Q = 200/8 = 25 V.",
+   "why": "الفولت = الشغل ÷ الشحنة.\nV = 200/8 = 25 V",
    "chapter": "1",
    "topic": "Voltage and energy",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q12 · p. 3",
@@ -738,7 +738,7 @@
     "4.69 A"
    ],
    "answer": 0,
-   "why": "كل فرع من فروع الـparallel شايف 60 V كاملة، فتيار فرع R2 = 60/15.2 = 3.95 A. (فرعا R1 و R3 بيقروا 5.83 A و 4.69 A.)",
+   "why": "كل فرع في الـparallel شايف فولت المصدر كامل.\nI = 60/15.2 ≈ 3.95 A",
    "chapter": "1",
    "topic": "Parallel circuits",
    "pages": "Worksheet · Chapter 1 · Problem 25 · p. 22",
@@ -755,7 +755,7 @@
     "36 V"
    ],
    "answer": 1,
-   "why": "تيار الـseries = 110/(7.2+6.2+8.6) = 5 A؛ والجهد على 6.2 Ω = 5×6.2 = 31 V.",
+   "why": "نجيب تيار الـseries الأول، وبعدها الجهد على R2.\nI = 110/22 = 5 A → V = 5 × 6.2 = 31 V",
    "chapter": "1",
    "topic": "Series circuit",
    "pages": "Worksheet · Chapter 1 · Problem 24 · p. 22",
@@ -771,7 +771,7 @@
     "Generator"
    ],
    "answer": 2,
-   "why": "الـpotentiometer مقاومة متغيرة، مش مصدر.",
+   "why": "الـpotentiometer مقاومة متغيرة، مش مصدر طاقة.",
    "chapter": "1",
    "topic": "Sources",
    "pages": "Bank 1 · Circuits test bank · p. 12 · Q69",
@@ -788,7 +788,7 @@
     "Gold"
    ],
    "answer": 3,
-   "why": "الدهب معدن؛ والـplastic والـmica والـrubber عوازل.",
+   "why": "الدهب معدن، والمواد التانية اللي في الاختيارات عوازل.",
    "chapter": "1",
    "topic": "Materials",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q13 · p. 3",
@@ -805,7 +805,7 @@
     "4.95 A"
    ],
    "answer": 3,
-   "why": "تيارا الفرعين 12/6.4 = 1.875 A و 12/3.9 ≈ 3.077 A؛ والإجمالي ≈ 4.95 A.",
+   "why": "كل فرع على 12 V، فنجمع تيارات الفرعين.\n1.875 + 3.077 ≈ 4.95 A",
    "chapter": "1",
    "topic": "Parallel circuit",
    "pages": "Worksheet · Chapter 1 · Problem 30 · p. 24",
@@ -821,7 +821,7 @@
     "V² t² / R"
    ],
    "answer": 2,
-   "why": "بما إن P = V²/R، فالطاقة W = P t = V² t / R.",
+   "why": "من P = V²/R، الطاقة = القدرة × الزمن.\nW = V² t / R",
    "chapter": "1",
    "topic": "Energy",
    "pages": "Bank 1 · Circuits test bank · p. 13 · Q71",
@@ -838,7 +838,7 @@
     "Conductance"
    ],
    "answer": 1,
-   "why": "خلية الـPV مصدر جهد: بتحافظ على جهد طرفي، والتيار اللي بتديه بيتوقف على الحمل (بنك Ch 1 Q14، الإجابة A: voltage).",
+   "why": "خلية الـPV مصدر جهد: بتحافظ على جهدها، والتيار بيتحدد بالحمل.",
    "chapter": "1",
    "topic": "Sources",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q14 · p. 3",
@@ -855,7 +855,7 @@
     "21.9 A"
    ],
    "answer": 0,
-   "why": "كل فرع في الـparallel عليه 110 V، فـ I = 110/21.9 ≈ 5.02 A.",
+   "why": "كل فرع شايف 110 V كاملة.\nI = 110/21.9 ≈ 5.02 A",
    "chapter": "1",
    "topic": "Parallel circuit",
    "pages": "Worksheet · Chapter 1 · Problem 31 · p. 24",
@@ -871,7 +871,7 @@
     "32.4 W"
    ],
    "answer": 3,
-   "why": "P = V²/R = 9²/2.5 = 32.4 W.",
+   "why": "الفرع شايف 9 V كاملة، فالقدرة = V²/R.\nP = 81/2.5 = 32.4 W",
    "chapter": "1",
    "topic": "Parallel circuit power",
    "pages": "Worksheet · Chapter 1 · Problem 33 · p. 25",
@@ -887,7 +887,7 @@
     "Resistance is inversely proportional to the resistivity of the wire"
    ],
    "answer": 0,
-   "why": "R = ρL/A، فالمقاومة بتزيد مع الطول وتقل مع المساحة.",
+   "why": "المقاومة بتزيد مع الطول وتقل مع مساحة المقطع.",
    "chapter": "1",
    "topic": "Resistance",
    "pages": "Bank 1 · Circuits test bank · p. 13 · Q77",
@@ -904,7 +904,7 @@
     "50 J"
    ],
    "answer": 2,
-   "why": "W = ½ L I² = ½ × 1 mH × 100² = 5 J.",
+   "why": "طاقة الملف = ½ L I²، والزمن مش داخل في القانون.\nW = ½ × 10⁻³ × 100² = 5 J",
    "chapter": "1",
    "topic": "Inductance",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q15 · p. 4",
@@ -921,7 +921,7 @@
     "20 V"
    ],
    "answer": 1,
-   "why": "V = W/Q = 240/6 = 40 V.",
+   "why": "الفولت = الشغل ÷ الشحنة.\nV = 240/6 = 40 V",
    "chapter": "1",
    "topic": "Voltage and energy",
    "pages": "Written from the chapter text · Chapter 1 · p. 17",
@@ -938,7 +938,7 @@
     "ohm-metre²"
    ],
    "answer": 1,
-   "why": "من R = ρL/A، الـρ وحدتها ohm-metre.",
+   "why": "من R = ρL/A تطلع وحدة الـresistivity.\nΩ·m",
    "chapter": "1",
    "topic": "Resistance",
    "pages": "Bank 1 · Circuits test bank · p. 14 · Q79",
@@ -955,7 +955,7 @@
     "800"
    ],
    "answer": 2,
-   "why": "Q = I × t = 10 A × 60 s = 600 C.",
+   "why": "الدقيقة = 60 ثانية.\nQ = 10 × 60 = 600 C",
    "chapter": "1",
    "topic": "Charge and current",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q7 · p. 2",
@@ -972,7 +972,7 @@
     "40 mF"
    ],
    "answer": 0,
-   "why": "ΔW = ½ C (100² − 50²) = 7.5 → C = 2 mF.",
+   "why": "الطاقة بتزيد بمقدار ½ C (V2² − V1²).\n½ C (100² − 50²) = 7.5 → C = 2 mF",
    "chapter": "1",
    "topic": "Capacitance",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q16 · p. 4",
@@ -989,7 +989,7 @@
     "Resistivity depends on the temperature"
    ],
    "answer": 3,
-   "why": "الـresistivity بتتغير مع درجة الحرارة؛ ومش بتعتمد على طول الموصل ولا مساحته.",
+   "why": "الـresistivity بتتغير مع درجة الحرارة، مش مع الطول ولا المساحة.",
    "chapter": "1",
    "topic": "Materials",
    "pages": "Bank 1 · Circuits test bank · p. 14 · Q81",
@@ -1006,7 +1006,7 @@
     "59 A"
    ],
    "answer": 0,
-   "why": "تيارات الفروع 114/6 A و 114/3 A؛ ومجموعهم 57 A.",
+   "why": "كل فرع على 114 V، فنجمع التيارين.\n19 + 38 = 57 A",
    "chapter": "2",
    "topic": "Parallel circuit",
    "pages": "Written from the chapter text · Chapter 2 · p. 4",
@@ -1023,7 +1023,7 @@
     "R/2"
    ],
    "answer": 2,
-   "why": "لما المقاومات متساوية، علاقة star-delta بتبقى R_star = R_delta/3: كل مقاومة R في الـdelta تبقى R/3 في الـstar المكافئ (Lecture 4، سلايد 6).",
+   "why": "في الـdelta المتساوية كل ذراع في الـstar = R/3.",
    "topic": "Wye-Delta",
    "difficulty": "Medium",
    "loc": "Lecture 4 · slide 6 «Star to Delta: equal resistance»",
@@ -1039,7 +1039,7 @@
     "All of these"
    ],
    "answer": 3,
-   "why": "المصدر المثالي للجهد بيحافظ على جهده مهما عمل الحمل في تياره أو قدرته أو مقاومته.",
+   "why": "المصدر المثالي للجهد بيفضل جهده ثابت مهما اتغير الحمل.",
    "chapter": "1",
    "topic": "Sources",
    "pages": "Bank · Dr. Ahmed Abdel-Malek · Ch 1 · Q17 · p. 4",
@@ -1056,7 +1056,7 @@
     "Impedance"
    ],
    "answer": 1,
-   "why": "الـconductivity σ = 1/ρ.",
+   "why": "الـconductivity هي مقلوب الـresistivity.\nσ = 1/ρ",
    "chapter": "1",
    "topic": "Materials",
    "pages": "Bank 1 · Circuits test bank · p. 14 · Q82",
@@ -1073,7 +1073,7 @@
     "R_a = R_ab/3"
    ],
    "answer": 0,
-   "why": "كل ذراع في الـstar = حاصل ضرب مقاومتي الـdelta المتقابلتين عند العقدة ÷ مجموع التلاتة، فـ R_a = R_ab R_ca/(R_ab + R_bc + R_ca) (Lecture 4، سلايد 5).",
+   "why": "كل ذراع star = حاصل ضرب المقاومتين المتقابلتين ÷ مجموع التلاتة.",
    "topic": "Wye-Delta",
    "difficulty": "Medium",
    "loc": "Lecture 4 · slide 5 «Delta to Star transformation»",
