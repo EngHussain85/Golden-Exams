@@ -116,14 +116,13 @@ body,.hero,.toolbar,.intro,.question,.score,.feedback,.tag,.toolbar select,.time
 .figure-lightbox.closing{display:flex;animation:fadeOut .2s forwards}.figure-lightbox.closing .frame{animation:zoomOut .2s forwards}
 .topbar{position:fixed;inset:0 0 auto 0;height:4px;z-index:1500;pointer-events:none}.topfill{height:100%;width:0;background:linear-gradient(90deg,#2359c4,#58d5a1);border-radius:0 4px 4px 0;transition:width .5s cubic-bezier(.2,.8,.2,1)}
 .chip{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:1500;padding:7px 13px;border-radius:999px;background:var(--hero);color:#fff;font-size:13px;font-weight:700;box-shadow:0 4px 14px #0003;pointer-events:none}.chip.bump{animation:pop .4s}
-.totop{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:1500;width:44px;height:44px;border:0;border-radius:50%;background:var(--blue);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 4px 14px #0003;opacity:0;transform:translateY(20px) scale(.8);pointer-events:none;transition:opacity .3s,transform .3s}.totop.show{opacity:1;transform:none;pointer-events:auto}.dark-mode .totop{color:#0b1a2e}
-.toasts{position:fixed;left:50%;bottom:calc(66px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2200;display:grid;gap:8px;justify-items:center;pointer-events:none;width:max-content;max-width:92vw}
+.dark-mode .toasts{position:fixed;left:50%;bottom:calc(66px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2200;display:grid;gap:8px;justify-items:center;pointer-events:none;width:max-content;max-width:92vw}
 .toast{padding:10px 18px;border-radius:12px;background:#142b4a;color:#fff;font-weight:700;font-size:14px;box-shadow:0 8px 24px #0004;animation:toastIn .35s cubic-bezier(.2,.8,.2,1),toastOut .35s 2.3s forwards}
 .modal{position:fixed;inset:0;z-index:2300;display:grid;place-items:center;padding:18px;background:#050b14b0;animation:fade .2s}.modal.out{animation:fadeOut .18s forwards}
 .modal .box{width:min(100%,420px);padding:22px;border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 20px 60px #0006;animation:zoomIn .28s cubic-bezier(.2,.8,.2,1)}.modal h3{margin:0 0 8px}.modal p{margin:0 0 16px;color:var(--muted)}.modal .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 .dark-mode .opt.selected{background:#24406a;border-color:var(--blue)}.dark-mode .question.answered{border-color:#4a6aa0}.dark-mode .question.answered .num{background:#18382f;color:#8ee4bd}.dark-mode .bar{background:#2a3b50}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-@media print{.reveal{opacity:1!important;transform:none!important}.topbar,.chip,.totop,.toasts,.modal{display:none!important}}
+@media print{.reveal{opacity:1!important;transform:none!important}.topbar,.chip,.toasts,.modal{display:none!important}}
 
 /* ===== Living background layer ===== */
 .fx-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
@@ -670,11 +669,9 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
 <style>
 /* ===== keep the site's scroll-to-top arrow clear of the platform's back button ===== */
 :root{--exit-clear:250px}
-.totop{right:calc(14px + var(--exit-clear) + env(safe-area-inset-right))}
 @media(max-width:480px){
  :root{--exit-clear:236px}
- .totop{bottom:calc(64px + env(safe-area-inset-bottom))}
-}
+ }
 </style>
 <style id="soft-float">@keyframes fl1{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes fl2{0%,100%{transform:translateY(0);opacity:.93}50%{transform:translateY(-4px);opacity:1}}.hero .eyebrow{animation:fl1 9s ease-in-out infinite}.hero h1{animation:fl1 11s ease-in-out infinite;animation-delay:-3s}.hero .hero-description p{animation:fl2 8s ease-in-out infinite}.hero .hero-description p:nth-child(2){animation-delay:-2.5s}.hero .hero-specs p{animation:fl2 10s ease-in-out infinite}.hero .hero-specs p:nth-child(even){animation-delay:-4s}.hero .hero-specs p:nth-child(odd){animation-delay:-6.5s}.drive-bar,.start-btn,.timer-btn{animation:fl2 12s ease-in-out infinite;animation-delay:-1.5s}@media(prefers-reduced-motion:reduce){.hero .eyebrow,.hero h1,.hero .hero-description p,.hero .hero-specs p,.drive-bar,.start-btn,.timer-btn{animation:none!important}}</style>
 <!-- SEO: identity, keywords, canonical, structured data -->
@@ -686,10 +683,6 @@ body:not(.dark-mode) .tag,body:not(.dark-mode) .chip{background:#f1f5f9;border-c
 /* perf: skip layout/paint for question cards that are far off screen */
 .question{content-visibility:auto;contain-intrinsic-size:auto 340px}
 @media print{.question{content-visibility:visible}}
-</style>
-<style id="desk-zoom">
-/* desktop reads 110%: same as a 110% browser zoom. Mobile untouched. */
-@media (min-width:1024px){html{zoom:1.1}}
 </style>
 </head>
 <body>
@@ -901,9 +894,9 @@ function openFigure(key){$('lightboxFrame').innerHTML=figures[key];$('lightbox')
 function celebrate(tier,message){document.querySelector('.celebrate')?.remove();document.querySelector('.celebrate-message')?.remove();const rain=document.createElement('div');rain.className='celebrate '+tier;const marks=tier==='excellent'?['🎉','✨','⭐','🎊']:tier==='steady'?['✨','🎈','🌟']:['📚','🌱','✨'];for(let i=0;i<34;i++){const bit=document.createElement('span');bit.textContent=marks[i%marks.length];bit.style.setProperty('--x',Math.random()*100+'vw');bit.style.setProperty('--d',Math.random()*.5+'s');rain.append(bit)}document.body.append(rain);const note=document.createElement('div');note.className='celebrate-message';note.textContent=message;document.body.append(note);setTimeout(()=>rain.remove(),3000);setTimeout(()=>note.remove(),8200)}
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
-const toastBox=el('div','toasts'),topbar=el('div','topbar','<div class="topfill" id="topfill"></div>'),chip=el('div','chip'),toTop=el('button','totop','↑');
-toastBox.setAttribute('role','status');toastBox.setAttribute('aria-live','polite');toTop.type='button';toTop.setAttribute('aria-label','Back to top');
-document.body.append(topbar,chip,toTop,toastBox);
+const toastBox=el('div','toasts'),topbar=el('div','topbar','<div class="topfill" id="topfill"></div>'),chip=el('div','chip');
+toastBox.setAttribute('role','status');toastBox.setAttribute('aria-live','polite');
+document.body.append(topbar,chip,toastBox);
 let lastAns=-1;
 function toast(m){const t=el('div','toast');t.textContent=m;toastBox.append(t);setTimeout(()=>t.remove(),2700);while(toastBox.children.length>3)toastBox.firstChild.remove()}
 function isAnswered(q,v){return q.multiAnswer?Array.isArray(v)&&v.length>0:v!==undefined}
@@ -918,7 +911,7 @@ function askConfirm(title,msg,ok){return new Promise(res=>{const m=el('div','mod
 async function confirmSubmit(){if(done)return;const left=tests[active].questions.length-answeredCount();if(left>0&&!await askConfirm('Submit with unanswered questions?',`You still have <b>${left}</b> unanswered question${left>1?'s':''}. They will count as wrong.`,'Submit anyway'))return;submit()}
 async function confirmReset(){if(await askConfirm('Reset this test?','Your answers, score and timer for this test will be cleared.','Yes, reset')){resetTest();toast('🧹 Test reset')}}
 document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn');if(!b||b.disabled||reduce)return;const r=b.getBoundingClientRect(),s=el('span','ripple');s.style.left=e.clientX-r.left+'px';s.style.top=e.clientY-r.top+'px';b.append(s);setTimeout(()=>s.remove(),700)});
-addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>600),{passive:true});toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
 select.innerHTML='';tests.forEach((t,i)=>{const o=document.createElement('option');o.value=i;o.textContent=t.title;select.append(o)});setTheme(safeGet(darkKey)!=='0');select.addEventListener('change',()=>{pauseTimer(active);render();window.scrollTo({top:0,behavior:'smooth'})});const prevP=$('prevPart'),nextP=$('nextPart');function syncNav(){const i=Number(select.value)||0;if(prevP)prevP.disabled=i<=0;if(nextP)nextP.disabled=i>=tests.length-1}if(prevP)prevP.addEventListener('click',()=>{const i=Number(select.value)||0;if(i>0){select.value=String(i-1);select.dispatchEvent(new Event('change'))}});if(nextP)nextP.addEventListener('click',()=>{const i=Number(select.value)||0;if(i<tests.length-1){select.value=String(i+1);select.dispatchEvent(new Event('change'))}});select.addEventListener('change',syncNav);setTimeout(syncNav,0);startBtn.addEventListener('click',startTimer);$('submit').addEventListener('click',()=>confirmSubmit());$('clear').addEventListener('click',()=>confirmReset());$('print').addEventListener('click',()=>window.print());$('themeToggle').addEventListener('click',e=>{const next=!document.body.classList.contains('dark-mode');if(document.startViewTransition&&!reduce){const r=e.currentTarget.getBoundingClientRect(),st=document.documentElement.style;st.setProperty('--vx',(r.left+r.width/2)+'px');st.setProperty('--vy',(r.top+r.height/2)+'px');document.startViewTransition(()=>setTheme(next))}else setTheme(next)});$('lightboxClose').addEventListener('click',closeFigure);$('lightbox').addEventListener('click',e=>{if(e.target===$('lightbox'))closeFigure()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeFigure()});let instantMode=safeGet(KEY+'mode')==='instant';
 const modeSw=$('modeSwitch'),modeTip=$('modeTip');let tipTimer=0;
 const modeInfo={exam:['وضع الامتحان الحقيقي','بتجاوب على الأسئلة براحتك وتقدر تغيّر إجابتك، والإجابات الصحيحة والشرح مش هتظهر غير بعد ما تسلّم الامتحان.'],instant:['وضع الإجابة الفورية','أول ما تختار إجابة بتعرف صح ولا غلط على طول ويظهر لك الشرح، والسؤال بيتقفل بعدها.']};
@@ -1120,8 +1113,7 @@ a.vid-ch:focus-visible{outline:2px solid #fbbf24;outline-offset:3px}
 .vid-chip:hover{background:rgba(125,211,252,.26)}
 .vid-sec{font-size:15.5px;font-weight:800;line-height:1.35;margin:0 0 8px;padding:0 2px;color:#eaf1fb}
 
-.topbar,.totop{display:none!important}
-
+.topbar,
 .vid-split{display:block;padding:10px 12px}
 .vid-split-cap{display:block;font-weight:750;font-size:14.5px;margin-bottom:8px}
 .vid-halves{display:flex;gap:8px}
@@ -1302,6 +1294,7 @@ main.wrap{padding-top:14px!important}
 .to-top:hover,.to-top:focus-visible{transform:translateY(-2px);border-color:rgba(125,211,252,.95);background:rgba(16,38,62,.97)}
 .to-top svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;display:block}
 @media(max-width:600px){.to-top{width:44px;height:44px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom))}}
+@media(max-width:900px){body{padding-bottom:96px}}
 @media(prefers-reduced-motion:reduce){.to-top{transition:none}}
 </style>
 <button type="button" class="to-top" id="toTop" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6"/><path d="M6 12l6-6 6 6"/></svg></button>
