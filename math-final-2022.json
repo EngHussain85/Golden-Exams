@@ -13,7 +13,8 @@
     "-√(1 + x²)",
     "-x/√(1 + x²) + k"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q1.jpg"
   },
   {
    "n": 2,
@@ -24,7 +25,8 @@
     "2x cos x − x² sin x + k",
     "4 cos x − 2x sin x + k"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q2.jpg"
   },
   {
    "n": 3,
@@ -35,7 +37,8 @@
     "2x(1 + x²)",
     "x/(1 + x²)"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q3.jpg"
   },
   {
    "n": 4,
@@ -46,7 +49,8 @@
     "−k/2",
     "k/2"
    ],
-   "answer": 3
+   "answer": 3,
+   "whyImg": "/ansf/a-q4.jpg"
   },
   {
    "n": 5,
@@ -57,7 +61,8 @@
     "π/4",
     "π/4 + ½ ln 2"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q5.jpg"
   },
   {
    "n": 6,
@@ -68,7 +73,8 @@
     "lim(h→0) (e^(e+h) − eᵉ)/h",
     "lim(h→0) (e^(x+h) − e)/h"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q6.jpg"
   },
   {
    "n": 7,
@@ -79,7 +85,8 @@
     "π",
     "2.0"
    ],
-   "answer": 3
+   "answer": 3,
+   "whyImg": "/ansf/a-q7.jpg"
   },
   {
    "n": 8,
@@ -90,7 +97,8 @@
     "−1/7",
     "−7.0"
    ],
-   "answer": 0
+   "answer": 0,
+   "whyImg": "/ansf/a-q8.jpg"
   },
   {
    "n": 9,
@@ -101,7 +109,8 @@
     "2x^(ln x) · ln x / x",
     "x^(ln x) · ln x"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q9.jpg"
   },
   {
    "n": 10,
@@ -112,7 +121,8 @@
     "−1/(3e^(x³)) + k",
     "⅓ ln(e^(x³)) + k"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q10.jpg"
   },
   {
    "n": 11,
@@ -123,7 +133,8 @@
     "sec²x − 2 sec²x tan x + k",
     "x tan x + ln|cos x| + k"
    ],
-   "answer": 3
+   "answer": 3,
+   "whyImg": "/ansf/a-q11.jpg"
   },
   {
    "n": 12,
@@ -134,7 +145,8 @@
     "e^(1−x)",
     "e^(x−1)"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q12.jpg"
   },
   {
    "n": 13,
@@ -145,7 +157,8 @@
     "3/2",
     "e"
    ],
-   "answer": 1
+   "answer": 2,
+   "whyImg": "/ansf/a-q13.jpg"
   },
   {
    "n": 14,
@@ -156,7 +169,8 @@
     "x (sin x)^(x−1) cos x",
     "(sin x)^x (x cot x + ln sin x)"
    ],
-   "answer": 3
+   "answer": 3,
+   "whyImg": "/ansf/a-q14.jpg"
   },
   {
    "n": 15,
@@ -167,7 +181,8 @@
     "1",
     "e"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q15.jpg"
   },
   {
    "n": 16,
@@ -178,7 +193,8 @@
     "2.06",
     "2.12"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q16.jpg"
   },
   {
    "n": 17,
@@ -189,7 +205,8 @@
     "√2",
     "√2 + 1"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q17.jpg"
   },
   {
    "n": 18,
@@ -200,7 +217,8 @@
     "1",
     "4/3"
    ],
-   "answer": 0
+   "answer": 0,
+   "whyImg": "/ansf/a-q18.jpg"
   },
   {
    "n": 19,
@@ -211,7 +229,8 @@
     "2x",
     "2.0"
    ],
-   "answer": 3
+   "answer": 3,
+   "whyImg": "/ansf/a-q19.jpg"
   },
   {
    "n": 20,
@@ -222,7 +241,8 @@
     "x eˣ − eˣ + k",
     "eˣ − x eˣ + k"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q20.jpg"
   },
   {
    "n": 21,
@@ -233,7 +253,8 @@
     "f′(2) = 0",
     "None of the mentioned above"
    ],
-   "answer": 2
+   "answer": 2,
+   "whyImg": "/ansf/a-q21.jpg"
   },
   {
    "n": 22,
@@ -244,7 +265,8 @@
     "ln 8",
     "3 ln 3 / 2"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q22.jpg"
   },
   {
    "n": 23,
@@ -255,7 +277,8 @@
     "−tan x",
     "−cot x"
    ],
-   "answer": 1
+   "answer": 1,
+   "whyImg": "/ansf/a-q23.jpg"
   }
  ]
 }
