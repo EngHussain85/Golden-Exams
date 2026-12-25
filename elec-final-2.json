@@ -191,21 +191,21 @@
    "chapter": "4"
   },
   {
-   "text": "If v_s = 10 V in the op-amp circuit shown (inverting amplifier, R_in = 1 kΩ, R_f = 12 kΩ, supplies ±15 V), the output voltage is ……… V.",
+   "text": "In the voltage divider shown (a 100 V source, R₁ = 25 kΩ in series with R₂ = 100 kΩ, and v_o taken across R₂), the output voltage v_o is ……… V.",
    "options": [
-    "-120",
-    "120",
-    "-15",
-    "15"
+    "20",
+    "80",
+    "25",
+    "100"
    ],
-   "answer": 2,
-   "why": "الكسب المثالي = −R_f/R_in = −12، فالخرج المثالي −120 V، لكن ده أكبر من rail −15 V فالـop-amp بيتشبع عند −15 V.",
-   "topic": "Op-amps",
-   "difficulty": "Medium",
-   "loc": "Final 2022/2023 · Q20 · p. 12",
-   "pages": "Final 2022/2023 · Q20 · p. 12",
-   "figure": "s2q20",
-   "chapter": "7"
+   "answer": 1,
+   "why": "الإجابة الصح: 80 V\n\nالمقاومتين على التوالي، فالتيار واحد فيهما:\n1) المقاومة الكلية = 25 + 100 = 125 kΩ\n2) التيار = 100 / 125k = 0.8 mA\n3) الخرج على R₂ = 0.8 mA × 100 kΩ = 80 V\n\nأو بقاعدة مجزئ الجهد مباشرة: v_o = V × R₂ / (R₁ + R₂) = 100 × 100/125 = 80 V.\n\nالغلطة الشائعة: تحسب الخرج على R₁ (25 kΩ) بدل من R₂، فتطلع 20 V.\n\nورقة الامتحان نفسها مظللة على 80.",
+   "topic": "Voltage divider",
+   "difficulty": "Easy",
+   "loc": "Final 2022/2023 · Q13 · p. 7",
+   "pages": "Final 2022/2023 · Q13 · p. 7",
+   "figure": "s2q13",
+   "chapter": "2"
   },
   {
    "text": "The current i_o in the circuit shown (120 V source through 10 Ω, a 50 Ω in parallel, and a 6 A source) is ……… A.",
@@ -565,21 +565,21 @@
    "chapter": "7"
   },
   {
-   "text": "The op-amp circuit shown (input through R_s to the inverting input with feedback R_f, and the source v_g through R_g to the non-inverting input) is ………",
+   "text": "In the 2019 paper's three-load problem a 500 V rms, 50 Hz supply feeds three parallel loads: load 1 is a 5 Ω resistor in series with 50 mH, load 2 is a 10 Ω resistor in series with 500 µF, and load 3 is a 5 kVA motor at 0.8 lagging power factor. The complex power of load 1 is ………",
    "options": [
-    "non-inverting amplifier",
-    "summing amplifier",
-    "Subtracting amplifier",
-    "inverting amplifier"
+    "17.8 kW − j11.33 kVAR",
+    "4 kW + j3 kVAR",
+    "4.6 kW + j14.45 kVAR",
+    "4.6 kW − j14.45 kVAR"
    ],
    "answer": 2,
-   "why": "الدخلين بيتغذوا: v_n على الطرف السالب و v_g على الطرف الموجب، فالخرج بيتناسب مع الفرق بينهم — وده amplifier طرح (difference).",
-   "topic": "Op-amps",
-   "difficulty": "Medium",
-   "loc": "Final 2022/2023 · Q42 · p. 29",
-   "pages": "Final 2022/2023 · Q42 · p. 29",
-   "figure": "s2q42",
-   "chapter": "7"
+   "why": "الإجابة الصح: 4.6 kW + j14.45 kVAR\n\nالخطوات:\n1) مفاعلة الملف: X_L = 2π f L = 2π × 50 × 50×10⁻³ = 15.71 Ω، فتبقى المعاوقة Z₁ = 5 + j15.71 Ω\n2) مربع المعاوقة: 5² + 15.71² = 271.7\n3) القدرة المركبة: S₁ = V² × Z₁ / |Z₁|² = 500² × (5 + j15.71) / 271.7 = 4600 + j14451 VA\n\nيعني 4.6 kW فعالة و 14.45 kVAR مفاعلة موجبة، لأن الحمل حثي (ملف).\n\nالغلطة الشائعة: تنسى تحويل mH و µF قبل الحساب، أو تخلط بين حمل الملف (حثي، Q موجبة) وحمل المكثف (Q سالبة).\n\nمفتاح الإجابة الرسمي للورقة كاتب نفس النتيجة: 4.6 kW + j14.45 kVAR.",
+   "topic": "Complex power of a load",
+   "difficulty": "Hard",
+   "loc": "Final 2019 · Q5(a) · answer p. 5",
+   "pages": "Final 2019 · Q5(a) · answer p. 5",
+   "figure": null,
+   "chapter": "6"
   },
   {
    "text": "……… is a semiconductor.",
@@ -650,21 +650,21 @@
    "chapter": "4"
   },
   {
-   "text": "The inverting input of an op-amp is connected to ………",
+   "text": "For that same 2019 three-load problem (500 V rms, 50 Hz; the three loads draw 4.6 kW + j14.45 kVAR, 17.8 kW − j11.33 kVAR and 4 kW + j3 kVAR), the supply current is ……… A.",
    "options": [
-    "+V_cc",
-    "positive terminal",
-    "Negative terminal",
-    "-V_cc"
+    "27.1",
+    "63.4",
+    "26.4",
+    "54.2"
    ],
-   "answer": 2,
-   "why": "الطرف السالب هو الـinverting input.",
-   "topic": "Op-amps",
-   "difficulty": "Easy",
-   "loc": "Final 2022/2023 · Q47 · p. 34",
-   "pages": "Final 2022/2023 · Q47 · p. 34",
+   "answer": 3,
+   "why": "الإجابة الصح: 54.2 A\n\n1) اجمع القدرات: P = 4.6 + 17.8 + 4 = 26.4 kW، و Q = 14.45 − 11.33 + 3 = 6.12 kVAR\n2) القدرة الظاهرية: |S| = √(26.4² + 6.12²) = 27.1 kVA\n3) التيار = |S| / V = 27100 / 500 = 54.2 A\n\nالغلطة الشائعة: تحسب التيار من القدرة الفعالة وحدها (26.4k / 500 = 52.8 A)، أو تجمع التيارات الفرعية جمعًا عدديًا بدل من المتجهات.\n\nالتيار المطلوب تيار التغذية الكلي، فبيتحسب من القدرة الظاهرية الكلية على الجهد.",
+   "topic": "Supply current",
+   "difficulty": "Medium",
+   "loc": "Final 2019 · Q5(b) · answer p. 5",
+   "pages": "Final 2019 · Q5(b) · answer p. 5",
    "figure": null,
-   "chapter": "7"
+   "chapter": "6"
   },
   {
    "text": "In the single-phase full-wave bridge rectifier of the 2021/2022 paper (v_s = 230√2 sin 377t, R_L = 10 Ω, ideal diodes), the average value of the load voltage is ……… V.",

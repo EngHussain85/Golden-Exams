@@ -34,6 +34,7 @@ s2_nodal10:`<img class="midterm-original" loading="lazy" decoding="async" src="/
 s3_thevenin5:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s3_thevenin5.webp" alt="Chapter 3 worksheet, Problem 5 Thevenin circuit">`,
 s3_thevenin6:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s3_thevenin6.webp" alt="Chapter 3 worksheet, Problems 6, 13, and 19 Thevenin circuits">`,
 s2q12:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s2q12.webp" alt="Final 2022/2023 Q12: 30 V source, variable Ro in series with the 6 ohm resistor">`,
+s2q13:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s2q13.webp" alt="Final 2022/2023 Q13: voltage divider, 100 V source with 25 kohm and 100 kohm in series, vo across the 100 kohm">`,
 s2q17:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s2q17.webp" alt="Final 2022/2023 Q17: half-wave rectifier, series diode feeding RL from v_s = Vm sin(wt)">`,
 s2q20:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s2q20.webp" alt="Final 2022/2023 Q20: inverting op-amp, 1 kohm input resistor, 12 kohm feedback, +/-15 V supplies">`,
 s2q21:`<img class="midterm-original" loading="lazy" decoding="async" src="/elec-fig-s2q21.webp" alt="Final 2022/2023 Q21: 120 V source with 10 ohm and 50 ohm resistors and a 6 A source, io through the 10 ohm">`,
