@@ -1,0 +1,164 @@
+{
+ "id": "pronoun-antecedent-agreement",
+ "title": "Pronoun Antecedent Agreement",
+ "video": "https://youtu.be/VIxpxQ1W8Ws?list=PLV1U4ayROSyZjmSqbbcnUxV1mBWCgMiQd&t=490",
+ "questions": [
+  {
+   "n": 1,
+   "text": "When someone does a favor for you, (he or she, they) must be thanked.",
+   "options": [
+    "he or she",
+    "they"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 2,
+   "text": "The audience clapped and cheered to communicate (their, its) approval.",
+   "options": [
+    "their",
+    "its"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "text": "No one in the maze could find (his or her, their) way out.",
+   "options": [
+    "his or her",
+    "their"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 4,
+   "text": "The corporation has decided to move (its, their) headquarters to Hawaii.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 5,
+   "text": "Everyone wearing high heels knew that (she, they) had made a bad shoe choice.",
+   "options": [
+    "she",
+    "they"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 6,
+   "text": "Ricardo is one of those people who like to do everything (himself, themselves).",
+   "options": [
+    "himself",
+    "themselves"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 7,
+   "text": "Lynn’s name was on the list of people (that, who) still owed money.",
+   "options": [
+    "that",
+    "who"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "text": "The drill sergeant required perfection from everyone and everything (who, that, which) was part of his platoon.",
+   "options": [
+    "who",
+    "that",
+    "which"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "text": "Ellen is the only one in the whole class who can laugh at (himself or herself, themselves, herself) after making a mistake.",
+   "options": [
+    "himself or herself",
+    "themselves",
+    "herself"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 10,
+   "text": "Both of my parents are conscientious about taking care of (his or her, their) health.",
+   "options": [
+    "his or her",
+    "their"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "text": "The team faces (its, their) toughest challenge this Friday.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 12,
+   "text": "Neither of the men wanted to carry (his, their) wife’s purse while she shopped.",
+   "options": [
+    "his",
+    "their"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 13,
+   "text": "Either John or Ralph will win the contest and see (his, their) hard work pay off.",
+   "options": [
+    "his",
+    "their"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "text": "A parent should read to (you, his or her, their) child every day.",
+   "options": [
+    "you",
+    "his or her",
+    "their"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "text": "Either of the mothers will be willing to tell you (her, their) story.",
+   "options": [
+    "her",
+    "their"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "text": "The writer and the artist have joined forces to produce (his or her, their) next book.",
+   "options": [
+    "his or her",
+    "their"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 17,
+   "text": "Neither George nor his brothers have been able to locate (his, their) grandmother’s jewelry box.",
+   "options": [
+    "his",
+    "their"
+   ],
+   "answer": 1
+  }
+ ],
+ "srcLabel": "Dr. Nancy — Pronoun Antecedent Agreement"
+}

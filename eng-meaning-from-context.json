@@ -1,0 +1,348 @@
+{
+ "id": "meaning-from-context",
+ "title": "Meaning from context",
+ "video": "https://youtu.be/fbk92_U2Roc",
+ "questions": [
+  {
+   "n": 1,
+   "text": "As the summer sun sent scattered rays through the maple and oak leaves overhead, the young deer stood frozen, making it almost impossible for the hikers to see her. In the above passage, the word “frozen” means _______.",
+   "options": [
+    "very cold",
+    "visible",
+    "not moving",
+    "not melted"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "text": "Christmas is a time when Dad reverts to his childhood. I really think he looks forward to Santa’s visit more than any other member of the family. Mom says that he’ll always be a child during this season. What does “reverts” mean in the above passage?",
+   "options": [
+    "stands up straight",
+    "peeks at presents",
+    "drinks too much egg nog",
+    "goes back to being what he was"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 3,
+   "text": "Fortunately, the explosion diverted the asteroid from a course that would have sent it hurdling into our planet. To divert is to _______.",
+   "options": [
+    "change the direction of",
+    "look for really high waves",
+    "jump into a dry river",
+    "look through a telescope"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 4,
+   "text": "A wonderful 98 year old woman is working day and night to knit scarves to send as gifts for the troops. What a selfless person she is! A selfless woman _______.",
+   "options": [
+    "is selfish",
+    "has no name",
+    "likes to wear scarves",
+    "cares more about others than herself"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 5,
+   "text": "In the early 1600s, a dangerous trip across the Atlantic Ocean was a daunting idea. The Europeans, who would someday be known as the Pilgrims, must have been a very determined and brave group of settlers. A daunting task is one that would _______ someone.",
+   "options": [
+    "tickle",
+    "amuse",
+    "lose or misplace",
+    "frighten or intimidate"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 6,
+   "text": "The original Pilgrims called themselves the “Saints” and referred to others who joined with them for the voyage as the “Strangers.” In this context, “original” means _______.",
+   "options": [
+    "one of a kind",
+    "first",
+    "humorous",
+    "musical"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 7,
+   "text": "The Saints and Strangers argued about how they would live in the New World. After much discussion, they came together and signed the Mayflower Compact. The Compact was _______.",
+   "options": [
+    "a container for makeup",
+    "a small item",
+    "a machine used for mashing corn",
+    "an agreement"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 8,
+   "text": "When the Pilgrims landed in what is now Massachusetts, they were fearful that the Native Americans would attack them. However, the people that they encountered, the Wampanoag Indians, were a peaceful and generous tribe. To encounter, is to _______.",
+   "options": [
+    "meet",
+    "note how many",
+    "fight",
+    "exchange text messages"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "text": "I believe that if you lower taxes so that people can keep more of the money they earn, it will be an incentive for them to work harder. What is the meaning of “incentive”?",
+   "options": [
+    "a reason to do something",
+    "a small amount of money",
+    "a tax",
+    "a good job"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "text": "Most of America's Founding Fathers did not believe in women's suffrage. Only men could vote in the United States until 1920. What is “suffrage”?",
+   "options": [
+    "something that causes physical pain",
+    "an early flag",
+    "skirts that did not cover ankles",
+    "the right to vote"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "text": "Some people are sure that the new health care law will mean better care for everyone. Others argue that the law will mean less care and longer waiting lines for those who need to see doctors. It's a controversy that will not go away soon. A controversy is something that people _______.",
+   "options": [
+    "have strong disagreements over",
+    "blow their noses into",
+    "need to pay for a visit to a doctor",
+    "eat with sweet candy"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 12,
+   "text": "Removing seeds from cotton plants was a slow job until Eli Whitney invented the cotton gin. What is a cotton gin?",
+   "options": [
+    "a drink",
+    "a book",
+    "a machine",
+    "a cloth"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 13,
+   "text": "No matter where you go, the Internet is following you. Almost every portable device is being made with an Internet connection. Most new TVs and many other appliances come with Internet connections as well. The Internet is truly ubiquitous. If something is ubiquitous, _______.",
+   "options": [
+    "it is fuzzy and will bite you",
+    "it is everywhere",
+    "it costs too much money",
+    "it causes rashes"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "text": "Speaking rudely to the judges was rash behavior. You really hurt your chances of winning! In the above context, what does “rash” mean?",
+   "options": [
+    "an itchy skin condition",
+    "funny",
+    "trying to hide or disguise a piece of cheese",
+    "with little thought or consideration"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 15,
+   "text": "Some people are always bashing the president just like others bashed the one before him. Wouldn't you think that everyone could find something to praise him for, at least once in a while? What does “bashing” mean in the above selection?",
+   "options": [
+    "hitting hard with a heavy tool",
+    "going to too many expensive parties",
+    "speaking or writing harshly about",
+    "voting for a different candidate"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 16,
+   "text": "Wherever he goes, the esteemed Dr. Sanchez is applauded for his life saving research. What does “esteemed” mean?",
+   "options": [
+    "held over boiling water",
+    "very old",
+    "unable to chew gum",
+    "greatly admired"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 17,
+   "text": "Poor Farmer Chevez labors sixteen hours a day and never has time for a vacation. He deserves better! Everyone should have at least one day a week for rest and relaxation. What does “labors” mean?",
+   "options": [
+    "plays",
+    "eats",
+    "works",
+    "unions"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 18,
+   "text": "It's not that I'm unfriendly, but sometimes I want to leave society behind and be alone for awhile. In this sentence, “society” means _______.",
+   "options": [
+    "people living as members of a group",
+    "homes with messy floors",
+    "the fastest runners",
+    "people who are afraid of Girl Scouts"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 19,
+   "text": "Our new alarm system will wake up the entire neighborhood if an intruder gets in the house. An intruder is someone who intrudes. To intrude is to _______.",
+   "options": [
+    "paint or repair old buildings",
+    "wear ones shoes on the wrong feet",
+    "go where one is not wanted or doesn't belong",
+    "be very noisy"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 20,
+   "text": "Those scientists want to hear what our professor thinks about their theory because he is the foremost expert in their field. “Foremost” means _______.",
+   "options": [
+    "the first or main one",
+    "craziest",
+    "least informed",
+    "loudest"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 21,
+   "text": "Fortunately, the dizzy spell was transient. He was able to continue playing within seconds and had no trouble winning the match. When you describe an event as “transient,” you are saying that _______.",
+   "options": [
+    "it sounds like a train",
+    "it is quite harmful",
+    "it helps you win",
+    "it doesn't last long"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 22,
+   "text": "Brea and Elizabeth are having a dispute over which radio station to play at work. It would be so much simpler if they both liked the same kind of music. A dispute is a _______.",
+   "options": [
+    "musical instrument",
+    "choice of music",
+    "discovery",
+    "disagreement"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 23,
+   "text": "When they heard the good news about the court’s decision, the angry crowd cheered and then began to disperse. “It looks like everyone is going home,” one reporter stated. Which would be the opposite of “disperse”?",
+   "options": [
+    "come together",
+    "smile",
+    "fly like a bird",
+    "sing"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 24,
+   "text": "It’s a wonder to me how anyone can still be undecided about this election. These two candidates are certainly distinct. Each would lead our nation in opposite directions. What does “distinct” mean?",
+   "options": [
+    "needing a bath",
+    "dishonest",
+    "clearly different",
+    "about the same age"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "text": "Your plan looks good. I hope it will really work. It’s time to implement it and see if it’s as brilliant as you claim. To implement is to _______.",
+   "options": [
+    "instrument",
+    "take apart",
+    "change",
+    "carry out"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 26,
+   "text": "If your plan fails, we’ll have to find someone who can devise a better one. To devise is to _______.",
+   "options": [
+    "design",
+    "dislike",
+    "appliance",
+    "to use peanut butter as toothpaste"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 27,
+   "text": "Of course, I’m not saying that your plan is no good. I tend to be optimistic, so I won’t be surprised when you succeed. “Optimistic” means _______.",
+   "options": [
+    "expecting the best to happen",
+    "needing glasses to see",
+    "full of gas",
+    "unselfish"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 28,
+   "text": "When your plan brings us great wealth, you will be rewarded for your sagacity. “Sagacity” means _______.",
+   "options": [
+    "good looks",
+    "mistakes",
+    "intelligence",
+    "huge appetite for herbs"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 29,
+   "text": "No matter what happens, I assure you that I will not forget how hard you have worked on this project. To assure is to _______.",
+   "options": [
+    "dare",
+    "promise",
+    "act like a donkey",
+    "forget"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 30,
+   "text": "Marsha is really an introvert. When I took her to Jason’s party, she sat in a corner without speaking to anyone. All she did was eat most of the snacks. The only reason she hangs out with me is because I never try to force her to be sociable. She would never forgive me if I introduced her to anyone. An introvert is usually _______.",
+   "options": [
+    "friendly",
+    "hungry",
+    "unclean",
+    "shy"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 31,
+   "text": "Sunshine said, “Amber, why are you making such a big deal about Robert’s hair? Yes, he did dye it purple. It is rather unusual for a guy to have purple hair. On the other hand, it’s not exactly going to change the course of world history. It’s really quite a trivial matter.” What does “trivial” mean?",
+   "options": [
+    "strange",
+    "unimportant",
+    "disgusting",
+    "dangerous"
+   ],
+   "answer": 1
+  }
+ ]
+}

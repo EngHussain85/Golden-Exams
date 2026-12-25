@@ -1,0 +1,226 @@
+{
+ "id": "ch9",
+ "title": "Chapter 9 · Applications of the Integral",
+ "minutes": 30,
+ "questions": [
+  {
+   "n": 1,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q8.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans9/a-c7q8.jpg"
+  },
+  {
+   "n": 2,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q9.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "whyImg": "/ans9/a-c7q9.jpg"
+  },
+  {
+   "n": 3,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q10.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 3,
+   "whyImg": "/ans9/a-c7q10.jpg"
+  },
+  {
+   "n": 4,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q16.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 3,
+   "whyImg": "/ans9/a-c7q16.jpg"
+  },
+  {
+   "n": 5,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q17.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c7q17.jpg"
+  },
+  {
+   "n": 6,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q18.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c7q18.jpg"
+  },
+  {
+   "n": 7,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q26.png",
+   "options": [
+    "A",
+    "B"
+   ],
+   "answer": 0,
+   "whyImg": "/ans9/a-c7q26.jpg"
+  },
+  {
+   "n": 8,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q28.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c7q28.jpg"
+  },
+  {
+   "n": 9,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q30.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c7q30.jpg"
+  },
+  {
+   "n": 10,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c7q32.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 3,
+   "whyImg": "/ans9/a-c7q32.jpg"
+  },
+  {
+   "n": 11,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q1.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c9q1.jpg"
+  },
+  {
+   "n": 12,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q2.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "whyImg": "/ans9/a-c9q2.jpg"
+  },
+  {
+   "n": 13,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q4.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c9q4.jpg"
+  },
+  {
+   "n": 14,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q5.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "whyImg": "/ans9/a-c9q5.jpg"
+  },
+  {
+   "n": 15,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q10.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "whyImg": "/ans9/a-c9q10.jpg"
+  },
+  {
+   "n": 16,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q11.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans9/a-c9q11.jpg"
+  },
+  {
+   "n": 17,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c9q12.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans9/a-c9q12.jpg"
+  }
+ ]
+}

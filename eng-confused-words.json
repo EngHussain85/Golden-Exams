@@ -1,0 +1,272 @@
+{
+ "id": "confused-words",
+ "title": "Confused Words",
+ "video": "https://youtu.be/nonQcH92SsI?si=-cGkMzRpSx0qslAG",
+ "questions": [
+  {
+   "n": 1,
+   "text": "We discussed the multiple literal (allusions/illusions) within the text.",
+   "options": [
+    "allusions",
+    "illusions"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 2,
+   "text": "(Among/Between) me and you, I think Kallie won the contest.",
+   "options": [
+    "Among",
+    "Between"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "text": "She had too (many/much) sweaters in her closet.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 4,
+   "text": "Alex was (to/too) excited to sleep.",
+   "options": [
+    "to",
+    "too"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "text": "(Their/They're/There) going to the amusement park tomorrow.",
+   "options": [
+    "Their",
+    "They're",
+    "There"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "text": "The sugar had a negative (effect/affect) on the science experiment.",
+   "options": [
+    "effect",
+    "affect"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "text": "Nicole has (fewer/less) shoes than Sara.",
+   "options": [
+    "fewer",
+    "less"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "text": "The gas prices continue to (raise/rise).",
+   "options": [
+    "raise",
+    "rise"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "text": "Michael (hanged/hung) the picture for his mother.",
+   "options": [
+    "hanged",
+    "hung"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "text": "Cindy, (lay/lie) the book on the table.",
+   "options": [
+    "lay",
+    "lie"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 11,
+   "text": "John scored higher on the exam (then/than) I did.",
+   "options": [
+    "then",
+    "than"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "text": "(Who/Whom) wants to go to the mall tonight?",
+   "options": [
+    "Who",
+    "Whom"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 13,
+   "text": "Haley did not mean to (infer/imply) that Jenny was to blame.",
+   "options": [
+    "infer",
+    "imply"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "text": "John had (less/fewer) travel time because he lives closer to the airport.",
+   "options": [
+    "less",
+    "fewer"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 15,
+   "text": "(Whose/Who's) watch is this on the counter?",
+   "options": [
+    "Whose",
+    "Who's"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "text": "I am going to (lie/lay) down for an hour.",
+   "options": [
+    "lie",
+    "lay"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "text": "The disappearing penny was simply an optical (allusion/illusion).",
+   "options": [
+    "allusion",
+    "illusion"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 18,
+   "text": "The book is on the table over (their/there/they're).",
+   "options": [
+    "their",
+    "there",
+    "they're"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "text": "(Whose/Who's) responsible for the advertising of the event?",
+   "options": [
+    "Whose",
+    "Who's"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "text": "From your words, I can (infer/imply) that you think he is guilty.",
+   "options": [
+    "infer",
+    "imply"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 21,
+   "text": "The weather greatly (effected/affected) the outcome of the race.",
+   "options": [
+    "effected",
+    "affected"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 22,
+   "text": "(Their/They're/There) books are on the bottom shelf.",
+   "options": [
+    "Their",
+    "They're",
+    "There"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "text": "Earlier today we walked (to/too) the ice cream parlor.",
+   "options": [
+    "to",
+    "too"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 24,
+   "text": "The prisoner was (hung/hanged) last night.",
+   "options": [
+    "hung",
+    "hanged"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 25,
+   "text": "There are red roses scattered (among/between) the carnations.",
+   "options": [
+    "among",
+    "between"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 26,
+   "text": "Kelly ordered her lunch, and (then/than) she went back to work.",
+   "options": [
+    "then",
+    "than"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 27,
+   "text": "Mark wanted (to raise/to rise) the flag at the assembly today.",
+   "options": [
+    "to raise",
+    "to rise"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 28,
+   "text": "(Who/Whom) did you ask to the party?",
+   "options": [
+    "Who",
+    "Whom"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 29,
+   "text": "There was too (much/many) chlorine in the pool.",
+   "options": [
+    "much",
+    "many"
+   ],
+   "answer": 0
+  }
+ ],
+ "srcLabel": "Dr. Nancy — Confused Words"
+}

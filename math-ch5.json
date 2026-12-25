@@ -1,0 +1,239 @@
+{
+ "id": "ch5",
+ "title": "Chapter 5 · Applications of Derivatives",
+ "minutes": 30,
+ "questions": [
+  {
+   "n": 1,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q1.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q1.jpg"
+  },
+  {
+   "n": 2,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q4.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans5/a-q4.jpg"
+  },
+  {
+   "n": 3,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q5.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q5.jpg"
+  },
+  {
+   "n": 4,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q7.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans5/a-q7.jpg"
+  },
+  {
+   "n": 5,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q8.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q8.jpg"
+  },
+  {
+   "n": 6,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q9.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans5/a-q9.jpg"
+  },
+  {
+   "n": 7,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q11.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q11.jpg"
+  },
+  {
+   "n": 8,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q12.png",
+   "options": [
+    "A",
+    "B"
+   ],
+   "answer": 0,
+   "whyImg": "/ans5/a-q12.jpg"
+  },
+  {
+   "n": 9,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q13.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 0,
+   "whyImg": "/ans5/a-q13.jpg"
+  },
+  {
+   "n": 10,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q14.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans5/a-q14.jpg"
+  },
+  {
+   "n": 11,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q15.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans5/a-q15.jpg"
+  },
+  {
+   "n": 12,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q16.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q16.jpg"
+  },
+  {
+   "n": 13,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q2.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 3,
+   "whyImg": "/ans5/a-q2.jpg"
+  },
+  {
+   "n": 14,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q3.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 2,
+   "whyImg": "/ans5/a-q3.jpg"
+  },
+  {
+   "n": 15,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q6.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q6.jpg"
+  },
+  {
+   "n": 16,
+   "text": "Choose the correct answer.",
+   "image": "/ans1/c5q10-q.jpg",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 3,
+   "whyImg": "/ans1/c5q10-a.jpg"
+  },
+  {
+   "n": 17,
+   "text": "Choose the correct answer.",
+   "image": "/math1-img/c5q17.png",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans5/a-q17.jpg"
+  },
+  {
+   "n": 18,
+   "text": "Choose the correct answer.",
+   "image": "/ans1/c5q19-q.jpg",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": 1,
+   "whyImg": "/ans1/c5q19-a.jpg"
+  }
+ ]
+}

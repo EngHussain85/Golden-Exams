@@ -1,0 +1,134 @@
+{
+ "id": "subject-verb-agreement",
+ "title": "Subject Verb Agreement",
+ "video": "https://youtu.be/re8jj2sRVjw?list=PLV1U4ayROSyZjmSqbbcnUxV1mBWCgMiQd",
+ "questions": [
+  {
+   "n": 1,
+   "text": "There (is, are) very little remote wilderness left in the world.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 2,
+   "text": "Neither the jungles, nor the oceans, nor the desert (has, have) gone unexplored.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "text": "Mount Everest, the world’s highest mountain, (is, are) no exception.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 4,
+   "text": "Before 1953, though, many a thrill-seeker (was, were) hoping to be the first to stand on its summit.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 5,
+   "text": "Everyone (know, knows) that George Mallory died trying in 1924.",
+   "options": [
+    "know",
+    "knows"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "text": "Although we can never be sure, some of us (believe, believes) Mallory was the first to make it to the top.",
+   "options": [
+    "believe",
+    "believes"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "text": "According to the record books, Sir Edmund Hillary, along with his partner Tenzing Norgay, (was, were) the first to reach the highest place on Earth on May 29, 1953.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "text": "There (is, are) many reasons why someone would want to climb Mount Everest.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "text": "(Is, Are) personal satisfaction or prestige more important to today’s climbers?",
+   "options": [
+    "Is",
+    "Are"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "text": "(Is, Are) mountaineers driven by passion or by sport?",
+   "options": [
+    "Is",
+    "Are"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "text": "Now, $65,000 (is, are) the price anyone can pay for a guided hike to the summit.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 12,
+   "text": "Trips to the top of Mount Everest (is, are) now routine.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "text": "A 64-year-old man, a legally blind person, and an amputee (has, have) successfully climbed the mountain.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "text": "A solo climber or a group (take, takes) about eleven hours to ascend.",
+   "options": [
+    "take",
+    "takes"
+   ],
+   "answer": 1
+  }
+ ],
+ "srcLabel": "Dr. Nancy — Subject Verb Agreement"
+}

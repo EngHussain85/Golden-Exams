@@ -1,0 +1,553 @@
+{
+ "id": "reading-comprehension",
+ "title": "Reading Comprehension",
+ "video": "https://youtu.be/63V_GnonEmI",
+ "questions": [
+  {
+   "n": 1,
+   "text": "In paragraph 1, we learn that \"Owls are nocturnal.\" The word diurnal is the opposite of the word nocturnal. Using information in the passage as a guide, we can understand that an animal that is diurnal",
+   "options": [
+    "sleeps at night and is awake during the day",
+    "hunts during the day and is awake at night",
+    "sleeps every other night and is awake during the day",
+    "hunts during the day and night"
+   ],
+   "answer": 0,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": true
+  },
+  {
+   "n": 2,
+   "text": "Based on information in paragraph 2, it can be understood that an animal with small eyes",
+   "options": [
+    "must be diurnal",
+    "has trouble seeing in the dark",
+    "can see very well at night",
+    "is likely to be eaten by an owl"
+   ],
+   "answer": 1,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": false
+  },
+  {
+   "n": 3,
+   "text": "According to the passage, owls can find food in the dark using their sense of I. sight II. sound III. smell",
+   "options": [
+    "l only",
+    "I and II only",
+    "II and III only",
+    "I, II, and III"
+   ],
+   "answer": 1,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": false
+  },
+  {
+   "n": 4,
+   "text": "In paragraph 3 the author writes, \"This helps owls catch their prey even when it is very dark.\" Based on its use in the passage, we can understand that prey is",
+   "options": [
+    "a noise that an animal makes during the night",
+    "a small animal such as a pet dog or cat",
+    "an animal that is hunted by other animals",
+    "an animals that hunts other animals"
+   ],
+   "answer": 2,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": false
+  },
+  {
+   "n": 5,
+   "text": "Based on information in the final paragraph, it can be understood that mice sleep during the day in order to",
+   "options": [
+    "find food that other animals can not",
+    "keep themselves safe",
+    "store energy for night time activities",
+    "release stress"
+   ],
+   "answer": 1,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": false
+  },
+  {
+   "n": 6,
+   "text": "Based on information in the final paragraph, it can be understood that",
+   "options": [
+    "owls hunt mice",
+    "mice can hide from owls",
+    "mice and owls both hide from birds, snakes, and lizards",
+    "birds and snakes often hunt lizards"
+   ],
+   "answer": 0,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": false
+  },
+  {
+   "n": 7,
+   "text": "If added to the end of this passage, which of the following conclusions would fit best?",
+   "options": [
+    "The owl is a nocturnal animal. This means it is active at night. The owl's excellent sense of sight and sound enable it to find food in the dark.",
+    "Mice are nocturnal animals. This means they are active at night. Similar to the owl, mice use their excellent sense of smell to find food in the dark.",
+    "Both mice and owls are nocturnal. This means they are active at night. Because these animals are active at night, they must sleep during the day. This makes them especially vulnerable to attack from diurnal animals.",
+    "Some animals are nocturnal. This means they are active at night. The owl and the mouse are good examples of nocturnal animals that use their senses to find food in the dark."
+   ],
+   "answer": 3,
+   "passage": "Most human beings are awake during the day and sleep all night. Owls live the opposite way. Owls are nocturnal. This means that they sleep all day and stay awake at night. Because owls are nocturnal, this means they must eat at night. But finding food in the dark is difficult. To help them, they have special eyes and ears. Owls have very large eyes. These eyes absorb more light than normal. Since there is little light during the night, it is helpful to be able to absorb more of it. This helps owls find food in the dark. Owls also have very good hearing. Even when owls are in the trees, they can hear small animals moving in the grass below. This helps owls catch their prey even when it is very dark. Like owls, mice are also nocturnal animals. Mice have an excellent sense of smell. This helps them find food in the dark. Being nocturnal helps mice to hide from the many different animals that want to eat them. Most of the birds, snakes, and lizards that like to eat mice sleep at night—except, of course, owls!",
+   "passageNo": 1,
+   "passageOpen": false
+  },
+  {
+   "n": 8,
+   "text": "The main purpose of paragraph 1 is to……..",
+   "options": [
+    "accept a conclusion",
+    "introduce an argument",
+    "provide a brief history",
+    "deny a common belief"
+   ],
+   "answer": 3,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": true
+  },
+  {
+   "n": 9,
+   "text": "The best title for this passage would be …………",
+   "options": [
+    "Earth’s Many Deserts",
+    "Antarctica: The Coldest Place on Earth",
+    "A Desert of Ice",
+    "Unusual Blizzards"
+   ],
+   "answer": 2,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": false
+  },
+  {
+   "n": 10,
+   "text": "Africa’s Sahara Desert is the second-largest desert on earth. Based on the information in the passage, what characteristic must the Sahara share with Antarctica?",
+   "options": [
+    "low temperatures",
+    "high temperatures",
+    "frequent blizzards",
+    "low precipitation"
+   ],
+   "answer": 3,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": false
+  },
+  {
+   "n": 11,
+   "text": "As used in paragraph 2, which is the best definition for precipitation?",
+   "options": [
+    "moisture in the air that falls to the ground",
+    "any type of weather event",
+    "weather events that only happen in very cold areas",
+    "a blizzard that occurs in areas with limited snowfall"
+   ],
+   "answer": 0,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": false
+  },
+  {
+   "n": 12,
+   "text": "In paragraph 2 the author writes, \"And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all.\" Using this information, it can be understood that",
+   "options": [
+    "air in Africa holds more moisture than the air in Antarctica",
+    "air surrounding a tropical island holds less moisture than the air in Antarctica",
+    "air in the second floor of a house is typically warmer than air on the first floor",
+    "air at the mountains is typically colder than the air at the beach"
+   ],
+   "answer": 0,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": false
+  },
+  {
+   "n": 13,
+   "text": "Based on the information in the final paragraph, it can be understood that blizzards in Antarctica are mainly the result of",
+   "options": [
+    "freezing cold temperatures",
+    "large amounts of snowfall",
+    "low amounts of precipitation",
+    "strong winds"
+   ],
+   "answer": 3,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": false
+  },
+  {
+   "n": 14,
+   "text": "According to the final paragraph, any snow that falls over Antarctica I. becomes part of the Antarctic ice sheet II. is blown around by strong winds III. evaporates back into the atmosphere",
+   "options": [
+    "l only",
+    "I and II only",
+    "II and III only",
+    "1 and II and III"
+   ],
+   "answer": 1,
+   "passage": "When you imagine the desert, you probably think of a very hot place covered with sand. Although this is a good description for many deserts, Earth’s largest desert is actually a very cold place covered with ice: Antarctica.\n\nIn order for an area to be considered a desert, it must receive very little rainfall. More specifically, it must receive an average of less than ten inches of precipitation—which can be rain, sleet, hail, or snow—on the ground every year. Antarctica, the coldest place on earth, has an average temperature that usually falls below the freezing point. And because cold air holds less moisture than warm air, the air in Antarctica does not hold much moisture at all. This is evident in the low precipitation statistics recorded for Antarctica. For example, the central part of Antarctica receives an average of less than 2 inches of snow every year. The coastline of Antarctica receives a little bit more—between seven and eight inches a year. Because Antarctica gets so little precipitation every year, it is considered a desert.\n\nWhen precipitation falls in hot deserts, it quickly evaporates back into the atmosphere. The air over Antarctica is too cold to hold water vapor, so there is very little evaporation. Due to this low rate of evaporation, most of the snow that falls to the ground remains there permanently, eventually building up into thick ice sheets. Any snow that does not freeze into ice sheets becomes caught up in the strong winds that constantly blow over Antarctica. These snow-filled winds can make it look as if it is snowing. Even though snowfall is very rare there, blizzards are actually very common on Antarctica.",
+   "passageNo": 2,
+   "passageOpen": false
+  },
+  {
+   "n": 15,
+   "text": "Which of the following would be the most appropriate title for the passage?",
+   "options": [
+    "The Regulation of Trading Companies",
+    "British - Spanish Rivalry in the New World",
+    "Early Attempts at Colonizing North America",
+    "Royal Patents Issued in the 16th Century"
+   ],
+   "answer": 2,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": true
+  },
+  {
+   "n": 16,
+   "text": "The passage states which of the following about the first English people to be involved in establishing colonies in North America?",
+   "options": [
+    "They were requested to do so by Queen Elizabeth.",
+    "They were members of large trading companies.",
+    "They were immediately successful.",
+    "They were acting on their own."
+   ],
+   "answer": 0,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": false
+  },
+  {
+   "n": 17,
+   "text": "According to the passage, which of the following statements about Sir Humphrey Gilbert is true?",
+   "options": [
+    "He never settled in North America.",
+    "His trading company was given a patent by the queen.",
+    "He fought the Spanish twice.",
+    "He died in 1587."
+   ],
+   "answer": 0,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": false
+  },
+  {
+   "n": 18,
+   "text": "When did Sir Walter Raleigh's initial expedition set out for North America?",
+   "options": [
+    "1577",
+    "1579",
+    "1582",
+    "1584"
+   ],
+   "answer": 3,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": false
+  },
+  {
+   "n": 19,
+   "text": "Which of the following can be inferred from the passage about members of the first Roanoke settlement?",
+   "options": [
+    "They explored the entire coastal region.",
+    "Some did not survive.",
+    "They named the area \"Virginia\".",
+    "Most were not experienced sailors."
+   ],
+   "answer": 1,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": false
+  },
+  {
+   "n": 20,
+   "text": "According to the passage, the first English settlement on Roanoke Island was established in…….",
+   "options": [
+    "1578",
+    "1583",
+    "1585",
+    "1587"
+   ],
+   "answer": 2,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": false
+  },
+  {
+   "n": 21,
+   "text": "According to the passage, which of the following statements about the second settlement on Roanoke Island is true?",
+   "options": [
+    "Its settlers all gave up and returned to England.",
+    "It lasted for several years.",
+    "The fate of its inhabitants is unknown.",
+    "It was conquered by the Spanish."
+   ],
+   "answer": 2,
+   "passage": "The first English attempts to colonize North America were controlled by individuals rather than companies. Sir Humphrey Gilbert was the first Englishman to send colonists to the New World. His initial expedition, which sailed in 1578 with a patent granted by Queen Elizabeth was defeated by the Spanish. A second attempt ended in disaster in 1583, when Gilbert and his ship were lost in a storm. In the following year, Gilbert's half brother, Sir Water Raleigh, having obtained a renewal of the patent, sponsored an expedition that explored the coast of the region that he named \"Virginia.\" Under Raleigh's direction efforts were then made to establish a colony on Roanoke island in 1585 and 1587. The survivors of the first\n\nsettlement on Roanoke returned to England in 1586, but the second group of colonists disappeared without leaving a trace. The failure of the Gilbert and Raleigh ventures made it clear that the tasks they had undertaken were too big for any one colonizer. Within a short time, the trading company had supplanted the individual promoter of colonization.",
+   "passageNo": 3,
+   "passageOpen": false
+  },
+  {
+   "n": 22,
+   "text": "Which of the following best describes the difference between Marcia's mom and Marcia's dad?",
+   "options": [
+    "Mom wants to ban Marcia from using the computer, while dad likes to play video games.",
+    "Mom thinks technology is dangerous, while dad thinks it can be useful.",
+    "Mom cares little about Marcia's future, while dad is very supportive.",
+    "Mom is very strict while Dad is open minded."
+   ],
+   "answer": 1,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": true
+  },
+  {
+   "n": 23,
+   "text": "Which of the following best describes the similarity between Marcia's mom and Marcia's dad?",
+   "options": [
+    "Mom and dad both like technology.",
+    "Mom and dad both think video games are bad.",
+    "Mom and dad both think the internet is dangerous.",
+    "Mom and dad both care about Marcia's wellbeing."
+   ],
+   "answer": 3,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 24,
+   "text": "In paragraph 1, Marcia's mom says, \"It's like having a gun in the house.\" She says this in order to….",
+   "options": [
+    "support the idea that the Internet is dangerous",
+    "reject the claim that guns can be safe if used responsibly",
+    "encourage Marcia's dad to purchase a gun",
+    "explain why the Internet is fun"
+   ],
+   "answer": 0,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 25,
+   "text": "In paragraph 2, Marcia's dad says, \"We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage.\" What does Marcia's dad mean by this?",
+   "options": [
+    "Marcia needs to learn how to use the internet if she wants to have friends in the future.",
+    "Marcia should not stop using the internet because this will seriously slow her learning.",
+    "If a person's ability to use the internet becomes important in the future, Marcia will be at a loss.",
+    "If Marcia does not learn to use the internet on her own, then she will never learn to recognize its dangers"
+   ],
+   "answer": 2,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 26,
+   "text": "As used in the passage, the word ban means…………….",
+   "options": [
+    "prohibit",
+    "use",
+    "allow",
+    "disagree"
+   ],
+   "answer": 0,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 27,
+   "text": "Marcia's mom can best be described as ………………………",
+   "options": [
+    "ridiculous",
+    "careful",
+    "cruel",
+    "rude"
+   ],
+   "answer": 1,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 28,
+   "text": "Marcia's dad can best be described as ………………",
+   "options": [
+    "shameless",
+    "irresponsible",
+    "wild",
+    "reasonable"
+   ],
+   "answer": 3,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 29,
+   "text": "In paragraph 2, Marcia's dad says, \"Finally, I think Marcia needs a cell phone.\" Given what you know about Marcia’s mom’s concerns, what is the best reason Marcia's dad can provide to convince Marcia's mom that Marcia needs a cell phone?",
+   "options": [
+    "Marcia can use her cell phone to talk to her friends, instead of needing to borrow one of ours.",
+    "Having a cell phone will teach Marcia how to use new technology.",
+    "Because all of her friends have one, it would be unfair to disallow Marcia to have a cell phone.",
+    "If Marcia's is in trouble she can use her cell phone to call for help."
+   ],
+   "answer": 3,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 30,
+   "text": "Which of the following describes a level of game play that Marcia' dad would disapprove of?",
+   "options": [
+    "On Saturday, Marcia plays video games all evening. The next day, she wakes up early and goes for a walk through the woods near her house. When her friend calls Marcia, they talk about the what they are going to wear to school on Monday.",
+    "Marcia plays video games for an hour or two. Then she eats lunch and meets her friends at the skating rink. That night, Marcia and her friends go to see a movie.",
+    "Marcia plays video games all morning. When her friends ask her to come play outside, Marcia tells them that she is too busy and continues to play.",
+    "Marcia plays video games for an hour every day for five days straight. During these days, she does not watch any TV."
+   ],
+   "answer": 2,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 31,
+   "text": "Which of the following would be the best way for Marcia to change the way her mom thinks about technology?",
+   "options": [
+    "Read her a newspaper article that talks about the importance of technology.",
+    "Provide her an instruction manual detailing how the latest cell phone functions.",
+    "Take her to the library and show her the top five most popular internet websites.",
+    "Spend the weekend playing video games with her."
+   ],
+   "answer": 0,
+   "passage": "Marcia says that all of her friends have a cell phone, but Marcia’s mom doesn't want to buy her one. Marcia's mom doesn't want Marcia to play video games\n\neither. What is more, the Internet scares her. Marcia's mom says, “If Marcia has a cell phone, how do we know whom she is talking to? Video games are bad for you. The Internet is dangerous and uncontrolled. It’s like having a gun in the house. We should just ban her from using the computer, and I'm not buying her a cell phone until she is eighteen. This is the only way we can be sure that Marcia is safe.\" Marcia’s dad disagrees with Marcia's mom. Although he agrees that there are some dangers to it, he likes the Internet, and finds it to be very useful. “The trouble is,” he says, “We just can’t stop Marcia from using the Internet, as this would put her at a disadvantage. What is more, I like video games. I think that, when played in moderation, they are fun. Obviously, it is not good to play them without restraint or self-control. Finally, I think Marcia needs a cell phone. We can’t take these things away.”",
+   "passageNo": 4,
+   "passageOpen": false
+  },
+  {
+   "n": 32,
+   "text": "Joseph Pulitzer came to America because………………….",
+   "options": [
+    "he was with his parents",
+    "he wanted to be a journalist",
+    "Hungary was being attacked by Austria",
+    "the text does not say."
+   ],
+   "answer": 3,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": true
+  },
+  {
+   "n": 33,
+   "text": "As well as writing for newspapers……………………..",
+   "options": [
+    "Joseph Pulitzer wrote the Superman stories.",
+    "was the boss of some newspapers.",
+    "won prizes for press photography.",
+    "worked in the mid-west."
+   ],
+   "answer": 1,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  },
+  {
+   "n": 34,
+   "text": "The text tells us that Joseph Pulitzer ………………………",
+   "options": [
+    "became a patriotic American.",
+    "later became a member of Columbia University.",
+    "was one of the richest men in New York.",
+    "worked very hard."
+   ],
+   "answer": 3,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  },
+  {
+   "n": 35,
+   "text": "The prize is worth………………………….",
+   "options": [
+    "$500.",
+    "a gold medal.",
+    "more in prestige than money.",
+    "a job with a good newspaper."
+   ],
+   "answer": 2,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  },
+  {
+   "n": 36,
+   "text": "Pulitzer became an American citizen………………………",
+   "options": [
+    "twenty years after he arrived in the United States.",
+    "in 1867.",
+    "after contributing $1 million to a university",
+    "when he was 17 years old."
+   ],
+   "answer": 1,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  },
+  {
+   "n": 37,
+   "text": "What did the New York World not do?",
+   "options": [
+    "Investigate wrongdoing by public officials.",
+    "Establish a famous prize for journalism.",
+    "Probably provide a model for a famous fictional newspaper.",
+    "Stand up for the common people."
+   ],
+   "answer": 1,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  },
+  {
+   "n": 38,
+   "text": "The Pulitzer prizes are for……………………………",
+   "options": [
+    "feature writing and criticism.",
+    "press photography and commentary.",
+    "high quality journalism.",
+    "All of the above."
+   ],
+   "answer": 3,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  },
+  {
+   "n": 39,
+   "text": "This article is about……………………",
+   "options": [
+    "journalism in America.",
+    "the life of Joseph Pulitzer.",
+    "the Pulitzer prize.",
+    "B and C together."
+   ],
+   "answer": 3,
+   "passage": "Joseph Pulitzer was born in 1847 in Makó, Hungary. He emigrated to the United States when he was seventeen years old, and was naturalized on his twentieth birthday. He spent his career in journalism working in the mid-west and New York. From 1871 he was also the owner or part-owner of many newspapers. His most famous newspaper was the New York World (which many believe was the model for the Daily Planet of the Superman stories). The World campaigned against corruption, and exposed many scandals. It was also a strong supporter of the rights of the working man. In later life, Joseph Pulitzer collapsed from overwork, and lost his sight. He became dedicated to improving the quality of journalism in America, and donated\n\n$1 million to Columbia University to found a school of journalism. However, his most significant contribution was the establishment of the Pulitzer prizes in his will. These prizes for excellence in journalism have been given every year since 1917 by Columbia University. Since 1942 there have been extra categories for press photography, and later still for criticism, feature writing and commentary. The prize was originally for $500, but today the winners of the prize receive a gold medal. However, the real value of the prize is that it confirms that the journalist who has received the award is the best American journalist of the year - a fact that is worth much more than $500 to the journalist and to the newspaper that employs him or her.",
+   "passageNo": 5,
+   "passageOpen": false
+  }
+ ]
+}

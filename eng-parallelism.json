@@ -1,0 +1,206 @@
+{
+ "id": "parallelism",
+ "title": "Parallelism",
+ "questions": [
+  {
+   "n": 1,
+   "text": "Jacques Cousteau was an adventurer, explorer, and educated people.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Jacques Cousteau was an adventurer, explorer, and educator."
+  },
+  {
+   "n": 2,
+   "text": "He will be remembered not only as a pioneer but also he was an environmentalist of great influence.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: He will be remembered not only as a pioneer but also as an environmentalist of great influence."
+  },
+  {
+   "n": 3,
+   "text": "His love for the sea led him to devote his life to research, protecting, photographing, and writing about it.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: His love for the sea led him to devote his life to researching, protecting, photographing, and writing about it."
+  },
+  {
+   "n": 4,
+   "text": "His passion for the world’s oceans made him an environmentalist, inventive, and a romantic.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: His passion for the world’s oceans made him an environmentalist, an inventor, and a romantic."
+  },
+  {
+   "n": 5,
+   "text": "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helped start the first human undersea colonies.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: He is credited with co-inventing scuba gear, developing a bathyscaphe, and helping to start the first human undersea colonies."
+  },
+  {
+   "n": 6,
+   "text": "Cousteau also helped invent skin-diving gear that freed divers from air hoses and to allow them to float at will.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowed them to float at will."
+  },
+  {
+   "n": 7,
+   "text": "His famous boat, the Calypso, was not only his transportation but also giving him a marine laboratory for experiments.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: His famous boat, the Calypso, not only transported him but also provided him with a marine laboratory for experiments."
+  },
+  {
+   "n": 8,
+   "text": "He not only was a filmmaker who created many documentaries but also the author of countless books.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "n": 9,
+   "text": "His famous adventures included unearthing an ancient Greek shipwreck and photography of Antarctica’s underwater ice sculptures.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: His famous adventures included unearthing an ancient Greek shipwreck and photographing Antarctica’s underwater ice sculptures."
+  },
+  {
+   "n": 10,
+   "text": "Millions recognized Cousteau, who was thin, bespectacled, and he wore a red cap.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Millions recognized Cousteau, who was thin, wore glasses, and wore a red cap."
+  },
+  {
+   "n": 11,
+   "text": "Cousteau was born in 1910, and his death occurred in 1997.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Cousteau was born in 1910 and died in 1997."
+  },
+  {
+   "n": 12,
+   "text": "Although he was a sickly child, he liked going to the beach, swimming, and to dive.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Although he was a sickly child, he liked going to the beach, swimming, and diving."
+  },
+  {
+   "n": 13,
+   "text": "He started out aiming for the skies in naval aviation school but ending up in the water.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: He started out aiming for the skies in naval aviation school but ended up in the water."
+  },
+  {
+   "n": 14,
+   "text": "He was honored both with France’s Legion of Honor for his military service and forty Emmy nominations for his documentaries.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: He was honored both with France’s Legion of Honor for his military service and with forty Emmy nominations for his documentaries."
+  },
+  {
+   "n": 15,
+   "text": "In his eighties he gave up diving, but he did not give up his mission to protect the sea for future generations.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "n": 16,
+   "text": "To preserve the oceans for future generations was as important to him as teaching people.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Preserving the oceans for future generations was as important to him as teaching people."
+  },
+  {
+   "n": 17,
+   "text": "Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and with informing people everywhere.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and informing people everywhere."
+  },
+  {
+   "n": 18,
+   "text": "He was not only beloved in France but also the subject of American songs such as John Denver’s “Calypso.”",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: He was not only beloved in France but also celebrated in American songs such as John Denver’s “Calypso.”"
+  },
+  {
+   "n": 19,
+   "text": "Cousteau’s films and what he believed influenced people of all ages.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 1,
+   "why": "التصحيح: Cousteau’s films and his beliefs influenced people of all ages."
+  },
+  {
+   "n": 20,
+   "text": "He brought the mystery and beauty of the sea into the lives of even those who were landlocked.",
+   "options": [
+    "P",
+    "NP"
+   ],
+   "answer": 0,
+   "why": ""
+  }
+ ]
+}

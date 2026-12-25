@@ -1,0 +1,216 @@
+{
+ "id": "types-of-sentences",
+ "title": "Types of sentences",
+ "video": "https://youtu.be/5YdSDrElmKM?si=1q2FlIkUOWG4jRKE",
+ "questions": [
+  {
+   "n": 1,
+   "text": "The Titanic, a British passenger liner, began its maiden voyage from England to New York on April 10, 1912.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 2,
+   "text": "It was the largest and most luxurious ship ever built, and it carried 2,227 passengers and crew members.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "text": "The ship was described as a floating palace, and because its hull included a complicated system of watertight compartments, it was also declared to be “practically unsinkable.”",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 4,
+   "text": "After three days of calm, clear weather at sea, the captain received seven warnings of ice in the area.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 5,
+   "text": "At 11:40 p.m. on April 14, lookouts in the ship’s crow’s nest saw an iceberg directly in the vessel’s path, but it was too late to change course.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "text": "The Titanic struck the iceberg in the North Atlantic Ocean.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "text": "Because the ship was supposedly unsinkable, it carried only twenty lifeboats.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 8,
+   "text": "Women and children were first to board the lifeboats, which offered room for only about half of the people aboard.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 9,
+   "text": "Water poured into the ship, and by 1:15 a.m., its bow sank.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "text": "At 2:17 a.m., as the stern rose almost vertically into the air, the lights finally flickered and went out.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 11,
+   "text": "At 2:18 a.m. on April 15, the sinking ship broke in two, and at 2:20 a.m., it disappeared beneath the waves.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "text": "Those who did not drown froze to death in the icy water.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 13,
+   "text": "The disaster claimed 1,522 lives; 705 people were rescued.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "text": "After this tragedy occurred, new agreements revised lifeboat standards and created the International Ice Patrol in North Atlantic sea lanes.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 15,
+   "text": "Immediately, people began talking about ways to find the Titanic and raise it to the surface.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "text": "Several subsequent expeditions sent cameras, lights, and manned submarines down to the eerie scene, where they explored and photographed the rusted wreckage and collected artifacts from it.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 17,
+   "text": "The photos revealed that the iceberg ripped a hole in six of the watertight compartments; the ship might have survived if only four of its compartments had been ruptured.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 18,
+   "text": "In 1996, when researchers tried to salvage a section of the ship’s hull by raising it to the surface with balloons, a storm caused the lines to break, and the piece fell back to the bottom of the sea.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 19,
+   "text": "The ship is deteriorating rapidly in its saltwater grave, and it will eventually melt into the floor of the sea.",
+   "options": [
+    "Simple",
+    "Compound",
+    "Complex",
+    "Compound-Complex"
+   ],
+   "answer": 1
+  }
+ ]
+}

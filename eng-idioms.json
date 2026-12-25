@@ -1,0 +1,392 @@
+{
+ "id": "idioms",
+ "title": "Idioms",
+ "video": null,
+ "questions": [
+  {
+   "n": 1,
+   "text": "Have you tried this ice cream? It's the bee's knees; it really is. The meaning of the underlined idiom is",
+   "options": [
+    "it is disgusting",
+    "the portion is tiny",
+    "it is the best",
+    "it is very rare"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "text": "Emma used to get butterflies in her stomach before school exams. The meaning of the underlined idiom is",
+   "options": [
+    "she was nervous",
+    "she was cheating",
+    "she ate bugs",
+    "she wore a shirt with butterflies"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "text": "Your worries have nothing to do with the new proposal. Stop beating around the bush, and take you decision. The meaning of the underlined idiom is",
+   "options": [
+    "leaving me",
+    "going to the forest",
+    "being angry",
+    "avoiding the problem"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 4,
+   "text": "John decided not to buy the new car; it would cost an arm and a leg. The meaning of the underlined idiom is",
+   "options": [
+    "He had an accident",
+    "the car is very expensive",
+    "He needed a surgery",
+    "He regretted buying the car"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "text": "The boss sent me on a wild goose chase that wasted half the day. The meaning of the underlined idiom is",
+   "options": [
+    "Trying to settle a deal",
+    "running around in circles",
+    "a pointless activity",
+    "chasing a thief"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 6,
+   "text": "“My first stage performance is scheduled for tonight.” “Well, break a leg!” The meaning of the underlined idiom is",
+   "options": [
+    "you need a surgery",
+    "do your best",
+    "I don't like you",
+    "you are careless"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 7,
+   "text": "The twins were both feeling under the weather today, so they stayed home from school. The meaning of the underlined idiom is",
+   "options": [
+    "sick",
+    "cold",
+    "sad",
+    "lazy"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "text": "The operator told me to hang up and wait for a moment. The meaning of the underlined idiom is",
+   "options": [
+    "leave the office          b-have a seat",
+    "relax",
+    "end the phone call"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 9,
+   "text": "This coffee machine is out of order so don't put any coins in it. The meaning of the underlined idiom is",
+   "options": [
+    "not organized",
+    "doesn't work",
+    "high-priced",
+    "outside"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "text": "Be careful if you take the car because refueling points along that route are few and far between. The meaning of the underlined idiom is",
+   "options": [
+    "not allowed",
+    "rare",
+    "very common",
+    "miles away"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "text": "When the time was up, the teacher told the students to put down their pencils and hand in their tests. The meaning of the underlined idiom is",
+   "options": [
+    "ended",
+    "repeated",
+    "increased",
+    "decreased"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 12,
+   "text": "We left the party and I wanted to call it a night, but Martha invited people back for coffee. The meaning of the underlined idiom is",
+   "options": [
+    "end the relationship with people",
+    "stay for the night",
+    "ask them to stay for another night",
+    "leave and go to bed"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 13,
+   "text": "I understand that everybody wants to try driving, but you will have to take turns. The meaning of the underlined idiom is",
+   "options": [
+    "stand in a line",
+    "drive slowly",
+    "alternate",
+    "respect each other"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 14,
+   "text": "Anyone who thinks this explanation sounds radical needs to brush up on economics. The meaning of the underlined idiom is",
+   "options": [
+    "forget about",
+    "clean",
+    "major in",
+    "review"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 15,
+   "text": "We've sunk too much time and money into this project as it is, so starting again from scratch is out of the question. The meaning of the underlined idiom is",
+   "options": [
+    "probable",
+    "impossible",
+    "needs explanation",
+    "easy to understand"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "text": "We'll get some back-up out here and you'll be on your way to hospital in no time at all. The meaning of the underlined idiom is",
+   "options": [
+    "very slowly",
+    "busily",
+    "very quickly",
+    "wisely"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 17,
+   "text": "After his heart attack, Jim had to cut down on his sugar intake. The meaning of the underlined idiom is",
+   "options": [
+    "chop the sugar cane",
+    "eat dessert",
+    "have a surgery",
+    "reduce sugar"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 18,
+   "text": "My son goes to school and he knows many poems by heart. The meaning of the underlined idiom is",
+   "options": [
+    "by memorizing",
+    "emotionally",
+    "sadly",
+    "in a happy way"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 19,
+   "text": "Robert felt very ill at ease waiting for the results of his final exams. The meaning of the underlined idiom is",
+   "options": [
+    "frightened",
+    "sick",
+    "easygoing",
+    "worried"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 20,
+   "text": "The manager warned his young players not to get carried away by the emotion of the occasion. The meaning of the underlined idiom is",
+   "options": [
+    "transported",
+    "greatly affected",
+    "feel indifferent",
+    "get furious"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 21,
+   "text": "It stands to reason that she wouldn't want them to find out about her personal problems. The meaning of the underlined idiom is",
+   "options": [
+    "it is crazy",
+    "it is impossible",
+    "it is unjustified",
+    "it is logical"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 22,
+   "text": "John is very careful about what he eats so it's only once in a blue moon he eats fast food. The meaning of the underlined idiom is",
+   "options": [
+    "infrequently",
+    "many times",
+    "in a spaceship",
+    "at night"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "text": "Most fire investigations are pretty cut and dried, but this one has left more questions than answers. The meaning of the underlined idiom is",
+   "options": [
+    "full of blood scenes",
+    "interesting",
+    "predictable",
+    "scary"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 24,
+   "text": "If Tommy doesn't have his way, he'll start throwing a tantrum that could last all day. The meaning of the underlined idiom is",
+   "options": [
+    "leave the house",
+    "do his best",
+    "do as he wishes",
+    "take a decision"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "text": "What that one 2008 paper did was to send hundreds of people off on a wild-goose chase, in my opinion. The meaning of the underlined idiom is",
+   "options": [
+    "goose chase, in my opinion. The meaning of the underlined idiom is",
+    "Trying to settle a deal",
+    "running around in circles",
+    "a pointless activity",
+    "chasing a thief"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "text": "I was a bit under the weather yesterday, but I'm feeling much better today. The meaning of the underlined idiom is",
+   "options": [
+    "sick",
+    "cold",
+    "sad",
+    "lazy"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 27,
+   "text": "There are some other mental health services in the city, but they are few and far between. The meaning of the underlined idiom is",
+   "options": [
+    "not allowed",
+    "rare",
+    "very common",
+    "miles away"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "text": "We’ve done really well today; we’re all tired, so let’s call it a day. The meaning of the underlined idiom is",
+   "options": [
+    "end the relationship with people",
+    "stay for the rest of the day",
+    "call someone during the day",
+    "stop working"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 29,
+   "text": "It would be a good idea to brush up on the content and, maybe, check to see if there have been any updates. The meaning of the underlined idiom is",
+   "options": [
+    "forget about",
+    "clean",
+    "major in",
+    "review"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 30,
+   "text": "My parents said a trip to Europe is out of the question until I’m 18 years old. The meaning of the underlined idiom is",
+   "options": [
+    "probable",
+    "impossible",
+    "needs explanation",
+    "easy to understand"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "text": "You may want to cut back on hiring for a while until cash flows improve again. The meaning of the underlined idiom is",
+   "options": [
+    "go back",
+    "have back injury",
+    "need a surgery",
+    "reduce"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 32,
+   "text": "The boy was ill at ease in the presence of the headmaster. The meaning of the underlined idiom is",
+   "options": [
+    "frightened",
+    "sick",
+    "easygoing",
+    "worried"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 33,
+   "text": "We have to think positively and act positively rather than be carried away with despair. The meaning of the underlined idiom is",
+   "options": [
+    "transported",
+    "greatly affected",
+    "feel indifferent",
+    "be furious"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 34,
+   "text": "If 20 percent of the earth's population has 80 percent of its resources, then it stands to reason that 80 percent of the population has only 20 percent of the resources. The meaning of the underlined idiom is",
+   "options": [
+    "it is crazy",
+    "it is impossible",
+    "it is unjustified",
+    "it is logical"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 35,
+   "text": "He thought the case was cut and dried, but the jury surprised him with a not-guilty verdict. The meaning of the underlined idiom is",
+   "options": [
+    "full of blood scenes",
+    "interesting",
+    "predictable",
+    "scary"
+   ],
+   "answer": 2
+  }
+ ]
+}
