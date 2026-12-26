@@ -193,35 +193,41 @@
     quiz.parentNode.insertBefore(toolsBar, quiz);
   }
 
-  /* Inject Custom Mock Exam (#6), Reset Current Section, and Reset Subject Progress tiles into .links-strip-inner */
-  var linksInner = document.querySelector('.links-strip-inner');
-  if (linksInner) {
-    var mockTile = el('button', 'mock-tile');
-    mockTile.type = 'button';
-    mockTile.id = 'mockBtn';
-    mockTile.setAttribute('aria-haspopup', 'dialog');
-    mockTile.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>' +
-      '<span class="link-tile-t" dir="rtl">امتحان عشوائي شامل</span>' +
-      '<span class="link-tile-s" dir="rtl">25 أو 50 سؤال من كل الأجزاء</span>';
+  /* Inject Custom Mock Exam (#6), Reset Current Section, and Reset Subject Progress buttons into .toolbar */
+  var toolbarEl = document.querySelector('.toolbar');
+  if (toolbarEl) {
+    var tbActions = el('div', 'tb-actions');
+    tbActions.setAttribute('dir', 'rtl');
+    tbActions.setAttribute('role', 'group');
+    tbActions.setAttribute('aria-label', 'أدوات الامتحان وإعادة الضبط');
 
-    var resetSecTile = el('button', 'reset-sec-tile');
-    resetSecTile.type = 'button';
-    resetSecTile.id = 'resetSectionBtn';
-    resetSecTile.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>' +
-      '<span class="link-tile-t" dir="rtl">مسح إجابات القسم الحالي</span>' +
-      '<span class="link-tile-s" dir="rtl">تصفير القسم المفتوح فقط</span>';
+    var mockBtnEl = el('button', 'tb-act-btn tb-mock');
+    mockBtnEl.type = 'button';
+    mockBtnEl.id = 'mockBtn';
+    mockBtnEl.setAttribute('aria-haspopup', 'dialog');
+    mockBtnEl.setAttribute('title', 'إنشاء امتحان عشوائي شامل (25 أو 50 سؤال)');
+    mockBtnEl.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>' +
+      '<span>امتحان عشوائي</span>';
 
-    var resetSubjTile = el('button', 'reset-subj-tile');
-    resetSubjTile.type = 'button';
-    resetSubjTile.id = 'resetSubjectBtn';
-    resetSubjTile.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>' +
-      '<span class="link-tile-t" dir="rtl">مسح تقدم المادة</span>' +
-      '<span class="link-tile-s" dir="rtl">تصفير إجابات كل الأقسام</span>';
+    var resetSecBtnEl = el('button', 'tb-act-btn tb-reset-sec');
+    resetSecBtnEl.type = 'button';
+    resetSecBtnEl.id = 'resetSectionBtn';
+    resetSecBtnEl.setAttribute('title', 'مسح إجابات القسم المفتوح حاليًا فقط');
+    resetSecBtnEl.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>' +
+      '<span>مسح إجابات القسم الحالي</span>';
 
-    linksInner.append(mockTile, resetSecTile, resetSubjTile);
+    var resetSubjBtnEl = el('button', 'tb-act-btn tb-reset-subj');
+    resetSubjBtnEl.type = 'button';
+    resetSubjBtnEl.id = 'resetSubjectBtn';
+    resetSubjBtnEl.setAttribute('title', 'مسح تقدم وإجابات كل أقسام المادة');
+    resetSubjBtnEl.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>' +
+      '<span>مسح تقدم المادة</span>';
+
+    tbActions.append(mockBtnEl, resetSecBtnEl, resetSubjBtnEl);
+    toolbarEl.append(tbActions);
   }
 
   /* Question Navigator Modal (#2) */
