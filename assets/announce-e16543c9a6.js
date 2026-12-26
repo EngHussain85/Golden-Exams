@@ -196,15 +196,16 @@
       stack.appendChild(createCard({
         storageKey: MSG_2_KEY,
         extraClass: 'gx-ann-2',
-        badge: '💬 رأيك في التحديث والمنصة',
-        ariaLabel: 'رسالة طلب رأيك في المنصة والتحديث الأخير',
+        badge: '💬 رأيك يهمني',
+        ariaLabel: 'رسالة طلب رأيك في التحديث والمنصة',
         bodyHtml:
-          '<p class="gx-ann-lead">يا ريت تقولي رأيك في آخر Update وفي المنصة بشكل عام ✨</p>' +
-          '<p>لو عندك أي اقتراح أو رأي تقدر تكلمني تليجرام في أي وقت، أو تقوله بشكل مجهول عن طريق لينك صارحني:</p>' +
+          '<p class="gx-ann-lead">رأيك في التحديث في المنصة؟</p>' +
+          '<p>أتمنى يكون آخر أبديت خلى المنصة أخف وأسرع، وأضاف مزايا تساعدك في استخدامها ومذاكرتك.</p>' +
+          '<p>ولو عندك أي اقتراح تاني تقدر تبلغني بيه عشان نوصلها لأحسن شكل ممكن لدفعتنا وللدفعات الجاية.</p>' +
           '<div class="gx-ann-actions">' +
             '<a class="gx-ann-btn gx-ann-btn-sarhny" href="https://sarhny.com/en/hussain_spider" target="_blank" rel="noopener noreferrer">' +
               '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>' +
-              '<span>صارحني (رسالة مجهولة)</span>' +
+              '<span>رسالة مجهولة</span>' +
             '</a>' +
             '<a class="gx-ann-btn gx-ann-btn-tg" href="https://t.me/EngHussain85" target="_blank" rel="noopener noreferrer">' +
               '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 4.3 18.4 20c-.24 1.1-.87 1.37-1.76.85l-4.87-3.59-2.35 2.26c-.26.26-.48.48-.98.48l.35-4.96 9.02-8.15c.39-.35-.08-.55-.61-.2L6.05 13.7l-4.77-1.5c-1.04-.33-1.06-1.04.22-1.54L20.16 3.3c.86-.32 1.61.2 1.44 1Z"/></svg>' +
