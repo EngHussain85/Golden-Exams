@@ -136,12 +136,18 @@ function networkFirst(req, e, doc) {
 
   e.respondWith(net.then(function (res) {
     if (res) return res;
-    return caches.match(req).then(function (hit) {
+    return caches.match(req, { ignoreSearch: true }).then(function (hit) {
       if (hit) return hit;
-      if (!doc) return empty504();
-      return caches.match('/').then(function (root) {
-        return root || offlineDocument();
-      }).catch(function () { return offlineDocument(); });
+      var altPath = /\.html$/.test(new URL(req.url).pathname)
+        ? new URL(req.url).pathname.replace(/\.html$/, '')
+        : new URL(req.url).pathname + '.html';
+      return caches.match(altPath, { ignoreSearch: true }).then(function (altHit) {
+        if (altHit) return altHit;
+        if (!doc) return empty504();
+        return caches.match('/', { ignoreSearch: true }).then(function (root) {
+          return root || offlineDocument();
+        }).catch(function () { return offlineDocument(); });
+      });
     }).catch(function () { return doc ? offlineDocument() : empty504(); });
   }));
 
