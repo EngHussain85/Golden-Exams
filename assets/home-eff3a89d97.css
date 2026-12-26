@@ -484,14 +484,14 @@ html.light-mode .install-btn,body.light-mode .install-btn{color:#0f172a;border-c
 .home-theme-btn{gap:6px;height:36px;padding:0 14px;font-size:12.5px;border:1px solid rgba(125,211,252,.38);background:rgba(10,22,40,.82);color:#e2e8f0;box-shadow:0 8px 20px -10px rgba(2,6,23,.85)}
 .home-theme-btn:hover{transform:translateY(-1px);border-color:rgba(251,191,36,.8);color:#fff}
 .home-theme-btn:focus-visible,.home-sarhny-btn:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
-.home-sarhny-btn{gap:4px;height:25px;padding:0 9px;font-size:10px;border:1px solid rgba(196,181,253,.42);background:linear-gradient(135deg,rgba(91,33,182,.68),rgba(49,46,129,.8));color:#f5f3ff;box-shadow:0 6px 16px -8px rgba(109,40,217,.7)}
-.home-sarhny-btn svg{width:11px;height:11px;flex:0 0 auto;color:#ddd6fe}
-.home-sarhny-btn:hover{transform:translateY(-1px);border-color:rgba(216,180,254,.92);background:linear-gradient(135deg,rgba(109,40,217,.88),rgba(67,56,202,.92));color:#fff;box-shadow:0 10px 20px -8px rgba(139,92,246,.85)}
+.home-sarhny-btn{gap:5px;min-height:31px;padding:5px 12px;font-size:11.5px;line-height:1.25;border:1px solid rgba(196,181,253,.44);background:linear-gradient(135deg,rgba(91,33,182,.72),rgba(49,46,129,.84));color:#f5f3ff;box-shadow:0 7px 18px -8px rgba(109,40,217,.74)}
+.home-sarhny-btn svg{width:13.5px;height:13.5px;flex:0 0 auto;color:#ddd6fe}
+.home-sarhny-btn:hover{transform:translateY(-1px);border-color:rgba(216,180,254,.92);background:linear-gradient(135deg,rgba(109,40,217,.88),rgba(67,56,202,.92));color:#fff;box-shadow:0 10px 22px -8px rgba(139,92,246,.85)}
 @media(max-width:560px){
   .hero-corner-bar{bottom:11px;left:12px;right:12px;gap:8px}
   .home-theme-btn{height:34px;padding:0 11px;font-size:11.5px;gap:5px}
-  .home-sarhny-btn{height:23px;padding:0 8px;font-size:9.5px;gap:4px}
-  .home-sarhny-btn svg{width:10px;height:10px}
+  .home-sarhny-btn{min-height:29px;padding:5px 10px;font-size:10.5px;gap:4px;max-width:calc(100% - 86px);white-space:normal;text-align:center}
+  .home-sarhny-btn svg{width:12px;height:12px}
 }
 @media(max-width:480px){
   .site-top{padding:7px 14px!important}
