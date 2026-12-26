@@ -182,7 +182,7 @@
       stack.appendChild(createCard({
         storageKey: MSG_1_KEY,
         extraClass: 'gx-ann-1',
-        badge: '🤍 أستأذنك ثواني من وقتك',
+        badge: 'أستأذنك من وقتك 🤍',
         ariaLabel: 'رسالة دعاء من م. حسين',
         bodyHtml:
           '<p>بما إنك بتذاكر من مشروعي، يا ريت تدعيلي إن ربنا يسهّل عليا امتحاناتي ويحفظلي أهلي.</p>' +
@@ -195,7 +195,7 @@
       stack.appendChild(createCard({
         storageKey: MSG_2_KEY,
         extraClass: 'gx-ann-2',
-        badge: '💬 رأيك في آخر تحديث للمنصة؟',
+        badge: 'رأيك في آخر تحديث للمنصة؟',
         ariaLabel: 'رسالة طلب رأيك في التحديث والمنصة',
         bodyHtml:
           '<p>أتمنى يكون آخر أبديت خلى المنصة أخف وأسرع، وأضاف مزايا تساعدك في استخدامها ومذاكرتك.</p>' +
