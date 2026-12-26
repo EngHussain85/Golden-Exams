@@ -1,7 +1,7 @@
 {
   "name": "Golden Exams",
   "short_name": "Golden Exams",
-  "description": "Golden Exams - practice tests and study material for the faculty subjects, by Eng. Hussain Spider.",
+  "description": "Golden Exams - practice tests and study material for FCI Assiut subjects, by Eng. Hussain Spider.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -31,6 +31,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "/icon-any-1024-v2.png",

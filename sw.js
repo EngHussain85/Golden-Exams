@@ -1,23 +1,20 @@
-/* Golden Exams service worker.
-   Every branch always answers with a Response: a failed request must never come back as
-   undefined, or the browser drops the asset and the page renders without its CSS.
-   Pages, exam JSON, figures and CSS/JS come from the network first (8s timeout) with the
-   cache as the offline fallback, so a redeploy shows on the first load.
-   Icons and fonts are cache-first but revalidated in the background.
-   No clients.claim(): a new version takes over on the next navigation, so the page never
-   reloads itself under the user. Bump CACHE on every deploy. */
-var CACHE = 'golden-exams-v6';
-var NET_TIMEOUT = 8000;
+/* Golden Exams Service Worker v7
+   - Cache-First (zero network wait) for hashed /assets/* files & fonts
+   - Cache-First with background revalidation (SWR) for images & icons
+   - Fast Network-First (3.5s timeout) with cache fallback for HTML pages & JSON exam banks
+   - Supports CACHE_URLS message for per-subject "Download for Offline Use" */
+var CACHE = 'golden-exams-v7';
+var NET_TIMEOUT = 3500;
 
 var OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' +
   '<meta name="viewport" content="width=device-width,initial-scale=1">' +
-  '<title>مفيش اتصال</title><style>' +
+  '<title>مفيش اتصال — Golden Exams</title><style>' +
   'html,body{margin:0;height:100%;background:#0b1020;color:#e8ecf8;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}' +
   'main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}' +
   'h1{font-size:1.5rem;margin:0 0 10px}p{margin:0 0 22px;color:#9aa6c4;line-height:1.7}' +
   'button{font:inherit;font-weight:700;color:#0b1020;background:#e8c46a;border:0;border-radius:12px;padding:12px 28px;cursor:pointer}' +
   '</style></head><body><main><h1>مفيش اتصال بالإنترنت</h1>' +
-  '<p>الصفحة محتاجة الشبكة عشان تفتح. رجّع النت واضغط تحديث.</p>' +
+  '<p>الصفحة دي مش محفوظة أوفلاين لسه. رجّع النت واضغط تحديث، أو استخدم زرار «تحميل المادة أوفلاين».</p>' +
   '<button onclick="location.reload()">تحديث</button></main></body></html>';
 
 self.addEventListener('install', function () { self.skipWaiting(); });
@@ -30,6 +27,26 @@ self.addEventListener('activate', function (e) {
   );
 });
 
+self.addEventListener('message', function (e) {
+  var data = e.data || {};
+  if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) {
+    var port = e.ports && e.ports[0];
+    e.waitUntil(
+      caches.open(CACHE).then(function (cache) {
+        return Promise.all(data.urls.map(function (u) {
+          return fetch(u).then(function (res) {
+            if (res && res.ok) return cache.put(u, res);
+          }).catch(function () {});
+        }));
+      }).then(function () {
+        if (port) port.postMessage({ ok: true });
+      }).catch(function () {
+        if (port) port.postMessage({ ok: false });
+      })
+    );
+  }
+});
+
 function isDocument(req, url) {
   if (req.mode === 'navigate') return true;
   var acc = req.headers.get('accept') || '';
@@ -37,10 +54,12 @@ function isDocument(req, url) {
   return url.pathname === '/' || /\.html$/.test(url.pathname) || /\.webmanifest$/.test(url.pathname);
 }
 
-/* Anything that changes when the site is redeployed: exam data, figures, styles, scripts. */
-function isFresh(url) {
-  return /\.json$/.test(url.pathname) ||
-    /\.(webp|png|jpg|jpeg|svg|gif|ico|css|js|woff|woff2|ttf)$/.test(url.pathname);
+function isImmutableAsset(url) {
+  return url.pathname.indexOf('/assets/') === 0;
+}
+
+function isImage(url) {
+  return /\.(webp|png|jpg|jpeg|svg|gif|ico)$/.test(url.pathname);
 }
 
 function putInCache(req, res) {
@@ -64,17 +83,44 @@ function timedFetch(req) {
 }
 
 function offlineDocument() {
-  return new Response(OFFLINE_HTML, {
-    status: 200,
-    headers: { 'Content-Type': 'text/html; charset=utf-8' }
-  });
+  return new Response(OFFLINE_HTML, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
 function empty504() {
   return new Response('', { status: 504, statusText: 'offline' });
 }
 
-/* Network first, cache second, a real Response last. Never resolves to undefined. */
+/* Pure Cache-First for content-hashed /assets/* */
+function cacheFirstStrict(req, e) {
+  e.respondWith(
+    caches.match(req).then(function (hit) {
+      if (hit) return hit;
+      return fetch(req).then(function (res) {
+        if (res && res.ok) e.waitUntil(putInCache(req, res.clone()));
+        return res || empty504();
+      }).catch(function () { return empty504(); });
+    }).catch(function () { return empty504(); })
+  );
+}
+
+/* Cache-First with background refresh (SWR) for images */
+function staleWhileRevalidate(req, e) {
+  e.respondWith(
+    caches.match(req).then(function (hit) {
+      var net = fetch(req).then(function (res) {
+        if (res && res.ok) putInCache(req, res.clone());
+        return res;
+      }).catch(function () { return null; });
+      if (hit) {
+        e.waitUntil(net);
+        return hit;
+      }
+      return net.then(function (res) { return res || empty504(); });
+    }).catch(function () { return empty504(); })
+  );
+}
+
+/* Fast Network-First (3.5s) with cache fallback for HTML & JSON */
 function networkFirst(req, e, doc) {
   var writes = null;
   var net = timedFetch(req).then(function (res) {
@@ -96,35 +142,10 @@ function networkFirst(req, e, doc) {
       return caches.match('/').then(function (root) {
         return root || offlineDocument();
       }).catch(function () { return offlineDocument(); });
-    }).catch(function () {
-      return doc ? offlineDocument() : empty504();
-    });
+    }).catch(function () { return doc ? offlineDocument() : empty504(); });
   }));
 
   e.waitUntil(net.then(function () { return writes; }).catch(function () {}));
-}
-
-/* Cache first with a background refresh. Always a Response, never undefined. */
-function cacheFirst(req, e) {
-  var writes = null;
-  e.respondWith(caches.match(req).then(function (hit) {
-    if (hit) {
-      e.waitUntil(caches.open(CACHE).then(function (c) {
-        return fetch(req).then(function (res) {
-          if (res && res.ok) return c.put(req, res.clone());
-        }).catch(function () {});
-      }).catch(function () {}));
-      return hit;
-    }
-    return timedFetch(req).then(function (res) {
-      if (!res) return empty504();
-      if (res.ok) {
-        writes = putInCache(req, res.clone());
-        e.waitUntil(writes.catch(function () {}));
-      }
-      return res;
-    }).catch(function () { return empty504(); });
-  }).catch(function () { return empty504(); }));
 }
 
 self.addEventListener('fetch', function (e) {
@@ -134,10 +155,14 @@ self.addEventListener('fetch', function (e) {
   try { url = new URL(req.url); } catch (err) { return; }
   if (url.origin !== self.location.origin) return;
 
-  var doc = isDocument(req, url);
-  if (doc || isFresh(url)) {
-    networkFirst(req, e, doc);
+  if (isImmutableAsset(url)) {
+    cacheFirstStrict(req, e);
     return;
   }
-  cacheFirst(req, e);
+  if (isImage(url)) {
+    staleWhileRevalidate(req, e);
+    return;
+  }
+  var doc = isDocument(req, url);
+  networkFirst(req, e, doc);
 });
