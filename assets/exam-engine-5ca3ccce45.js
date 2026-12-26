@@ -118,6 +118,7 @@
   /* Progress Sync for Home Dashboard (#4) */
   function syncHomeProgress(points, total) {
     if (customSession) return;
+    if (typeof points !== 'number' && answeredCount() === 0 && !done) return;
     var store = read('gx-progress-v1', {});
     store.subjects = store.subjects || {};
     var rec = store.subjects[ROUTE] || { totalTests: tests.length, bestScores: {} };
@@ -172,19 +173,14 @@
     while (toastBox.children.length > 3) toastBox.firstChild.remove();
   }
 
-  /* Inject Search & Filter bar (#1 & #8), Session Banner, Navigator Modal (#2), Mock Modal (#6) */
+  /* Inject Review Filter bar, Session Banner, Navigator Modal (#2), Mock Modal (#6) */
   var sessionBar = el('div', 'gx-session-bar');
   sessionBar.id = 'gxSessionBar';
   sessionBar.hidden = true;
 
   var toolsBar = el('section', 'gx-tools-bar');
-  toolsBar.setAttribute('aria-label', 'Search and filter questions');
+  toolsBar.setAttribute('aria-label', 'Filter questions');
   toolsBar.innerHTML =
-    '<div class="gx-search-wrap">' +
-      '<svg class="gx-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
-      '<input type="search" id="gxSearch" class="gx-search-input" placeholder="Search questions or keywords…" aria-label="Search questions">' +
-      '<button type="button" id="gxSearchClear" class="gx-search-clear" aria-label="Clear search" hidden>&times;</button>' +
-    '</div>' +
     '<div class="gx-filter-pills" id="gxFilters" role="group" aria-label="Filter questions">' +
       '<button type="button" class="gx-pill active" data-f="all">All <b id="cntAll">0</b></button>' +
       '<button type="button" class="gx-pill" data-f="wrong">Wrong <b id="cntWrong">0</b></button>' +
@@ -197,7 +193,7 @@
     quiz.parentNode.insertBefore(toolsBar, quiz);
   }
 
-  /* Inject Offline Download (#5) and Custom Mock Exam (#6) tiles into .links-strip-inner */
+  /* Inject Custom Mock Exam (#6), Offline Download (#5), and Reset Subject Progress tiles into .links-strip-inner */
   var linksInner = document.querySelector('.links-strip-inner');
   if (linksInner) {
     var mockTile = el('button', 'mock-tile');
@@ -219,7 +215,15 @@
       '<span class="link-tile-t" id="offlineTitle" dir="rtl">' + (alreadyCached ? '✓ المادة محفوظة أوفلاين' : 'تحميل المادة أوفلاين') + '</span>' +
       '<span class="link-tile-s" id="offlineSub" dir="rtl">' + (alreadyCached ? 'تعمل بدون إنترنت · اضغط للتحديث' : 'حفظ الأسئلة والصور للمذاكرة بدون نت') + '</span>';
 
-    linksInner.append(mockTile, offTile);
+    var resetSubjTile = el('button', 'reset-subj-tile');
+    resetSubjTile.type = 'button';
+    resetSubjTile.id = 'resetSubjectBtn';
+    resetSubjTile.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>' +
+      '<span class="link-tile-t" dir="rtl">مسح تقدم المادة</span>' +
+      '<span class="link-tile-s" dir="rtl">تصفير إجابات كل الأقسام</span>';
+
+    linksInner.append(mockTile, offTile, resetSubjTile);
   }
 
   /* Question Navigator Modal (#2) */
@@ -948,7 +952,7 @@
       tw.append(nt);
     }
 
-    /* Bookmark (#3) & Smart Telegram Report (#7) */
+    /* Bookmark (#3) for flagging questions to review */
     var tools = el('div', 'q-card-tools');
     var flagBtn = el('button', 'q-tool-btn' + (flags[qi] ? ' flagged' : ''));
     flagBtn.type = 'button';
@@ -970,16 +974,7 @@
       toast(on ? '🔖 Question #' + qNumLabel + ' flagged for review' : 'Flag removed');
     });
 
-    var reportText = 'ملاحظة على سؤال — المادة: ' + SUBJ_NAME + ' | القسم: ' + (q._fromTest || activeTitle()) + ' | سؤال رقم: #' + qNumLabel;
-    var reportLink = el('a', 'q-tool-btn');
-    reportLink.href = 'https://t.me/EngHussain85?text=' + encodeURIComponent(reportText);
-    reportLink.target = '_blank';
-    reportLink.rel = 'noopener noreferrer';
-    reportLink.setAttribute('aria-label', 'Report an issue with question ' + qNumLabel);
-    reportLink.setAttribute('title', 'Report an issue with this question');
-    reportLink.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>';
-
-    tools.append(flagBtn, reportLink);
+    tools.append(flagBtn);
     head.append(num, tw, tools);
     card.append(head);
 
@@ -1224,11 +1219,8 @@
       if (flags[qi]) cell.classList.add('is-flag');
       cell.addEventListener('click', function () {
         navModal.hidden = true;
-        if (currentFilter !== 'all' || currentSearch) {
+        if (currentFilter !== 'all') {
           currentFilter = 'all';
-          currentSearch = '';
-          if ($('gxSearch')) $('gxSearch').value = '';
-          if ($('gxSearchClear')) $('gxSearchClear').hidden = true;
           syncFilterButtons();
           applyFiltersAndSearch();
         }
@@ -1248,7 +1240,7 @@
     b.addEventListener('click', function () { navModal.hidden = true; chip.focus(); });
   });
 
-  /* #1 & #8 Filter Pills + Search Input */
+  /* Filter Pills (All / Wrong / Unanswered / Flagged) */
   function syncFilterButtons() {
     var box = $('gxFilters');
     if (!box) return;
@@ -1268,24 +1260,56 @@
       if (b) setFilter(b.dataset.f);
     });
   }
-  var searchInput = $('gxSearch');
-  var searchClear = $('gxSearchClear');
-  var searchDeb = 0;
-  if (searchInput) {
-    searchInput.addEventListener('input', function () {
-      currentSearch = searchInput.value;
-      if (searchClear) searchClear.hidden = !currentSearch;
-      clearTimeout(searchDeb);
-      searchDeb = setTimeout(applyFiltersAndSearch, 140);
-    });
-  }
-  if (searchClear) {
-    searchClear.addEventListener('click', function () {
-      currentSearch = '';
-      if (searchInput) searchInput.value = '';
-      searchClear.hidden = true;
-      applyFiltersAndSearch();
-      if (searchInput) searchInput.focus();
+
+  /* Reset Entire Subject Progress Button */
+  var resetSubjectBtn = $('resetSubjectBtn');
+  if (resetSubjectBtn) {
+    function hasAnySubjectProgress() {
+      for (var i = 0; i < tests.length; i++) {
+        if (safeGet(submittedKey(i)) === '1') return true;
+        if (safeGet(remainingKey(i)) !== null || safeGet(startedAtKey(i)) !== null) return true;
+        var a = read(answerKey(i), {});
+        if (Object.keys(a).length > 0) return true;
+        var f = read(flagKey(i), {});
+        if (Object.keys(f).length > 0) return true;
+      }
+      var store = read('gx-progress-v1', {});
+      return !!(store.subjects && store.subjects[ROUTE]);
+    }
+    resetSubjectBtn.addEventListener('click', function () {
+      if (!hasAnySubjectProgress()) {
+        toast('لا يوجد تقدم محفوظ في هذه المادة بالفعل');
+        return;
+      }
+      askConfirm(
+        'مسح تقدم المادة بالكامل؟',
+        'سيتم مسح جميع إجاباتك ودرجاتك والمؤقتات والأسئلة المعلّمة في كل أقسام مادة <b>' + esc(SUBJ_NAME) + '</b> فقط. لن تتأثر باقي المواد أو إعدادات الثيم.',
+        'نعم، امسح التقدم'
+      ).then(function (ok) {
+        if (!ok) return;
+        clearInterval(tick);
+        tick = null;
+        customSession = null;
+        currentFilter = 'all';
+        currentSearch = '';
+        syncFilterButtons();
+        for (var i = 0; i < tests.length; i++) {
+          safeRemove(answerKey(i));
+          safeRemove(remainingKey(i));
+          safeRemove(startedAtKey(i));
+          safeRemove(legacyDeadlineKey(i));
+          safeRemove(submittedKey(i));
+          safeRemove(revealedKey(i));
+          safeRemove(flagKey(i));
+        }
+        var store = read('gx-progress-v1', {});
+        if (store.subjects && store.subjects[ROUTE]) delete store.subjects[ROUTE];
+        if (store.last && store.last.route === ROUTE) delete store.last;
+        write('gx-progress-v1', store);
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        toast('🧹 تم مسح تقدم مادة ' + SUBJ_NAME + ' بالكامل');
+      });
     });
   }
 
@@ -1447,9 +1471,6 @@
     pauseTimer(active);
     customSession = null;
     currentFilter = 'all';
-    currentSearch = '';
-    if (searchInput) searchInput.value = '';
-    if (searchClear) searchClear.hidden = true;
     syncFilterButtons();
     render();
     window.scrollTo({ top: 0, behavior: 'smooth' });
