@@ -931,7 +931,8 @@ body:not(.dark-mode) .hero h1{
 }
 body:not(.dark-mode) .hero p,
 body:not(.dark-mode) .hero-description,
-body:not(.dark-mode) .hero-specs{color:#334155}
+body:not(.dark-mode) .hero-specs,
+body:not(.dark-mode) .hero .hero-specs p{color:#334155!important;opacity:1!important}
 body:not(.dark-mode) .cd,
 body:not(.dark-mode) .cd-open{
   background:rgba(255,255,255,.92);border-color:#93c5fd;color:#0f172a;
@@ -975,7 +976,7 @@ body:not(.dark-mode) .gx-tools-bar{background:#ffffff;border-color:#dbe3ec;box-s
 body:not(.dark-mode) .gx-search-input{background:#f8fafc;color:#0f172a;border-color:#cbd5e1}
 body:not(.dark-mode) .gx-pill{background:#f1f5f9;border-color:#cbd5e1;color:#334155}
 body:not(.dark-mode) .gx-pill:hover{border-color:#0284c7;color:#0f172a}
-body:not(.dark-mode) .gx-pill.active{color:#fff}
+body:not(.dark-mode) .gx-pill.active{background:linear-gradient(90deg,#2563eb,#0284c7);border-color:transparent;color:#fff}
 body:not(.dark-mode) .gx-session-bar{background:linear-gradient(135deg,#eef2ff,#e0f2fe);border-color:#93c5fd;color:#0f172a}
 body:not(.dark-mode) .q-tool-btn{background:#f8fafc;border-color:#cbd5e1;color:#64748b}
 body:not(.dark-mode) .q-tool-btn:hover{background:#eff6ff;border-color:#0284c7;color:#0284c7}
