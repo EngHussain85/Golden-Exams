@@ -1,5 +1,9 @@
 /*
   Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
 
 /sw.js
   Cache-Control: no-cache, no-store, must-revalidate
@@ -9,3 +13,27 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/ans1/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/ans3/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/ans5/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/ans7/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/ans8/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/ans9/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/ansf/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/math1-img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
