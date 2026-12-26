@@ -27,26 +27,6 @@ self.addEventListener('activate', function (e) {
   );
 });
 
-self.addEventListener('message', function (e) {
-  var data = e.data || {};
-  if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) {
-    var port = e.ports && e.ports[0];
-    e.waitUntil(
-      caches.open(CACHE).then(function (cache) {
-        return Promise.all(data.urls.map(function (u) {
-          return fetch(u).then(function (res) {
-            if (res && res.ok) return cache.put(u, res);
-          }).catch(function () {});
-        }));
-      }).then(function () {
-        if (port) port.postMessage({ ok: true });
-      }).catch(function () {
-        if (port) port.postMessage({ ok: false });
-      })
-    );
-  }
-});
-
 function isDocument(req, url) {
   if (req.mode === 'navigate') return true;
   var acc = req.headers.get('accept') || '';

@@ -193,7 +193,7 @@
     quiz.parentNode.insertBefore(toolsBar, quiz);
   }
 
-  /* Inject Custom Mock Exam (#6), Offline Download (#5), and Reset Subject Progress tiles into .links-strip-inner */
+  /* Inject Custom Mock Exam (#6), Reset Current Section, and Reset Subject Progress tiles into .links-strip-inner */
   var linksInner = document.querySelector('.links-strip-inner');
   if (linksInner) {
     var mockTile = el('button', 'mock-tile');
@@ -205,15 +205,13 @@
       '<span class="link-tile-t" dir="rtl">امتحان عشوائي شامل</span>' +
       '<span class="link-tile-s" dir="rtl">25 أو 50 سؤال من كل الأجزاء</span>';
 
-    var offTile = el('button', 'offline-tile');
-    offTile.type = 'button';
-    offTile.id = 'offlineBtn';
-    var alreadyCached = safeGet(KEY + 'offline-v7') === '1';
-    if (alreadyCached) offTile.classList.add('is-cached');
-    offTile.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>' +
-      '<span class="link-tile-t" id="offlineTitle" dir="rtl">' + (alreadyCached ? '✓ المادة محفوظة أوفلاين' : 'تحميل المادة أوفلاين') + '</span>' +
-      '<span class="link-tile-s" id="offlineSub" dir="rtl">' + (alreadyCached ? 'تعمل بدون إنترنت · اضغط للتحديث' : 'حفظ الأسئلة والصور للمذاكرة بدون نت') + '</span>';
+    var resetSecTile = el('button', 'reset-sec-tile');
+    resetSecTile.type = 'button';
+    resetSecTile.id = 'resetSectionBtn';
+    resetSecTile.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>' +
+      '<span class="link-tile-t" dir="rtl">مسح إجابات القسم الحالي</span>' +
+      '<span class="link-tile-s" dir="rtl">تصفير القسم المفتوح فقط</span>';
 
     var resetSubjTile = el('button', 'reset-subj-tile');
     resetSubjTile.type = 'button';
@@ -223,7 +221,7 @@
       '<span class="link-tile-t" dir="rtl">مسح تقدم المادة</span>' +
       '<span class="link-tile-s" dir="rtl">تصفير إجابات كل الأقسام</span>';
 
-    linksInner.append(mockTile, offTile, resetSubjTile);
+    linksInner.append(mockTile, resetSecTile, resetSubjTile);
   }
 
   /* Question Navigator Modal (#2) */
@@ -271,6 +269,7 @@
           '<label class="gx-mock-opt"><input type="radio" name="mockMin" value="30"> 30 دقيقة</label>' +
           '<label class="gx-mock-opt"><input type="radio" name="mockMin" value="45" checked> 45 دقيقة</label>' +
           '<label class="gx-mock-opt"><input type="radio" name="mockMin" value="60"> 60 دقيقة</label>' +
+          '<label class="gx-mock-opt"><input type="radio" name="mockMin" value="120"> ساعتين (120 دقيقة)</label>' +
         '</div>' +
       '</div>' +
       '<div class="gx-mock-section">' +
@@ -421,9 +420,10 @@
     timer.classList.toggle('warning', left <= 300000 && left > 0);
     timer.classList.toggle('expired', left <= 0);
     timer.classList.toggle('critical', left <= 60000 && left > 0);
-    startBtn.disabled = done || left <= 0;
+    var strictMock = !!(customSession && customSession.mode === 'mock');
+    startBtn.disabled = done || left <= 0 || (strictMock && running);
     var hasStartedBefore = customSession ? (customSession.remainingMs != null && customSession.remainingMs < testMs(active)) : (safeGet(remainingKey(active)) !== null);
-    startBtn.textContent = done ? 'Submitted' : left <= 0 ? "Time's up" : running ? 'Pause timer' : hasStartedBefore ? 'Resume timer' : 'Start timer';
+    startBtn.textContent = done ? 'Submitted' : left <= 0 ? "Time's up" : (strictMock && running) ? '🔒 Timer locked' : running ? 'Pause timer' : hasStartedBefore ? 'Resume timer' : 'Start timer';
   }
   function startClock() {
     clearInterval(tick);
@@ -441,6 +441,10 @@
   }
   function startTimer() {
     if (done) return;
+    if (customSession && customSession.mode === 'mock' && isTimerRunning(active)) {
+      toast('🔒 لا يمكن إيقاف المؤقت أثناء الامتحان التجريبي');
+      return;
+    }
     if (isTimerRunning(active)) { pauseTimer(active); toast('⏸ Timer paused'); return; }
     var remaining = remainingNow(active);
     if (remaining <= 0) { submit(true); return; }
@@ -803,8 +807,13 @@
       customSession.answers = {};
       customSession.revealed = {};
       customSession.done = false;
-      customSession.remainingMs = null;
-      customSession.startedAt = null;
+      if (customSession.mode === 'mock') {
+        customSession.remainingMs = customSession.minutes * 60000;
+        customSession.startedAt = Date.now();
+      } else {
+        customSession.remainingMs = null;
+        customSession.startedAt = null;
+      }
       renderNow();
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
@@ -1261,6 +1270,68 @@
     });
   }
 
+  /* Reset Current Section Answers Button */
+  var resetSectionBtn = $('resetSectionBtn');
+  if (resetSectionBtn) {
+    function hasCurrentSectionProgress() {
+      if (customSession) {
+        return Object.keys(customSession.answers || {}).length > 0 ||
+          Object.keys(customSession.flags || {}).length > 0 ||
+          !!customSession.done ||
+          customSession.remainingMs != null;
+      }
+      if (safeGet(submittedKey(active)) === '1') return true;
+      if (safeGet(remainingKey(active)) !== null || safeGet(startedAtKey(active)) !== null) return true;
+      if (Object.keys(read(answerKey(active), {})).length > 0) return true;
+      if (Object.keys(read(flagKey(active), {})).length > 0) return true;
+      return false;
+    }
+    resetSectionBtn.addEventListener('click', function () {
+      if (!hasCurrentSectionProgress()) {
+        toast('لا توجد إجابات محفوظة في هذا القسم بالفعل');
+        return;
+      }
+      askConfirm(
+        'مسح إجابات القسم الحالي؟',
+        'سيتم مسح إجاباتك ودرجتك والمؤقت والأسئلة المعلّمة في قسم <b>' + esc(activeTitle()) + '</b> فقط. لن تتأثر باقي الأقسام.',
+        'نعم، امسح القسم'
+      ).then(function (ok) {
+        if (!ok) return;
+        clearInterval(tick);
+        tick = null;
+        currentFilter = 'all';
+        syncFilterButtons();
+        if (customSession) {
+          customSession.answers = {};
+          customSession.revealed = {};
+          customSession.flags = {};
+          customSession.done = false;
+          if (customSession.mode === 'mock') {
+            customSession.remainingMs = customSession.minutes * 60000;
+            customSession.startedAt = Date.now();
+          } else {
+            customSession.remainingMs = null;
+            customSession.startedAt = null;
+          }
+          renderNow();
+        } else {
+          safeRemove(flagKey(active));
+          var store = read('gx-progress-v1', {});
+          var k = String(kidOf(active));
+          if (store.subjects && store.subjects[ROUTE] && store.subjects[ROUTE].bestScores) {
+            delete store.subjects[ROUTE].bestScores[k];
+          }
+          if (store.last && store.last.route === ROUTE && store.last.testIndex === active) {
+            delete store.last;
+          }
+          write('gx-progress-v1', store);
+          resetTest();
+        }
+        toast('🧹 تم مسح إجابات القسم الحالي فقط');
+      });
+    });
+  }
+
   /* Reset Entire Subject Progress Button */
   var resetSubjectBtn = $('resetSubjectBtn');
   if (resetSubjectBtn) {
@@ -1369,8 +1440,8 @@
           done: false,
           shuffle: wantShuffle,
           seed: (Date.now() & 0xffffff),
-          remainingMs: null,
-          startedAt: null
+          remainingMs: wantMin * 60000,
+          startedAt: Date.now()
         };
         mockModal.hidden = true;
         btn.disabled = false;
@@ -1380,73 +1451,11 @@
         syncFilterButtons();
         renderNow();
         window.scrollTo({ top: 0, behavior: 'smooth' });
-        toast('🎯 Mock Exam ready — ' + chosen.length + ' random questions!');
+        toast('🎯 Mock Exam started — ' + chosen.length + ' Qs · timer running!');
       }).catch(function () {
         btn.disabled = false;
         btn.textContent = 'ابدأ الامتحان التجريبي';
         toast('تعذّر تحميل بعض الأقسام، تأكد من الاتصال بالإنترنت');
-      });
-    });
-  }
-
-  /* #5 Download Subject for Offline Use */
-  var offlineBtn = $('offlineBtn');
-  if (offlineBtn) {
-    offlineBtn.addEventListener('click', function () {
-      if (offlineBtn.disabled) return;
-      offlineBtn.disabled = true;
-      var tEl = $('offlineTitle');
-      var sEl = $('offlineSub');
-      if (tEl) tEl.textContent = 'جاري تحميل الأسئلة...';
-      if (sEl) sEl.textContent = '0 / ' + tests.length;
-
-      var urls = [location.pathname];
-      var imgSet = {};
-      var doneCount = 0;
-
-      Promise.all(tests.map(function (t) {
-        if (!t.url) return Promise.resolve();
-        urls.push(t.url);
-        return fetch(t.url).then(function (r) { return r.json(); }).then(function (d) {
-          doneCount++;
-          if (sEl) sEl.textContent = doneCount + ' / ' + tests.length + ' أقسام';
-          (d.questions || []).forEach(function (q) {
-            if (q.image) imgSet[q.image] = 1;
-            if (q.whyImg) imgSet[q.whyImg] = 1;
-            if (q.figure && figures[q.figure]) {
-              var m = figures[q.figure].match(/src="([^"]+)"/);
-              if (m && m[1]) imgSet[m[1]] = 1;
-            }
-          });
-        }).catch(function () {});
-      })).then(function () {
-        Object.keys(imgSet).forEach(function (u) { urls.push(u); });
-        if (tEl) tEl.textContent = 'جاري الحفظ في الذاكرة...';
-        if (sEl) sEl.textContent = urls.length + ' ملف';
-
-        function finishOk() {
-          offlineBtn.disabled = false;
-          offlineBtn.classList.add('is-cached');
-          safeSet(KEY + 'offline-v7', '1');
-          if (tEl) tEl.textContent = '✓ المادة محفوظة أوفلاين';
-          if (sEl) sEl.textContent = 'تم حفظ ' + urls.length + ' ملف للمذاكرة بدون نت';
-          toast('✅ المادة محفوظة الآن للمذاكرة أوفلاين!');
-        }
-
-        if (navigator.serviceWorker && navigator.serviceWorker.controller) {
-          var ch = new MessageChannel();
-          ch.port1.onmessage = function () { finishOk(); };
-          navigator.serviceWorker.controller.postMessage({ type: 'CACHE_URLS', urls: urls }, [ch.port2]);
-          setTimeout(function () { if (offlineBtn.disabled) finishOk(); }, 25000);
-        } else if ('caches' in window) {
-          caches.open('golden-exams-v7').then(function (cache) {
-            return Promise.all(urls.map(function (u) {
-              return fetch(u).then(function (res) { if (res && res.ok) return cache.put(u, res); }).catch(function () {});
-            }));
-          }).then(finishOk).catch(finishOk);
-        } else {
-          finishOk();
-        }
       });
     });
   }
