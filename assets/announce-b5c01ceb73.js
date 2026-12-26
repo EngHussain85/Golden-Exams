@@ -196,7 +196,7 @@
       stack.appendChild(createCard({
         storageKey: MSG_2_KEY,
         extraClass: 'gx-ann-2',
-        badge: '💬 رأيك يهمني',
+        badge: '💬 رأيك في آخر تحديث للمنصة؟',
         ariaLabel: 'رسالة طلب رأيك في التحديث والمنصة',
         bodyHtml:
           '<p class="gx-ann-lead">رأيك في التحديث في المنصة؟</p>' +
