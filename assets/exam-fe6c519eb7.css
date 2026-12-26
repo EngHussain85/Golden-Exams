@@ -639,6 +639,7 @@ html[dir="rtl"] .hero-specs p{margin-left:0!important;margin-right:0!important}
 html[dir="rtl"] .diagram-button,html[dir="rtl"] .feedback{margin-left:0;margin-right:44px}
 @media(max-width:600px){html[dir="rtl"] .diagram-button,html[dir="rtl"] .feedback{margin-right:0}}
 @media(min-width:1140px){html[dir="rtl"] .hero>.cd,html[dir="rtl"] .hero>.cd-open{right:auto;left:26px}}
+html[dir="rtl"] .modesw{direction:ltr}
 
 /* Static crisp spider-web (no continuous JS rAF) */
 .hdr-web path{stroke-dashoffset:0!important;opacity:.72!important}
