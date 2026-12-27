@@ -882,7 +882,7 @@
       customSession.answers = {};
       customSession.revealed = {};
       customSession.done = false;
-      if (customSession.mode === 'mock') {
+      if (customSession.mode === 'mock' || customSession.mode === 'mistakes') {
         customSession.remainingMs = customSession.minutes * 60000;
         customSession.startedAt = Date.now();
       } else {
@@ -1382,7 +1382,7 @@
           customSession.revealed = {};
           customSession.flags = {};
           customSession.done = false;
-          if (customSession.mode === 'mock') {
+          if (customSession.mode === 'mock' || customSession.mode === 'mistakes') {
             customSession.remainingMs = customSession.minutes * 60000;
             customSession.startedAt = Date.now();
           } else {
@@ -1786,7 +1786,7 @@
           return Object.assign({}, q, { n: idx + 1 });
         });
         var wantShuffle = !!($('mstShuffle') && $('mstShuffle').checked);
-        var calcMin = Math.max(5, Math.ceil(chosen.length * 1.5));
+        var calcMin = chosen.length * 5;
 
         customSession = {
           mode: 'mistakes',
@@ -1799,8 +1799,8 @@
           done: false,
           shuffle: wantShuffle,
           seed: (Date.now() & 0xffffff),
-          remainingMs: null,
-          startedAt: null
+          remainingMs: calcMin * 60000,
+          startedAt: Date.now()
         };
         mistakesModal.hidden = true;
         currentFilter = 'all';
@@ -1808,7 +1808,7 @@
         syncFilterButtons();
         renderNow();
         window.scrollTo({ top: 0, behavior: 'smooth' });
-        toast('📝 بدأ امتحان من أخطائك (' + chosen.length + ' سؤال)');
+        toast('📝 بدأ امتحان من أخطائك (' + chosen.length + ' سؤال · ' + calcMin + ' دقيقة · التايمر يعمل)');
       });
 
       syncMistakesState();
