@@ -4,6 +4,7 @@
 
   var MSG_1_KEY = 'gx-ann-v1-msg1';
   var MSG_2_KEY = 'gx-ann-v1-msg2';
+  var MSG_3_KEY = 'gx-ann-v1-msg3';
   var FIRST_REL_KEY = 'gx-first-rel';
   var FIRST_VISIT_KEY = 'gx-first-visit';
   var CURRENT_REL = 2;
@@ -38,7 +39,8 @@
 
   var show1 = safeGet(MSG_1_KEY) !== '1';
   var show2 = openedBeforeUpdate && safeGet(MSG_2_KEY) !== '1';
-  if (!show1 && !show2) return;
+  var show3 = openedBeforeUpdate && safeGet(MSG_3_KEY) !== '1';
+  if (!show1 && !show2 && !show3) return;
 
   function mount() {
     if (document.getElementById('gxAnnStack')) return;
@@ -61,6 +63,7 @@
           'transition:opacity .26s ease,transform .26s ease,max-height .28s ease,padding .26s ease,margin .26s ease,border-width .26s ease;' +
           'animation:gxAnnIn .28s ease-out both}' +
         '.gx-ann-card.gx-ann-2{border-color:rgba(167,139,250,.48);animation-delay:.07s}' +
+        '.gx-ann-card.gx-ann-3{border-color:rgba(56,189,248,.52);animation-delay:.12s}' +
         '.gx-ann-card.is-closing{opacity:0;transform:translateY(-10px) scale(.98);max-height:0!important;' +
           'padding-top:0!important;padding-bottom:0!important;margin:0!important;border-width:0!important}' +
         '@keyframes gxAnnIn{from{opacity:0;transform:translateY(-12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}' +
@@ -69,6 +72,7 @@
         '.gx-ann-badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;' +
           'color:#fbbf24;letter-spacing:-.01em}' +
         '.gx-ann-2 .gx-ann-badge{color:#c4b5fd}' +
+        '.gx-ann-3 .gx-ann-badge{color:#7dd3fc}' +
         '.gx-ann-close{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 12px;' +
           'border-radius:999px;border:1px solid rgba(148,163,184,.32);background:rgba(30,41,59,.85);color:#cbd5e1;' +
           'font:700 12px/1 "Cairo","Tajawal","Segoe UI",sans-serif;cursor:not-allowed;white-space:nowrap;' +
@@ -76,6 +80,7 @@
         '.gx-ann-close .gx-ann-sec{display:inline-block;min-width:1.1em;text-align:center;font-weight:900;' +
           'font-variant-numeric:tabular-nums;color:#fbbf24}' +
         '.gx-ann-2 .gx-ann-close .gx-ann-sec{color:#c4b5fd}' +
+        '.gx-ann-3 .gx-ann-close .gx-ann-sec{color:#7dd3fc}' +
         '.gx-ann-close.is-ready{cursor:pointer;background:rgba(56,189,248,.16);border-color:rgba(125,211,252,.55);color:#f8fafc}' +
         '.gx-ann-close.is-ready:hover{background:rgba(56,189,248,.28);border-color:#38bdf8;transform:translateY(-1px)}' +
         '.gx-ann-close .gx-ann-x{font-size:13px;line-height:1}' +
@@ -98,16 +103,20 @@
         '.gx-ann-bar i{display:block;height:100%;width:100%;transform-origin:right center;' +
           'background:linear-gradient(90deg,#38bdf8,#fbbf24);animation:gxAnnBar ' + LOCK_SECONDS + 's linear forwards}' +
         '.gx-ann-2 .gx-ann-bar i{background:linear-gradient(90deg,#38bdf8,#a855f7)}' +
+        '.gx-ann-3 .gx-ann-bar i{background:linear-gradient(90deg,#22d3ee,#3b82f6)}' +
         '@keyframes gxAnnBar{from{transform:scaleX(1)}to{transform:scaleX(0)}}' +
         'html.light-mode .gx-ann-card{background:rgba(255,255,255,.97);color:#0f172a;border-color:rgba(217,119,6,.42);' +
           'box-shadow:0 22px 48px -18px rgba(15,23,42,.32),0 0 0 1px rgba(15,23,42,.04)}' +
         'html.light-mode .gx-ann-card.gx-ann-2{border-color:rgba(124,58,237,.38)}' +
+        'html.light-mode .gx-ann-card.gx-ann-3{border-color:rgba(2,132,199,.42)}' +
         'html.light-mode .gx-ann-head{border-bottom-color:#e2e8f0}' +
         'html.light-mode .gx-ann-badge{color:#b45309}' +
         'html.light-mode .gx-ann-2 .gx-ann-badge{color:#6d28d9}' +
+        'html.light-mode .gx-ann-3 .gx-ann-badge{color:#0369a1}' +
         'html.light-mode .gx-ann-close{background:#f1f5f9;border-color:#cbd5e1;color:#475569}' +
         'html.light-mode .gx-ann-close .gx-ann-sec{color:#b45309}' +
         'html.light-mode .gx-ann-2 .gx-ann-close .gx-ann-sec{color:#6d28d9}' +
+        'html.light-mode .gx-ann-3 .gx-ann-close .gx-ann-sec{color:#0369a1}' +
         'html.light-mode .gx-ann-close.is-ready{background:#e0f2fe;border-color:#0284c7;color:#0369a1}' +
         'html.light-mode .gx-ann-close.is-ready:hover{background:#bae6fd;color:#0f172a}' +
         'html.light-mode .gx-ann-body{color:#334155}' +
@@ -238,6 +247,17 @@
               '<span>تواصل تليجرام</span>' +
             '</a>' +
           '</div>'
+      }));
+    }
+
+    if (show3) {
+      stack.appendChild(createCard({
+        storageKey: MSG_3_KEY,
+        extraClass: 'gx-ann-3',
+        badge: 'إضافة جديدة مهمة',
+        ariaLabel: 'إضافة جديدة مهمة: امتحان من أخطائي',
+        bodyHtml:
+          '<p>دلوقتي بقا متاح تعمل امتحان يجمع الأسئلة اللي أنت غلطت فيها بس ♡.</p>'
       }));
     }
 
