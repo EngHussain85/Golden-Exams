@@ -18,6 +18,22 @@
   function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function readJson(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
 
+  /* Record first-visit release BEFORE theme initialization writes gx-theme */
+  (function stampFirstVisit() {
+    try {
+      if (!localStorage.getItem('gx-first-rel')) {
+        var hadPrior = false;
+        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-)/;
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (k && k !== 'gx-first-rel' && k !== 'gx-first-visit' && re.test(k)) { hadPrior = true; break; }
+        }
+        localStorage.setItem('gx-first-rel', hadPrior ? '1' : '2');
+        if (!localStorage.getItem('gx-first-visit')) localStorage.setItem('gx-first-visit', hadPrior ? '1' : String(Date.now()));
+      }
+    } catch (e) {}
+  })();
+
   /* 2) Unified Light/Dark Theme (gx-theme, synced across all pages) */
   var LEGACY_DARK_KEYS = ['el-dc-v1-dark', 'ob-chapters-v1-dark', 'math1-bank-v1-dark', 'eng-bank-v1-dark', 'dr-bank-v1-dark'];
   function detectInitialTheme() {

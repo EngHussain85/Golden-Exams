@@ -4,13 +4,40 @@
 
   var MSG_1_KEY = 'gx-ann-v1-msg1';
   var MSG_2_KEY = 'gx-ann-v1-msg2';
+  var FIRST_REL_KEY = 'gx-first-rel';
+  var FIRST_VISIT_KEY = 'gx-first-visit';
+  var CURRENT_REL = 2;
   var LOCK_SECONDS = 5;
 
   function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
+  /* Ensure first-visit release marker exists (fallback if <head> inline script did not run) */
+  (function ensureFirstRel() {
+    try {
+      if (!localStorage.getItem(FIRST_REL_KEY)) {
+        var hadPrior = false;
+        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-)/;
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (k && k !== FIRST_REL_KEY && k !== FIRST_VISIT_KEY && re.test(k)) {
+            hadPrior = true;
+            break;
+          }
+        }
+        localStorage.setItem(FIRST_REL_KEY, hadPrior ? '1' : String(CURRENT_REL));
+        if (!localStorage.getItem(FIRST_VISIT_KEY)) {
+          localStorage.setItem(FIRST_VISIT_KEY, hadPrior ? '1' : String(Date.now()));
+        }
+      }
+    } catch (e) {}
+  })();
+
+  var firstRel = Number(safeGet(FIRST_REL_KEY)) || CURRENT_REL;
+  var openedBeforeUpdate = firstRel > 0 && firstRel < CURRENT_REL;
+
   var show1 = safeGet(MSG_1_KEY) !== '1';
-  var show2 = safeGet(MSG_2_KEY) !== '1';
+  var show2 = openedBeforeUpdate && safeGet(MSG_2_KEY) !== '1';
   if (!show1 && !show2) return;
 
   function mount() {

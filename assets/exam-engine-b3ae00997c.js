@@ -54,6 +54,47 @@
   }
   function write(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
+  /* Record first-visit release BEFORE setTheme writes gx-theme / darkKey */
+  (function stampFirstVisit() {
+    try {
+      if (!localStorage.getItem('gx-first-rel')) {
+        var hadPrior = false;
+        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-)/;
+        for (var i = 0; i < localStorage.length; i++) {
+          var k = localStorage.key(i);
+          if (k && k !== 'gx-first-rel' && k !== 'gx-first-visit' && re.test(k)) { hadPrior = true; break; }
+        }
+        localStorage.setItem('gx-first-rel', hadPrior ? '1' : '2');
+        if (!localStorage.getItem('gx-first-visit')) localStorage.setItem('gx-first-visit', hadPrior ? '1' : String(Date.now()));
+      }
+    } catch (e) {}
+  })();
+
+  var mistakesStoreKey = KEY + 'mistakes-v1';
+  function getMistakesStore() {
+    var st = read(mistakesStoreKey, {});
+    return (st && typeof st === 'object') ? st : {};
+  }
+  function recordMistakeForQuestion(q, qi) {
+    var kid = (q && q._fromKid != null) ? String(q._fromKid) : String(kidOf(active));
+    var origQi = (q && q._fromQi != null) ? Number(q._fromQi) : Number(qi);
+    if (!kid || isNaN(origQi) || origQi < 0) return;
+    var st = getMistakesStore();
+    if (!st[kid] || typeof st[kid] !== 'object') st[kid] = {};
+    if (!st[kid][origQi]) {
+      st[kid][origQi] = 1;
+      write(mistakesStoreKey, st);
+    }
+  }
+  function clearMistakesForKid(kid) {
+    var st = getMistakesStore();
+    var k = String(kid);
+    if (st[k]) {
+      delete st[k];
+      write(mistakesStoreKey, st);
+    }
+  }
+
   function kidOf(i) { return (tests[i] && tests[i].kid !== undefined) ? tests[i].kid : i; }
   function answerKey(i) { return KEY + 'answers-' + kidOf(i); }
   function remainingKey(i) { return KEY + 'remaining-' + kidOf(i); }
@@ -210,6 +251,15 @@
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>' +
       '<span>امتحان عشوائي</span>';
 
+    var mistakesBtnEl = el('button', 'tb-act-btn tb-mistakes');
+    mistakesBtnEl.type = 'button';
+    mistakesBtnEl.id = 'mistakesBtn';
+    mistakesBtnEl.setAttribute('aria-haspopup', 'dialog');
+    mistakesBtnEl.setAttribute('title', 'تكوين امتحان مخصص من الأسئلة اللي غلطت فيها');
+    mistakesBtnEl.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>' +
+      '<span>امتحان من أخطائي</span>';
+
     var resetSecBtnEl = el('button', 'tb-act-btn tb-reset-sec');
     resetSecBtnEl.type = 'button';
     resetSecBtnEl.id = 'resetSectionBtn';
@@ -226,7 +276,7 @@
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>' +
       '<span>مسح تقدم المادة</span>';
 
-    tbActions.append(mockBtnEl, resetSecBtnEl, resetSubjBtnEl);
+    tbActions.append(mockBtnEl, mistakesBtnEl, resetSecBtnEl, resetSubjBtnEl);
     toolbarEl.append(tbActions);
   }
 
@@ -291,6 +341,21 @@
       '</div>' +
     '</div>';
   document.body.append(mockModal);
+
+  /* Custom Mistakes Exam Modal (Exam from My Mistakes) */
+  var mistakesModal = el('div', 'matnote');
+  mistakesModal.id = 'mistakesModal';
+  mistakesModal.hidden = true;
+  mistakesModal.innerHTML =
+    '<div class="matnote-back" data-mst-close="1"></div>' +
+    '<div class="matnote-card" role="dialog" aria-modal="true" aria-labelledby="mstModalTitle" dir="rtl">' +
+      '<div class="matnote-head">' +
+        '<span class="matnote-title" id="mstModalTitle">🎯 تكوين امتحان من أخطائي</span>' +
+        '<button class="matnote-x" type="button" data-mst-close="1" aria-label="إغلاق">&times;</button>' +
+      '</div>' +
+      '<div id="mstBody"></div>' +
+    '</div>';
+  document.body.append(mistakesModal);
 
   /* Enhanced Lightbox with Zoom Controls (#8) */
   var lightbox = $('lightbox');
@@ -652,6 +717,7 @@
     var rv = getRevealed();
     rv[qi] = 1;
     setRevealed(rv);
+    if (!ok) recordMistakeForQuestion(q, qi);
     updateFilterCounts();
     if (!restore && !ok) {
       card.classList.remove('flash');
@@ -681,7 +747,10 @@
       if (hasAnswer) answered++;
       var ok = isCorrectAnswer(q, chosen);
       if (ok) points++;
-      else wrongIndices.push(qi);
+      else {
+        wrongIndices.push(qi);
+        if (hasAnswer) recordMistakeForQuestion(q, qi);
+      }
       if (!fb) return;
 
       fb.className = 'feedback show ' + (ok ? 'correct' : 'incorrect') + (restore ? '' : ' animate');
@@ -830,6 +899,7 @@
     safeRemove(legacyDeadlineKey(active));
     safeRemove(submittedKey(active));
     safeRemove(revealedKey(active));
+    clearMistakesForKid(kidOf(active));
     render();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -1108,10 +1178,10 @@
     scoreBox.className = 'score';
     scoreBox.innerHTML = '';
 
-    /* Update session banner if Retry Wrong or Custom Mock Exam */
+    /* Update session banner if Retry Wrong, Mistakes Exam, or Custom Mock Exam */
     if (customSession) {
       sessionBar.hidden = false;
-      var icon = customSession.mode === 'mock' ? '🎯' : '🔄';
+      var icon = customSession.mode === 'mock' ? '🎯' : customSession.mode === 'mistakes' ? '📝' : '🔄';
       sessionBar.innerHTML = '<span>' + icon + ' ' + esc(customSession.title) + ' (' + customSession.questions.length + ' questions)</span>' +
         '<button type="button" class="btn secondary" id="exitSessionBtn">Back to normal sections</button>';
       $('exitSessionBtn').addEventListener('click', exitCustomSession);
@@ -1350,6 +1420,7 @@
         var f = read(flagKey(i), {});
         if (Object.keys(f).length > 0) return true;
       }
+      if (Object.keys(getMistakesStore()).length > 0) return true;
       var store = read('gx-progress-v1', {});
       return !!(store.subjects && store.subjects[ROUTE]);
     }
@@ -1379,6 +1450,7 @@
           safeRemove(revealedKey(i));
           safeRemove(flagKey(i));
         }
+        safeRemove(mistakesStoreKey);
         var store = read('gx-progress-v1', {});
         if (store.subjects && store.subjects[ROUTE]) delete store.subjects[ROUTE];
         if (store.last && store.last.route === ROUTE) delete store.last;
@@ -1415,16 +1487,17 @@
 
       Promise.all(selIdxs.map(function (ti) {
         var t = tests[ti];
-        if (t.questions && t.questions.length) return Promise.resolve({ title: t.title, qs: t.questions });
+        if (t.questions && t.questions.length) return Promise.resolve({ ti: ti, title: t.title, qs: t.questions });
         return fetch(t.url).then(function (r) { return r.json(); }).then(function (d) {
           t.questions = d.questions || [];
-          return { title: t.title, qs: t.questions };
+          return { ti: ti, title: t.title, qs: t.questions };
         });
       })).then(function (sets) {
         var pool = [];
         sets.forEach(function (s) {
-          s.qs.forEach(function (q) {
-            var copy = Object.assign({}, q, { _fromTest: s.title });
+          var fk = String(kidOf(s.ti));
+          s.qs.forEach(function (q, origQi) {
+            var copy = Object.assign({}, q, { _fromTest: s.title, _fromKid: fk, _fromQi: origQi });
             pool.push(copy);
           });
         });
@@ -1462,6 +1535,297 @@
         btn.disabled = false;
         btn.textContent = 'ابدأ الامتحان التجريبي';
         toast('تعذّر تحميل بعض الأقسام، تأكد من الاتصال بالإنترنت');
+      });
+    });
+  }
+
+  /* Custom Mistakes Exam Builder (Exam from My Mistakes) */
+  var mistakesBtn = $('mistakesBtn');
+  var mstBody = $('mstBody');
+  if (mistakesBtn && mstBody) {
+    mistakesModal.querySelectorAll('[data-mst-close]').forEach(function (b) {
+      b.addEventListener('click', function () { mistakesModal.hidden = true; });
+    });
+
+    function collectSubjectMistakes() {
+      var persisted = getMistakesStore();
+      var toLoad = [];
+      for (var ti = 0; ti < tests.length; ti++) {
+        var t = tests[ti];
+        var kid = String(kidOf(ti));
+        var hasSubmitted = safeGet(submittedKey(ti)) === '1';
+        var revObj = read(revealedKey(ti), {});
+        var hasRev = revObj && typeof revObj === 'object' && Object.keys(revObj).length > 0;
+        var hasPersisted = persisted[kid] && Object.keys(persisted[kid]).length > 0;
+        if ((hasSubmitted || hasRev || hasPersisted) && (!t.questions || !t.questions.length) && t.url) {
+          toLoad.push(ti);
+        }
+      }
+
+      return Promise.all(toLoad.map(function (ti) {
+        var t = tests[ti];
+        return fetch(t.url).then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        }).then(function (d) {
+          t.questions = d.questions || [];
+        });
+      })).then(function () {
+        var byTest = [];
+        var allMistakes = [];
+        var updatedStore = getMistakesStore();
+        var storeDirty = false;
+
+        for (var ti = 0; ti < tests.length; ti++) {
+          var t = tests[ti];
+          var kid = String(kidOf(ti));
+          var qs = t.questions || [];
+          var ans = read(answerKey(ti), {});
+          var isSub = safeGet(submittedKey(ti)) === '1';
+          var rv = read(revealedKey(ti), {});
+          var pMap = (updatedStore[kid] && typeof updatedStore[kid] === 'object') ? updatedStore[kid] : {};
+          var secList = [];
+
+          for (var qi = 0; qi < qs.length; qi++) {
+            var q = qs[qi];
+            var gradedWrong = (isSub || !!rv[qi]) && isAnswered(q, ans[qi]) && !isCorrectAnswer(q, ans[qi]);
+            if (gradedWrong && !pMap[qi]) {
+              pMap[qi] = 1;
+              updatedStore[kid] = pMap;
+              storeDirty = true;
+            }
+            if (gradedWrong || pMap[qi]) {
+              var copy = Object.assign({}, q, { _fromTest: t.title, _fromKid: kid, _fromQi: qi });
+              secList.push(copy);
+              allMistakes.push(copy);
+            }
+          }
+          byTest.push({ ti: ti, title: t.title, list: secList });
+        }
+
+        if (storeDirty) write(mistakesStoreKey, updatedStore);
+        return { byTest: byTest, allMistakes: allMistakes };
+      });
+    }
+
+    function renderMistakesModal(data) {
+      var total = data.allMistakes.length;
+      if (!total) {
+        mstBody.innerHTML =
+          '<div class="gx-mst-empty">' +
+            '<div class="gx-mst-empty-ico" aria-hidden="true">✨</div>' +
+            '<p class="gx-mst-empty-title">لا توجد أخطاء مسجّلة لك في هذه المادة حتى الآن</p>' +
+            '<p class="gx-mst-empty-sub">حلّ الأسئلة في أي شابتر أو امتحان عشوائي (في وضع الإجابة الفورية أو بعد تسليم الامتحان)، وأي سؤال تغلط فيه هيتجمّع هنا تلقائيًا عشان تمتحن عليه.</p>' +
+          '</div>' +
+          '<div class="gx-mock-actions">' +
+            '<button type="button" class="btn secondary" data-mst-close="1">إغلاق</button>' +
+          '</div>';
+        mstBody.querySelectorAll('[data-mst-close]').forEach(function (b) {
+          b.addEventListener('click', function () { mistakesModal.hidden = true; });
+        });
+        return;
+      }
+
+      var chapsHtml = data.byTest.map(function (item) {
+        var cnt = item.list.length;
+        var emptyAttr = cnt === 0 ? ' disabled data-empty="1"' : '';
+        var cls = 'gx-mock-chap gx-mst-chap' + (cnt === 0 ? ' is-empty' : '');
+        return '<label class="' + cls + '">' +
+          '<input type="checkbox" class="mst-chap-chk" value="' + item.ti + '"' + emptyAttr + '>' +
+          '<span class="gx-mst-chap-name">' + esc(item.title) + '</span>' +
+          '<span class="gx-mst-chap-cnt">' + cnt + '</span>' +
+        '</label>';
+      }).join('');
+
+      mstBody.innerHTML =
+        '<div class="gx-mock-section">' +
+          '<span class="gx-mock-label">مصدر الأسئلة (الأقسام / الشباتر)</span>' +
+          '<label class="gx-mst-random" id="mstRandomWrap">' +
+            '<input type="checkbox" id="mstRandomChk">' +
+            '<span class="gx-mst-random-txt">' +
+              '<b>اختيار عشوائي من جميع أقسام المادة</b>' +
+              '<small>تفعيل هذا الخيار يقفل قوائم اختيار الأقسام بالأسفل ويسحب عشوائيًا من كل أخطائك</small>' +
+            '</span>' +
+            '<span class="gx-mst-badge">' + total + ' خطأ</span>' +
+          '</label>' +
+        '</div>' +
+        '<div class="gx-mock-section">' +
+          '<div class="gx-mst-sec-head">' +
+            '<span class="gx-mock-label" style="margin:0">أو اختر الشباتر / الأقسام بنفسك</span>' +
+            '<span class="gx-mst-lock-note" id="mstLockNote" hidden>🔒 مقفلة لتفعيل الاختيار العشوائي</span>' +
+          '</div>' +
+          '<div class="gx-mock-chaps gx-mst-chaps" id="mstChaps">' + chapsHtml + '</div>' +
+        '</div>' +
+        '<div class="gx-mock-section">' +
+          '<div class="gx-mst-sec-head">' +
+            '<label class="gx-mock-label" for="mstCountInput" style="margin:0">عدد الأسئلة اللي هتمتحن عليها</label>' +
+            '<span class="gx-mst-avail" id="mstAvailTxt">المتاح حسب اختيارك: <b>0</b> سؤال</span>' +
+          '</div>' +
+          '<div class="gx-mst-presets" id="mstPresets">' +
+            '<button type="button" class="gx-mst-preset" data-n="5">5</button>' +
+            '<button type="button" class="gx-mst-preset" data-n="10">10</button>' +
+            '<button type="button" class="gx-mst-preset" data-n="15">15</button>' +
+            '<button type="button" class="gx-mst-preset" data-n="20">20</button>' +
+            '<button type="button" class="gx-mst-preset gx-mst-preset-all" data-n="all">كل المتاح</button>' +
+          '</div>' +
+          '<input type="number" id="mstCountInput" class="gx-mst-num" min="1" step="1" inputmode="numeric" placeholder="اكتب عدد الأسئلة أو اختر من الأزرار بالأعلى...">' +
+        '</div>' +
+        '<div class="gx-mock-section">' +
+          '<label class="gx-mock-opt" style="justify-content:flex-start"><input type="checkbox" id="mstShuffle" checked> خلط ترتيب الاختيارات عشوائيًا</label>' +
+        '</div>' +
+        '<div class="gx-mock-actions">' +
+          '<button type="button" class="btn secondary" data-mst-close="1">إغلاق</button>' +
+          '<button type="button" class="btn primary" id="mstStartBtn">ابدأ امتحان أخطائي</button>' +
+        '</div>';
+
+      var randomChk = $('mstRandomChk');
+      var randomWrap = $('mstRandomWrap');
+      var chapsBox = $('mstChaps');
+      var lockNote = $('mstLockNote');
+      var availTxt = $('mstAvailTxt');
+      var countInput = $('mstCountInput');
+      var presetsBox = $('mstPresets');
+      var startMstBtn = $('mstStartBtn');
+
+      function getSelectedPool() {
+        if (randomChk.checked) return data.allMistakes.slice();
+        var pool = [];
+        chapsBox.querySelectorAll('.mst-chap-chk:checked').forEach(function (chk) {
+          var ti = Number(chk.value);
+          if (data.byTest[ti]) pool = pool.concat(data.byTest[ti].list);
+        });
+        return pool;
+      }
+
+      function syncPresetHighlight() {
+        var curVal = Number(countInput.value);
+        var avail = getSelectedPool().length;
+        presetsBox.querySelectorAll('.gx-mst-preset').forEach(function (btn) {
+          var raw = btn.dataset.n;
+          var target = raw === 'all' ? avail : Number(raw);
+          btn.disabled = avail <= 0 || (raw !== 'all' && target > avail);
+          btn.classList.toggle('is-active', !btn.disabled && curVal > 0 && curVal === target);
+        });
+      }
+
+      function syncMistakesState() {
+        var isRand = randomChk.checked;
+        randomWrap.classList.toggle('is-active', isRand);
+        chapsBox.classList.toggle('is-locked', isRand);
+        chapsBox.setAttribute('aria-disabled', isRand ? 'true' : 'false');
+        lockNote.hidden = !isRand;
+
+        chapsBox.querySelectorAll('.mst-chap-chk').forEach(function (chk) {
+          if (isRand) {
+            chk.disabled = true;
+          } else {
+            chk.disabled = chk.getAttribute('data-empty') === '1';
+          }
+        });
+
+        var avail = getSelectedPool().length;
+        availTxt.innerHTML = 'المتاح حسب اختيارك: <b>' + avail + '</b> سؤال';
+        countInput.max = String(Math.max(1, avail));
+        countInput.disabled = avail <= 0;
+        if (avail <= 0) {
+          countInput.value = '';
+        } else if (countInput.value && Number(countInput.value) > avail) {
+          countInput.value = String(avail);
+        }
+        syncPresetHighlight();
+      }
+
+      randomChk.addEventListener('change', syncMistakesState);
+      chapsBox.addEventListener('change', syncMistakesState);
+      countInput.addEventListener('input', syncPresetHighlight);
+
+      presetsBox.addEventListener('click', function (e) {
+        var b = e.target.closest('.gx-mst-preset');
+        if (!b || b.disabled) return;
+        var avail = getSelectedPool().length;
+        if (avail <= 0) return;
+        var raw = b.dataset.n;
+        countInput.value = String(raw === 'all' ? avail : Number(raw));
+        syncPresetHighlight();
+      });
+
+      mstBody.querySelectorAll('[data-mst-close]').forEach(function (b) {
+        b.addEventListener('click', function () { mistakesModal.hidden = true; });
+      });
+
+      startMstBtn.addEventListener('click', function () {
+        var isRand = randomChk.checked;
+        var pool = getSelectedPool();
+        if (!isRand && !chapsBox.querySelector('.mst-chap-chk:checked')) {
+          toast('اختار شابتر واحد على الأقل أو فعّل الاختيار العشوائي');
+          return;
+        }
+        if (!pool.length) {
+          toast('لا توجد أخطاء متاحة في الأقسام المختارة');
+          return;
+        }
+        var rawCount = String(countInput.value || '').trim();
+        var wantCount = parseInt(rawCount, 10);
+        if (!rawCount || isNaN(wantCount) || wantCount < 1) {
+          toast('حدد عدد الأسئلة اللي عايز تمتحن عليها أولاً');
+          countInput.focus();
+          return;
+        }
+        if (wantCount > pool.length) {
+          toast('عدد الأخطاء المتاحة في اختيارك هو ' + pool.length + ' سؤال فقط');
+          countInput.focus();
+          return;
+        }
+
+        /* Fisher-Yates shuffle pool */
+        for (var i = pool.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+        }
+        var chosen = pool.slice(0, wantCount).map(function (q, idx) {
+          return Object.assign({}, q, { n: idx + 1 });
+        });
+        var wantShuffle = !!($('mstShuffle') && $('mstShuffle').checked);
+        var calcMin = Math.max(5, Math.ceil(chosen.length * 1.5));
+
+        customSession = {
+          mode: 'mistakes',
+          title: 'امتحان من أخطائي' + (isRand ? ' · عشوائي شامل' : ' · أقسام محددة'),
+          minutes: calcMin,
+          questions: chosen,
+          answers: {},
+          revealed: {},
+          flags: {},
+          done: false,
+          shuffle: wantShuffle,
+          seed: (Date.now() & 0xffffff),
+          remainingMs: null,
+          startedAt: null
+        };
+        mistakesModal.hidden = true;
+        currentFilter = 'all';
+        currentSearch = '';
+        syncFilterButtons();
+        renderNow();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        toast('📝 بدأ امتحان من أخطائك (' + chosen.length + ' سؤال)');
+      });
+
+      syncMistakesState();
+    }
+
+    mistakesBtn.addEventListener('click', function () {
+      mistakesModal.hidden = false;
+      mstBody.innerHTML = '<div class="exam-loading" style="padding:26px 10px;text-align:center">جاري تجميع أخطائك في المادة<span class="ldots"><i>.</i><i>.</i><i>.</i></span></div>';
+      collectSubjectMistakes().then(function (data) {
+        renderMistakesModal(data);
+      }).catch(function () {
+        mstBody.innerHTML =
+          '<div class="gx-mst-empty"><p class="gx-mst-empty-title">تعذّر تحميل بعض الأقسام</p><p class="gx-mst-empty-sub">تأكد من الاتصال بالإنترنت وحاول مرة تانية.</p></div>' +
+          '<div class="gx-mock-actions"><button type="button" class="btn secondary" data-mst-close="1">إغلاق</button></div>';
+        mstBody.querySelectorAll('[data-mst-close]').forEach(function (b) {
+          b.addEventListener('click', function () { mistakesModal.hidden = true; });
+        });
       });
     });
   }
@@ -1770,6 +2134,7 @@
         if (open) closeSplit();
         if (!navModal.hidden) navModal.hidden = true;
         if (!mockModal.hidden) mockModal.hidden = true;
+        if (!mistakesModal.hidden) mistakesModal.hidden = true;
         closeFigure();
       }
     });
