@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <rect width="360" height="240" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Op-Amp triangle -->
+    <polygon points="95,46 95,194 252,120"/>
+    <!-- Non-inverting (+) input wire -->
+    <line x1="28" y1="88" x2="112" y2="88"/>
+    <!-- Inverting (-) input wire -->
+    <line x1="28" y1="152" x2="112" y2="152"/>
+    <!-- Output wire -->
+    <line x1="218" y1="120" x2="322" y2="120"/>
+    <!-- V+ top supply wire -->
+    <line x1="162" y1="42" x2="162" y2="96"/>
+    <!-- V- bottom supply wire -->
+    <line x1="162" y1="144" x2="162" y2="198"/>
+  </g>
+  <!-- Terminal dots -->
+  <g fill="#111111">
+    <circle cx="112" cy="88" r="5.5"/>
+    <circle cx="112" cy="152" r="5.5"/>
+    <circle cx="218" cy="120" r="5.5"/>
+    <circle cx="162" cy="42" r="5.5"/>
+    <circle cx="162" cy="198" r="5.5"/>
+  </g>
+  <!-- + and - signs inside triangle -->
+  <g stroke="#111111" stroke-width="3" stroke-linecap="round">
+    <line x1="128" y1="88" x2="146" y2="88"/>
+    <line x1="137" y1="79" x2="137" y2="97"/>
+    <line x1="128" y1="152" x2="146" y2="152"/>
+  </g>
+  <!-- V+ and V- labels -->
+  <text x="176" y="47" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#111111">V<tspan dy="-12" font-size="20" font-style="normal">+</tspan></text>
+  <text x="176" y="210" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#111111">V<tspan dy="-12" font-size="20" font-style="normal">−</tspan></text>
+</svg>
