@@ -164,7 +164,7 @@
                           "figure":  "r2019f2"
                       },
                       {
-                          "text":  "For that same 2019 nodal problem, the current I_CB is:",
+                          "text":  "For that same 2019 nodal problem, the current I_CB (flowing from node Vc to node Vb through the 8.5 Ω resistor) is:",
                           "options":  [
                                           "1.63 A",
                                           "1.57 A",
@@ -172,7 +172,7 @@
                                           "3.2 A"
                                       ],
                           "answer":  3,
-                          "why":  "التيار بين c و b زي ورق الإجابة: I_CB = 3.2 A.",
+                          "why":  "التيار I_CB المار من العقدة Vc إلى العقدة Vb عبر مقاومة 8.5 Ω يساوي (Vc − Vb) / 8.5 = (100 − 72.8288) / 8.5 ≈ 3.2 A.",
                           "topic":  "Nodal analysis",
                           "difficulty":  "Medium",
                           "loc":  "Final 2019 · Q2 · answer p. 2",
@@ -180,7 +180,7 @@
                           "figure":  "r2019f2"
                       },
                       {
-                          "text":  "For that same 2019 nodal problem, the current I1 is:",
+                          "text":  "For that same 2019 nodal problem, the current I1 (assumed flowing upward from the 50 V source through the 4 Ω resistor and from node Va to node Vb through the 10 Ω resistor) is:",
                           "options":  [
                                           "3.2 A",
                                           "1.57 A",
@@ -188,7 +188,7 @@
                                           "1.63 A"
                                       ],
                           "answer":  2,
-                          "why":  "I1 = −1.63 A، والإشارة السالبة معناها إن التيار عكس الاتجاه المفروض.",
+                          "why":  "المقاومتان 4 Ω و10 Ω على التوالي عبر العقدة Va، فالتيار I1 واحد فيهما: (50 − Va) / 4 = (Va − Vb) / 10 = (56.5225 − 72.8288) / 10 ≈ −1.63 A (والإشارة السالبة تعني أنه يتدفق فعلياً من Vb نحو Va ثم لأسفل نحو مصدر 50 V).",
                           "topic":  "Nodal analysis",
                           "difficulty":  "Medium",
                           "loc":  "Final 2019 · Q2 · answer p. 2",
@@ -196,7 +196,7 @@
                           "figure":  "r2019f2"
                       },
                       {
-                          "text":  "For that same 2019 nodal problem, the current I2 is:",
+                          "text":  "For that same 2019 nodal problem, the current I2 (flowing downward from node Vb through the 5 Ω resistor into the 65 V source) is:",
                           "options":  [
                                           "-1.63 A",
                                           "3.2 A",
@@ -204,7 +204,7 @@
                                           "0.63 A"
                                       ],
                           "answer":  2,
-                          "why":  "I2 = 1.57 A حسب ورق الإجابة.",
+                          "why":  "التيار I2 المار لأسفل من العقدة Vb عبر مقاومة 5 Ω إلى مصدر 65 V يساوي (Vb − 65) / 5 = (72.8288 − 65) / 5 ≈ 1.57 A (ويحقق KCL عند Vb: I_CB + I1 = 3.2 − 1.63 = 1.57 A).",
                           "topic":  "Nodal analysis",
                           "difficulty":  "Medium",
                           "loc":  "Final 2019 · Q2 · answer p. 2",
@@ -356,7 +356,7 @@
                           "figure":  "r2020f1"
                       },
                       {
-                          "text":  "For that same 2019/2020 problem, the current I1 in the 70 Ω path used in the solution is:",
+                          "text":  "For that same 2019/2020 problem, the current I1 flowing downward from node a through the 60 Ω resistor and back through the 10 Ω resistor (the 70 Ω series path) is:",
                           "options":  [
                                           "1.8 A",
                                           "0.5 A",
@@ -364,7 +364,7 @@
                                           "2 A"
                                       ],
                           "answer":  1,
-                          "why":  "I1 = 35/70 = 0.5 A، وهي القيمة اللي ورق الإجابة بيستخدمها لحساب V_th.",
+                          "why":  "المقاومتان 60 Ω و10 Ω متصلتان على التوالي (مجموعهما 70 Ω) بين العقدة a والعقدة المرجعية السفلية، إذن I1 = V_a / (60 + 10) = 35 / 70 = 0.5 A.",
                           "topic":  "Thevenin",
                           "difficulty":  "Medium",
                           "loc":  "Final 2019/2020 · Q1 · answer p. 1",
@@ -708,7 +708,7 @@
                           "figure":  "r2024f4"
                       },
                       {
-                          "text":  "For the March 2021 nodal problem, the branch current I2 is:",
+                          "text":  "For the March 2021 nodal problem, the branch current I2 (flowing from node V1 to node V2 through the left horizontal 10 Ω resistor) is:",
                           "options":  [
                                           "2.755 A",
                                           "0.432 A",
@@ -716,7 +716,7 @@
                                           "3.19 A"
                                       ],
                           "answer":  0,
-                          "why":  "I2 = 2.755 A حسب ورق الإجابة.",
+                          "why":  "التيار I2 المار من العقدة V1 إلى العقدة V2 عبر المقاومة الأفقية اليسرى 10 Ω يساوي (V1 − V2) / 10 = (74.05 − 46.5) / 10 = 2.755 A.",
                           "topic":  "Nodal analysis",
                           "difficulty":  "Medium",
                           "loc":  "Final 2020/2021 · Q2 · answer p. 2",
@@ -724,7 +724,7 @@
                           "figure":  "s2_nodal10"
                       },
                       {
-                          "text":  "For the March 2021 nodal problem, the branch current I3 is:",
+                          "text":  "For the March 2021 nodal problem, the branch current I3 (flowing from node V1 to node V3 through the top 20 Ω resistor) is:",
                           "options":  [
                                           "3.19 A",
                                           "0.432 A",
@@ -732,7 +732,7 @@
                                           "2.755 A"
                                       ],
                           "answer":  1,
-                          "why":  "I3 = 0.432 A حسب ورق الإجابة.",
+                          "why":  "التيار I3 المار من العقدة V1 إلى العقدة V3 عبر المقاومة العلوية 20 Ω يساوي (V1 − V3) / 20 = (74.05 − 65.41) / 20 = 0.432 A.",
                           "topic":  "Nodal analysis",
                           "difficulty":  "Medium",
                           "loc":  "Final 2020/2021 · Q2 · answer p. 2",
