@@ -1,807 +1,807 @@
 {
- "title": "Review I · DC circuits and network theorems",
- "kid": "elec-review-1",
- "minutes": 120,
- "questions": [
-  {
-   "text": "In a three-phase balanced and symmetrical power system, the phase shift between phase A and phase B is:",
-   "options": [
-    "0°",
-    "-120°",
-    "120°",
-    "180°"
-   ],
-   "answer": 2,
-   "why": "في النظام الثلاثي المتماثل الأطوار متزحزحة 120° عن بعضها، فالطور B متأخر عن A بـ120° (وورق الإجابة كمان 120°).",
-   "topic": "Three-phase systems",
-   "difficulty": "Easy",
-   "loc": "Final 2024 · Q1(i) · answer p. 1",
-   "pages": "Final 2024 · Q1(i) · answer p. 1",
-   "figure": null
-  },
-  {
-   "text": "A conductor has resistance R. Its length is doubled and its diameter is halved. Its new resistance is:",
-   "options": [
-    "8R",
-    "2R",
-    "4R",
-    "R/8"
-   ],
-   "answer": 0,
-   "why": "من R = ρL/A: مضاعفة الطول تضاعف المقاومة، ونص القطر يخلّي المساحة ربع (A = πd²/4) فتتضاعف 4 مرات كمان.\nR2 = ρ(2L)/(A/4) = 8R",
-   "topic": "Resistance",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q1(ii) · answer p. 1",
-   "pages": "Final 2024 · Q1(ii) · answer p. 1",
-   "figure": null
-  },
-  {
-   "text": "In the full-wave bridge rectifier of the 2024 paper (v_s = 230√2 sin 377t, load current assumed ripple-free at a constant 20 A, each conducting diode drops 0.7 V), the average load voltage is:",
-   "options": [
-    "206.18 V",
-    "229 V",
-    "207.07 V",
-    "146 V"
-   ],
-   "answer": 0,
-   "why": "قمة الجهد 230√2 = 325.27 V، وناقص 1.4 V لأن دايودين في مسار التوصيل، فالمتوسط = 2 × 323.87/π = 206.18 V (زي ورق الإجابة).",
-   "topic": "Rectifiers",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q5(d) · answer p. 7",
-   "pages": "Final 2024 · Q5(d) · answer p. 7",
-   "figure": "r2024f5"
-  },
-  {
-   "text": "In the circuit of Figure 1 (6 V source, 1 A source, 2 Ω and 2 Ω, with R in parallel), the voltage across R is 5 V. The value of R is:",
-   "options": [
-    "3 Ω",
-    "5 Ω",
-    "1 Ω",
-    "2 Ω"
-   ],
-   "answer": 1,
-   "why": "من ورق الإجابة: مقسّم الجهد بيدي V_R = 6R/(R+1) = 5، ومنها 5R + 5 = 6R، إذن R = 5 Ω.",
-   "topic": "Circuit analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q1(iv) · answer p. 1",
-   "pages": "Final 2024 · Q1(iv) · answer p. 1",
-   "figure": "r2024f1"
-  },
-  {
-   "text": "Five 220 V, 2 A lamps are connected on the same switch. If three lamps burn out, the equivalent resistance of the circuit becomes:",
-   "options": [
-    "22 Ω",
-    "110 Ω",
-    "27.5 Ω",
-    "55 Ω"
-   ],
-   "answer": 3,
-   "why": "كل لمبة 220/2 = 110 Ω، وفضل لمبتين بس على التوازي، فالمكافئة = 110/2 = 55 Ω.",
-   "topic": "Parallel resistors",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q1(v) · answer p. 1",
-   "pages": "Final 2024 · Q1(v) · answer p. 1",
-   "figure": null
-  },
-  {
-   "text": "In the circuit of Figure 2 in the 2024 paper (80 V, 50 V and 120 V sources with 4, 8, 2 and 10 Ω resistors), the node voltage V_a is:",
-   "options": [
-    "74.64 V",
-    "63.9 V",
-    "120 V",
-    "101.8 V"
-   ],
-   "answer": 0,
-   "why": "KCL عند a و b بيدي معادلتين، وحلهما V_a = 74.64 V و V_b = 63.9 V (زي ورق الإجابة).",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2024 · Q2(a) · answer p. 2",
-   "pages": "Final 2024 · Q2(a) · answer p. 2",
-   "figure": "r2024f2"
-  },
-  {
-   "text": "For that same 2024 circuit, the Thevenin voltage is:",
-   "options": [
-    "101.8 V",
-    "50 V",
-    "80 V",
-    "120 V"
-   ],
-   "answer": 0,
-   "why": "من حل الشبكة في ورق الإجابة، الدايرة المكافئة لـFig. 2 بيدي V_th = 101.8 V.",
-   "topic": "Thevenin",
-   "difficulty": "Hard",
-   "loc": "Final 2024 · Q2(b) · answer p. 3",
-   "pages": "Final 2024 · Q2(b) · answer p. 3",
-   "figure": "r2024f2"
-  },
-  {
-   "text": "In the 2019 nodal problem (50 V, 65 V and 100 V sources with 4, 10, 5 and 8.5 Ω resistors), the node voltage Va is:",
-   "options": [
-    "72.8288 V",
-    "56.5225 V",
-    "50 V",
-    "100 V"
-   ],
-   "answer": 1,
-   "why": "من حل الـnodal في ورق الإجابة: V_a = 56.5225 V (و V_b = 72.8288 V و V_c = 100 V لأنها على المصدر مباشرة).",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2019 · Q2 · answer p. 1",
-   "pages": "Final 2019 · Q2 · answer p. 1",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the node voltage Vb is:",
-   "options": [
-    "56.5225 V",
-    "72.8288 V",
-    "65 V",
-    "100 V"
-   ],
-   "answer": 1,
-   "why": "V_b = 72.8288 V حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2019 · Q2 · answer p. 1",
-   "pages": "Final 2019 · Q2 · answer p. 1",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the node voltage Vc is:",
-   "options": [
-    "100 V",
-    "72.8288 V",
-    "56.5225 V",
-    "65 V"
-   ],
-   "answer": 0,
-   "why": "العقدة c واقعة على مصدر 100 V مباشرة، فجهدها = 100 V.",
-   "topic": "Nodal analysis",
-   "difficulty": "Easy",
-   "loc": "Final 2019 · Q2 · answer p. 1",
-   "pages": "Final 2019 · Q2 · answer p. 1",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the current I_CB is:",
-   "options": [
-    "1.63 A",
-    "1.57 A",
-    "0.5 A",
-    "3.2 A"
-   ],
-   "answer": 3,
-   "why": "التيار بين c و b زي ورق الإجابة: I_CB = 3.2 A.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the current I1 is:",
-   "options": [
-    "3.2 A",
-    "1.57 A",
-    "-1.63 A",
-    "1.63 A"
-   ],
-   "answer": 2,
-   "why": "I1 = −1.63 A، والإشارة السالبة معناها إن التيار عكس الاتجاه المفروض.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the current I2 is:",
-   "options": [
-    "-1.63 A",
-    "3.2 A",
-    "1.57 A",
-    "0.63 A"
-   ],
-   "answer": 2,
-   "why": "I2 = 1.57 A حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the power dissipated in the 4 Ω resistor is:",
-   "options": [
-    "12.32 W",
-    "10.63 W",
-    "87.04 W",
-    "26.57 W"
-   ],
-   "answer": 1,
-   "why": "القدرة في 4 Ω = 10.63 W حسب ورق الإجابة (والباقي: 26.569 W في 10 Ω و12.3245 W في 5 Ω و87.04 W في 8.5 Ω).",
-   "topic": "Power",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the power dissipated in the 8.5 Ω resistor is:",
-   "options": [
-    "12.32 W",
-    "26.57 W",
-    "10.63 W",
-    "87.04 W"
-   ],
-   "answer": 3,
-   "why": "القدرة في 8.5 Ω = 87.04 W، وهي أكبر قدرة في المقاومات الأربعة.",
-   "topic": "Power",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For that same 2019 nodal problem, the total power dissipated in the four resistors is:",
-   "options": [
-    "About 136.6 W",
-    "About 50 W",
-    "About 200 W",
-    "About 87 W"
-   ],
-   "answer": 0,
-   "why": "بنجمع القدرات الأربعة: 10.63 + 26.57 + 12.32 + 87.04 ≈ 136.6 W.",
-   "topic": "Power",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "In the 2019 Thevenin problem (50 V source, 10 A source, 10 Ω and 5 Ω), the Thevenin resistance is:",
-   "options": [
-    "15 Ω",
-    "20 Ω",
-    "10 Ω",
-    "5 Ω"
-   ],
-   "answer": 0,
-   "why": "من ورق الإجابة: مقاومة الـThevenin للشبكة = 15 Ω.",
-   "topic": "Thevenin",
-   "difficulty": "Hard",
-   "loc": "Final 2019 · Q3 · answer p. 2",
-   "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "r2019f3"
-  },
-  {
-   "text": "For that same 2019 problem, the Thevenin voltage is:",
-   "options": [
-    "100 V",
-    "150 V",
-    "50 V",
-    "15 V"
-   ],
-   "answer": 1,
-   "why": "من ورق الإجابة: جهد الـThevenin = 150 V.",
-   "topic": "Thevenin",
-   "difficulty": "Hard",
-   "loc": "Final 2019 · Q3 · answer p. 2",
-   "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "r2019f3"
-  },
-  {
-   "text": "For maximum power transfer to the load in that 2019 problem, the load resistance should be:",
-   "options": [
-    "5 Ω",
-    "150 Ω",
-    "15 Ω",
-    "10 Ω"
-   ],
-   "answer": 2,
-   "why": "أقصى نقل قدرة عند R_L = R_th، وبما إن R_th = 15 Ω فالحمل = 15 Ω.",
-   "topic": "Maximum power transfer",
-   "difficulty": "Easy",
-   "loc": "Final 2019 · Q3 · answer p. 2",
-   "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "r2019f3"
-  },
-  {
-   "text": "With that load connected, the maximum power delivered is:",
-   "options": [
-    "150 W",
-    "37.5 W",
-    "750 W",
-    "375 W"
-   ],
-   "answer": 3,
-   "why": "P_max = V_th²/(4R_th) = 150²/(4×15) = 375 W، وزي ما ورق الإجابة.",
-   "topic": "Maximum power transfer",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q3 · answer p. 2",
-   "pages": "Final 2019 · Q3 · answer p. 2",
-   "figure": "r2019f3"
-  },
-  {
-   "text": "In the 2019/2020 Thevenin problem (9 V source, 1.8 A source, 20, 5, 25, 10 and 60 Ω), the Thevenin resistance is:",
-   "options": [
-    "60 Ω",
-    "30 Ω",
-    "20 Ω",
-    "15 Ω"
-   ],
-   "answer": 2,
-   "why": "المصدر التياري بيعمل short لمجموعة 30 Ω، فباقي الشبكة 30 ∥ 60 = 20 Ω (ورق الإجابة).",
-   "topic": "Thevenin",
-   "difficulty": "Hard",
-   "loc": "Final 2019/2020 · Q1 · answer p. 1",
-   "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "r2020f1"
-  },
-  {
-   "text": "For that same 2019/2020 problem, the Thevenin voltage is:",
-   "options": [
-    "9 V",
-    "60 V",
-    "35 V",
-    "30 V"
-   ],
-   "answer": 3,
-   "why": "بعد V_a = 35 V، الجهد V_th = 60 × I1 = 60 × 0.5 = 30 V (ورق الإجابة).",
-   "topic": "Thevenin",
-   "difficulty": "Hard",
-   "loc": "Final 2019/2020 · Q1 · answer p. 1",
-   "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "r2020f1"
-  },
-  {
-   "text": "For that same 2019/2020 problem, the current I1 in the 70 Ω path used in the solution is:",
-   "options": [
-    "1.8 A",
-    "0.5 A",
-    "0.24 A",
-    "2 A"
-   ],
-   "answer": 1,
-   "why": "I1 = 35/70 = 0.5 A، وهي القيمة اللي ورق الإجابة بيستخدمها لحساب V_th.",
-   "topic": "Thevenin",
-   "difficulty": "Medium",
-   "loc": "Final 2019/2020 · Q1 · answer p. 1",
-   "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "r2020f1"
-  },
-  {
-   "text": "The 2019/2020 paper shows a square wave of ±50 V with each half lasting 5 ms. Its period is:",
-   "options": [
-    "10 ms",
-    "2.5 ms",
-    "5 ms",
-    "20 ms"
-   ],
-   "answer": 0,
-   "why": "الدورة الكاملة = نص موجب + نص سالب: 5 + 5 = 10 ms.",
-   "topic": "Period and frequency",
-   "difficulty": "Easy",
-   "loc": "Final 2019/2020 · Q2 · answer p. 2",
-   "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "r2020f2"
-  },
-  {
-   "text": "For that ±50 V square wave, the frequency is:",
-   "options": [
-    "10 Hz",
-    "100 Hz",
-    "25 Hz",
-    "50 Hz"
-   ],
-   "answer": 1,
-   "why": "التردد مقلوب الدورة: f = 1/(10×10⁻³) = 100 Hz.",
-   "topic": "Period and frequency",
-   "difficulty": "Easy",
-   "loc": "Final 2019/2020 · Q2 · answer p. 2",
-   "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "r2020f2"
-  },
-  {
-   "text": "For that ±50 V square wave, the rms value is:",
-   "options": [
-    "35.4 V",
-    "25 V",
-    "100 V",
-    "50 V"
-   ],
-   "answer": 3,
-   "why": "القيمة الفعالة للموجة المربعة = قيمة القمة نفسها، فـ V_rms = 50 V.",
-   "topic": "RMS value",
-   "difficulty": "Medium",
-   "loc": "Final 2019/2020 · Q2 · answer p. 2",
-   "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "r2020f2"
-  },
-  {
-   "text": "For that ±50 V square wave, the average value is:",
-   "options": [
-    "35.4 V",
-    "25 V",
-    "0 V",
-    "50 V"
-   ],
-   "answer": 2,
-   "why": "المتوسط = (50×5 − 50×5)/10 = 0 V، لأن النص الموجب بيلغي السالب.",
-   "topic": "Average value",
-   "difficulty": "Easy",
-   "loc": "Final 2019/2020 · Q2 · answer p. 2",
-   "pages": "Final 2019/2020 · Q2 · answer p. 2",
-   "figure": "r2020f2"
-  },
-  {
-   "text": "In the 2019/2020 maximum-power problem (12 V supply, 500 Ω potentiometer, 100 Ω load), the potentiometer setting that gives maximum power in the load is:",
-   "options": [
-    "R = 500 Ω",
-    "R = 100 Ω",
-    "R = 250 Ω",
-    "R = 0 Ω"
-   ],
-   "answer": 0,
-   "why": "جهد الحمل أكبر ما يمكن لما البوتنشيومتر على أقصى قيمة (500 Ω)، فالقدرة في 100 Ω تبقى أقصى (ورق الإجابة).",
-   "topic": "Maximum power transfer",
-   "difficulty": "Hard",
-   "loc": "Final 2019/2020 · Q4 · answer p. 2",
-   "pages": "Final 2019/2020 · Q4 · answer p. 2",
-   "figure": "r2020f4"
-  },
-  {
-   "text": "In the March 2021 nodal problem (90 V and 80 V sources, 5, 10, 20, 10 and 10 Ω resistors), the node voltage V1 is:",
-   "options": [
-    "74.05 V",
-    "90 V",
-    "65.41 V",
-    "46.5 V"
-   ],
-   "answer": 0,
-   "why": "من حل الـnodal في ورق الإجابة: V1 = 74.05 V (و V2 = 46.5 V و V3 = 65.41 V).",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For that same March 2021 problem, the node voltage V2 is:",
-   "options": [
-    "74.05 V",
-    "80 V",
-    "46.5 V",
-    "65.41 V"
-   ],
-   "answer": 2,
-   "why": "V2 = 46.5 V حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For that same March 2021 problem, the node voltage V3 is:",
-   "options": [
-    "74.05 V",
-    "70 V",
-    "46.5 V",
-    "65.41 V"
-   ],
-   "answer": 3,
-   "why": "V3 = 65.41 V حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Hard",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For that same March 2021 problem, the branch current I1 is:",
-   "options": [
-    "2.755 A",
-    "3.19 A",
-    "0.432 A",
-    "4.65 A"
-   ],
-   "answer": 1,
-   "why": "I1 = 3.19 A (والباقي: I2 = 2.755 و I3 = 0.432 و I4 = 4.65 و I5 = −1.891 و I6 = −1.459 A).",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For that same March 2021 problem, the branch current I4 is:",
-   "options": [
-    "-1.891 A",
-    "4.65 A",
-    "3.19 A",
-    "2.755 A"
-   ],
-   "answer": 1,
-   "why": "I4 = 4.65 A حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For that same March 2021 problem, the branch current I5 is:",
-   "options": [
-    "-1.891 A",
-    "-1.459 A",
-    "0.432 A",
-    "1.891 A"
-   ],
-   "answer": 0,
-   "why": "I5 = −1.891 A، والإشارة السالبة معناها عكس الاتجاه المفروض.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For that same March 2021 problem, the branch current I6 is:",
-   "options": [
-    "1.459 A",
-    "-1.891 A",
-    "4.65 A",
-    "-1.459 A"
-   ],
-   "answer": 3,
-   "why": "I6 = −1.459 A حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "In the March 2021 problem with the bridge network (4 Ω, 2 Ω, 300 Ω, 2 V and 6 V sources), the Thevenin resistance between a and b is:",
-   "options": [
-    "300 Ω",
-    "0.75 Ω",
-    "2 Ω",
-    "4 Ω"
-   ],
-   "answer": 2,
-   "why": "من ورق الإجابة: مقاومة الـThevenin بين a و b = 2 Ω.",
-   "topic": "Thevenin",
-   "difficulty": "Hard",
-   "loc": "Final 2020/2021 · Q3 · answer p. 3",
-   "pages": "Final 2020/2021 · Q3 · answer p. 3",
-   "figure": "f2021f3"
-  },
-  {
-   "text": "For that same March 2021 bridge problem, the Norton current is:",
-   "options": [
-    "2 A",
-    "0.75 A",
-    "1.5 A",
-    "0.375 A"
-   ],
-   "answer": 1,
-   "why": "I_N = 0.75 A، ومع R_th = 2 Ω يبقى V_th = 1.5 V.",
-   "topic": "Norton",
-   "difficulty": "Hard",
-   "loc": "Final 2020/2021 · Q3 · answer p. 3",
-   "pages": "Final 2020/2021 · Q3 · answer p. 3",
-   "figure": "f2021f3"
-  },
-  {
-   "text": "For that same March 2021 bridge problem, the maximum power that can be delivered is:",
-   "options": [
-    "0.0296 W",
-    "0.75 W",
-    "1.5 W",
-    "0.28125 W"
-   ],
-   "answer": 3,
-   "why": "P_max = V_th²/(4R_th) = 1.5²/(4×2) = 0.28125 W (ورق الإجابة).",
-   "topic": "Maximum power transfer",
-   "difficulty": "Hard",
-   "loc": "Final 2020/2021 · Q3 · answer p. 3",
-   "pages": "Final 2020/2021 · Q3 · answer p. 3",
-   "figure": "f2021f3"
-  },
-  {
-   "text": "For that same 2024 circuit (Figure 2), the node voltage V_b is:",
-   "options": [
-    "74.64 V",
-    "63.9 V",
-    "101.8 V",
-    "50 V"
-   ],
-   "answer": 1,
-   "why": "من معادلة الـnodal 3V_a − V_b = 160 ومع V_a = 74.64 V، يطلع V_b = 63.9 V.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q2(a) · answer p. 2",
-   "pages": "Final 2024 · Q2(a) · answer p. 2",
-   "figure": "r2024f2"
-  },
-  {
-   "text": "In the 2024 paper's two-load problem, load 1 draws 2 kW at 0.8 lagging power factor. Its reactive power is:",
-   "options": [
-    "1.2 kVAR",
-    "1.5 kVAR",
-    "1.6 kVAR",
-    "2.5 kVAR"
-   ],
-   "answer": 1,
-   "why": "زاوية الحمل φ = cos⁻¹0.8 = 36.87°، فـ Q1 = P tanφ = 2000 × 0.75 = 1.5 kVAR.",
-   "topic": "Reactive power",
-   "difficulty": "Easy",
-   "loc": "Final 2024 · Q4(a) · answer p. 5",
-   "pages": "Final 2024 · Q4(a) · answer p. 5",
-   "figure": "r2024f4"
-  },
-  {
-   "text": "For that same 2024 two-load problem, load 2 is a 2 hp motor with 0.91 efficiency and 0.75 lagging power factor. The input power of the motor is:",
-   "options": [
-    "1492 W",
-    "1343 W",
-    "1640 W",
-    "1863 W"
-   ],
-   "answer": 2,
-   "why": "2 hp = 2 × 746 = 1492 W ميكانيكي، والقدرة الداخلة = 1492/0.91 ≈ 1640 W.",
-   "topic": "Electric power",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q4(a) · answer p. 5",
-   "pages": "Final 2024 · Q4(a) · answer p. 5",
-   "figure": "r2024f4"
-  },
-  {
-   "text": "For that same 2024 two-load problem (loads 2000 + j1500 VA and 1640 + j1446.34 VA fed from 240 V), the total load current is:",
-   "options": [
-    "12.28 A",
-    "15.17 A",
-    "19.51 A",
-    "23.4 A"
-   ],
-   "answer": 2,
-   "why": "القدرة الكلية 3640 + j2946.34 VA، فمقدارها 4683 VA، والتيار = 4683/240 = 19.51 A.",
-   "topic": "Apparent power",
-   "difficulty": "Hard",
-   "loc": "Final 2024 · Q4(a) · answer p. 5",
-   "pages": "Final 2024 · Q4(a) · answer p. 5",
-   "figure": "r2024f4"
-  },
-  {
-   "text": "For that same 2024 two-load problem, the line between the supply and the loads has 80% efficiency and delivers 3640 W to the loads. The real power supplied by the source is:",
-   "options": [
-    "2912 W",
-    "3640 W",
-    "4550 W",
-    "4683 W"
-   ],
-   "answer": 2,
-   "why": "قدرة المصدر = قدرة الحمل ÷ الكفاءة = 3640/0.8 = 4550 W.",
-   "topic": "Electric power",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q4(a) · answer p. 5",
-   "pages": "Final 2024 · Q4(a) · answer p. 5",
-   "figure": "r2024f4"
-  },
-  {
-   "text": "For that same 2024 two-load problem (240 V, 50 Hz, total reactive power 2946.34 VAR), the capacitance needed to correct the supply power factor to unity is:",
-   "options": [
-    "19.55 µF",
-    "97.3 µF",
-    "325.6 µF",
-    "162.82 µF"
-   ],
-   "answer": 3,
-   "why": "المكثف لازم يدي Q_C = 2946.34 VAR، فـ X_C = 240²/2946.34 = 19.55 Ω، و C = 1/(2π×50×19.55) ≈ 162.82 µF.",
-   "topic": "Power factor correction",
-   "difficulty": "Hard",
-   "loc": "Final 2024 · Q4(b) · answer p. 6",
-   "pages": "Final 2024 · Q4(b) · answer p. 6",
-   "figure": "r2024f4"
-  },
-  {
-   "text": "For the March 2021 nodal problem, the branch current I2 is:",
-   "options": [
-    "2.755 A",
-    "0.432 A",
-    "1.459 A",
-    "3.19 A"
-   ],
-   "answer": 0,
-   "why": "I2 = 2.755 A حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For the March 2021 nodal problem, the branch current I3 is:",
-   "options": [
-    "3.19 A",
-    "0.432 A",
-    "4.65 A",
-    "2.755 A"
-   ],
-   "answer": 1,
-   "why": "I3 = 0.432 A حسب ورق الإجابة.",
-   "topic": "Nodal analysis",
-   "difficulty": "Medium",
-   "loc": "Final 2020/2021 · Q2 · answer p. 2",
-   "pages": "Final 2020/2021 · Q2 · answer p. 2",
-   "figure": "s2_nodal10"
-  },
-  {
-   "text": "For the 2019 nodal problem, the power dissipated in the 10 Ω resistor is:",
-   "options": [
-    "87.04 W",
-    "12.32 W",
-    "26.57 W",
-    "10.63 W"
-   ],
-   "answer": 2,
-   "why": "القدرة في 10 Ω = 26.57 W حسب ورق الإجابة.",
-   "topic": "Power",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For the 2019 nodal problem, the power dissipated in the 5 Ω resistor is:",
-   "options": [
-    "26.57 W",
-    "87.04 W",
-    "10.63 W",
-    "12.32 W"
-   ],
-   "answer": 3,
-   "why": "القدرة في 5 Ω = 12.32 W حسب ورق الإجابة.",
-   "topic": "Power",
-   "difficulty": "Medium",
-   "loc": "Final 2019 · Q2 · answer p. 2",
-   "pages": "Final 2019 · Q2 · answer p. 2",
-   "figure": "r2019f2"
-  },
-  {
-   "text": "For the 2019/2020 Thevenin problem, the node voltage Va used in the solution is:",
-   "options": [
-    "9 V",
-    "2 V",
-    "30 V",
-    "35 V"
-   ],
-   "answer": 3,
-   "why": "من معادلة الـnodal في ورق الإجابة: V_a = 35 V، وبعدها V_th = 60 I1 = 30 V.",
-   "topic": "Thevenin",
-   "difficulty": "Medium",
-   "loc": "Final 2019/2020 · Q1 · answer p. 1",
-   "pages": "Final 2019/2020 · Q1 · answer p. 1",
-   "figure": "r2020f1"
-  },
-  {
-   "text": "For that same 2024 two-load problem (3640 W and 2946.34 VAR), the total apparent power of the loads is:",
-   "options": [
-    "3640 VA",
-    "2946 VA",
-    "4550 VA",
-    "4683 VA"
-   ],
-   "answer": 3,
-   "why": "مقدار القدرة الظاهرية = √(3640² + 2946.34²) = 4683 VA، ومنها I = 4683/240 = 19.51 A.",
-   "topic": "Apparent power",
-   "difficulty": "Medium",
-   "loc": "Final 2024 · Q4(a) · answer p. 5",
-   "pages": "Final 2024 · Q4(a) · answer p. 5",
-   "figure": "r2024f4"
-  }
- ]
+    "title":  "Review I · DC circuits and network theorems",
+    "kid":  "elec-review-1",
+    "minutes":  120,
+    "questions":  [
+                      {
+                          "text":  "In a three-phase balanced and symmetrical power system, the phase shift between phase A and phase B is:",
+                          "options":  [
+                                          "0°",
+                                          "-120°",
+                                          "120°",
+                                          "180°"
+                                      ],
+                          "answer":  2,
+                          "why":  "في النظام الثلاثي المتماثل الأطوار متزحزحة 120° عن بعضها، فالطور B متأخر عن A بـ120° (وورق الإجابة كمان 120°).",
+                          "topic":  "Three-phase systems",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2024 · Q1(i) · answer p. 1",
+                          "pages":  "Final 2024 · Q1(i) · answer p. 1",
+                          "figure":  null
+                      },
+                      {
+                          "text":  "A conductor has resistance R. Its length is doubled and its diameter is halved. Its new resistance is:",
+                          "options":  [
+                                          "8R",
+                                          "2R",
+                                          "4R",
+                                          "R/8"
+                                      ],
+                          "answer":  0,
+                          "why":  "من R = ρL/A: مضاعفة الطول تضاعف المقاومة، ونص القطر يخلّي المساحة ربع (A = πd²/4) فتتضاعف 4 مرات كمان.\nR2 = ρ(2L)/(A/4) = 8R",
+                          "topic":  "Resistance",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q1(ii) · answer p. 1",
+                          "pages":  "Final 2024 · Q1(ii) · answer p. 1",
+                          "figure":  null
+                      },
+                      {
+                          "text":  "In the full-wave bridge rectifier of the 2024 paper (v_s = 230√2 sin 377t, load current assumed ripple-free at a constant 20 A, each conducting diode drops 0.7 V), the average load voltage is:",
+                          "options":  [
+                                          "206.18 V",
+                                          "229 V",
+                                          "207.07 V",
+                                          "146 V"
+                                      ],
+                          "answer":  0,
+                          "why":  "قمة الجهد 230√2 = 325.27 V، وناقص 1.4 V لأن دايودين في مسار التوصيل، فالمتوسط = 2 × 323.87/π = 206.18 V (زي ورق الإجابة).",
+                          "topic":  "Rectifiers",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q5(d) · answer p. 7",
+                          "pages":  "Final 2024 · Q5(d) · answer p. 7",
+                          "figure":  "r2024f5"
+                      },
+                      {
+                          "text":  "In the circuit of Figure 1 (6 V source, 1 A source, 2 Ω and 2 Ω, with R in parallel), the voltage across R is 5 V. The value of R is:",
+                          "options":  [
+                                          "3 Ω",
+                                          "5 Ω",
+                                          "1 Ω",
+                                          "2 Ω"
+                                      ],
+                          "answer":  1,
+                          "why":  "من ورق الإجابة: مقسّم الجهد بيدي V_R = 6R/(R+1) = 5، ومنها 5R + 5 = 6R، إذن R = 5 Ω.",
+                          "topic":  "Circuit analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q1(iv) · answer p. 1",
+                          "pages":  "Final 2024 · Q1(iv) · answer p. 1",
+                          "figure":  "r2024f1"
+                      },
+                      {
+                          "text":  "Five 220 V, 2 A lamps are connected on the same switch. If three lamps burn out, the equivalent resistance of the circuit becomes:",
+                          "options":  [
+                                          "22 Ω",
+                                          "110 Ω",
+                                          "27.5 Ω",
+                                          "55 Ω"
+                                      ],
+                          "answer":  3,
+                          "why":  "كل لمبة 220/2 = 110 Ω، وفضل لمبتين بس على التوازي، فالمكافئة = 110/2 = 55 Ω.",
+                          "topic":  "Parallel resistors",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q1(v) · answer p. 1",
+                          "pages":  "Final 2024 · Q1(v) · answer p. 1",
+                          "figure":  null
+                      },
+                      {
+                          "text":  "In the circuit of Figure 2 in the 2024 paper (80 V, 50 V and 120 V sources with 4, 8, 2 and 10 Ω resistors), the node voltage V_a is:",
+                          "options":  [
+                                          "74.64 V",
+                                          "63.9 V",
+                                          "120 V",
+                                          "101.8 V"
+                                      ],
+                          "answer":  0,
+                          "why":  "KCL عند a و b بيدي معادلتين، وحلهما V_a = 74.64 V و V_b = 63.9 V (زي ورق الإجابة).",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2024 · Q2(a) · answer p. 2",
+                          "pages":  "Final 2024 · Q2(a) · answer p. 2",
+                          "figure":  "r2024f2"
+                      },
+                      {
+                          "text":  "For that same 2024 circuit, the Thevenin voltage is:",
+                          "options":  [
+                                          "101.8 V",
+                                          "50 V",
+                                          "80 V",
+                                          "120 V"
+                                      ],
+                          "answer":  0,
+                          "why":  "من حل الشبكة في ورق الإجابة، الدايرة المكافئة لـFig. 2 بيدي V_th = 101.8 V.",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2024 · Q2(b) · answer p. 3",
+                          "pages":  "Final 2024 · Q2(b) · answer p. 3",
+                          "figure":  "r2024f2"
+                      },
+                      {
+                          "text":  "In the 2019 nodal problem (50 V, 65 V and 100 V sources with 4, 10, 5 and 8.5 Ω resistors), the node voltage Va is:",
+                          "options":  [
+                                          "72.8288 V",
+                                          "56.5225 V",
+                                          "50 V",
+                                          "100 V"
+                                      ],
+                          "answer":  1,
+                          "why":  "من حل الـnodal في ورق الإجابة: V_a = 56.5225 V (و V_b = 72.8288 V و V_c = 100 V لأنها على المصدر مباشرة).",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019 · Q2 · answer p. 1",
+                          "pages":  "Final 2019 · Q2 · answer p. 1",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the node voltage Vb is:",
+                          "options":  [
+                                          "56.5225 V",
+                                          "72.8288 V",
+                                          "65 V",
+                                          "100 V"
+                                      ],
+                          "answer":  1,
+                          "why":  "V_b = 72.8288 V حسب ورق الإجابة.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019 · Q2 · answer p. 1",
+                          "pages":  "Final 2019 · Q2 · answer p. 1",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the node voltage Vc is:",
+                          "options":  [
+                                          "100 V",
+                                          "72.8288 V",
+                                          "56.5225 V",
+                                          "65 V"
+                                      ],
+                          "answer":  0,
+                          "why":  "العقدة c واقعة على مصدر 100 V مباشرة، فجهدها = 100 V.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2019 · Q2 · answer p. 1",
+                          "pages":  "Final 2019 · Q2 · answer p. 1",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the current I_CB is:",
+                          "options":  [
+                                          "1.63 A",
+                                          "1.57 A",
+                                          "0.5 A",
+                                          "3.2 A"
+                                      ],
+                          "answer":  3,
+                          "why":  "التيار بين c و b زي ورق الإجابة: I_CB = 3.2 A.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the current I1 is:",
+                          "options":  [
+                                          "3.2 A",
+                                          "1.57 A",
+                                          "-1.63 A",
+                                          "1.63 A"
+                                      ],
+                          "answer":  2,
+                          "why":  "I1 = −1.63 A، والإشارة السالبة معناها إن التيار عكس الاتجاه المفروض.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the current I2 is:",
+                          "options":  [
+                                          "-1.63 A",
+                                          "3.2 A",
+                                          "1.57 A",
+                                          "0.63 A"
+                                      ],
+                          "answer":  2,
+                          "why":  "I2 = 1.57 A حسب ورق الإجابة.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the power dissipated in the 4 Ω resistor is:",
+                          "options":  [
+                                          "12.32 W",
+                                          "10.63 W",
+                                          "87.04 W",
+                                          "26.57 W"
+                                      ],
+                          "answer":  1,
+                          "why":  "القدرة في 4 Ω = 10.63 W حسب ورق الإجابة (والباقي: 26.569 W في 10 Ω و12.3245 W في 5 Ω و87.04 W في 8.5 Ω).",
+                          "topic":  "Power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the power dissipated in the 8.5 Ω resistor is:",
+                          "options":  [
+                                          "12.32 W",
+                                          "26.57 W",
+                                          "10.63 W",
+                                          "87.04 W"
+                                      ],
+                          "answer":  3,
+                          "why":  "القدرة في 8.5 Ω = 87.04 W، وهي أكبر قدرة في المقاومات الأربعة.",
+                          "topic":  "Power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For that same 2019 nodal problem, the total power dissipated in the four resistors is:",
+                          "options":  [
+                                          "About 136.6 W",
+                                          "About 50 W",
+                                          "About 200 W",
+                                          "About 87 W"
+                                      ],
+                          "answer":  0,
+                          "why":  "بنجمع القدرات الأربعة: 10.63 + 26.57 + 12.32 + 87.04 ≈ 136.6 W.",
+                          "topic":  "Power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "In the 2019 Thevenin problem (50 V source, 10 A source, 10 Ω and 5 Ω), the Thevenin resistance is:",
+                          "options":  [
+                                          "15 Ω",
+                                          "20 Ω",
+                                          "10 Ω",
+                                          "5 Ω"
+                                      ],
+                          "answer":  0,
+                          "why":  "من ورق الإجابة: مقاومة الـThevenin للشبكة = 15 Ω.",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019 · Q3 · answer p. 2",
+                          "pages":  "Final 2019 · Q3 · answer p. 2",
+                          "figure":  "r2019f3"
+                      },
+                      {
+                          "text":  "For that same 2019 problem, the Thevenin voltage is:",
+                          "options":  [
+                                          "100 V",
+                                          "150 V",
+                                          "50 V",
+                                          "15 V"
+                                      ],
+                          "answer":  1,
+                          "why":  "من ورق الإجابة: جهد الـThevenin = 150 V.",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019 · Q3 · answer p. 2",
+                          "pages":  "Final 2019 · Q3 · answer p. 2",
+                          "figure":  "r2019f3"
+                      },
+                      {
+                          "text":  "For maximum power transfer to the load in that 2019 problem, the load resistance should be:",
+                          "options":  [
+                                          "5 Ω",
+                                          "150 Ω",
+                                          "15 Ω",
+                                          "10 Ω"
+                                      ],
+                          "answer":  2,
+                          "why":  "أقصى نقل قدرة عند R_L = R_th، وبما إن R_th = 15 Ω فالحمل = 15 Ω.",
+                          "topic":  "Maximum power transfer",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2019 · Q3 · answer p. 2",
+                          "pages":  "Final 2019 · Q3 · answer p. 2",
+                          "figure":  "r2019f3"
+                      },
+                      {
+                          "text":  "With that load connected, the maximum power delivered is:",
+                          "options":  [
+                                          "150 W",
+                                          "37.5 W",
+                                          "750 W",
+                                          "375 W"
+                                      ],
+                          "answer":  3,
+                          "why":  "P_max = V_th²/(4R_th) = 150²/(4×15) = 375 W، وزي ما ورق الإجابة.",
+                          "topic":  "Maximum power transfer",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q3 · answer p. 2",
+                          "pages":  "Final 2019 · Q3 · answer p. 2",
+                          "figure":  "r2019f3"
+                      },
+                      {
+                          "text":  "In the 2019/2020 Thevenin problem (9 V source, 1.8 A source, 20, 5, 25, 10 and 60 Ω), the Thevenin resistance is:",
+                          "options":  [
+                                          "60 Ω",
+                                          "30 Ω",
+                                          "20 Ω",
+                                          "15 Ω"
+                                      ],
+                          "answer":  2,
+                          "why":  "المصدر التياري بيعمل short لمجموعة 30 Ω، فباقي الشبكة 30 ∥ 60 = 20 Ω (ورق الإجابة).",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "pages":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "figure":  "r2020f1"
+                      },
+                      {
+                          "text":  "For that same 2019/2020 problem, the Thevenin voltage is:",
+                          "options":  [
+                                          "9 V",
+                                          "60 V",
+                                          "35 V",
+                                          "30 V"
+                                      ],
+                          "answer":  3,
+                          "why":  "بعد V_a = 35 V، الجهد V_th = 60 × I1 = 60 × 0.5 = 30 V (ورق الإجابة).",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "pages":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "figure":  "r2020f1"
+                      },
+                      {
+                          "text":  "For that same 2019/2020 problem, the current I1 in the 70 Ω path used in the solution is:",
+                          "options":  [
+                                          "1.8 A",
+                                          "0.5 A",
+                                          "0.24 A",
+                                          "2 A"
+                                      ],
+                          "answer":  1,
+                          "why":  "I1 = 35/70 = 0.5 A، وهي القيمة اللي ورق الإجابة بيستخدمها لحساب V_th.",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "pages":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "figure":  "r2020f1"
+                      },
+                      {
+                          "text":  "The 2019/2020 paper shows a square wave of ±50 V with each half lasting 5 ms. Its period is:",
+                          "options":  [
+                                          "10 ms",
+                                          "2.5 ms",
+                                          "5 ms",
+                                          "20 ms"
+                                      ],
+                          "answer":  0,
+                          "why":  "الدورة الكاملة = نص موجب + نص سالب: 5 + 5 = 10 ms.",
+                          "topic":  "Period and frequency",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "pages":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "figure":  "r2020f2"
+                      },
+                      {
+                          "text":  "For that ±50 V square wave, the frequency is:",
+                          "options":  [
+                                          "10 Hz",
+                                          "100 Hz",
+                                          "25 Hz",
+                                          "50 Hz"
+                                      ],
+                          "answer":  1,
+                          "why":  "التردد مقلوب الدورة: f = 1/(10×10⁻³) = 100 Hz.",
+                          "topic":  "Period and frequency",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "pages":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "figure":  "r2020f2"
+                      },
+                      {
+                          "text":  "For that ±50 V square wave, the rms value is:",
+                          "options":  [
+                                          "35.4 V",
+                                          "25 V",
+                                          "100 V",
+                                          "50 V"
+                                      ],
+                          "answer":  3,
+                          "why":  "القيمة الفعالة للموجة المربعة = قيمة القمة نفسها، فـ V_rms = 50 V.",
+                          "topic":  "RMS value",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "pages":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "figure":  "r2020f2"
+                      },
+                      {
+                          "text":  "For that ±50 V square wave, the average value is:",
+                          "options":  [
+                                          "35.4 V",
+                                          "25 V",
+                                          "0 V",
+                                          "50 V"
+                                      ],
+                          "answer":  2,
+                          "why":  "المتوسط = (50×5 − 50×5)/10 = 0 V، لأن النص الموجب بيلغي السالب.",
+                          "topic":  "Average value",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "pages":  "Final 2019/2020 · Q2 · answer p. 2",
+                          "figure":  "r2020f2"
+                      },
+                      {
+                          "text":  "In the 2019/2020 maximum-power problem (12 V supply, 500 Ω potentiometer, 100 Ω load), the potentiometer setting that gives maximum power in the load is:",
+                          "options":  [
+                                          "R = 500 Ω",
+                                          "R = 100 Ω",
+                                          "R = 250 Ω",
+                                          "R = 0 Ω"
+                                      ],
+                          "answer":  0,
+                          "why":  "جهد الحمل أكبر ما يمكن لما البوتنشيومتر على أقصى قيمة (500 Ω)، فالقدرة في 100 Ω تبقى أقصى (ورق الإجابة).",
+                          "topic":  "Maximum power transfer",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2019/2020 · Q4 · answer p. 2",
+                          "pages":  "Final 2019/2020 · Q4 · answer p. 2",
+                          "figure":  "r2020f4"
+                      },
+                      {
+                          "text":  "In the March 2021 nodal problem (90 V and 80 V sources, 5, 10, 20, 10 and 10 Ω resistors), the node voltage V1 is:",
+                          "options":  [
+                                          "74.05 V",
+                                          "90 V",
+                                          "65.41 V",
+                                          "46.5 V"
+                                      ],
+                          "answer":  0,
+                          "why":  "من حل الـnodal في ورق الإجابة: V1 = 74.05 V (و V2 = 46.5 V و V3 = 65.41 V).",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For that same March 2021 problem, the node voltage V2 is:",
+                          "options":  [
+                                          "74.05 V",
+                                          "80 V",
+                                          "46.5 V",
+                                          "65.41 V"
+                                      ],
+                          "answer":  2,
+                          "why":  "V2 = 46.5 V حسب ورق الإجابة.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For that same March 2021 problem, the node voltage V3 is:",
+                          "options":  [
+                                          "74.05 V",
+                                          "70 V",
+                                          "46.5 V",
+                                          "65.41 V"
+                                      ],
+                          "answer":  3,
+                          "why":  "V3 = 65.41 V حسب ورق الإجابة.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For that same March 2021 problem, the branch current I1 (flowing upward from the 90 V source through the 5 Ω resistor into node V1) is:",
+                          "options":  [
+                                          "2.755 A",
+                                          "3.19 A",
+                                          "0.432 A",
+                                          "4.65 A"
+                                      ],
+                          "answer":  1,
+                          "why":  "التيار I1 المار صعوداً من مصدر 90 V عبر مقاومة 5 Ω إلى العقدة V1 يساوي (90 − V1) / 5 = (90 − 74.05) / 5 = 3.19 A (والباقي: I2 = 2.755 و I3 = 0.432 و I4 = 4.65 و I5 = −1.891 و I6 = −1.459 A).",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For that same March 2021 problem, the branch current I4 (flowing downward from node V2 through the middle vertical 10 Ω resistor to the bottom reference node) is:",
+                          "options":  [
+                                          "-1.891 A",
+                                          "4.65 A",
+                                          "3.19 A",
+                                          "2.755 A"
+                                      ],
+                          "answer":  1,
+                          "why":  "التيار I4 المار لأسفل من العقدة V2 عبر المقاومة الرأسية الوسطى 10 Ω إلى العقدة المرجعية يساوي V2 / 10 = 46.5 / 10 = 4.65 A.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For that same March 2021 problem, the branch current I5 (assumed flowing from node V2 to node V3 through the right horizontal 10 Ω resistor) is:",
+                          "options":  [
+                                          "-1.891 A",
+                                          "-1.459 A",
+                                          "0.432 A",
+                                          "1.891 A"
+                                      ],
+                          "answer":  0,
+                          "why":  "التيار I5 المفروض اتجاهه من V2 إلى V3 عبر المقاومة الأفقية اليمنى 10 Ω يساوي (V2 − V3) / 10 = (46.5 − 65.41) / 10 = −1.891 A، والإشارة السالبة معناها أنه يتدفق فعلياً من V3 إلى V2.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For that same March 2021 problem, the branch current I6 (assumed flowing downward from node V3 through the right vertical 10 Ω resistor into the 80 V source) is:",
+                          "options":  [
+                                          "1.459 A",
+                                          "-1.891 A",
+                                          "4.65 A",
+                                          "-1.459 A"
+                                      ],
+                          "answer":  3,
+                          "why":  "التيار I6 المفروض اتجاهه لأسفل من العقدة V3 عبر المقاومة الرأسية اليمنى 10 Ω نحو مصدر 80 V يساوي (V3 − 80) / 10 = (65.41 − 80) / 10 = −1.459 A، والإشارة السالبة تعني أنه يخرج فعلياً من مصدر 80 V صعوداً إلى V3.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "In the March 2021 problem with the bridge network (4 Ω, 2 Ω, 300 Ω, 2 V and 6 V sources), the Thevenin resistance between a and b is:",
+                          "options":  [
+                                          "300 Ω",
+                                          "0.75 Ω",
+                                          "2 Ω",
+                                          "4 Ω"
+                                      ],
+                          "answer":  2,
+                          "why":  "من ورق الإجابة: مقاومة الـThevenin بين a و b = 2 Ω.",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2020/2021 · Q3 · answer p. 3",
+                          "pages":  "Final 2020/2021 · Q3 · answer p. 3",
+                          "figure":  "f2021f3"
+                      },
+                      {
+                          "text":  "For that same March 2021 bridge problem, the Norton current is:",
+                          "options":  [
+                                          "2 A",
+                                          "0.75 A",
+                                          "1.5 A",
+                                          "0.375 A"
+                                      ],
+                          "answer":  1,
+                          "why":  "I_N = 0.75 A، ومع R_th = 2 Ω يبقى V_th = 1.5 V.",
+                          "topic":  "Norton",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2020/2021 · Q3 · answer p. 3",
+                          "pages":  "Final 2020/2021 · Q3 · answer p. 3",
+                          "figure":  "f2021f3"
+                      },
+                      {
+                          "text":  "For that same March 2021 bridge problem, the maximum power that can be delivered is:",
+                          "options":  [
+                                          "0.0296 W",
+                                          "0.75 W",
+                                          "1.5 W",
+                                          "0.28125 W"
+                                      ],
+                          "answer":  3,
+                          "why":  "P_max = V_th²/(4R_th) = 1.5²/(4×2) = 0.28125 W (ورق الإجابة).",
+                          "topic":  "Maximum power transfer",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2020/2021 · Q3 · answer p. 3",
+                          "pages":  "Final 2020/2021 · Q3 · answer p. 3",
+                          "figure":  "f2021f3"
+                      },
+                      {
+                          "text":  "For that same 2024 circuit (Figure 2), the node voltage V_b is:",
+                          "options":  [
+                                          "74.64 V",
+                                          "63.9 V",
+                                          "101.8 V",
+                                          "50 V"
+                                      ],
+                          "answer":  1,
+                          "why":  "من معادلة الـnodal 3V_a − V_b = 160 ومع V_a = 74.64 V، يطلع V_b = 63.9 V.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q2(a) · answer p. 2",
+                          "pages":  "Final 2024 · Q2(a) · answer p. 2",
+                          "figure":  "r2024f2"
+                      },
+                      {
+                          "text":  "In the 2024 paper\u0027s two-load problem, load 1 draws 2 kW at 0.8 lagging power factor. Its reactive power is:",
+                          "options":  [
+                                          "1.2 kVAR",
+                                          "1.5 kVAR",
+                                          "1.6 kVAR",
+                                          "2.5 kVAR"
+                                      ],
+                          "answer":  1,
+                          "why":  "زاوية الحمل φ = cos⁻¹0.8 = 36.87°، فـ Q1 = P tanφ = 2000 × 0.75 = 1.5 kVAR.",
+                          "topic":  "Reactive power",
+                          "difficulty":  "Easy",
+                          "loc":  "Final 2024 · Q4(a) · answer p. 5",
+                          "pages":  "Final 2024 · Q4(a) · answer p. 5",
+                          "figure":  "r2024f4"
+                      },
+                      {
+                          "text":  "For that same 2024 two-load problem, load 2 is a 2 hp motor with 0.91 efficiency and 0.75 lagging power factor. The input power of the motor is:",
+                          "options":  [
+                                          "1492 W",
+                                          "1343 W",
+                                          "1640 W",
+                                          "1863 W"
+                                      ],
+                          "answer":  2,
+                          "why":  "2 hp = 2 × 746 = 1492 W ميكانيكي، والقدرة الداخلة = 1492/0.91 ≈ 1640 W.",
+                          "topic":  "Electric power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q4(a) · answer p. 5",
+                          "pages":  "Final 2024 · Q4(a) · answer p. 5",
+                          "figure":  "r2024f4"
+                      },
+                      {
+                          "text":  "For that same 2024 two-load problem (loads 2000 + j1500 VA and 1640 + j1446.34 VA fed from 240 V), the total load current is:",
+                          "options":  [
+                                          "12.28 A",
+                                          "15.17 A",
+                                          "19.51 A",
+                                          "23.4 A"
+                                      ],
+                          "answer":  2,
+                          "why":  "القدرة الكلية 3640 + j2946.34 VA، فمقدارها 4683 VA، والتيار = 4683/240 = 19.51 A.",
+                          "topic":  "Apparent power",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2024 · Q4(a) · answer p. 5",
+                          "pages":  "Final 2024 · Q4(a) · answer p. 5",
+                          "figure":  "r2024f4"
+                      },
+                      {
+                          "text":  "For that same 2024 two-load problem, the line between the supply and the loads has 80% efficiency and delivers 3640 W to the loads. The real power supplied by the source is:",
+                          "options":  [
+                                          "2912 W",
+                                          "3640 W",
+                                          "4550 W",
+                                          "4683 W"
+                                      ],
+                          "answer":  2,
+                          "why":  "قدرة المصدر = قدرة الحمل ÷ الكفاءة = 3640/0.8 = 4550 W.",
+                          "topic":  "Electric power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q4(a) · answer p. 5",
+                          "pages":  "Final 2024 · Q4(a) · answer p. 5",
+                          "figure":  "r2024f4"
+                      },
+                      {
+                          "text":  "For that same 2024 two-load problem (240 V, 50 Hz, total reactive power 2946.34 VAR), the capacitance needed to correct the supply power factor to unity is:",
+                          "options":  [
+                                          "19.55 µF",
+                                          "97.3 µF",
+                                          "325.6 µF",
+                                          "162.82 µF"
+                                      ],
+                          "answer":  3,
+                          "why":  "المكثف لازم يدي Q_C = 2946.34 VAR، فـ X_C = 240²/2946.34 = 19.55 Ω، و C = 1/(2π×50×19.55) ≈ 162.82 µF.",
+                          "topic":  "Power factor correction",
+                          "difficulty":  "Hard",
+                          "loc":  "Final 2024 · Q4(b) · answer p. 6",
+                          "pages":  "Final 2024 · Q4(b) · answer p. 6",
+                          "figure":  "r2024f4"
+                      },
+                      {
+                          "text":  "For the March 2021 nodal problem, the branch current I2 is:",
+                          "options":  [
+                                          "2.755 A",
+                                          "0.432 A",
+                                          "1.459 A",
+                                          "3.19 A"
+                                      ],
+                          "answer":  0,
+                          "why":  "I2 = 2.755 A حسب ورق الإجابة.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For the March 2021 nodal problem, the branch current I3 is:",
+                          "options":  [
+                                          "3.19 A",
+                                          "0.432 A",
+                                          "4.65 A",
+                                          "2.755 A"
+                                      ],
+                          "answer":  1,
+                          "why":  "I3 = 0.432 A حسب ورق الإجابة.",
+                          "topic":  "Nodal analysis",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "pages":  "Final 2020/2021 · Q2 · answer p. 2",
+                          "figure":  "s2_nodal10"
+                      },
+                      {
+                          "text":  "For the 2019 nodal problem, the power dissipated in the 10 Ω resistor is:",
+                          "options":  [
+                                          "87.04 W",
+                                          "12.32 W",
+                                          "26.57 W",
+                                          "10.63 W"
+                                      ],
+                          "answer":  2,
+                          "why":  "القدرة في 10 Ω = 26.57 W حسب ورق الإجابة.",
+                          "topic":  "Power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For the 2019 nodal problem, the power dissipated in the 5 Ω resistor is:",
+                          "options":  [
+                                          "26.57 W",
+                                          "87.04 W",
+                                          "10.63 W",
+                                          "12.32 W"
+                                      ],
+                          "answer":  3,
+                          "why":  "القدرة في 5 Ω = 12.32 W حسب ورق الإجابة.",
+                          "topic":  "Power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019 · Q2 · answer p. 2",
+                          "pages":  "Final 2019 · Q2 · answer p. 2",
+                          "figure":  "r2019f2"
+                      },
+                      {
+                          "text":  "For the 2019/2020 Thevenin problem, the node voltage Va used in the solution is:",
+                          "options":  [
+                                          "9 V",
+                                          "2 V",
+                                          "30 V",
+                                          "35 V"
+                                      ],
+                          "answer":  3,
+                          "why":  "من معادلة الـnodal في ورق الإجابة: V_a = 35 V، وبعدها V_th = 60 I1 = 30 V.",
+                          "topic":  "Thevenin",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "pages":  "Final 2019/2020 · Q1 · answer p. 1",
+                          "figure":  "r2020f1"
+                      },
+                      {
+                          "text":  "For that same 2024 two-load problem (3640 W and 2946.34 VAR), the total apparent power of the loads is:",
+                          "options":  [
+                                          "3640 VA",
+                                          "2946 VA",
+                                          "4550 VA",
+                                          "4683 VA"
+                                      ],
+                          "answer":  3,
+                          "why":  "مقدار القدرة الظاهرية = √(3640² + 2946.34²) = 4683 VA، ومنها I = 4683/240 = 19.51 A.",
+                          "topic":  "Apparent power",
+                          "difficulty":  "Medium",
+                          "loc":  "Final 2024 · Q4(a) · answer p. 5",
+                          "pages":  "Final 2024 · Q4(a) · answer p. 5",
+                          "figure":  "r2024f4"
+                      }
+                  ]
 }
