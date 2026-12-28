@@ -1,9 +1,9 @@
-/* Golden Exams Service Worker v22
+/* Golden Exams Service Worker v23
    - Cache-First (zero network wait) for hashed /assets/* files & fonts
    - Cache-First with background revalidation (SWR) for images & icons
    - Fast Network-First (3.5s timeout) with cache fallback for HTML pages & JSON exam banks
    - Supports CACHE_URLS message for per-subject "Download for Offline Use" */
-var CACHE = 'golden-exams-v22';
+var CACHE = 'golden-exams-v23';
 var NET_TIMEOUT = 3500;
 
 var OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' +
@@ -141,6 +141,9 @@ self.addEventListener('fetch', function (e) {
   try { url = new URL(req.url); } catch (err) { return; }
   if (url.origin !== self.location.origin) return;
 
+  if (url.pathname === '/live-alert.json') {
+    return;
+  }
   if (isImmutableAsset(url)) {
     cacheFirstStrict(req, e);
     return;
