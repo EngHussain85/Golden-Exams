@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <rect width="460" height="175" fill="#ffffff"/>
+  <!-- Shaded pulses -->
+  <g fill="#d1d5db">
+    <rect x="65" y="45" width="45" height="45"/>
+    <rect x="110" y="90" width="45" height="45"/>
+    <rect x="200" y="45" width="45" height="45"/>
+    <rect x="245" y="90" width="45" height="45"/>
+    <rect x="335" y="45" width="45" height="45"/>
+  </g>
+  <!-- Axes -->
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <line x1="25" y1="90" x2="415" y2="90"/>
+    <polygon points="415,86 424,90 415,94" fill="#111827" stroke="none"/>
+    <line x1="65" y1="150" x2="65" y2="25"/>
+    <polygon points="61,25 65,16 69,25" fill="#111827" stroke="none"/>
+  </g>
+  <!-- Waveform outline -->
+  <polyline points="65,90 65,45 110,45 110,135 155,135 155,90 200,90 200,45 245,45 245,135 290,135 290,90 335,90 335,45 380,45 380,90"
+            fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="miter"/>
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#111827">
+    <text x="72" y="25"><tspan font-style="italic">v</tspan> (V)</text>
+    <text x="427" y="94"><tspan font-style="italic">t</tspan> (&#956;s)</text>
+    <text x="42" y="50">10</text>
+    <text x="34" y="138">&#8722;10</text>
+    <text x="53" y="106">0</text>
+    <text x="99" y="106">5</text>
+    <text x="158" y="106">10</text>
+    <text x="184" y="106">15</text>
+    <text x="230" y="106">20</text>
+    <text x="293" y="106">25</text>
+    <text x="319" y="106">30</text>
+    <text x="366" y="106">35</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Source E = 18 V -->
+    <polyline points="55,105 55,48 100,48"/>
+    <line x1="38" y1="105" x2="72" y2="105"/>
+    <line x1="45" y1="117" x2="65" y2="117" stroke-width="3.6"/>
+    <polyline points="55,117 55,175 360,175"/>
+    <!-- R1 = 6 ohm -->
+    <polyline points="100,48 106,37 116,59 126,37 136,59 146,37 156,59 162,48"/>
+    <line x1="162" y1="48" x2="245" y2="48"/>
+    <!-- R2 = 3 ohm vertical -->
+    <polyline points="205,48 205,82 195,88 215,98 195,108 215,118 195,128 215,138 205,144 205,175"/>
+    <!-- R3 = 4 ohm -->
+    <polyline points="245,48 251,37 261,59 271,37 281,59 291,37 301,59 307,48"/>
+    <line x1="307" y1="48" x2="360" y2="48"/>
+    <!-- Variable R vertical -->
+    <line x1="360" y1="48" x2="360" y2="75"/>
+    <polyline points="360,85 360,92 350,98 370,108 350,118 370,128 350,138 360,144 360,152"/>
+    <line x1="360" y1="162" x2="360" y2="175"/>
+    <!-- Variable arrow across R -->
+    <line x1="342" y1="138" x2="378" y2="92" stroke-width="1.8"/>
+    <polygon points="372,93 380,89 378,98" fill="#1f2937" stroke="none"/>
+  </g>
+  <circle cx="360" cy="80" r="4.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="360" cy="157" r="4.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#111827">
+    <text x="15" y="116" font-style="italic">E</text>
+    <text x="79" y="116">18 V</text>
+    <text x="122" y="28" font-style="italic">R<tspan dy="4" font-size="12" font-style="normal">1</tspan></text>
+    <text x="115" y="80">6 &#937;</text>
+    <text x="170" y="120" font-style="italic">R<tspan dy="4" font-size="12" font-style="normal">2</tspan></text>
+    <text x="223" y="120">3 &#937;</text>
+    <text x="268" y="28" font-style="italic">R<tspan dy="4" font-size="12" font-style="normal">3</tspan></text>
+    <text x="261" y="80">4 &#937;</text>
+    <text x="383" y="123" font-style="italic">R</text>
+  </g>
+</svg>

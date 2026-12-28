@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 220" width="430" height="220">
+  <rect width="430" height="220" fill="#ffffff"/>
+  <!-- Shaded regions -->
+  <g fill="#d1d5db">
+    <rect x="45" y="130" width="40" height="30"/>
+    <rect x="85" y="70" width="65" height="60"/>
+    <rect x="150" y="100" width="65" height="30"/>
+    <rect x="215" y="130" width="65" height="30"/>
+    <rect x="280" y="70" width="40" height="60"/>
+  </g>
+  <!-- Axes -->
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <line x1="40" y1="130" x2="380" y2="130"/>
+    <polygon points="380,126 389,130 380,134" fill="#111827" stroke="none"/>
+    <line x1="85" y1="190" x2="85" y2="28"/>
+    <polygon points="81,28 85,19 89,28" fill="#111827" stroke="none"/>
+  </g>
+  <!-- Waveform -->
+  <polyline points="45,160 85,160 85,70 150,70 150,100 215,100 215,160 280,160 280,70 320,70"
+            fill="none" stroke="#1f2937" stroke-width="2.2"/>
+  <!-- 1 cycle dimension -->
+  <g stroke="#111827" stroke-width="1.1">
+    <line x1="85" y1="185" x2="280" y2="185"/>
+    <line x1="280" y1="160" x2="280" y2="193"/>
+  </g>
+  <polygon points="94,182 85,185 94,188" fill="#111827"/>
+  <polygon points="271,182 280,185 271,188" fill="#111827"/>
+  <rect x="155" y="175" width="55" height="18" fill="#ffffff"/>
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#111827">
+    <text x="93" y="30"><tspan font-style="italic">v</tspan> (V)</text>
+    <text x="392" y="135"><tspan font-style="italic">t</tspan> (s)</text>
+    <text x="69" y="75">6</text>
+    <text x="69" y="105">3</text>
+    <text x="69" y="146">0</text>
+    <text x="59" y="165">&#8722;3</text>
+    <text x="154" y="124">1</text>
+    <text x="219" y="124">2</text>
+    <text x="284" y="146">3</text>
+    <text x="162" y="189">1 cycle</text>
+  </g>
+</svg>
