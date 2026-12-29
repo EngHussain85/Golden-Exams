@@ -374,7 +374,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "I",
+   "passageNo": 1,
    "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
    "passageOpen": true,
    "why": "القطعة تتحدث عن أكبر ماسة في العالم (Cullinan Diamond) بوزنها قبل القطع ثم بعد قطعها إلى ماسات أصغر، فالعنوان الأنسب B."
@@ -390,7 +390,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "I",
+   "passageNo": 1,
    "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
    "why": "كلمة \"uncut\" (غير مقطّعة) أقرب في المعنى إلى كاملة كما هي (Whole)."
   },
@@ -405,7 +405,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "I",
+   "passageNo": 1,
    "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
    "why": "كلمة \"discovered\" (اكتُشفت) أقرب في المعنى إلى \"found\" (وُجدت)."
   },
@@ -420,7 +420,7 @@
    ],
    "answer": 2,
    "part": "Reading Comprehension",
-   "passageNo": "I",
+   "passageNo": 1,
    "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
    "why": "قُطّعت الماسة إلى 9 أحجار كبيرة + 96 حجرًا صغيرًا = 105 أحجار إجمالًا (الاختيار C)."
   },
@@ -435,7 +435,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "I",
+   "passageNo": 1,
    "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
    "why": "القطعة تذكر أن عرضها 4.4 سنتيمتر (1.75 بوصة) وليس 4.4 بوصة، إذن الاختيار D هو الجملة غير الصحيحة (EXCEPT)."
   },
@@ -450,7 +450,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "I",
+   "passageNo": 1,
    "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
    "why": "آخر جملة تقول: \"It became part of the British crown jewels\"، أي أصبحت ملكًا للعائلة المالكة البريطانية (الاختيار D)."
   },
@@ -465,7 +465,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "II",
+   "passageNo": 2,
    "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
    "passageOpen": true,
    "why": "القطعة تناقش مخترع كوكاكولا ومسمّيها في الفقرة الأولى، ثم وصفتها ومكوناتها السرية في الفقرة الثانية (الاختيار D)."
@@ -481,7 +481,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "II",
+   "passageNo": 2,
    "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
    "why": "السطر الأول يذكر صراحةً: \"Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton\" (الاختيار B)."
   },
@@ -496,7 +496,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "II",
+   "passageNo": 2,
    "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
    "why": "كلمة \"recipe\" تعني وصفة/طريقة تحضير شيء بمكوناته ونِسبه (a description of how to prepare something)."
   },
@@ -511,7 +511,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "II",
+   "passageNo": 2,
    "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
    "why": "آخر جملة تذكر أن النسب والمكونات السرية معروفة فقط لقلة من كبار مسؤولي الشركة (known by only a limited number of people)."
   },
@@ -526,7 +526,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "III",
+   "passageNo": 3,
    "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
    "passageOpen": true,
    "why": "الفكرة الرئيسية هي وجود دليل أحفوري يدعم نظرية انحدار الحيتان من ثدييات برية (الاختيار B)."
@@ -542,7 +542,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "III",
+   "passageNo": 3,
    "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
    "why": "الضمير \"they\" يعود على \"Whales\" المذكورة في بداية الجملة السابقة (الاختيار B)."
   },
@@ -557,7 +557,7 @@
    ],
    "answer": 2,
    "part": "Reading Comprehension",
-   "passageNo": "III",
+   "passageNo": 3,
    "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
    "why": "أول سطر ينفي أن الحيتان أسماك: \"Whales are mammals rather than fish\"، إذن C هي الجملة غير الصحيحة (EXCEPT)."
   },
@@ -572,7 +572,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "III",
+   "passageNo": 3,
    "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
    "why": "القطعة لم تذكر أن الحفريات أظهرت زعانف (بل أظهرت عظام ساق وقدم وأصابع)، إذن D هي المعلومة غير المذكورة (NOT mentioned)."
   },
@@ -587,7 +587,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "III",
+   "passageNo": 3,
    "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
    "why": "الاختيارات A و B و C تناقض القطعة صراحةً (الأرجل ضعفت وصغرت واختفت ببطء)، فالاختيار المعتمد في مفتاح البنك هو D."
   },
@@ -602,7 +602,7 @@
    ],
    "answer": 2,
    "part": "Reading Comprehension",
-   "passageNo": "IV",
+   "passageNo": 4,
    "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
    "passageOpen": true,
    "why": "القطعة تشرح خصائص نوم حركة العين السريعة (REM sleep): تكراره ومدته والتغيرات الجسدية والأحلام (الاختيار C)."
@@ -618,7 +618,7 @@
    ],
    "answer": 2,
    "part": "Reading Comprehension",
-   "passageNo": "IV",
+   "passageNo": 4,
    "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
    "why": "الفقرة الأولى تذكر صراحةً: \"generally occurs four or five times during one night\" (الاختيار C)."
   },
@@ -633,7 +633,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "IV",
+   "passageNo": 4,
    "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
    "why": "الفترات تصبح أطول كلما تقدم الليل (longer and longer as the night progresses)، إذن أطول مدة (40 دقيقة) تكون في الفترة الرابعة (The fourth period)."
   },
@@ -648,7 +648,7 @@
    ],
    "answer": 0,
    "part": "Reading Comprehension",
-   "passageNo": "IV",
+   "passageNo": 4,
    "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
    "why": "\"as the night progresses\" أي مع استمرار وتقدم الليل؛ فأقرب معنى لـ \"progresses\" هو \"continues\"."
   },
@@ -663,7 +663,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "IV",
+   "passageNo": 4,
    "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
    "why": "الفقرة الثانية تذكرها صراحةً بين قوسين: \"NREM (non-rapid eye movement)\"، إذن حرف N يرمز إلى \"Non\"."
   },
@@ -678,7 +678,7 @@
    ],
    "answer": 0,
    "part": "Reading Comprehension",
-   "passageNo": "IV",
+   "passageNo": 4,
    "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
    "why": "كلمة \"Accompanying\" تعني مصاحبًا لـ / جنبًا إلى جنب مع (Along with)."
   },
@@ -693,7 +693,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "passageOpen": true,
    "why": "القطعة تدور كلها حول نوع محدد من الطيور الطنّانة هو \"the male bee hummingbird\" (One type of hummingbird)."
@@ -709,7 +709,7 @@
    ],
    "answer": 2,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "why": "الضمير \"it\" في \"Because it is so small\" يعود على \"the male bee hummingbird\" (a hummingbird)."
   },
@@ -724,7 +724,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "why": "كلمة \"tiniest\" تعني الأصغر حجمًا على الإطلاق (smallest)."
   },
@@ -739,7 +739,7 @@
    ],
    "answer": 2,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "why": "بما أن الذكر تحديدًا (the male) هو أصغر طائر في العالم، يُستنتج ضمنيًا أن الأنثى أكبر من الذكر (is larger than the male)."
   },
@@ -754,7 +754,7 @@
    ],
    "answer": 1,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "why": "النص يذكر: \"often mistaken for a bee or some other type of insect\"، أي يظنونه حشرة (an insect)."
   },
@@ -769,7 +769,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "why": "الفقرة الثانية تذكر: \"up to eighty times per second\" (80 مرة في الثانية). ملحوظة: الاختياران C و D لهما نفس المعنى في ملف البنك، لكن مفتاح إجابات الدكتورة الرسمي معتمد D (Eighty times in a second)."
   },
@@ -784,7 +784,7 @@
    ],
    "answer": 3,
    "part": "Reading Comprehension",
-   "passageNo": "V",
+   "passageNo": 5,
    "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
    "why": "القطعة تقول إنه يحوم *مثل* الهليكوبتر (hover like a helicopter)، لا أنه يقود طائرة هليكوبتر (fly a helicopter) — إذن D هي المستثناة (EXCEPT)."
   }
