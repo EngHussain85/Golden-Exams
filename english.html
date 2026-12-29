@@ -150,7 +150,11 @@ function injectNoticeCss(){
     'html.light-mode .gx-en-head{border-bottom-color:#e2e8f0}html.light-mode .gx-en-title{color:#b45309}html.light-mode .gx-en-body{color:#334155}'+
     'html.light-mode .gx-en-cls{background:#f1f5f9;border-color:#cbd5e1;color:#334155}'+
     '#gxQbBanner{margin:0 0 16px;padding:14px 16px;border-radius:14px;direction:rtl;text-align:right;font-family:"Cairo","Tajawal","Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(155deg,rgba(245,158,11,.13),rgba(15,23,42,.72));border:1px solid rgba(245,158,11,.45);color:#f1f5f9}'+
-    '#gxQbBanner b{display:block;font-size:14px;color:#fcd34d;margin-bottom:4px}'+
+    '#gxQbBanner .gx-qb-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:5px}'+
+    '#gxQbBanner b{font-size:14px;color:#fcd34d}'+
+    '#gxQbBanner .gx-qb-x{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;min-height:28px;padding:0;border-radius:999px;border:1px solid rgba(245,158,11,.4);background:rgba(15,23,42,.55);color:#fcd34d;font:700 13px/1 sans-serif;cursor:pointer;flex:0 0 auto}'+
+    '#gxQbBanner .gx-qb-x:hover{background:rgba(245,158,11,.22)}'+
+    'html.light-mode #gxQbBanner .gx-qb-x{background:rgba(255,255,255,.8);color:#b45309;border-color:rgba(217,119,6,.4)}'+
     '#gxQbBanner p{margin:0 0 10px;font-size:13.5px;line-height:1.8;color:#e2e8f0}'+
     '#gxQbBanner button{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 13px;border-radius:999px;border:0;background:#f59e0b;color:#0b1020;font:700 12.5px/1 "Cairo","Tajawal","Segoe UI",sans-serif;cursor:pointer}'+
     '#gxQbBanner button:hover{filter:brightness(1.08)}'+
@@ -188,26 +192,34 @@ function renderNotices(){
   var quiz=document.getElementById('quiz');
   var sel=document.getElementById('testSelect');
   if(!quiz||!sel)return;
+  var QB_KEY=P+'qb-banner-closed';
   function syncQbBanner(){
+    var ex=document.getElementById('gxQbBanner');
+    if(localStorage.getItem(QB_KEY)==='1'){if(ex)ex.remove();return;}
     var idx=parseInt(sel.value,10);
     var cfg=window.GX_CONFIG&&window.GX_CONFIG.tests;
     var cur=cfg&&cfg[idx];
     var isQb=cur&&cur.kid==='eng-9';
-    var ex=document.getElementById('gxQbBanner');
     if(!isQb){if(ex)ex.remove();return;}
     if(ex&&ex.parentNode===quiz&&quiz.firstElementChild===ex)return;
     if(ex)ex.remove();
     var bn=document.createElement('div');bn.id='gxQbBanner';bn.setAttribute('role','note');
+    var top=document.createElement('div');top.className='gx-qb-top';
     var ttl=document.createElement('b');ttl.textContent='تنبيه مهم بخصوص قطع بنك الأسئلة';
+    var xb=document.createElement('button');xb.type='button';xb.className='gx-qb-x';xb.setAttribute('aria-label','إغلاق التنبيه');xb.textContent='✕';
+    top.append(ttl,xb);
     var pr=document.createElement('p');pr.textContent='تم فصل الـ 5 قطع الموجودة في بنك الأسئلة ونقلهم إلى قسم خاص بهم (Reading Comprehension) لتسهيل المراجعة.';
     var go=document.createElement('button');go.type='button';go.textContent='الانتقال إلى قسم Reading Comprehension';
+    function dismissQb(){try{localStorage.setItem(QB_KEY,'1');}catch(e){}bn.remove();}
+    xb.addEventListener('click',dismissQb);
     go.addEventListener('click',function(){
+      dismissQb();
       if(!cfg)return;
       for(var i=0;i<cfg.length;i++){
         if(cfg[i].kid==='eng-8'){sel.value=String(i);sel.dispatchEvent(new Event('change',{bubbles:true}));window.scrollTo({top:0,behavior:'smooth'});break;}
       }
     });
-    bn.append(ttl,pr,go);
+    bn.append(top,pr,go);
     quiz.insertBefore(bn,quiz.firstChild);
   }
   var mo=new MutationObserver(function(){syncQbBanner();});
