@@ -10,7 +10,8 @@
     "allusions",
     "illusions"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "allusions (إشارات/تلميحات أدبية غير مباشرة)، بينما illusions تعني أوهام أو خدع بصرية."
   },
   {
    "n": 2,
@@ -19,7 +20,8 @@
     "Among",
     "Between"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Between تُستخدم مع اثنين فقط (me and you)، بينما Among تُستخدم مع ثلاثة فأكثر."
   },
   {
    "n": 3,
@@ -28,7 +30,8 @@
     "many",
     "much"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "many تُستخدم مع الأسماء المعدودة الجمع (sweaters)، بينما much مع غير المعدود."
   },
   {
    "n": 4,
@@ -37,7 +40,8 @@
     "to",
     "too"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "too تأتي قبل الصفة بمعنى «أكثر من اللازم / جدًا» (too excited)، بينما to حرف جر أو قبل المصدر."
   },
   {
    "n": 5,
@@ -47,7 +51,8 @@
     "They're",
     "There"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "They're اختصار لـ They are (They are going...)؛ أما Their للملكية و There للمكان."
   },
   {
    "n": 6,
@@ -56,7 +61,8 @@
     "effect",
     "affect"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "effect اسم (noun) بمعنى «تأثير» ويسبقها صفة و أداة نكرة (a negative effect)، بينما affect فعل (verb)."
   },
   {
    "n": 7,
@@ -65,7 +71,8 @@
     "fewer",
     "less"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "fewer تُستخدم مع الأسماء المعدودة الجمع (shoes)، بينما less مع غير المعدود."
   },
   {
    "n": 8,
@@ -74,7 +81,8 @@
     "raise",
     "rise"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "rise فعل لازم (intransitive) لا يحتاج مفعول به بمعنى «يرتفع من تلقاء نفسه» (gas prices rise)، بينما raise متعدٍ يحتاج مفعولًا."
   },
   {
    "n": 9,
@@ -83,7 +91,8 @@
     "hanged",
     "hung"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "hung هو الماضي من hang عند تعليق الأشياء (picture)، بينما hanged تُستخدم فقط للإعدام شنقًا."
   },
   {
    "n": 10,
@@ -92,7 +101,8 @@
     "lay",
     "lie"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "lay فعل متعدٍ (transitive) يحتاج مفعولًا به بمعنى «يضع شيئًا» (lay the book)، بينما lie لازم بمعنى «يستلقي»."
   },
   {
    "n": 11,
@@ -101,7 +111,8 @@
     "then",
     "than"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "than تُستخدم في المقارنة (higher ... than)، بينما then للزمن والترتيب بمعنى «ثم / عندئذ»."
   },
   {
    "n": 12,
@@ -110,7 +121,8 @@
     "Who",
     "Whom"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Who تُستخدم للفاعل (Subject) لأن بعدها فعل مباشرة (wants)، بينما Whom للمفعول (Object)."
   },
   {
    "n": 13,
@@ -119,7 +131,8 @@
     "infer",
     "imply"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "imply يعني «يُلمّح» (يقوم به المتكلم: Haley)، بينما infer يعني «يستنتج» (يقوم به المستمع أو القارئ)."
   },
   {
    "n": 14,
@@ -128,7 +141,8 @@
     "less",
     "fewer"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "less تُستخدم مع الأسماء غير المعدودة (travel time)، بينما fewer مع المعدود الجمع."
   },
   {
    "n": 15,
@@ -137,7 +151,8 @@
     "Whose",
     "Who's"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Whose للملكية (Whose watch = ساعة من؟)، بينما Who's اختصار لـ Who is أو Who has."
   },
   {
    "n": 16,
@@ -146,7 +161,8 @@
     "lie",
     "lay"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "lie فعل لازم (intransitive) بدون مفعول به بمعنى «يستلقي» (lie down)، بينما lay يحتاج مفعولًا به."
   },
   {
    "n": 17,
@@ -155,7 +171,8 @@
     "allusion",
     "illusion"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "illusion تعني «وهم / خدعة بصرية» (optical illusion)، بينما allusion تعني تلميح أدبي."
   },
   {
    "n": 18,
@@ -165,7 +182,8 @@
     "there",
     "they're"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "there للمكان بمعنى «هناك» (over there)؛ أما their للملكية و they're = they are."
   },
   {
    "n": 19,
@@ -174,7 +192,8 @@
     "Whose",
     "Who's"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Who's اختصار لـ Who is (Who is responsible...)؛ بينما Whose للملكية."
   },
   {
    "n": 20,
@@ -183,7 +202,8 @@
     "infer",
     "imply"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "infer يعني «يستنتج» من كلام غيره (From your words, I can infer)، بينما imply يعني «يُلمّح»."
   },
   {
    "n": 21,
@@ -192,7 +212,8 @@
     "effected",
     "affected"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "affected فعل (verb) بمعنى «أثّر على» (The weather affected...)، بينما effect غالبًا اسم (أو فعل نادر بمعنى يُحدث تغييرًا)."
   },
   {
    "n": 22,
@@ -202,7 +223,8 @@
     "They're",
     "There"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Their صفة ملكية تأتي قبل الاسم (Their books)؛ بينما They're = They are و There للمكان."
   },
   {
    "n": 23,
@@ -211,7 +233,8 @@
     "to",
     "too"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "to حرف جر يفيد الاتجاه نحو مكان (walked to...)، بينما too بمعنى «أيضًا» أو «أكثر من اللازم»."
   },
   {
    "n": 24,
@@ -220,7 +243,8 @@
     "hung",
     "hanged"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "hanged هو الماضي/التصريف الثالث لـ hang عند الحديث عن الإعدام شنقًا (prisoner)، بينما hung لتعليق الأشياء."
   },
   {
    "n": 25,
@@ -229,7 +253,8 @@
     "among",
     "between"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "among تُستخدم مع أكثر من اثنين أو مجموعة عامة (the carnations)، بينما between مع اثنين."
   },
   {
    "n": 26,
@@ -238,7 +263,8 @@
     "then",
     "than"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "then تُستخدم للترتيب الزمني بمعنى «ثم» (ordered ... and then went)، بينما than للمقارنة."
   },
   {
    "n": 27,
@@ -247,7 +273,8 @@
     "to raise",
     "to rise"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "to raise فعل متعدٍ (transitive) لأن بعده مفعول به (the flag)، بينما rise لازم لا يأخذ مفعولًا."
   },
   {
    "n": 28,
@@ -256,7 +283,8 @@
     "Who",
     "Whom"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Whom تُستخدم للمفعول (Object) لأن الفاعل هو you (you asked him -> Whom did you ask?)، بينما Who للفاعل."
   },
   {
    "n": 29,
@@ -265,7 +293,8 @@
     "much",
     "many"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "much تُستخدم مع الأسماء غير المعدودة (chlorine)، بينما many مع المعدود الجمع."
   }
  ],
  "srcLabel": "Dr. Nancy — Confused Words"

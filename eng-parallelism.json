@@ -10,7 +10,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Jacques Cousteau was an adventurer, explorer, and educator."
+   "why": "NP (غير متوازية): القائمة بدأت باسمين (adventurer, explorer) ثم تغيّرت إلى فعل (educated people)، والصواب اسم مثلها (educator).\nالتصحيح: Jacques Cousteau was an adventurer, explorer, and educator."
   },
   {
    "n": 2,
@@ -20,7 +20,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: He will be remembered not only as a pioneer but also as an environmentalist of great influence."
+   "why": "NP (غير متوازية): بعد \"not only\" جاء حرف الجر + اسم (as a pioneer)، فلازم بعد \"but also\" نفس التركيب (as an environmentalist) بدل جملة كاملة (he was...).\nالتصحيح: He will be remembered not only as a pioneer but also as an environmentalist of great influence."
   },
   {
    "n": 3,
@@ -30,7 +30,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: His love for the sea led him to devote his life to researching, protecting, photographing, and writing about it."
+   "why": "NP (غير متوازية): القائمة تحتوي على gerunds (protecting, photographing, writing)، فلازم الأولى تكون gerund مثلهم (researching) بدل \"research\".\nالتصحيح: His love for the sea led him to devote his life to researching, protecting, photographing, and writing about it."
   },
   {
    "n": 4,
@@ -40,7 +40,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: His passion for the world’s oceans made him an environmentalist, an inventor, and a romantic."
+   "why": "NP (غير متوازية): القائمة تجمع بين اسمين (an environmentalist, a romantic) وصفة (inventive)، فيجب تحويل الصفة إلى اسم (an inventor).\nالتصحيح: His passion for the world’s oceans made him an environmentalist, an inventor, and a romantic."
   },
   {
    "n": 5,
@@ -50,7 +50,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: He is credited with co-inventing scuba gear, developing a bathyscaphe, and helping to start the first human undersea colonies."
+   "why": "NP (غير متوازية): العناصر الأولى بصيغة V-ing (co-inventing, developing)، فالعنصر الثالث يجب أن يكون V-ing (helping) بدل الفعل الماضي (helped).\nالتصحيح: He is credited with co-inventing scuba gear, developing a bathyscaphe, and helping to start the first human undersea colonies."
   },
   {
    "n": 6,
@@ -60,7 +60,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowed them to float at will."
+   "why": "NP (غير متوازية): الفعل الأول ماضي بسيط (freed) فلازم المعطوف عليه بـ \"and\" يكون ماضي بسيط مثله (allowed) بدل المصدر (to allow).\nالتصحيح: Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowed them to float at will."
   },
   {
    "n": 7,
@@ -70,7 +70,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: His famous boat, the Calypso, not only transported him but also provided him with a marine laboratory for experiments."
+   "why": "NP (غير متوازية): بعد \"not only\" جاء اسم (his transportation) بينما بعد \"but also\" جاء V-ing (giving him)، فيجب توحيد التركيب (فعلين متوازيين: transported ... provided).\nالتصحيح: His famous boat, the Calypso, not only transported him but also provided him with a marine laboratory for experiments."
   },
   {
    "n": 8,
@@ -80,7 +80,7 @@
     "NP"
    ],
    "answer": 0,
-   "why": ""
+   "why": "P (متوازية — وفق مفتاح إجابات الدكتورة): اعتمدها ملف إجابات المحاضرة كجملة Parallel حيث تربط \"not only ... but also\" بين صفتي/اسمي الفاعل (a filmmaker / the author)."
   },
   {
    "n": 9,
@@ -90,7 +90,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: His famous adventures included unearthing an ancient Greek shipwreck and photographing Antarctica’s underwater ice sculptures."
+   "why": "NP (غير متوازية): العنصر الأول gerund (unearthing) والثاني اسم (photography)، فلازم توحيدهم إلى gerunds (unearthing ... photographing).\nالتصحيح: His famous adventures included unearthing an ancient Greek shipwreck and photographing Antarctica’s underwater ice sculptures."
   },
   {
    "n": 10,
@@ -100,7 +100,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Millions recognized Cousteau, who was thin, wore glasses, and wore a red cap."
+   "why": "NP (غير متوازية): بدأت بصفات (thin, bespectacled) ثم كُسِر التوازي بجملة كاملة (he wore a red cap)، فالتصحيح توحيد الأفعال/الأوصاف.\nالتصحيح: Millions recognized Cousteau, who was thin, wore glasses, and wore a red cap."
   },
   {
    "n": 11,
@@ -110,7 +110,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Cousteau was born in 1910 and died in 1997."
+   "why": "NP (غير متوازية): الجزء الأول فعل مبني للمجهول (was born) والجزء الثاني جملة اسمية مختلفة الأسلوب (his death occurred)، فالتوازي الأفضل فعلان متوازيان للفاعل نفسه (was born ... and died).\nالتصحيح: Cousteau was born in 1910 and died in 1997."
   },
   {
    "n": 12,
@@ -120,7 +120,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Although he was a sickly child, he liked going to the beach, swimming, and diving."
+   "why": "NP (غير متوازية): القائمة تحتوي على gerunds (going, swimming) ثم مصدر (to dive)، فلازم تتحول إلى gerund مثلهم (diving).\nالتصحيح: Although he was a sickly child, he liked going to the beach, swimming, and diving."
   },
   {
    "n": 13,
@@ -130,7 +130,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: He started out aiming for the skies in naval aviation school but ended up in the water."
+   "why": "NP (غير متوازية): الفعل الأول ماضي بسيط (started out) المعطوف عليه بـ \"but\" لازم يكون ماضي بسيط مثله (ended up) بدل V-ing (ending up).\nالتصحيح: He started out aiming for the skies in naval aviation school but ended up in the water."
   },
   {
    "n": 14,
@@ -140,7 +140,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: He was honored both with France’s Legion of Honor for his military service and with forty Emmy nominations for his documentaries."
+   "why": "NP (غير متوازية): بعد \"both\" جاء حرف الجر \"with\" (with France's Legion...)، فلازم تكرار \"with\" بعد \"and\" (and with forty Emmy nominations).\nالتصحيح: He was honored both with France’s Legion of Honor for his military service and with forty Emmy nominations for his documentaries."
   },
   {
    "n": 15,
@@ -150,7 +150,7 @@
     "NP"
    ],
    "answer": 0,
-   "why": ""
+   "why": "P (متوازية): جملتان كاملتان متوازيتان بنفس الزمن والتركيب مربوطتان بـ \", but\" (he gave up diving, but he did not give up his mission...)."
   },
   {
    "n": 16,
@@ -160,7 +160,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Preserving the oceans for future generations was as important to him as teaching people."
+   "why": "NP (غير متوازية): المقارنة بـ \"as ... as\" بين مصدر (To preserve) و gerund (teaching)، فلازم الطرفين يكونوا من نفس النوع (Preserving ... teaching).\nالتصحيح: Preserving the oceans for future generations was as important to him as teaching people."
   },
   {
    "n": 17,
@@ -170,7 +170,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and informing people everywhere."
+   "why": "NP (غير متوازية): بعد \"proudest of\" جاء gerund (helping)، فحرف الجر الزائد \"with\" قبل \"informing\" كسر التوازي ويجب حذفه.\nالتصحيح: Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and informing people everywhere."
   },
   {
    "n": 18,
@@ -180,7 +180,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: He was not only beloved in France but also celebrated in American songs such as John Denver’s “Calypso.”"
+   "why": "NP (غير متوازية): بعد \"not only\" جاءت صفة/تصريف ثالث (beloved in France) بينما بعد \"but also\" جاء اسم (the subject of...)، فيُصحح إلى تصريف ثالث موازٍ (celebrated in...).\nالتصحيح: He was not only beloved in France but also celebrated in American songs such as John Denver’s “Calypso.”"
   },
   {
    "n": 19,
@@ -190,7 +190,7 @@
     "NP"
    ],
    "answer": 1,
-   "why": "التصحيح: Cousteau’s films and his beliefs influenced people of all ages."
+   "why": "NP (غير متوازية): العطف بـ \"and\" بين اسم (Cousteau's films) و noun clause (what he believed)، فيجب تحويل الثانية إلى اسم موازٍ (his beliefs).\nالتصحيح: Cousteau’s films and his beliefs influenced people of all ages."
   },
   {
    "n": 20,
@@ -200,7 +200,7 @@
     "NP"
    ],
    "answer": 0,
-   "why": ""
+   "why": "P (متوازية): \"and\" تربط بين اسمين متوازيين تمامًا (the mystery and beauty)."
   }
  ]
 }

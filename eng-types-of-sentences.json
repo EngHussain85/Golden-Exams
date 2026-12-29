@@ -12,7 +12,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Simple sentence: تحتوي على Independent Clause واحدة فقط (The Titanic began...)؛ و \"a British passenger liner\" مجرد appositive phrase وليست clause."
   },
   {
    "n": 2,
@@ -23,7 +24,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Compound sentence: جملتان مستقلتان (Independent Clauses) مربوطتان بأداة الربط \"and\" من FANBOYS (It was... , and it carried...)."
   },
   {
    "n": 3,
@@ -34,7 +36,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 3
+   "answer": 3,
+   "why": "Compound-Complex sentence: جملتان مستقلتان (The ship was described... + it was also declared...) مع Dependent Clause (because its hull included...)."
   },
   {
    "n": 4,
@@ -45,7 +48,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Simple sentence: جملة مستقلة واحدة فقط (the captain received...)؛ وما قبلها \"After three days...\" مجرد Prepositional Phrase بدون فاعل وفعل."
   },
   {
    "n": 5,
@@ -56,7 +60,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", but\" (lookouts saw... , but it was too late...)."
   },
   {
    "n": 6,
@@ -67,7 +72,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Simple sentence: جملة مستقلة واحدة بفاعل واحد (The Titanic) وفعل واحد (struck) بدون أي dependent clause."
   },
   {
    "n": 7,
@@ -78,7 +84,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "Complex sentence: تحتوي على Dependent Clause تبدأ بـ \"Because\" (Because the ship was...) + جملة مستقلة واحدة (it carried...)."
   },
   {
    "n": 8,
@@ -89,7 +96,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "Complex sentence: جملة مستقلة (Women and children were...) + Dependent (Relative) Clause تبدأ بـ \"which\" (which offered room...)."
   },
   {
    "n": 9,
@@ -100,7 +108,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", and\" (Water poured... , and ... its bow sank)."
   },
   {
    "n": 10,
@@ -111,7 +120,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "Complex sentence: Dependent Clause تبدأ بـ \"as\" (as the stern rose...) + جملة مستقلة واحدة (the lights flickered and went out)."
   },
   {
    "n": 11,
@@ -122,7 +132,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", and\" (the sinking ship broke... , and ... it disappeared...)."
   },
   {
    "n": 12,
@@ -133,7 +144,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "Complex sentence: جملة مستقلة (Those froze to death...) تتخللها Dependent (Relative) Clause هي \"who did not drown\"."
   },
   {
    "n": 13,
@@ -144,7 +156,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Compound sentence: جملتان مستقلتان مربوطتان بفاصلة منقوطة semicolon (;) بدون أداة ربط (The disaster claimed... ; 705 people were rescued)."
   },
   {
    "n": 14,
@@ -155,7 +168,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "Complex sentence: Dependent Clause تبدأ بـ \"After\" (After this tragedy occurred) + جملة مستقلة واحدة بـ compound verb (new agreements revised... and created...)."
   },
   {
    "n": 15,
@@ -166,7 +180,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Simple sentence: جملة مستقلة واحدة فقط (people began talking...)؛ و \"to find ... and raise\" مجرد infinitive phrases وليست clauses."
   },
   {
    "n": 16,
@@ -177,7 +192,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "Complex sentence: جملة مستقلة (Several subsequent expeditions sent...) + Dependent Clause تبدأ بـ \"where\" (where they explored... and collected...)."
   },
   {
    "n": 17,
@@ -188,7 +204,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 3
+   "answer": 3,
+   "why": "Compound-Complex sentence: جملتان مستقلتان مربوطتان بـ semicolon (;) مع Dependent Clauses هي \"that the iceberg ripped...\" و \"if only four...\"."
   },
   {
    "n": 18,
@@ -199,7 +216,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 3
+   "answer": 3,
+   "why": "Compound-Complex sentence: جملتان مستقلتان مربوطتان بـ \", and\" (a storm caused... , and the piece fell...) + Dependent Clause تبدأ بـ \"when\" (when researchers tried...)."
   },
   {
    "n": 19,
@@ -210,7 +228,8 @@
     "Complex",
     "Compound-Complex"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", and\" (The ship is deteriorating... , and it will eventually melt...)."
   }
  ]
 }

@@ -10,7 +10,8 @@
     "he or she",
     "they"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "الضمير غير المحدد \"someone\" مفرد (singular indefinite pronoun)، فيعود عليه ضمير مفرد \"he or she\"."
   },
   {
    "n": 2,
@@ -19,7 +20,8 @@
     "their",
     "its"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "اسم الجمع (collective noun) \"The audience\" هنا يتصرف كوحدة واحدة، فيعود عليه ضمير مفرد \"its\"."
   },
   {
    "n": 3,
@@ -28,7 +30,8 @@
     "his or her",
     "their"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"No one\" ضمير غير محدد مفرد، فيعود عليه ضمير ملكية مفرد \"his or her\"."
   },
   {
    "n": 4,
@@ -37,7 +40,8 @@
     "its",
     "their"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"The corporation\" كيان واحد (مفرد)، فيأخذ ضمير الملكية المفرد \"its\"."
   },
   {
    "n": 5,
@@ -46,7 +50,8 @@
     "she",
     "they"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"Everyone\" مفرد، والسياق (wearing high heels) يحدد الجنس مؤنثًا، فنختار \"she\"."
   },
   {
    "n": 6,
@@ -55,7 +60,8 @@
     "himself",
     "themselves"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "في تركيب \"one of those [plural noun] who\" يعود الضمير على الاسم الجمع بعد of (people)، فيأخذ \"themselves\"."
   },
   {
    "n": 7,
@@ -64,7 +70,8 @@
     "that",
     "who"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "للعاقل/الأشخاص (people) نستخدم ضمير الوصل \"who\" بدل \"that\"."
   },
   {
    "n": 8,
@@ -74,7 +81,8 @@
     "that",
     "which"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "عندما يعود الضمير على خليط من عاقل وغير عاقل معًا (everyone and everything) نستخدم \"that\"."
   },
   {
    "n": 9,
@@ -84,7 +92,8 @@
     "themselves",
     "herself"
    ],
-   "answer": 2
+   "answer": 2,
+   "why": "في تركيب \"the only one ... who\" يعود الضمير على المفرد \"one\" (Ellen)، فنختار \"herself\"."
   },
   {
    "n": 10,
@@ -93,7 +102,8 @@
     "his or her",
     "their"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "\"Both\" ضمير غير محدد جمع دائمًا (plural indefinite pronoun)، فيأخذ \"their\"."
   },
   {
    "n": 11,
@@ -102,7 +112,8 @@
     "its",
     "their"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"The team\" (collective noun) يتصرف كفريق واحد (وحدة مفردة)، فيأخذ \"its\"."
   },
   {
    "n": 12,
@@ -111,7 +122,8 @@
     "his",
     "their"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"Neither\" ضمير مفرد، و\"the men\" مذكر، فيعود عليه الضمير المفرد المذكر \"his\"."
   },
   {
    "n": 13,
@@ -120,7 +132,8 @@
     "his",
     "their"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "عند الربط بـ \"Either ... or\" بين مفردين مذكرين (John or Ralph)، الضمير يعود كمفرد مذكر \"his\"."
   },
   {
    "n": 14,
@@ -130,7 +143,8 @@
     "his or her",
     "their"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "المرجع \"A parent\" غائب مفرد (3rd person singular)؛ نختار \"his or her\" لتجنب التحول إلى المخاطب (you) أو الجمع (their)."
   },
   {
    "n": 15,
@@ -139,7 +153,8 @@
     "her",
     "their"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"Either\" مفرد دائمًا، و\"the mothers\" مؤنث، فنختار ضمير الملكية المفرد المؤنث \"her\"."
   },
   {
    "n": 16,
@@ -148,7 +163,8 @@
     "his or her",
     "their"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "المرجع مركّب من شخصين مربوطين بـ \"and\" (The writer and the artist)، فيأخذ ضمير جمع \"their\"."
   },
   {
    "n": 17,
@@ -157,7 +173,8 @@
     "his",
     "their"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "مع \"Neither ... nor\" الضمير يتبع أقرب مرجع إليه (nearer antecedent) وهو \"his brothers\" (جمع)، فنختار \"their\"."
   }
  ],
  "srcLabel": "Dr. Nancy — Pronoun Antecedent Agreement"

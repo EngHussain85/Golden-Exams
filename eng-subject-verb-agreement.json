@@ -10,7 +10,8 @@
     "is",
     "are"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "في جمل There is/are، الفعل يتبع الفاعل الحقيقي بعده؛ و \"wilderness\" اسم غير معدود (مفرد) فيأخذ \"is\"."
   },
   {
    "n": 2,
@@ -19,7 +20,8 @@
     "has",
     "have"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "مع \"Neither ... nor\" الفعل يتبع أقرب فاعل إليه (nearest subject)؛ وأقرب فاعل هنا \"the desert\" (مفرد) فيأخذ \"has\"."
   },
   {
    "n": 3,
@@ -28,7 +30,8 @@
     "is",
     "are"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "الفاعل الأساسي \"Mount Everest\" مفرد، والعبارة الاعتراضية بين فاصلتين (the world's highest mountain) لا تغيّر العدد، فيأخذ \"is\"."
   },
   {
    "n": 4,
@@ -37,7 +40,8 @@
     "was",
     "were"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "التركيب \"many a + اسم مفرد\" (many a thrill-seeker) يُعامل دائمًا كمفرد ويأخذ فعلًا مفردًا (was)."
   },
   {
    "n": 5,
@@ -46,7 +50,8 @@
     "know",
     "knows"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "الضمير غير المحدد \"Everyone\" مفرد دائمًا (singular indefinite pronoun)، لذلك يأخذ فعلًا مفردًا \"knows\"."
   },
   {
    "n": 6,
@@ -55,7 +60,8 @@
     "believe",
     "believes"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "الضمير \"some\" يتحدد عدده حسب الاسم بعد \"of\"؛ وهنا \"us\" جمع، فيأخذ فعلًا جمعًا \"believe\"."
   },
   {
    "n": 7,
@@ -64,7 +70,8 @@
     "was",
     "were"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "الفاعل الأساسي مفرد (Sir Edmund Hillary)؛ أما عبارة \"along with...\" فهي حرف جر لا تجمع الفاعل، لذلك نختار \"was\"."
   },
   {
    "n": 8,
@@ -73,7 +80,8 @@
     "is",
     "are"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "الفاعل الحقيقي بعد \"There\" هو \"many reasons\" (جمع)، فيأخذ فعلًا جمعًا \"are\"."
   },
   {
    "n": 9,
@@ -82,7 +90,8 @@
     "Is",
     "Are"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "في حالة السؤال (inversion) الفاعل المركّب بـ \"or\" يتكون من مفردين (personal satisfaction or prestige)، فيأخذ فعلًا مفردًا \"Is\"."
   },
   {
    "n": 10,
@@ -91,7 +100,8 @@
     "Is",
     "Are"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "الفاعل الحقيقي \"mountaineers\" جمع، فيأخذ فعلًا جمعًا \"Are\"."
   },
   {
    "n": 11,
@@ -100,7 +110,8 @@
     "is",
     "are"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "المبالغ المالية (Sums of money مثل $65,000) تُعامل كمفرد عند الإشارة إليها كوحدة/مبلغ واحد، فتأخذ \"is\"."
   },
   {
    "n": 12,
@@ -109,7 +120,8 @@
     "is",
     "are"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "الفاعل الأساسي \"Trips\" جمع (ما بعد \"to the top...\" شبه جملة جرّية لا تؤثر)، فيأخذ \"are\"."
   },
   {
    "n": 13,
@@ -118,7 +130,8 @@
     "has",
     "have"
    ],
-   "answer": 1
+   "answer": 0,
+   "why": "وفق مفتاح إجابات الدكتورة الرسمي (Subject Verb Agreement أجابات #13): الإجابة المعتمدة \"has\" (رغم أن الفاعل المعطوف بـ and من 3 أشخاص يأخذ جمعًا في القاعدة العامة)."
   },
   {
    "n": 14,
@@ -127,7 +140,8 @@
     "take",
     "takes"
    ],
-   "answer": 1
+   "answer": 1,
+   "why": "الفاعل المركّب بـ \"or\" يتكون من مفردين (A solo climber or a group كوحدة)، فيتبع المفرد ويأخذ \"takes\"."
   }
  ],
  "srcLabel": "Dr. Nancy — Subject Verb Agreement"
