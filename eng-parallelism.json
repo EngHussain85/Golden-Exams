@@ -79,8 +79,8 @@
     "P",
     "NP"
    ],
-   "answer": 0,
-   "why": "P (متوازية — وفق مفتاح إجابات الدكتورة): اعتمدها ملف إجابات المحاضرة كجملة Parallel حيث تربط \"not only ... but also\" بين صفتي/اسمي الفاعل (a filmmaker / the author)."
+   "answer": 1,
+   "why": "NP (غير متوازية): بعد \"not only\" جاء الفعل \"was\" (was a filmmaker...)، فلازم تكرار \"was\" بعد \"but also\" (but also was the author) لتحقيق التوازي.\nالتصحيح: He not only was a filmmaker who created many documentaries but also was the author of countless books."
   },
   {
    "n": 9,
