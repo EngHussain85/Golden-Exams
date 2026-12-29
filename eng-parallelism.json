@@ -4,203 +4,223 @@
  "questions": [
   {
    "n": 1,
-   "text": "Jacques Cousteau was an adventurer, explorer, and educated people.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Jacques Cousteau was an adventurer, explorer, and educated people.",
+    "Jacques Cousteau was an adventurer, explorer, and educator.",
+    "Jacques Cousteau was an adventurer, explorer, and he educated people."
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): القائمة بدأت باسمين (adventurer, explorer) ثم تغيّرت إلى فعل (educated people)، والصواب اسم مثلها (educator).\nالتصحيح: Jacques Cousteau was an adventurer, explorer, and educator."
+   "why": "الجملة B متوازية (Parallel) لأن القائمة تربط بين 3 أسماء من نفس النوع (adventurer, explorer, educator)، بينما A و C كسرت التوازي بفعل أو جملة كاملة."
   },
   {
    "n": 2,
-   "text": "He will be remembered not only as a pioneer but also he was an environmentalist of great influence.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He will be remembered not only as a pioneer but also he was an environmentalist of great influence.",
+    "He will be remembered not only as a pioneer but also being an environmentalist of great influence.",
+    "He will be remembered not only as a pioneer but also as an environmentalist of great influence."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): بعد \"not only\" جاء حرف الجر + اسم (as a pioneer)، فلازم بعد \"but also\" نفس التركيب (as an environmentalist) بدل جملة كاملة (he was...).\nالتصحيح: He will be remembered not only as a pioneer but also as an environmentalist of great influence."
+   "answer": 2,
+   "why": "الجملة C متوازية لأن ما بعد \"not only\" و\"but also\" لهما نفس التركيب تمامًا: حرف الجر + اسم (as a pioneer / as an environmentalist)."
   },
   {
    "n": 3,
-   "text": "His love for the sea led him to devote his life to research, protecting, photographing, and writing about it.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "His love for the sea led him to devote his life to researching, protecting, photographing, and writing about it.",
+    "His love for the sea led him to devote his life to research, protecting, photographing, and writing about it.",
+    "His love for the sea led him to devote his life to researching, protecting, to photograph, and writing about it."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): القائمة تحتوي على gerunds (protecting, photographing, writing)، فلازم الأولى تكون gerund مثلهم (researching) بدل \"research\".\nالتصحيح: His love for the sea led him to devote his life to researching, protecting, photographing, and writing about it."
+   "answer": 0,
+   "why": "الجملة A متوازية لأن جميع عناصر القائمة بصيغة gerund (V-ing): researching, protecting, photographing, and writing."
   },
   {
    "n": 4,
-   "text": "His passion for the world’s oceans made him an environmentalist, inventive, and a romantic.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "His passion for the world’s oceans made him an environmentalist, inventive, and a romantic.",
+    "His passion for the world’s oceans made him an environmentalist, an inventor, and a romantic.",
+    "His passion for the world’s oceans made him an environmentalist, inventing things, and a romantic."
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): القائمة تجمع بين اسمين (an environmentalist, a romantic) وصفة (inventive)، فيجب تحويل الصفة إلى اسم (an inventor).\nالتصحيح: His passion for the world’s oceans made him an environmentalist, an inventor, and a romantic."
+   "why": "الجملة B متوازية لأن القائمة تحتوي على 3 أسماء (an environmentalist, an inventor, a romantic)، بينما A استخدمت صفة (inventive) و C استخدمت gerund."
   },
   {
    "n": 5,
-   "text": "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helped start the first human undersea colonies.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helping start the first human undersea colonies.",
+    "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helped start the first human undersea colonies.",
+    "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helped to start the first human undersea colonies."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): العناصر الأولى بصيغة V-ing (co-inventing, developing)، فالعنصر الثالث يجب أن يكون V-ing (helping) بدل الفعل الماضي (helped).\nالتصحيح: He is credited with co-inventing scuba gear, developing a bathyscaphe, and helping to start the first human undersea colonies."
+   "answer": 0,
+   "why": "الجملة A متوازية (مطابقة لسؤال البنك #62) لأن العناصر الثلاثة كلها بصيغة V-ing: co-inventing, developing, and helping."
   },
   {
    "n": 6,
-   "text": "Cousteau also helped invent skin-diving gear that freed divers from air hoses and to allow them to float at will.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Cousteau also helped invent skin-diving gear that freed divers from air hoses and to allow them to float at will.",
+    "Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowing them to float at their will.",
+    "Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowed them to float at will."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): الفعل الأول ماضي بسيط (freed) فلازم المعطوف عليه بـ \"and\" يكون ماضي بسيط مثله (allowed) بدل المصدر (to allow).\nالتصحيح: Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowed them to float at will."
+   "answer": 2,
+   "why": "الجملة C متوازية (مطابقة لسؤال البنك #64) لأن \"and\" تربط بين فعلين في الماضي البسيط (freed ... and allowed)، بخلاف A (to allow) و B (allowing)."
   },
   {
    "n": 7,
-   "text": "His famous boat, the Calypso, was not only his transportation but also giving him a marine laboratory for experiments.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "His famous boat, the Calypso, was not only his transportation but also giving him a marine laboratory for experiments.",
+    "His famous boat, the Calypso, was not only his transportation but also his marine laboratory for experiments.",
+    "His famous boat, the Calypso, was not only his transportation but also gave him a marine laboratory for experiments."
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): بعد \"not only\" جاء اسم (his transportation) بينما بعد \"but also\" جاء V-ing (giving him)، فيجب توحيد التركيب (فعلين متوازيين: transported ... provided).\nالتصحيح: His famous boat, the Calypso, not only transported him but also provided him with a marine laboratory for experiments."
+   "why": "الجملة B متوازية (مطابقة لسؤال البنك #63) لأن \"not only ... but also\" تربط بين عبارتين اسميتين (his transportation / his marine laboratory)."
   },
   {
    "n": 8,
-   "text": "He not only was a filmmaker who created many documentaries but also the author of countless books.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He not only was a filmmaker who created many documentaries but also was the author of countless books.",
+    "He not only was a filmmaker who created many documentaries but also the author of countless books.",
+    "He not only was a filmmaker who created many documentaries but also writing countless books."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): بعد \"not only\" جاء الفعل \"was\" (was a filmmaker...)، فلازم تكرار \"was\" بعد \"but also\" (but also was the author) لتحقيق التوازي.\nالتصحيح: He not only was a filmmaker who created many documentaries but also was the author of countless books."
+   "answer": 0,
+   "why": "الجملة A متوازية لأن \"not only\" جاء بعدها الفعل \"was\" (was a filmmaker...)، فيجب أن يتبع \"but also\" الفعل نفسه (was the author...) لتحقيق التوازي."
   },
   {
    "n": 9,
-   "text": "His famous adventures included unearthing an ancient Greek shipwreck and photography of Antarctica’s underwater ice sculptures.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "His famous adventures included unearthing an ancient Greek shipwreck and photography of Antarctica’s underwater ice sculptures.",
+    "His famous adventures included unearthing an ancient Greek shipwreck and photographing Antarctica’s underwater ice sculptures.",
+    "His famous adventures included unearthing an ancient Greek shipwreck and photographed Antarctica’s underwater ice sculptures."
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): العنصر الأول gerund (unearthing) والثاني اسم (photography)، فلازم توحيدهم إلى gerunds (unearthing ... photographing).\nالتصحيح: His famous adventures included unearthing an ancient Greek shipwreck and photographing Antarctica’s underwater ice sculptures."
+   "why": "الجملة B متوازية (مطابقة لسؤال البنك #65) لأن \"and\" تربط بين gerunds من نفس الصيغة (unearthing ... and photographing)."
   },
   {
    "n": 10,
-   "text": "Millions recognized Cousteau, who was thin, bespectacled, and he wore a red cap.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Millions recognized Cousteau, who was thin, bespectacled, and he wore a red cap.",
+    "Millions recognized Cousteau, who was thin, bespectacled, and he used to wear a red cap.",
+    "Millions recognized Cousteau, who was thin, bespectacled, and red-capped."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): بدأت بصفات (thin, bespectacled) ثم كُسِر التوازي بجملة كاملة (he wore a red cap)، فالتصحيح توحيد الأفعال/الأوصاف.\nالتصحيح: Millions recognized Cousteau, who was thin, wore glasses, and wore a red cap."
+   "answer": 2,
+   "why": "الجملة C متوازية (مطابقة لسؤال البنك #67) لأن القائمة كلها صفات (adjectives): thin, bespectacled, and red-capped، بخلاف A و B اللتين كسرتا التوازي بجملة كاملة."
   },
   {
    "n": 11,
-   "text": "Cousteau was born in 1910, and his death occurred in 1997.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Cousteau was born in 1910 and died in 1997.",
+    "Cousteau was born in 1910, and his death occurred in 1997.",
+    "Cousteau was born in 1910, and his death was in 1997."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): الجزء الأول فعل مبني للمجهول (was born) والجزء الثاني جملة اسمية مختلفة الأسلوب (his death occurred)، فالتوازي الأفضل فعلان متوازيان للفاعل نفسه (was born ... and died).\nالتصحيح: Cousteau was born in 1910 and died in 1997."
+   "answer": 0,
+   "why": "الجملة A متوازية (مطابقة لسؤال البنك #66) لأنها تستخدم فعلين متوازيين لنفس الفاعل (was born ... and died) بدون تغيير الفاعل والأسلوب إلى \"his death\"."
   },
   {
    "n": 12,
-   "text": "Although he was a sickly child, he liked going to the beach, swimming, and to dive.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Although he was a sickly child, he liked going to the beach, swimming, and to dive.",
+    "Although he was a sickly child, he liked going to the beach, swimming, and diving.",
+    "Although he was a sickly child, he liked going to the beach, swimming, and going to dive."
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): القائمة تحتوي على gerunds (going, swimming) ثم مصدر (to dive)، فلازم تتحول إلى gerund مثلهم (diving).\nالتصحيح: Although he was a sickly child, he liked going to the beach, swimming, and diving."
+   "why": "الجملة B متوازية (مطابقة لسؤال البنك #68) لأن العناصر الثلاثة كلها gerunds: going, swimming, and diving."
   },
   {
    "n": 13,
-   "text": "He started out aiming for the skies in naval aviation school but ending up in the water.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He started out aiming for the skies in naval aviation school but ending up in the water.",
+    "He started out aiming for the skies in naval aviation school but was ending up in the water.",
+    "He started out aiming for the skies in naval aviation school but ended up in the water."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): الفعل الأول ماضي بسيط (started out) المعطوف عليه بـ \"but\" لازم يكون ماضي بسيط مثله (ended up) بدل V-ing (ending up).\nالتصحيح: He started out aiming for the skies in naval aviation school but ended up in the water."
+   "answer": 2,
+   "why": "الجملة C متوازية (مطابقة لسؤال البنك #70) لأن \"but\" تربط بين فعلين في الماضي البسيط (started out ... but ended up)."
   },
   {
    "n": 14,
-   "text": "He was honored both with France’s Legion of Honor for his military service and forty Emmy nominations for his documentaries.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He was honored both with France’s Legion of Honor for his military service and forty Emmy nominations for his documentaries.",
+    "He was honored both with France’s Legion of Honor for his military service and with forty Emmy nominations for his documentaries.",
+    "He was honored both with France’s Legion of Honor for his military service and receiving forty Emmy nominations for his documentaries."
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): بعد \"both\" جاء حرف الجر \"with\" (with France's Legion...)، فلازم تكرار \"with\" بعد \"and\" (and with forty Emmy nominations).\nالتصحيح: He was honored both with France’s Legion of Honor for his military service and with forty Emmy nominations for his documentaries."
+   "why": "الجملة B متوازية لأن \"both ... and\" تربط بين شبهي جملة بنفس حرف الجر (both with ... and with ...)."
   },
   {
    "n": 15,
-   "text": "In his eighties he gave up diving, but he did not give up his mission to protect the sea for future generations.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "In his eighties he gave up diving, but he did not give up his mission to protect the sea for future generations.",
+    "In his eighties he gave up diving, but not giving up his mission to protect the sea for future generations.",
+    "In his eighties he gave up diving, but his mission to protect the sea for future generations was not given up by him."
    ],
    "answer": 0,
-   "why": "P (متوازية): جملتان كاملتان متوازيتان بنفس الزمن والتركيب مربوطتان بـ \", but\" (he gave up diving, but he did not give up his mission...)."
+   "why": "الجملة A متوازية لأنها تربط بـ \", but\" بين جملتين كاملتين بنفس الفاعل وزمن الماضي البسيط والمبني للمعلوم (he gave up ... but he did not give up)."
   },
   {
    "n": 16,
-   "text": "To preserve the oceans for future generations was as important to him as teaching people.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "To preserve the oceans for future generations was as important to him as teaching people.",
+    "Preserving the oceans for future generations was as important to him as to teach people.",
+    "To preserve the oceans for future generations was as important to him as to teach people."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): المقارنة بـ \"as ... as\" بين مصدر (To preserve) و gerund (teaching)، فلازم الطرفين يكونوا من نفس النوع (Preserving ... teaching).\nالتصحيح: Preserving the oceans for future generations was as important to him as teaching people."
+   "answer": 2,
+   "why": "الجملة C متوازية (مطابقة لسؤال البنك #69) لأن طرفي المقارنة \"as ... as\" كلاهما مصدر (infinitive): To preserve ... as to teach."
   },
   {
    "n": 17,
-   "text": "Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and with informing people everywhere.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and with informing people everywhere.",
+    "Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and to inform people everywhere.",
+    "Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and informing people everywhere."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): بعد \"proudest of\" جاء gerund (helping)، فحرف الجر الزائد \"with\" قبل \"informing\" كسر التوازي ويجب حذفه.\nالتصحيح: Not long before he died at age 87, Cousteau said that he was proudest of helping to save the environment and informing people everywhere."
+   "answer": 2,
+   "why": "الجملة C متوازية لأن \"and\" تربط بين gerunds بعد \"proudest of\" (helping ... and informing) بدون حرف الجر الزائد \"with\" أو المصدر \"to inform\"."
   },
   {
    "n": 18,
-   "text": "He was not only beloved in France but also the subject of American songs such as John Denver’s “Calypso.”",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He was not only beloved in France but also the subject of American songs such as John Denver’s “Calypso.”",
+    "He was not only beloved in France but also celebrated in American songs such as John Denver’s “Calypso.”",
+    "He was not only beloved in France but also being the subject of American songs such as John Denver’s “Calypso.”"
    ],
    "answer": 1,
-   "why": "NP (غير متوازية): بعد \"not only\" جاءت صفة/تصريف ثالث (beloved in France) بينما بعد \"but also\" جاء اسم (the subject of...)، فيُصحح إلى تصريف ثالث موازٍ (celebrated in...).\nالتصحيح: He was not only beloved in France but also celebrated in American songs such as John Denver’s “Calypso.”"
+   "why": "الجملة B متوازية لأن \"not only ... but also\" تربط بين تصريفين ثالثين/صفتين متوازيتين مع حرف الجر (beloved in ... / celebrated in ...)."
   },
   {
    "n": 19,
-   "text": "Cousteau’s films and what he believed influenced people of all ages.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "Cousteau’s films and beliefs influenced people of all ages.",
+    "Cousteau’s films and what he believed influenced people of all ages.",
+    "Cousteau’s blockbuster films and what he believed influenced people of all ages."
    ],
-   "answer": 1,
-   "why": "NP (غير متوازية): العطف بـ \"and\" بين اسم (Cousteau's films) و noun clause (what he believed)، فيجب تحويل الثانية إلى اسم موازٍ (his beliefs).\nالتصحيح: Cousteau’s films and his beliefs influenced people of all ages."
+   "answer": 0,
+   "why": "الجملة A متوازية (مطابقة لسؤال البنك #71) لأن \"and\" تربط بين اسمين متوازيين (films and beliefs)، بخلاف B و C اللتين ربطتا اسمًا بجملة (what he believed)."
   },
   {
    "n": 20,
-   "text": "He brought the mystery and beauty of the sea into the lives of even those who were landlocked.",
+   "text": "Choose the parallel sentence:",
    "options": [
-    "P",
-    "NP"
+    "He brought the mystery and beauty of the sea into the lives of even those who were landlocked.",
+    "He brought the mystery and how beautiful the sea was into the lives of even those who were landlocked.",
+    "He brought the mysterious and beauty of the sea into the lives of even those who were landlocked."
    ],
    "answer": 0,
-   "why": "P (متوازية): \"and\" تربط بين اسمين متوازيين تمامًا (the mystery and beauty)."
+   "why": "الجملة A متوازية لأن \"and\" تربط بين اسمين من نفس النوع (the mystery and beauty)، بينما B استخدمت جملة اسمية و C استخدمت صفة (mysterious)."
   }
  ]
 }
