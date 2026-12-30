@@ -1,367 +1,1338 @@
 {
- "id": "qb2026",
- "title": "Question Bank 2026/2027",
- "minutes": 25,
- "questions": [
-  {
-   "n": 7,
-   "text": "Each of us ………… scheduled to take the test.",
-   "options": [
-    "was",
-    "were"
-   ],
-   "answer": 0,
-   "part": "Subject-Verb Agreement",
-   "why": "الضمير غير المحدد \"Each\" مفرد دائمًا (حتى لو جاء بعده of us)، لذلك يأخذ فعلًا مفردًا \"was\"."
-  },
-  {
-   "n": 8,
-   "text": "None of the neighbors offered ………… support.",
-   "options": [
-    "his or her",
-    "their"
-   ],
-   "answer": 1,
-   "part": "Pronoun-Antecedent Agreement",
-   "why": "الضمير \"None\" يتبع الاسم بعد \"of\" (neighbors — جمع)، لذلك يأخذ ضمير الملكية الجمع \"their\" (قاعدة Pronoun-Antecedent Agreement شريحة 9)."
-  },
-  {
-   "n": 9,
-   "text": "The mother duck, along with her ducklings, ………… gracefully.",
-   "options": [
-    "swim",
-    "swims"
-   ],
-   "answer": 1,
-   "part": "Subject-Verb Agreement",
-   "why": "الفاعل الأساسي مفرد (The mother duck)، وعبارة \"along with her ducklings\" حرف جر لا يغيّر عدد الفاعل، فيأخذ \"swims\"."
-  },
-  {
-   "n": 10,
-   "text": "Either Gary or I ………… responsible for allocating the funds.",
-   "options": [
-    "am",
-    "are"
-   ],
-   "answer": 0,
-   "part": "Subject-Verb Agreement",
-   "why": "مع \"Either ... or\" الفعل يتبع أقرب فاعل إليه (I)، ومع \"I\" نستخدم \"am\"."
-  },
-  {
-   "n": 12,
-   "text": "John or his siblings ………… invited.",
-   "options": [
-    "is",
-    "are"
-   ],
-   "answer": 1,
-   "part": "Subject-Verb Agreement",
-   "why": "مع \"or\" الفعل يتبع أقرب فاعل إليه (his siblings — جمع)، فيأخذ \"are\"."
-  },
-  {
-   "n": 14,
-   "text": "Economics ………… my field of study.",
-   "options": [
-    "is",
-    "are"
-   ],
-   "answer": 0,
-   "part": "Subject-Verb Agreement",
-   "why": "أسماء العلوم المنتهية بـ -s مثل \"Economics\" تُعامل كمفرد (singular)، فتأخذ \"is\"."
-  },
-  {
-   "n": 15,
-   "text": "Each boy and girl ………… participated.",
-   "options": [
-    "has",
-    "have"
-   ],
-   "answer": 0,
-   "part": "Subject-Verb Agreement",
-   "why": "عندما تسبق \"Each\" أو \"Every\" فاعلين مربوطين بـ \"and\" (Each boy and girl) يكون الفعل مفردًا دائمًا \"has\"."
-  },
-  {
-   "n": 16,
-   "text": "Many an interviewee ………… hoping to get hired.",
-   "options": [
-    "was",
-    "were"
-   ],
-   "answer": 0,
-   "part": "Subject-Verb Agreement",
-   "why": "التركيب \"Many a/an + اسم مفرد\" (Many an interviewee) يُعامل كمفرد ويأخذ \"was\"."
-  },
-  {
-   "n": 17,
-   "text": "Although the professor did not send them the quizzes. This is a/an ………… .",
-   "options": [
-    "complex sentence",
-    "simple sentence",
-    "dependent clause"
-   ],
-   "answer": 2,
-   "part": "Sentence Types",
-   "why": "تبدأ بأداة ربط تبعية \"Although\" بدون جملة رئيسية (Independent Clause) تكمل معناها، فهي Dependent Clause فقط."
-  },
-  {
-   "n": 19,
-   "text": "Wicked Regina cast a spell on the entire city, so the citizens decided to rebel. This is a/an ………… .",
-   "options": [
-    "independent clause",
-    "compound-complex sentence",
-    "compound sentence"
-   ],
-   "answer": 2,
-   "part": "Sentence Types",
-   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", so\" من FANBOYS (Wicked Regina cast... , so the citizens decided...)."
-  },
-  {
-   "n": 20,
-   "text": "After the teacher chose groups, John and Sara were selected as partners for a project, yet Sarah did most of the work. This is a/an ………… .",
-   "options": [
-    "complex sentence",
-    "compound-complex sentence",
-    "compound sentence"
-   ],
-   "answer": 1,
-   "part": "Sentence Types",
-   "why": "Compound-Complex sentence: جملتان مستقلتان مربوطتان بـ \", yet\" (John and Sara were selected... , yet Sarah did...) مع Dependent Clause تبدأ بـ \"After\"."
-  },
-  {
-   "n": 22,
-   "text": "After listening to the Kanye West CD, I have new respect for his music. This is a/an ………… .",
-   "options": [
-    "simple sentence",
-    "complex sentence",
-    "compound sentence"
-   ],
-   "answer": 1,
-   "part": "Sentence Types",
-   "why": "وفق مفتاح الدكتورة في بنك الأسئلة والمحاضرة (Question Bank #22 و Types of Sentences إضافي #1): تعتمد الدكتورة الجمل التي تبدأ بـ \"After + V-ing\" كـ Complex sentence."
-  },
-  {
-   "n": 23,
-   "text": "You can come with me now or you can walk home. This is a/an ………… .",
-   "options": [
-    "simple sentence",
-    "complex sentence",
-    "compound sentence"
-   ],
-   "answer": 2,
-   "part": "Sentence Types",
-   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \"or\" (You can come... or you can walk...)."
-  },
-  {
-   "n": 24,
-   "text": "While waiting for the paint to dry, Angela went to Home Depot where she bought some accessories. This is an …………. .",
-   "options": [
-    "complex sentence",
-    "compound-complex sentence",
-    "compound sentence"
-   ],
-   "answer": 0,
-   "part": "Sentence Types",
-   "why": "Complex sentence: جملة مستقلة واحدة (Angela went to Home Depot) مع Dependent Clause تبدأ بـ \"where\" (where she bought...)."
-  },
-  {
-   "n": 26,
-   "text": "Immediately students began talking about the scary lab incident, exchanged rumors, and shared posts on social media. This is a/an ………… .",
-   "options": [
-    "simple sentence",
-    "compound sentence",
-    "compound-complex sentence"
-   ],
-   "answer": 0,
-   "part": "Sentence Types",
-   "why": "Simple sentence: فاعل واحد (students) له أفعال متعددة (compound predicate: began, exchanged, and shared) بدون أي dependent clause."
-  },
-  {
-   "n": 27,
-   "text": "Because the students had to switch classes. This is a/an ………… .",
-   "options": [
-    "complex sentence",
-    "simple sentence",
-    "dependent clause"
-   ],
-   "answer": 2,
-   "part": "Sentence Types",
-   "why": "تبدأ بـ \"Because\" ولا تعطي معنى مكتملًا بمفردها بدون جملة رئيسية، فهي Dependent Clause."
-  },
-  {
-   "n": 28,
-   "text": "Those who did not attend 70% of their classes failed the course. This is a/an ………… .",
-   "options": [
-    "complex sentence",
-    "simple sentence",
-    "dependent clause"
-   ],
-   "answer": 0,
-   "part": "Sentence Types",
-   "why": "Complex sentence: جملة مستقلة (Those failed the course) تحتوي على Dependent (Relative) Clause هي \"who did not attend 70% of their classes\"."
-  },
-  {
-   "n": 29,
-   "text": "Cassandra could not go on the ski trip, so she sat on the couch and watched movies. This is a/an ………… .",
-   "options": [
-    "independent clause",
-    "compound-complex sentence",
-    "compound sentence"
-   ],
-   "answer": 2,
-   "part": "Sentence Types",
-   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", so\" (Cassandra could not go... , so she sat... and watched...)."
-  },
-  {
-   "n": 30,
-   "text": "I wanted to play the drums, but my teacher wants me to play the trombone because there are too many drummers already. This is a/an ………… .",
-   "options": [
-    "complex sentence",
-    "compound-complex sentence",
-    "compound sentence"
-   ],
-   "answer": 1,
-   "part": "Sentence Types",
-   "why": "Compound-Complex sentence: جملتان مستقلتان مربوطتان بـ \", but\" مع Dependent Clause تبدأ بـ \"because\"."
-  },
-  {
-   "n": 31,
-   "text": "In 1988, Joe King, an engineering professor from California, made a 23-foot exact replica of the Eiffel Tower from 110,000 toothpicks. This is a/an ………… .",
-   "options": [
-    "simple sentence",
-    "dependent clause",
-    "complex sentence"
-   ],
-   "answer": 0,
-   "part": "Sentence Types",
-   "why": "Simple sentence: جملة مستقلة واحدة بفاعل واحد (Joe King) وفعل واحد (made)؛ والعبارة بين فاصلتين مجرد appositive phrase."
-  },
-  {
-   "n": 32,
-   "text": "As Cody sat down on the rickety old chair, it abruptly collapsed beneath him. This is a/an ………… .",
-   "options": [
-    "simple sentence",
-    "complex sentence",
-    "compound sentence"
-   ],
-   "answer": 1,
-   "part": "Sentence Types",
-   "why": "Complex sentence: Dependent Clause تبدأ بـ \"As\" (As Cody sat down...) + جملة مستقلة (it abruptly collapsed...)."
-  },
-  {
-   "n": 33,
-   "text": "I don't like tea but I love coffee. This is a/an ………… .",
-   "options": [
-    "simple sentence",
-    "complex sentence",
-    "compound sentence"
-   ],
-   "answer": 2,
-   "part": "Sentence Types",
-   "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \"but\" (I don't like tea + I love coffee)."
-  },
-  {
-   "n": 34,
-   "text": "After driving for three hours, the tourists stopped at the Yosemite National Park where they hanged out for a while and took some photos. This is a/an ………… .",
-   "options": [
-    "complex sentence",
-    "compound-complex sentence",
-    "compound sentence"
-   ],
-   "answer": 0,
-   "part": "Sentence Types",
-   "why": "Complex sentence: جملة مستقلة واحدة (the tourists stopped...) + Dependent Clause تبدأ بـ \"where\" (where they hanged out... and took...)."
-  },
-  {
-   "n": 36,
-   "text": "After the crisis, the employer decreased the wages, laid off some workers, and cut out insurance.",
-   "options": [
-    "simple sentence",
-    "compound sentence",
-    "compound-complex sentence"
-   ],
-   "answer": 0,
-   "part": "Sentence Types",
-   "why": "Simple sentence: فاعل واحد (the employer) بـ compound predicate (decreased, laid off, and cut out)؛ و\"After the crisis\" مجرد Prepositional Phrase."
-  },
-  {
-   "n": 37,
-   "text": "I want to ………… down for a nap, but the phone keeps ringing.",
-   "options": [
-    "lay",
-    "lie"
-   ],
-   "answer": 1,
-   "part": "Confused Words",
-   "why": "\"lie\" فعل لازم (بدون مفعول به) بمعنى يستلقي (lie down)، بينما \"lay\" متعدٍ يحتاج مفعولًا به."
-  },
-  {
-   "n": 42,
-   "text": "The magician’s trick was an optical ………… .",
-   "options": [
-    "allusion",
-    "illusion"
-   ],
-   "answer": 1,
-   "part": "Confused Words",
-   "why": "\"illusion\" تعني خدعة أو وهم بصري (optical illusion)، بينما \"allusion\" تعني تلميح/إشارة غير مباشرة."
-  },
-  {
-   "n": 44,
-   "text": "The ………… was catastrophic.",
-   "options": [
-    "affect",
-    "effect"
-   ],
-   "answer": 1,
-   "part": "Confused Words",
-   "why": "بعد أداة التعريف \"The\" نحتاج اسمًا (noun) وهو \"effect\" (التأثير)، بينما \"affect\" فعل."
-  },
-  {
-   "n": 47,
-   "text": "There was …………. chlorine in the pool than ever before.",
-   "options": [
-    "less",
-    "fewer"
-   ],
-   "answer": 0,
-   "part": "Confused Words",
-   "why": "\"less\" تُستخدم مع الأسماء غير المعدودة (chlorine)، بينما \"fewer\" للمعدود الجمع."
-  },
-  {
-   "n": 49,
-   "text": "I have ………… patience than Ted.",
-   "options": [
-    "less",
-    "fewer",
-    "little"
-   ],
-   "answer": 0,
-   "part": "Confused Words",
-   "why": "مع وجود \"than\" للمقارنة واسم غير معدود (patience) نستخدم صيغة المقارنة \"less\"."
-  },
-  {
-   "n": 50,
-   "text": "He is one of the men who ………… the work.",
-   "options": [
-    "doing",
-    "does",
-    "do"
-   ],
-   "answer": 2,
-   "part": "Subject-Verb Agreement",
-   "why": "في تركيب \"one of the [plural noun] who\" يتبع الفعل الاسم الجمع بعد of (the men)، فيأخذ فعل الجمع \"do\"."
-  },
-  {
-   "n": 61,
-   "text": "Choose the parallel sentence:",
-   "options": [
-    "He works quickly and in an efficient way.",
-    "He works quickly and his performance is efficient.",
-    "He works quickly and efficiently."
-   ],
-   "answer": 2,
-   "part": "Parallel Structure",
-   "why": "الجملة C متوازية (Parallel) لأن \"and\" تربط بين ظرفين من نفس النوع (quickly and efficiently)."
-  }
- ]
+  "id": "qb2026",
+  "title": "Question Bank 2026/2027",
+  "minutes": 90,
+  "questions": [
+    {
+      "n": 97,
+      "text": "What is the best title for this passage?",
+      "options": [
+        "Diamond Cutting",
+        "The World’s Biggest Diamond, Uncut and Cut",
+        "Measuring Diamonds in Carats",
+        "The British Crown Jewels"
+      ],
+      "answer": 1,
+      "why": "القطعة تتحدث عن أكبر ماسة في العالم (Cullinan Diamond) بوزنها قبل القطع ثم بعد قطعها إلى ماسات أصغر، فالعنوان الأنسب B.",
+      "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
+      "passageNo": 1,
+      "passageOpen": true
+    },
+    {
+      "n": 98,
+      "text": "The word “uncut” in line 2 is closest in meaning to which of the following?",
+      "options": [
+        "Finished",
+        "Unnatural",
+        "Pear",
+        "Whole"
+      ],
+      "answer": 3,
+      "why": "كلمة \"uncut\" (غير مقطّعة) أقرب في المعنى إلى كاملة كما هي (Whole).",
+      "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
+      "passageNo": 1,
+      "passageOpen": false
+    },
+    {
+      "n": 99,
+      "text": "The word “discovered” in line 2 is closest in meaning to",
+      "options": [
+        "created",
+        "found",
+        "buried",
+        "weighed"
+      ],
+      "answer": 1,
+      "why": "كلمة \"discovered\" (اكتُشفت) أقرب في المعنى إلى \"found\" (وُجدت).",
+      "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
+      "passageNo": 1,
+      "passageOpen": false
+    },
+    {
+      "n": 100,
+      "text": "It can be inferred from the passage that the Cullinan Diamond was cut into how many total stones?",
+      "options": [
+        "9",
+        "96",
+        "105",
+        "3,106"
+      ],
+      "answer": 2,
+      "why": "قُطّعت الماسة إلى 9 أحجار كبيرة + 96 حجرًا صغيرًا = 105 أحجار إجمالًا (الاختيار C).",
+      "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
+      "passageNo": 1,
+      "passageOpen": false
+    },
+    {
+      "n": 101,
+      "text": "All of the following are true about the shape of the Greater Star of Africa EXCEPT that_________.",
+      "options": [
+        "It is in the shape of a pear",
+        "It is 5.4 centimeters long",
+        "It is longer than it is wide",
+        "It is 4.4 inches wide"
+      ],
+      "answer": 3,
+      "why": "القطعة تذكر أن عرضها 4.4 سنتيمتر (1.75 بوصة) وليس 4.4 بوصة، إذن الاختيار D هو الجملة غير الصحيحة (EXCEPT).",
+      "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
+      "passageNo": 1,
+      "passageOpen": false
+    },
+    {
+      "n": 102,
+      "text": "According to the passage, what happened to Cullinan I?",
+      "options": [
+        "It remained in Africa",
+        "It was cut into smaller stones",
+        "It was cut and changed into the Greater Star of Africa",
+        "It became the property of the British Royal family"
+      ],
+      "answer": 3,
+      "why": "آخر جملة تقول: \"It became part of the British crown jewels\"، أي أصبحت ملكًا للعائلة المالكة البريطانية (الاختيار D).",
+      "passage": "The largest diamond ever found is the Cullinan Diamond. This diamond weighed 3,106 carats in its <u>uncut</u> state when it was <u>discovered</u> in South Africa on January 25, 1905.\n\nThe Cullinan Diamond was cut into nine major stones and ninety-six smaller ones. The largest of the cut stones, and still the largest cut diamond in the world, is the pear-shaped Cullinan I at 530 carats. This diamond, which is also known as the Greater Star of Africa, is more than 2 inches (5.4 cm.) long and 1.75 inches (4.4 cm.) wide. It became part of the British crown jewels in 1907.",
+      "passageNo": 1,
+      "passageOpen": false
+    },
+    {
+      "n": 103,
+      "text": "The passage mainly discusses______________.",
+      "options": [
+        "the success of the Coca-Cola Company",
+        "the unusual ingredients in Coca-Cola",
+        "John S. Pemberton",
+        "Coca-Cola’s recipe and who developed it"
+      ],
+      "answer": 3,
+      "why": "القطعة تناقش مخترع كوكاكولا ومسمّيها في الفقرة الأولى، ثم وصفتها ومكوناتها السرية في الفقرة الثانية (الاختيار D).",
+      "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
+      "passageNo": 2,
+      "passageOpen": true
+    },
+    {
+      "n": 104,
+      "text": "According to the passage, who created Coca-Cola?",
+      "options": [
+        "The CoCa-Cola Company",
+        "John S. Pemberton",
+        "Pemberton’s assistant",
+        "Frank Robinson"
+      ],
+      "answer": 1,
+      "why": "السطر الأول يذكر صراحةً: \"Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton\" (الاختيار B).",
+      "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
+      "passageNo": 2,
+      "passageOpen": false
+    },
+    {
+      "n": 105,
+      "text": "A “recipe” in line 4 is____________.",
+      "options": [
+        "information about drugs for a pharmacy",
+        "a description of how to prepare something",
+        "an accounting statement",
+        "a corporate organizational plan"
+      ],
+      "answer": 1,
+      "why": "كلمة \"recipe\" تعني وصفة/طريقة تحضير شيء بمكوناته ونِسبه (a description of how to prepare something).",
+      "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
+      "passageNo": 2,
+      "passageOpen": false
+    },
+    {
+      "n": 106,
+      "text": "The passage states that the recipe for Coca-Cola is",
+      "options": [
+        "well known",
+        "known by only a limited number of people",
+        "unknown",
+        "published information"
+      ],
+      "answer": 1,
+      "why": "آخر جملة تذكر أن النسب والمكونات السرية معروفة فقط لقلة من كبار مسؤولي الشركة (known by only a limited number of people).",
+      "passage": "Coca-Cola was invented in 1886 by Atlanta pharmacist John S. Pemberton. The name for the product was actually proposed by Pemberton’s assistant, Frank Robinson. The name was taken from the two most unusual ingredients in the drink, the South American Coca leaf and the African cola nut.\n\nThe <u>recipe</u> for today’s Coca-Cola is very well guarded. Many of the ingredients are known, in addition to coca leaves and cola nut, they include lemon, orange, lime, cinnamon, nutmeg, caramel, and sugar. The proportions of the ingredients and the identity of Coke’s secret ingredients are known by only a few of the Coca-Cola Company’s senior corporate officers.",
+      "passageNo": 2,
+      "passageOpen": false
+    },
+    {
+      "n": 107,
+      "text": "The main idea of this passage is that______________.",
+      "options": [
+        "numerous whale fossils have been found in the world’s oceans",
+        "there is evidence that whales may have descended from land mammals",
+        "whales are mammals and not fish",
+        "whales have not evolved very much over the last millions of years"
+      ],
+      "answer": 1,
+      "why": "الفكرة الرئيسية هي وجود دليل أحفوري يدعم نظرية انحدار الحيتان من ثدييات برية (الاختيار B).",
+      "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
+      "passageNo": 3,
+      "passageOpen": true
+    },
+    {
+      "n": 108,
+      "text": "The word “they” in line 2 refers to ________________.",
+      "options": [
+        "mammals",
+        "whales",
+        "scientists",
+        "oceans"
+      ],
+      "answer": 1,
+      "why": "الضمير \"they\" يعود على \"Whales\" المذكورة في بداية الجملة السابقة (الاختيار B).",
+      "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
+      "passageNo": 3,
+      "passageOpen": false
+    },
+    {
+      "n": 109,
+      "text": "All of the following are true about whales EXCEPT that_______________.",
+      "options": [
+        "they are mammals",
+        "they live in the ocean",
+        "they are fish",
+        "they may have come from the land"
+      ],
+      "answer": 2,
+      "why": "أول سطر ينفي أن الحيتان أسماك: \"Whales are mammals rather than fish\"، إذن C هي الجملة غير الصحيحة (EXCEPT).",
+      "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
+      "passageNo": 3,
+      "passageOpen": false
+    },
+    {
+      "n": 110,
+      "text": "Which of the following is NOT mentioned about the whale fossils in the passage?",
+      "options": [
+        "They were found in Egypt.",
+        "They support the theory that whales came from land.",
+        "They are forty million years old.",
+        "They showed that ancient whales had flippers."
+      ],
+      "answer": 3,
+      "why": "القطعة لم تذكر أن الحفريات أظهرت زعانف (بل أظهرت عظام ساق وقدم وأصابع)، إذن D هي المعلومة غير المذكورة (NOT mentioned).",
+      "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
+      "passageNo": 3,
+      "passageOpen": false
+    },
+    {
+      "n": 111,
+      "text": "According to the hypothesis in the passage, what happened to whales’ legs?",
+      "options": [
+        "They got stronger over time",
+        "They got larger over time",
+        "They disappeared quickly",
+        "They became front flippers"
+      ],
+      "answer": 3,
+      "why": "الاختيارات A و B و C تناقض القطعة صراحةً (الأرجل ضعفت وصغرت واختفت ببطء)، فالاختيار المعتمد في مفتاح البنك هو D.",
+      "passage": "Whales are mammals rather than fish, yet they live in the world’s oceans rather than on land. Because of the fact that <u>they</u> are mammals, scientists have believed for quite sometime that whales are descendants of land mammals.\n\nSome interesting evidence to support this theory has recently been found. In Egypt, fossils have been found of a forty-million-year-old whale leg, kneecap, ankle, footbones, and toes. It appears from the fossil evidence that the bones were not very strong and not very large in comparison to the size of the whale.\n\nBased on this fossil evidence, the following evolutionary path has been hypothesized. As the whale began its evolution toward the water, its legs weakened and decreased in size. Then, during its millions of years in the water, the legs slowly disappeared, leaving only the front flippers today.",
+      "passageNo": 3,
+      "passageOpen": false
+    },
+    {
+      "n": 112,
+      "text": "The subject of this passage is_______________.",
+      "options": [
+        "the human need for REM sleep",
+        "physical changes in the human body",
+        "the characteristics of REM sleep",
+        "why people sleep"
+      ],
+      "answer": 2,
+      "why": "القطعة تشرح خصائص نوم حركة العين السريعة (REM sleep): تكراره ومدته والتغيرات الجسدية والأحلام (الاختيار C).",
+      "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
+      "passageNo": 4,
+      "passageOpen": true
+    },
+    {
+      "n": 113,
+      "text": "According to the passage, how often does REM sleep occur in one night?",
+      "options": [
+        "Once",
+        "Twice",
+        "Four or five times",
+        "Forty times"
+      ],
+      "answer": 2,
+      "why": "الفقرة الأولى تذكر صراحةً: \"generally occurs four or five times during one night\" (الاختيار C).",
+      "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
+      "passageNo": 4,
+      "passageOpen": false
+    },
+    {
+      "n": 114,
+      "text": "A REM sleep period of forty minutes would most likely be which period of REM sleep?",
+      "options": [
+        "The first period",
+        "The second period",
+        "The third period",
+        "The fourth period"
+      ],
+      "answer": 3,
+      "why": "الفترات تصبح أطول كلما تقدم الليل (longer and longer as the night progresses)، إذن أطول مدة (40 دقيقة) تكون في الفترة الرابعة (The fourth period).",
+      "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
+      "passageNo": 4,
+      "passageOpen": false
+    },
+    {
+      "n": 115,
+      "text": "The word “progresses” in line 4 is closest in meaning to____________.",
+      "options": [
+        "continues",
+        "darkens",
+        "falls",
+        "sleeps"
+      ],
+      "answer": 0,
+      "why": "\"as the night progresses\" أي مع استمرار وتقدم الليل؛ فأقرب معنى لـ \"progresses\" هو \"continues\".",
+      "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
+      "passageNo": 4,
+      "passageOpen": false
+    },
+    {
+      "n": 116,
+      "text": "The “N” in NREM probably stands for which of the following words?",
+      "options": [
+        "Nine",
+        "Non",
+        "Name",
+        "Night"
+      ],
+      "answer": 1,
+      "why": "الفقرة الثانية تذكرها صراحةً بين قوسين: \"NREM (non-rapid eye movement)\"، إذن حرف N يرمز إلى \"Non\".",
+      "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
+      "passageNo": 4,
+      "passageOpen": false
+    },
+    {
+      "n": 117,
+      "text": "The word “Accompanying” in line 8 could best be replaced by which of the following?",
+      "options": [
+        "Along with",
+        "In spite of",
+        "In contrast to",
+        "Because of"
+      ],
+      "answer": 0,
+      "why": "كلمة \"Accompanying\" تعني مصاحبًا لـ / جنبًا إلى جنب مع (Along with).",
+      "passage": "REM (rapid eye movement) sleep is a type of sleep that is important to humans. This type of sleep generally occurs four or five times during one night of sleep. The duration of each of these occurrences ranges from five minutes to forty minutes. The periods of REM sleep become longer and longer as the night <u>progresses</u>.\n\nPhysical changes occur in the body to show that a person has transitioned from NREM (non-rapid eye movement) sleep to REM sleep. Breathing becomes faster. The heart rate increases, and as the name implies, the eyes begin to move quickly.\n\n<u>Accompanying</u> these physical changes in the body is a very important characteristic of REM sleep. It is during REM sleep that dreams occur.",
+      "passageNo": 4,
+      "passageOpen": false
+    },
+    {
+      "n": 118,
+      "text": "What is the topic of this passage?",
+      "options": [
+        "The bee",
+        "One type of hummingbird",
+        "How fast hummingbirds fly",
+        "How helicopters fly"
+      ],
+      "answer": 1,
+      "why": "القطعة تدور كلها حول نوع محدد من الطيور الطنّانة هو \"the male bee hummingbird\" (One type of hummingbird).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": true
+    },
+    {
+      "n": 119,
+      "text": "The word “it” in line 1 refers to _________________.",
+      "options": [
+        "a bee",
+        "a helicopter",
+        "a hummingbird",
+        "an insect"
+      ],
+      "answer": 2,
+      "why": "الضمير \"it\" في \"Because it is so small\" يعود على \"the male bee hummingbird\" (a hummingbird).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": false
+    },
+    {
+      "n": 120,
+      "text": "The word “tiniest” in line 1 is closest in meaning to_____________.",
+      "options": [
+        "fastest",
+        "most dangerous",
+        "noisiest",
+        "smallest"
+      ],
+      "answer": 3,
+      "why": "كلمة \"tiniest\" تعني الأصغر حجمًا على الإطلاق (smallest).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": false
+    },
+    {
+      "n": 121,
+      "text": "It can be inferred from the passage that the female bee hummingbird______________.",
+      "options": [
+        "is really a bee",
+        "does not exist",
+        "is larger than the male",
+        "eats insects"
+      ],
+      "answer": 2,
+      "why": "بما أن الذكر تحديدًا (the male) هو أصغر طائر في العالم، يُستنتج ضمنيًا أن الأنثى أكبر من الذكر (is larger than the male).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": false
+    },
+    {
+      "n": 122,
+      "text": "According to the passage, when people see a male bee hummingbird, they often incorrectly think that it is_____________.",
+      "options": [
+        "a bird",
+        "an insect",
+        "a bat",
+        "a helicopter"
+      ],
+      "answer": 1,
+      "why": "النص يذكر: \"often mistaken for a bee or some other type of insect\"، أي يظنونه حشرة (an insect).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": false
+    },
+    {
+      "n": 123,
+      "text": "According to the passage, how fast can a bee hummingbird flap its wings?",
+      "options": [
+        "A hundred times each second",
+        "Eighty times per minute",
+        "Eighty times each second",
+        "Eighty times in a second"
+      ],
+      "answer": 3,
+      "why": "الفقرة الثانية تذكر: \"up to eighty times per second\" (80 مرة في الثانية). ملحوظة: الاختياران C و D لهما نفس المعنى في ملف البنك، لكن مفتاح إجابات الدكتورة الرسمي معتمد D (Eighty times in a second).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": false
+    },
+    {
+      "n": 124,
+      "text": "The passage indicates that a bee hummingbird can do all of the following EXCEPT ______________.",
+      "options": [
+        "hover",
+        "fly backward",
+        "fly in an inverted position",
+        "fly a helicopter"
+      ],
+      "answer": 3,
+      "why": "القطعة تقول إنه يحوم *مثل* الهليكوبتر (hover like a helicopter)، لا أنه يقود طائرة هليكوبتر (fly a helicopter) — إذن D هي المستثناة (EXCEPT).",
+      "passage": "The <u>tiniest</u> bird in the world is the male bee hummingbird. Because <u>it</u> is so small, it is often mistaken for a bee or some other type of insect of that size.\n\nAs a hummingbird, it is able to flap its wings extremely quickly, up to eighty times per second. With this really fast wing speed, the bee hummingbird can hover like a helicopter, fly forward, fly backward, or even fly upside down.",
+      "passageNo": 5,
+      "passageOpen": false
+    },
+    {
+      "n": 7,
+      "text": "Each of us ………… scheduled to take the test.",
+      "options": [
+        "was",
+        "were"
+      ],
+      "answer": 0,
+      "part": "Subject-Verb Agreement",
+      "why": "الضمير غير المحدد \"Each\" مفرد دائمًا (حتى لو جاء بعده of us)، لذلك يأخذ فعلًا مفردًا \"was\"."
+    },
+    {
+      "n": 8,
+      "text": "None of the neighbors offered ………… support.",
+      "options": [
+        "his or her",
+        "their"
+      ],
+      "answer": 1,
+      "part": "Pronoun-Antecedent Agreement",
+      "why": "الضمير \"None\" يتبع الاسم بعد \"of\" (neighbors — جمع)، لذلك يأخذ ضمير الملكية الجمع \"their\" (قاعدة Pronoun-Antecedent Agreement شريحة 9)."
+    },
+    {
+      "n": 9,
+      "text": "The mother duck, along with her ducklings, ………… gracefully.",
+      "options": [
+        "swim",
+        "swims"
+      ],
+      "answer": 1,
+      "part": "Subject-Verb Agreement",
+      "why": "الفاعل الأساسي مفرد (The mother duck)، وعبارة \"along with her ducklings\" حرف جر لا يغيّر عدد الفاعل، فيأخذ \"swims\"."
+    },
+    {
+      "n": 10,
+      "text": "Either Gary or I ………… responsible for allocating the funds.",
+      "options": [
+        "am",
+        "are"
+      ],
+      "answer": 0,
+      "part": "Subject-Verb Agreement",
+      "why": "مع \"Either ... or\" الفعل يتبع أقرب فاعل إليه (I)، ومع \"I\" نستخدم \"am\"."
+    },
+    {
+      "n": 11,
+      "text": "Although we can never be sure, some of us ………… him.",
+      "options": [
+        "trust",
+        "trusts"
+      ],
+      "answer": 0,
+      "why": "الضمير some يأخذ فعلًا مفردًا أو جمعًا حسب الاسم الذي يليه؛ وهنا us جمع، لذلك يأخذ الفعل في صيغة الجمع (trust)."
+    },
+    {
+      "n": 12,
+      "text": "John or his siblings ………… invited.",
+      "options": [
+        "is",
+        "are"
+      ],
+      "answer": 1,
+      "part": "Subject-Verb Agreement",
+      "why": "مع \"or\" الفعل يتبع أقرب فاعل إليه (his siblings — جمع)، فيأخذ \"are\"."
+    },
+    {
+      "n": 13,
+      "text": "Ricardo is one of those people who like to do everything ………… .",
+      "options": [
+        "himself",
+        "themselves"
+      ],
+      "answer": 1,
+      "why": "في تركيب \"one of those [plural noun] who\" يعود الضمير على الاسم الجمع بعد of (people)، فيأخذ \"themselves\"."
+    },
+    {
+      "n": 14,
+      "text": "Economics ………… my field of study.",
+      "options": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "part": "Subject-Verb Agreement",
+      "why": "أسماء العلوم المنتهية بـ -s مثل \"Economics\" تُعامل كمفرد (singular)، فتأخذ \"is\"."
+    },
+    {
+      "n": 15,
+      "text": "Each boy and girl ………… participated.",
+      "options": [
+        "has",
+        "have"
+      ],
+      "answer": 0,
+      "part": "Subject-Verb Agreement",
+      "why": "عندما تسبق \"Each\" أو \"Every\" فاعلين مربوطين بـ \"and\" (Each boy and girl) يكون الفعل مفردًا دائمًا \"has\"."
+    },
+    {
+      "n": 16,
+      "text": "Many an interviewee ………… hoping to get hired.",
+      "options": [
+        "was",
+        "were"
+      ],
+      "answer": 0,
+      "part": "Subject-Verb Agreement",
+      "why": "التركيب \"Many a/an + اسم مفرد\" (Many an interviewee) يُعامل كمفرد ويأخذ \"was\"."
+    },
+    {
+      "n": 17,
+      "text": "Although the professor did not send them the quizzes. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "simple sentence",
+        "dependent clause"
+      ],
+      "answer": 2,
+      "part": "Sentence Types",
+      "why": "تبدأ بأداة ربط تبعية \"Although\" بدون جملة رئيسية (Independent Clause) تكمل معناها، فهي Dependent Clause فقط."
+    },
+    {
+      "n": 18,
+      "text": "Those who did not drown froze to death in the icy water. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "simple sentence",
+        "dependent clause"
+      ],
+      "answer": 0,
+      "why": "Complex sentence: جملة مستقلة (Those froze to death...) تتخللها Dependent (Relative) Clause هي \"who did not drown\"."
+    },
+    {
+      "n": 19,
+      "text": "Wicked Regina cast a spell on the entire city, so the citizens decided to rebel. This is a/an ………… .",
+      "options": [
+        "independent clause",
+        "compound-complex sentence",
+        "compound sentence"
+      ],
+      "answer": 2,
+      "part": "Sentence Types",
+      "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", so\" من FANBOYS (Wicked Regina cast... , so the citizens decided...)."
+    },
+    {
+      "n": 20,
+      "text": "After the teacher chose groups, John and Sara were selected as partners for a project, yet Sarah did most of the work. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "compound-complex sentence",
+        "compound sentence"
+      ],
+      "answer": 1,
+      "part": "Sentence Types",
+      "why": "Compound-Complex sentence: جملتان مستقلتان مربوطتان بـ \", yet\" (John and Sara were selected... , yet Sarah did...) مع Dependent Clause تبدأ بـ \"After\"."
+    },
+    {
+      "n": 21,
+      "text": "A 64-year-old man, a legally blind person, and an amputee, has successfully climbed the mountain. This is a/an ………... .",
+      "options": [
+        "simple sentence",
+        "dependent clause",
+        "complex sentence"
+      ],
+      "answer": 0,
+      "why": "تحتوي الجملة على فاعل واحد موصوف ببدل (appositive: a legally blind person, and an amputee) وفعل واحد رئيسي (has successfully climbed)، أي جملة مستقلة واحدة فقط ← Simple sentence."
+    },
+    {
+      "n": 22,
+      "text": "After listening to the Kanye West CD, I have new respect for his music. This is a/an ………… .",
+      "options": [
+        "simple sentence",
+        "complex sentence",
+        "compound sentence"
+      ],
+      "answer": 1,
+      "part": "Sentence Types",
+      "why": "وفق مفتاح الدكتورة في بنك الأسئلة والمحاضرة (Question Bank #22 و Types of Sentences إضافي #1): تعتمد الدكتورة الجمل التي تبدأ بـ \"After + V-ing\" كـ Complex sentence."
+    },
+    {
+      "n": 23,
+      "text": "You can come with me now or you can walk home. This is a/an ………… .",
+      "options": [
+        "simple sentence",
+        "complex sentence",
+        "compound sentence"
+      ],
+      "answer": 2,
+      "part": "Sentence Types",
+      "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \"or\" (You can come... or you can walk...)."
+    },
+    {
+      "n": 24,
+      "text": "While waiting for the paint to dry, Angela went to Home Depot where she bought some accessories. This is an …………. .",
+      "options": [
+        "complex sentence",
+        "compound-complex sentence",
+        "compound sentence"
+      ],
+      "answer": 0,
+      "part": "Sentence Types",
+      "why": "Complex sentence: جملة مستقلة واحدة (Angela went to Home Depot) مع Dependent Clause تبدأ بـ \"where\" (where she bought...)."
+    },
+    {
+      "n": 25,
+      "text": "At 2:18 a.m. on April 15, the sinking ship broke in two, and at 2:20 a.m., it disappeared beneath the waves. This is a/an ………… .",
+      "options": [
+        "dependent clause",
+        "complex sentence",
+        "compound sentence"
+      ],
+      "answer": 2,
+      "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", and\" (the sinking ship broke... , and ... it disappeared...)."
+    },
+    {
+      "n": 26,
+      "text": "Immediately students began talking about the scary lab incident, exchanged rumors, and shared posts on social media. This is a/an ………… .",
+      "options": [
+        "simple sentence",
+        "compound sentence",
+        "compound-complex sentence"
+      ],
+      "answer": 0,
+      "part": "Sentence Types",
+      "why": "Simple sentence: فاعل واحد (students) له أفعال متعددة (compound predicate: began, exchanged, and shared) بدون أي dependent clause."
+    },
+    {
+      "n": 27,
+      "text": "Because the students had to switch classes. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "simple sentence",
+        "dependent clause"
+      ],
+      "answer": 2,
+      "part": "Sentence Types",
+      "why": "تبدأ بـ \"Because\" ولا تعطي معنى مكتملًا بمفردها بدون جملة رئيسية، فهي Dependent Clause."
+    },
+    {
+      "n": 28,
+      "text": "Those who did not attend 70% of their classes failed the course. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "simple sentence",
+        "dependent clause"
+      ],
+      "answer": 0,
+      "part": "Sentence Types",
+      "why": "Complex sentence: جملة مستقلة (Those failed the course) تحتوي على Dependent (Relative) Clause هي \"who did not attend 70% of their classes\"."
+    },
+    {
+      "n": 29,
+      "text": "Cassandra could not go on the ski trip, so she sat on the couch and watched movies. This is a/an ………… .",
+      "options": [
+        "independent clause",
+        "compound-complex sentence",
+        "compound sentence"
+      ],
+      "answer": 2,
+      "part": "Sentence Types",
+      "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", so\" (Cassandra could not go... , so she sat... and watched...)."
+    },
+    {
+      "n": 30,
+      "text": "I wanted to play the drums, but my teacher wants me to play the trombone because there are too many drummers already. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "compound-complex sentence",
+        "compound sentence"
+      ],
+      "answer": 1,
+      "part": "Sentence Types",
+      "why": "Compound-Complex sentence: جملتان مستقلتان مربوطتان بـ \", but\" مع Dependent Clause تبدأ بـ \"because\"."
+    },
+    {
+      "n": 31,
+      "text": "In 1988, Joe King, an engineering professor from California, made a 23-foot exact replica of the Eiffel Tower from 110,000 toothpicks. This is a/an ………… .",
+      "options": [
+        "simple sentence",
+        "dependent clause",
+        "complex sentence"
+      ],
+      "answer": 0,
+      "part": "Sentence Types",
+      "why": "Simple sentence: جملة مستقلة واحدة بفاعل واحد (Joe King) وفعل واحد (made)؛ والعبارة بين فاصلتين مجرد appositive phrase."
+    },
+    {
+      "n": 32,
+      "text": "As Cody sat down on the rickety old chair, it abruptly collapsed beneath him. This is a/an ………… .",
+      "options": [
+        "simple sentence",
+        "complex sentence",
+        "compound sentence"
+      ],
+      "answer": 1,
+      "part": "Sentence Types",
+      "why": "Complex sentence: Dependent Clause تبدأ بـ \"As\" (As Cody sat down...) + جملة مستقلة (it abruptly collapsed...)."
+    },
+    {
+      "n": 33,
+      "text": "I don't like tea but I love coffee. This is a/an ………… .",
+      "options": [
+        "simple sentence",
+        "complex sentence",
+        "compound sentence"
+      ],
+      "answer": 2,
+      "part": "Sentence Types",
+      "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \"but\" (I don't like tea + I love coffee)."
+    },
+    {
+      "n": 34,
+      "text": "After driving for three hours, the tourists stopped at the Yosemite National Park where they hanged out for a while and took some photos. This is a/an ………… .",
+      "options": [
+        "complex sentence",
+        "compound-complex sentence",
+        "compound sentence"
+      ],
+      "answer": 0,
+      "part": "Sentence Types",
+      "why": "Complex sentence: جملة مستقلة واحدة (the tourists stopped...) + Dependent Clause تبدأ بـ \"where\" (where they hanged out... and took...)."
+    },
+    {
+      "n": 35,
+      "text": "At 11:40 p.m. on April 14, lookouts in the ship’s crow’s nest saw an iceberg directly in the vessel’s path, but it was too late to change course. This is a/an ………… .",
+      "options": [
+        "dependent clause",
+        "complex sentence",
+        "compound sentence"
+      ],
+      "answer": 2,
+      "why": "Compound sentence: جملتان مستقلتان مربوطتان بـ \", but\" (lookouts saw... , but it was too late...)."
+    },
+    {
+      "n": 36,
+      "text": "After the crisis, the employer decreased the wages, laid off some workers, and cut out insurance.",
+      "options": [
+        "simple sentence",
+        "compound sentence",
+        "compound-complex sentence"
+      ],
+      "answer": 0,
+      "part": "Sentence Types",
+      "why": "Simple sentence: فاعل واحد (the employer) بـ compound predicate (decreased, laid off, and cut out)؛ و\"After the crisis\" مجرد Prepositional Phrase."
+    },
+    {
+      "n": 37,
+      "text": "I want to ………… down for a nap, but the phone keeps ringing.",
+      "options": [
+        "lay",
+        "lie"
+      ],
+      "answer": 1,
+      "part": "Confused Words",
+      "why": "\"lie\" فعل لازم (بدون مفعول به) بمعنى يستلقي (lie down)، بينما \"lay\" متعدٍ يحتاج مفعولًا به."
+    },
+    {
+      "n": 38,
+      "text": "The gas prices continue to ………… .",
+      "options": [
+        "raise",
+        "rise"
+      ],
+      "answer": 1,
+      "why": "rise فعل لازم (intransitive) لا يحتاج مفعول به بمعنى «يرتفع من تلقاء نفسه» (gas prices rise)، بينما raise متعدٍ يحتاج مفعولًا."
+    },
+    {
+      "n": 39,
+      "text": "The prisoner was ………… last night.",
+      "options": [
+        "hung",
+        "hanged"
+      ],
+      "answer": 1,
+      "why": "hanged هو الماضي/التصريف الثالث لـ hang عند الحديث عن الإعدام شنقًا (prisoner)، بينما hung لتعليق الأشياء."
+    },
+    {
+      "n": 40,
+      "text": "From your words, I can ………… that you think he is guilty.",
+      "options": [
+        "infer",
+        "imply"
+      ],
+      "answer": 0,
+      "why": "infer يعني «يستنتج» من كلام غيره (From your words, I can infer)، بينما imply يعني «يُلمّح»."
+    },
+    {
+      "n": 41,
+      "text": "John had ………… travel time because he lives closer to the airport.",
+      "options": [
+        "fewer",
+        "less"
+      ],
+      "answer": 1,
+      "why": "less تُستخدم مع الأسماء غير المعدودة (travel time)، بينما fewer مع المعدود الجمع."
+    },
+    {
+      "n": 42,
+      "text": "The magician’s trick was an optical ………… .",
+      "options": [
+        "allusion",
+        "illusion"
+      ],
+      "answer": 1,
+      "part": "Confused Words",
+      "why": "\"illusion\" تعني خدعة أو وهم بصري (optical illusion)، بينما \"allusion\" تعني تلميح/إشارة غير مباشرة."
+    },
+    {
+      "n": 43,
+      "text": "The book is on the table over ………… .",
+      "options": [
+        "there",
+        "their"
+      ],
+      "answer": 0,
+      "why": "there للمكان بمعنى «هناك» (over there)؛ أما their للملكية و they're = they are."
+    },
+    {
+      "n": 44,
+      "text": "The ………… was catastrophic.",
+      "options": [
+        "affect",
+        "effect"
+      ],
+      "answer": 1,
+      "part": "Confused Words",
+      "why": "بعد أداة التعريف \"The\" نحتاج اسمًا (noun) وهو \"effect\" (التأثير)، بينما \"affect\" فعل."
+    },
+    {
+      "n": 45,
+      "text": "Mark wanted to ………… the flag at the assembly today.",
+      "options": [
+        "raise",
+        "rise"
+      ],
+      "answer": 0,
+      "why": "to raise فعل متعدٍ (transitive) لأن بعده مفعول به (the flag)، بينما rise لازم لا يأخذ مفعولًا."
+    },
+    {
+      "n": 46,
+      "text": "Haley did not mean to ………… that Jenny was to blame.",
+      "options": [
+        "infer",
+        "imply"
+      ],
+      "answer": 1,
+      "why": "imply يعني «يُلمّح» (يقوم به المتكلم: Haley)، بينما infer يعني «يستنتج» (يقوم به المستمع أو القارئ)."
+    },
+    {
+      "n": 47,
+      "text": "There was …………. chlorine in the pool than ever before.",
+      "options": [
+        "less",
+        "fewer"
+      ],
+      "answer": 0,
+      "part": "Confused Words",
+      "why": "\"less\" تُستخدم مع الأسماء غير المعدودة (chlorine)، بينما \"fewer\" للمعدود الجمع."
+    },
+    {
+      "n": 48,
+      "text": "There are red roses scattered ………… the carnations.",
+      "options": [
+        "between",
+        "among"
+      ],
+      "answer": 1,
+      "why": "among تُستخدم مع أكثر من اثنين أو مجموعة عامة (the carnations)، بينما between مع اثنين."
+    },
+    {
+      "n": 49,
+      "text": "I have ………… patience than Ted.",
+      "options": [
+        "less",
+        "fewer",
+        "little"
+      ],
+      "answer": 0,
+      "part": "Confused Words",
+      "why": "مع وجود \"than\" للمقارنة واسم غير معدود (patience) نستخدم صيغة المقارنة \"less\"."
+    },
+    {
+      "n": 50,
+      "text": "He is one of the men who ………… the work.",
+      "options": [
+        "doing",
+        "does",
+        "do"
+      ],
+      "answer": 2,
+      "part": "Subject-Verb Agreement",
+      "why": "في تركيب \"one of the [plural noun] who\" يتبع الفعل الاسم الجمع بعد of (the men)، فيأخذ فعل الجمع \"do\"."
+    },
+    {
+      "n": 61,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "He works quickly and in an efficient way.",
+        "He works quickly and his performance is efficient.",
+        "He works quickly and efficiently."
+      ],
+      "answer": 2,
+      "part": "Parallel Structure",
+      "why": "الجملة C متوازية (Parallel) لأن \"and\" تربط بين ظرفين من نفس النوع (quickly and efficiently)."
+    },
+    {
+      "n": 62,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helping start the first human undersea colonies.",
+        "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helped start the first human undersea colonies.",
+        "He is credited with co-inventing scuba gear, developing a bathyscaphe, and helped to start the first human undersea colonies."
+      ],
+      "answer": 0,
+      "why": "الجملة A متوازية (مطابقة لسؤال البنك #62) لأن العناصر الثلاثة كلها بصيغة V-ing: co-inventing, developing, and helping."
+    },
+    {
+      "n": 63,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "His famous boat, the Calypso, was not only his transportation but also giving him a marine laboratory for experiments.",
+        "His famous boat, the Calypso, was not only his transportation but also his marine laboratory for experiments.",
+        "His famous boat, the Calypso, was not only his transportation but also gave him a marine laboratory for experiments."
+      ],
+      "answer": 1,
+      "why": "الجملة B متوازية (مطابقة لسؤال البنك #63) لأن \"not only ... but also\" تربط بين عبارتين اسميتين (his transportation / his marine laboratory)."
+    },
+    {
+      "n": 64,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "Cousteau also helped invent skin-diving gear that freed divers from air hoses and to allow them to float at will.",
+        "Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowing them to float at their will.",
+        "Cousteau also helped invent skin-diving gear that freed divers from air hoses and allowed them to float at will."
+      ],
+      "answer": 2,
+      "why": "الجملة C متوازية (مطابقة لسؤال البنك #64) لأن \"and\" تربط بين فعلين في الماضي البسيط (freed ... and allowed)، بخلاف A (to allow) و B (allowing)."
+    },
+    {
+      "n": 65,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "His famous adventures included unearthing an ancient Greek shipwreck and photography of Antarctica’s underwater ice sculptures.",
+        "His famous adventures included unearthing an ancient Greek shipwreck and photographing Antarctica’s underwater ice sculptures.",
+        "His famous adventures included unearthing an ancient Greek shipwreck and photographed Antarctica’s underwater ice sculptures."
+      ],
+      "answer": 1,
+      "why": "الجملة B متوازية (مطابقة لسؤال البنك #65) لأن \"and\" تربط بين gerunds من نفس الصيغة (unearthing ... and photographing)."
+    },
+    {
+      "n": 66,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "Cousteau was born in 1910 and died in 1997.",
+        "Cousteau was born in 1910, and his death occurred in 1997.",
+        "Cousteau was born in 1910, and his death was in 1997."
+      ],
+      "answer": 0,
+      "why": "الجملة A متوازية (مطابقة لسؤال البنك #66) لأنها تستخدم فعلين متوازيين لنفس الفاعل (was born ... and died) بدون تغيير الفاعل والأسلوب إلى \"his death\"."
+    },
+    {
+      "n": 67,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "Millions recognized Cousteau, who was thin, bespectacled, and he wore a red cap.",
+        "Millions recognized Cousteau, who was thin, bespectacled, and he used to wear a red cap.",
+        "Millions recognized Cousteau, who was thin, bespectacled, and red-capped."
+      ],
+      "answer": 2,
+      "why": "الجملة C متوازية (مطابقة لسؤال البنك #67) لأن القائمة كلها صفات (adjectives): thin, bespectacled, and red-capped، بخلاف A و B اللتين كسرتا التوازي بجملة كاملة."
+    },
+    {
+      "n": 68,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "Although he was a sickly child, he liked going to the beach, swimming, and to dive.",
+        "Although he was a sickly child, he liked going to the beach, swimming, and diving.",
+        "Although he was a sickly child, he liked going to the beach, swimming, and going to dive."
+      ],
+      "answer": 1,
+      "why": "الجملة B متوازية (مطابقة لسؤال البنك #68) لأن العناصر الثلاثة كلها gerunds: going, swimming, and diving."
+    },
+    {
+      "n": 69,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "To preserve the oceans for future generations was as important to him as teaching people.",
+        "Preserving the oceans for future generations was as important to him as to teach people.",
+        "To preserve the oceans for future generations was as important to him as to teach people."
+      ],
+      "answer": 2,
+      "why": "الجملة C متوازية (مطابقة لسؤال البنك #69) لأن طرفي المقارنة \"as ... as\" كلاهما مصدر (infinitive): To preserve ... as to teach."
+    },
+    {
+      "n": 70,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "He started out aiming for the skies in naval aviation school but ending up in the water.",
+        "He started out aiming for the skies in naval aviation school but was ending up in the water.",
+        "He started out aiming for the skies in naval aviation school but ended up in the water."
+      ],
+      "answer": 2,
+      "why": "الجملة C متوازية (مطابقة لسؤال البنك #70) لأن \"but\" تربط بين فعلين في الماضي البسيط (started out ... but ended up)."
+    },
+    {
+      "n": 71,
+      "text": "Choose the parallel sentence:",
+      "options": [
+        "Cousteau’s films and beliefs influenced people of all ages.",
+        "Cousteau’s films and what he believed influenced people of all ages.",
+        "Cousteau’s blockbuster films and what he believed influenced people of all ages."
+      ],
+      "answer": 0,
+      "why": "الجملة A متوازية (مطابقة لسؤال البنك #71) لأن \"and\" تربط بين اسمين متوازيين (films and beliefs)، بخلاف B و C اللتين ربطتا اسمًا بجملة (what he believed)."
+    },
+    {
+      "n": 72,
+      "text": "The Saints and Strangers argued about how they would live in the New World. After much discussion, they came together and signed the Mayflower <u>Compact</u>. The <u>Compact</u> was _______.",
+      "options": [
+        "a container for makeup",
+        "a small item",
+        "an agreement"
+      ],
+      "answer": 2,
+      "why": "دليل السياق: بعد نقاش طويل اتفقوا ووقّعوا عليه (signed)، إذن \"Compact\" تعني اتفاقية أو ميثاق (an agreement)."
+    },
+    {
+      "n": 73,
+      "text": "I believe that if you lower taxes so that people can keep more of the money they earn, it will be an <u>incentive</u> for them to work harder. What is the meaning of “<u>incentive</u>”?",
+      "options": [
+        "a reason to do something",
+        "a small amount of money",
+        "a good job"
+      ],
+      "answer": 0,
+      "why": "دليل السياق: خفض الضرائب يجعل الناس يعملون بجد أكبر، إذن \"incentive\" تعني حافز أو سبب لفعل شيء (a reason to do something)."
+    },
+    {
+      "n": 74,
+      "text": "Most of America's Founding Fathers did not believe in women's <u>suffrage</u>. Only men could vote in the United States until 1920. What is “<u>suffrage</u>”?",
+      "options": [
+        "something that causes physical pain",
+        "skirts that did not cover ankles",
+        "the right to vote"
+      ],
+      "answer": 2,
+      "why": "دليل السياق: الجملة التالية تشرح المعنى مباشرة \"Only men could vote until 1920\"، فـ \"suffrage\" هي حق التصويت (the right to vote)."
+    },
+    {
+      "n": 75,
+      "text": "Have you tried this ice cream? It's <u>the bee's knees</u>; it really is. The meaning of the underlined idiom is",
+      "options": [
+        "it is disgusting",
+        "the portion is tiny",
+        "it is the best",
+        "it is very rare"
+      ],
+      "answer": 2,
+      "why": "المصطلح \"the bee's knees\" يعني شيء ممتاز جدًا أو الأفضل على الإطلاق (it is the best)."
+    },
+    {
+      "n": 76,
+      "text": "Emma <u>used to get butterflies in her stomach</u> before school exams. The meaning of the underlined idiom is",
+      "options": [
+        "she was nervous",
+        "she was cheating",
+        "she ate bugs",
+        "she wore a shirt with butterflies"
+      ],
+      "answer": 0,
+      "why": "المصطلح \"get butterflies in one's stomach\" يعني يشعر بالتوتر والقلق الشديد (she was nervous)."
+    },
+    {
+      "n": 77,
+      "text": "Your worries have nothing to do with the new proposal. Stop <u>beating around the bush</u>, and take you decision. The meaning of the underlined idiom is",
+      "options": [
+        "leaving me",
+        "going to the forest",
+        "being angry",
+        "avoiding the problem"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"beating around the bush\" يعني اللف والدوران وتجنب الدخول في صلب الموضوع (avoiding the problem)."
+    },
+    {
+      "n": 78,
+      "text": "The boss sent me on <u>a wild goose chase</u> that wasted half the day. The meaning of the underlined idiom is",
+      "options": [
+        "Trying to settle a deal",
+        "running around in circles",
+        "a pointless activity",
+        "chasing a thief"
+      ],
+      "answer": 2,
+      "why": "المصطلح \"a wild goose chase\" يعني سعي عبثي أو نشاط بلا جدوى يضيّع الوقت (a pointless activity)."
+    },
+    {
+      "n": 79,
+      "text": "The twins were both feeling <u>under the weather</u> today, so they stayed home from school. The meaning of the underlined idiom is",
+      "options": [
+        "sick",
+        "cold",
+        "sad",
+        "lazy"
+      ],
+      "answer": 0,
+      "why": "المصطلح \"under the weather\" يعني مريض أو يشعر بتوعّك صحي (sick)."
+    },
+    {
+      "n": 80,
+      "text": "The operator told me to <u>hang up</u> and wait for a moment. The meaning of the underlined idiom is",
+      "options": [
+        "leave the office",
+        "have a seat",
+        "relax",
+        "end the phone call"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"hang up\" يعني يُنهي المكالمة الهاتفية (end the phone call)."
+    },
+    {
+      "n": 81,
+      "text": "This coffee machine is <u>out of order</u> so don't put any coins in it. The meaning of the underlined idiom is",
+      "options": [
+        "not organized",
+        "doesn't work",
+        "high-priced",
+        "outside"
+      ],
+      "answer": 1,
+      "why": "المصطلح \"out of order\" يعني معطّل ولا يعمل (doesn't work)."
+    },
+    {
+      "n": 82,
+      "text": "Be careful if you take the car because refueling points along that route are <u>few and far between</u>. The meaning of the underlined idiom is",
+      "options": [
+        "not allowed",
+        "rare",
+        "very common",
+        "miles away"
+      ],
+      "answer": 1,
+      "why": "المصطلح \"few and far between\" يعني نادر جدًا وقليل الوجود (rare)."
+    },
+    {
+      "n": 83,
+      "text": "When the time <u>was up</u>, the teacher told the students to put down their pencils and hand in their tests. The meaning of the underlined idiom is",
+      "options": [
+        "ended",
+        "repeated",
+        "increased",
+        "decreased"
+      ],
+      "answer": 0,
+      "why": "المصطلح \"time was up\" يعني انتهى الوقت المحدد (ended)."
+    },
+    {
+      "n": 84,
+      "text": "We left the party and I wanted to <u>call it a night</u>, but Martha invited people back for coffee. The meaning of the underlined idiom is",
+      "options": [
+        "end the relationship with people",
+        "stay for the night",
+        "ask them to stay for another night",
+        "leave and go to bed"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"call it a night\" يعني يُنهي السهرة أو النشاط المسائي ويغادر للنوم (leave and go to bed)."
+    },
+    {
+      "n": 85,
+      "text": "I understand that everybody wants to try driving, but you will have to <u>take turns</u>. The meaning of the underlined idiom is",
+      "options": [
+        "stand in a line",
+        "drive slowly",
+        "alternate",
+        "respect each other"
+      ],
+      "answer": 2,
+      "why": "المصطلح \"take turns\" يعني يتبادل الأدوار بالتناوب (alternate)."
+    },
+    {
+      "n": 86,
+      "text": "Anyone who thinks this explanation sounds radical needs to <u>brush up on</u> economics. The meaning of the underlined idiom is",
+      "options": [
+        "forget about",
+        "clean",
+        "major in",
+        "review"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"brush up on\" يعني يُراجع معلوماته أو يجدد مهارته في موضوع معيّن (review)."
+    },
+    {
+      "n": 87,
+      "text": "We've sunk too much time and money into this project as it is, so starting again from scratch is <u>out of the question</u>. The meaning of the underlined idiom is",
+      "options": [
+        "probable",
+        "impossible",
+        "needs explanation",
+        "easy to understand"
+      ],
+      "answer": 1,
+      "why": "المصطلح \"out of the question\" يعني مستحيل وغير وارد تمامًا (impossible)."
+    },
+    {
+      "n": 88,
+      "text": "We'll get some back-up out here and you'll be on your way to hospital <u>in no time at all</u>. The meaning of the underlined idiom is",
+      "options": [
+        "very slowly",
+        "busily",
+        "very quickly",
+        "wisely"
+      ],
+      "answer": 2,
+      "why": "المصطلح \"in no time at all\" يعني بسرعة شديدة وفي لمح البصر (very quickly)."
+    },
+    {
+      "n": 89,
+      "text": "After his heart attack, Jim had to <u>cut down on</u> his sugar intake. The meaning of the underlined idiom is",
+      "options": [
+        "chop the sugar cane",
+        "eat dessert",
+        "have a surgery",
+        "reduce sugar"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"cut down on\" يعني يُقلل من استهلاك شيء معيّن (reduce sugar)."
+    },
+    {
+      "n": 90,
+      "text": "My son goes to school and he knows many poems <u>by heart</u>. The meaning of the underlined idiom is",
+      "options": [
+        "by memorizing",
+        "emotionally",
+        "sadly",
+        "in a happy way"
+      ],
+      "answer": 0,
+      "why": "المصطلح \"by heart\" يعني عن ظهر قلب / بالحفظ التام (by memorizing)."
+    },
+    {
+      "n": 91,
+      "text": "Robert felt very <u>ill at ease</u> waiting for the results of his final exams. The meaning of the underlined idiom is",
+      "options": [
+        "frightened",
+        "sick",
+        "easygoing",
+        "worried"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"ill at ease\" يعني قلق وغير مرتاح (worried)."
+    },
+    {
+      "n": 92,
+      "text": "The manager warned his young players not to <u>get carried away</u> by the emotion of the occasion. The meaning of the underlined idiom is",
+      "options": [
+        "transported",
+        "greatly affected",
+        "feel indifferent",
+        "get furious"
+      ],
+      "answer": 1,
+      "why": "المصطلح \"get carried away\" يعني ينجرف عاطفيًا أو يتأثر بشدة (greatly affected)."
+    },
+    {
+      "n": 93,
+      "text": "<u>It stands to reason</u> that she wouldn't want them to find out about her personal problems. The meaning of the underlined idiom is",
+      "options": [
+        "it is crazy",
+        "it is impossible",
+        "it is unjustified",
+        "it is logical"
+      ],
+      "answer": 3,
+      "why": "المصطلح \"It stands to reason\" يعني أمر منطقي وبديهي (it is logical)."
+    },
+    {
+      "n": 94,
+      "text": "John is very careful about what he eats so it's only <u>once in a blue moon</u> he eats fast food. The meaning of the underlined idiom is",
+      "options": [
+        "infrequently",
+        "many times",
+        "in a spaceship",
+        "at night"
+      ],
+      "answer": 0,
+      "why": "المصطلح \"once in a blue moon\" يعني نادرًا جدًا (infrequently)."
+    },
+    {
+      "n": 95,
+      "text": "Most fire investigations are pretty <u>cut and dried</u>, but this one has left more questions than answers. The meaning of the underlined idiom is",
+      "options": [
+        "full of blood scenes",
+        "interesting",
+        "predictable",
+        "scary"
+      ],
+      "answer": 2,
+      "why": "المصطلح \"cut and dried\" يعني واضح ومحدد سلفًا ومتوقع النتيجة (predictable)."
+    },
+    {
+      "n": 96,
+      "text": "If Tommy doesn't <u>have his way</u>, he'll start throwing a tantrum that could last all day. The meaning of the underlined idiom is",
+      "options": [
+        "leave the house",
+        "do his best",
+        "do as he wishes",
+        "take a decision"
+      ],
+      "answer": 2,
+      "why": "المصطلح \"have his way\" يعني يحصل على ما يريده أو يفعل كما يشاء (do as he wishes)."
+    }
+  ]
 }
