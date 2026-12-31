@@ -1,9 +1,9 @@
-/* Golden Exams Service Worker v33
+/* Golden Exams Service Worker v34
    - Cache-First (zero network wait) for hashed /assets/* files & fonts
    - Cache-First with background revalidation (SWR) for images & icons
    - Fast Network-First (3.5s timeout) with cache fallback for HTML pages & JSON exam banks
    - Supports CACHE_URLS message for per-subject "Download for Offline Use" */
-var CACHE = 'golden-exams-v33';
+var CACHE = 'golden-exams-v34';
 var NET_TIMEOUT = 3500;
 
 var OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' +
