@@ -6,14 +6,14 @@
   "dir": "rtl",
   "title": "إضافة امتحانات فاينل جديدة",
   "body": "تمت إضافة امتحاني فاينل جديدين في مادة ماث 1 (Final Exam 2021 و Final Exam 2022-2023 الأهلية) بإجاباتهما الكاملة والمشروحة بالصور، مع ضبط جميع الأسئلة لتطابق تحديد الفاينل 2026-2027.",
-  "signature": "بالتوفيق ❤️",
-  "actionText": "افتح ماث 1 الآن",
-  "actionUrl": "/math1",
+  "signature": "بالتوفيق ♡",
+  "actionText": "اعمل Refresh للصفحة",
+  "actionUrl": "/math1?updated=1",
   "timerSeconds": 0,
   "autoClose": false,
   "sticky": false,
   "pages": [
-    "*"
+    "/math1"
   ],
   "startsAt": "",
   "expiresAt": ""
