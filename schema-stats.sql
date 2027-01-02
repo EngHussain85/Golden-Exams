@@ -82,6 +82,19 @@ CREATE TABLE IF NOT EXISTS admin_login_attempts (
   last_attempt INTEGER NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS live_alerts (
+  id TEXT PRIMARY KEY,
+  config TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS live_alert_history (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL DEFAULT '',
+  config TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);
+
 CREATE INDEX IF NOT EXISTS idx_active_last_seen ON active_sessions(last_seen);
 CREATE INDEX IF NOT EXISTS idx_active_subject ON active_sessions(subject);
 CREATE INDEX IF NOT EXISTS idx_daily_day ON daily_stats(day);

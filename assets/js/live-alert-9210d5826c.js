@@ -8,7 +8,8 @@
 (function () {
   'use strict';
 
-  var ENDPOINT = '/live-alert.json';
+  var API_ENDPOINT = '/api/alert';
+  var FALLBACK_ENDPOINT = '/live-alert.json';
   var BASE_POLL_MS = 45000;
   var MAX_POLL_MS = 180000;
   var FETCH_TIMEOUT_MS = 5000;
@@ -121,6 +122,8 @@
       '.gx-la-close.is-ready{cursor:pointer;background:rgba(255,255,255,.08);border-color:var(--la-border);color:#f8fafc}' +
       '.gx-la-close.is-ready:hover{background:rgba(255,255,255,.16);border-color:var(--la-accent)}' +
       '.gx-la-body{font-size:14px;line-height:1.8;color:#e2e8f0;font-weight:600;white-space:pre-line;word-break:break-word}' +
+      '.gx-la-img-wrap{margin:4px 0 10px;border-radius:14px;overflow:hidden;border:1px solid rgba(148,163,184,.24);background:rgba(2,6,23,.4);text-align:center}' +
+      '.gx-la-img{display:block;width:100%;max-height:360px;object-fit:contain;margin:0 auto}' +
       '.gx-la-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:9px;' +
         'padding-top:7px;border-top:1px dashed rgba(148,163,184,.22)}' +
       '.gx-la-foot.only-sig{justify-content:flex-end}' +
@@ -192,7 +195,8 @@
 
     var key = id + '|' + String(data.title || '') + '|' + String(data.body || '') + '|' +
       String(data.signature || '') + '|' + String(data.type || '') + '|' +
-      String(data.actionUrl || '') + '|' + String(data.position || '');
+      String(data.actionUrl || '') + '|' + String(data.position || '') + '|' +
+      String(data.hideClose || '') + '|' + String((data.image || '').length);
     if (currentKey === key) return;
 
     removeCurrent();
@@ -244,11 +248,28 @@
     btn.className = 'gx-la-close';
     if (!hideClose) head.appendChild(btn);
 
-    var body = document.createElement('div');
-    body.className = 'gx-la-body';
-    body.textContent = String(data.body || '');
+    card.appendChild(head);
 
-    card.append(head, body);
+    var imgSrc = String(data.image || '').trim();
+    if (imgSrc && (imgSrc.indexOf('data:image/') === 0 || imgSrc.indexOf('/') === 0 || /^https?:\/\//i.test(imgSrc))) {
+      var imgWrap = document.createElement('div');
+      imgWrap.className = 'gx-la-img-wrap';
+      var imgEl = document.createElement('img');
+      imgEl.className = 'gx-la-img';
+      imgEl.src = imgSrc;
+      imgEl.alt = title || 'تنبيه المنصة';
+      imgEl.loading = 'eager';
+      imgWrap.appendChild(imgEl);
+      card.appendChild(imgWrap);
+    }
+
+    var bodyTxt = String(data.body || '').trim();
+    if (bodyTxt) {
+      var body = document.createElement('div');
+      body.className = 'gx-la-body';
+      body.textContent = bodyTxt;
+      card.appendChild(body);
+    }
 
     var sig = String(data.signature || '').trim();
     var actRaw = String(data.actionUrl || '').trim();
@@ -371,11 +392,15 @@
     var opts = { cache: 'no-store' };
     if (ctrl) opts.signal = ctrl.signal;
 
-    fetch(ENDPOINT + '?t=' + Date.now(), opts)
-      .then(function (r) { return r && r.ok ? r.json() : null; })
+    var tParam = '?t=' + Date.now();
+    fetch(API_ENDPOINT + tParam, opts)
+      .then(function (r) {
+        if (r && r.ok) return r.json();
+        return fetch(FALLBACK_ENDPOINT + tParam, opts).then(function (r2) { return r2 && r2.ok ? r2.json() : null; });
+      })
       .then(function (data) {
         pollDelay = BASE_POLL_MS;
-        if (!data || !data.active || !data.id || !data.body ||
+        if (!data || !data.active || !data.id || (!data.body && !data.image) ||
             isNotStarted(data.startsAt) || isExpired(data.expiresAt) || !pageMatches(data.pages)) {
           removeCurrent();
           return;
