@@ -242,7 +242,10 @@ async function readAdminStats(db, now, days, subjectFilter) {
     errorRows,
     onlineDetailRows,
     firstSeenRows,
-    recentUserRows
+    recentUserRows,
+    histModesAgg,
+    topSolversRows,
+    topVisitorsRows
   ] = await Promise.all([
     db.prepare('SELECT COUNT(*) AS total, SUM(CASE WHEN days_active >= 2 THEN 1 ELSE 0 END) AS returning_cnt, SUM(CASE WHEN is_pwa = 1 THEN 1 ELSE 0 END) AS pwa_cnt, SUM(CASE WHEN offline_ready = 1 THEN 1 ELSE 0 END) AS offline_cnt, AVG(days_active) AS avg_days FROM unique_users').first(),
     db.prepare('SELECT subject, COUNT(*) AS cnt FROM subject_users GROUP BY subject').all(),
@@ -264,8 +267,11 @@ async function readAdminStats(db, now, days, subjectFilter) {
     db.prepare(`SELECT subject, device, SUM(samples) AS samples, SUM(sum_load_ms) AS sum_load_ms, SUM(sum_dom_ms) AS sum_dom_ms FROM perf_stats ${featWhere} GROUP BY subject, device`).bind(...featParams).all(),
     db.prepare('SELECT id, ts, subject, kind, message, source, device, browser FROM client_errors ORDER BY id DESC LIMIT 50').all(),
     db.prepare(`SELECT a.uid, a.subject, MAX(a.last_seen) AS last_seen, u.device, u.os, u.browser, u.theme, u.answer_mode, u.days_active, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = a.uid) AS subj_cnt FROM active_sessions a LEFT JOIN unique_users u ON u.uid = a.uid WHERE a.last_seen >= ? GROUP BY a.uid ORDER BY last_seen DESC LIMIT 120`).bind(now - ACTIVE_WINDOW_MS).all(),
-    db.prepare('SELECT first_seen FROM unique_users').all(),
-    db.prepare('SELECT u.uid, u.first_seen, u.last_seen, u.days_active, u.device, u.os, u.browser, u.theme, u.answer_mode, u.last_subject, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = u.uid) AS subj_cnt FROM unique_users u ORDER BY u.last_seen DESC LIMIT 30').all()
+    db.prepare('SELECT first_seen, first_visit_at FROM unique_users').all(),
+    db.prepare('SELECT u.uid, u.first_seen, u.first_visit_at, u.last_seen, u.days_active, u.visit_count, u.solved_qs, u.submitted_tests, u.device, u.os, u.browser, u.theme, u.answer_mode, u.last_subject, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = u.uid) AS subj_cnt FROM unique_users u ORDER BY u.last_seen DESC LIMIT 30').all(),
+    db.prepare('SELECT COALESCE(SUM(hist_instant_qs),0) AS instant_qs, COALESCE(SUM(hist_exam_qs),0) AS exam_qs, COALESCE(SUM(timer_used_tests),0) AS timer_tests, SUM(CASE WHEN v2_synced = 1 THEN 1 ELSE 0 END) AS v2_devices, SUM(CASE WHEN first_visit_at = 1 THEN 1 ELSE 0 END) AS legacy_pioneers FROM unique_users').first(),
+    db.prepare('SELECT u.uid, u.solved_qs, u.submitted_tests, u.visit_count, u.days_active, u.hist_exam_qs, u.hist_instant_qs, u.first_visit_at, u.first_seen, u.last_seen, u.device, u.os, u.browser, u.answer_mode, u.last_subject, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = u.uid) AS subj_cnt FROM unique_users u WHERE u.solved_qs > 0 ORDER BY u.solved_qs DESC, u.submitted_tests DESC, u.visit_count DESC LIMIT 10').all(),
+    db.prepare('SELECT u.uid, u.solved_qs, u.submitted_tests, u.visit_count, u.days_active, u.hist_exam_qs, u.hist_instant_qs, u.first_visit_at, u.first_seen, u.last_seen, u.device, u.os, u.browser, u.answer_mode, u.last_subject, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = u.uid) AS subj_cnt FROM unique_users u ORDER BY u.visit_count DESC, u.days_active DESC, u.solved_qs DESC LIMIT 10').all()
   ]);
 
   const trackedUniqueUsers = Number(userSummary?.total || 0);
@@ -498,33 +504,72 @@ async function readAdminStats(db, now, days, subjectFilter) {
 
   const uniqueHourly = Array.from({ length: 24 }, (_, h) => ({ hour: h, count: 0 }));
   const uniqueDailyMap = {};
+  const firstVisitCohortMap = {};
   let uniqueToday = 0;
   for (const r of (firstSeenRows.results || [])) {
     const fs = Number(r.first_seen || 0);
-    if (!fs) continue;
-    const p = getCairoDateParts(fs);
-    if (p.hour >= 0 && p.hour < 24) uniqueHourly[p.hour].count++;
-    uniqueDailyMap[p.day] = (uniqueDailyMap[p.day] || 0) + 1;
-    if (p.day === cairoDay) uniqueToday++;
+    if (fs) {
+      const p = getCairoDateParts(fs);
+      if (p.hour >= 0 && p.hour < 24) uniqueHourly[p.hour].count++;
+      uniqueDailyMap[p.day] = (uniqueDailyMap[p.day] || 0) + 1;
+      if (p.day === cairoDay) uniqueToday++;
+    }
+    const fv = Number(r.first_visit_at || 0);
+    if (fv === 1) {
+      firstVisitCohortMap['الروّاد (قبل 1/1)'] = (firstVisitCohortMap['الروّاد (قبل 1/1)'] || 0) + 1;
+    } else if (fv > 1000000000000) {
+      const fp = getCairoDateParts(fv);
+      firstVisitCohortMap[fp.day] = (firstVisitCohortMap[fp.day] || 0) + 1;
+    } else if (fs) {
+      const sp = getCairoDateParts(fs);
+      firstVisitCohortMap[sp.day] = (firstVisitCohortMap[sp.day] || 0) + 1;
+    }
   }
   const peakUniqueHour = uniqueHourly.reduce((best, r) => (r.count > best.count ? r : best), { hour: 0, count: 0 });
   const uniqueDaily = Object.entries(uniqueDailyMap).map(([day, count]) => ({ day, count })).sort((a, b) => a.day.localeCompare(b.day));
 
-  const recentUsers = (recentUserRows.results || []).map((r) => ({
+  const mapLbUser = (r) => ({
     uid: maskUid(r.uid),
+    solvedQs: Number(r.solved_qs || 0),
+    submittedTests: Number(r.submitted_tests || 0),
+    visitCount: Number(r.visit_count || 1),
+    daysActive: Number(r.days_active || 1),
+    histExamQs: Number(r.hist_exam_qs || 0),
+    histInstantQs: Number(r.hist_instant_qs || 0),
+    firstVisitAt: Number(r.first_visit_at || r.first_seen || 0),
     firstSeen: Number(r.first_seen || 0),
     lastSeen: Number(r.last_seen || 0),
-    daysActive: Number(r.days_active || 1),
     device: r.device || 'unknown',
     os: r.os || '',
     browser: r.browser || '',
-    theme: r.theme || '',
     answerMode: r.answer_mode || '',
     lastSubject: r.last_subject || '',
     lastTest: r.last_test || '',
     isPwa: Number(r.is_pwa || 0) === 1,
     subjCnt: Number(r.subj_cnt || 0)
-  }));
+  });
+
+  const histInstantQs = Number(histModesAgg?.instant_qs || 0);
+  const histExamQs = Number(histModesAgg?.exam_qs || 0);
+  const histTotalQs = histInstantQs + histExamQs;
+  const historicalModes = {
+    instantQs: histInstantQs,
+    examQs: histExamQs,
+    totalQs: histTotalQs,
+    examPct: histTotalQs > 0 ? Number(((histExamQs / histTotalQs) * 100).toFixed(1)) : 0,
+    instantPct: histTotalQs > 0 ? Number(((histInstantQs / histTotalQs) * 100).toFixed(1)) : 0,
+    timerUsedTests: Number(histModesAgg?.timer_tests || 0),
+    v2Devices: Number(histModesAgg?.v2_devices || 0),
+    legacyPioneers: Number(histModesAgg?.legacy_pioneers || 0),
+    cohorts: Object.entries(firstVisitCohortMap).map(([label, count]) => ({ label, count })).sort((a, b) => a.label.localeCompare(b.label))
+  };
+
+  const leaderboards = {
+    topSolvers: (topSolversRows.results || []).map(mapLbUser),
+    topVisitors: (topVisitorsRows.results || []).map(mapLbUser)
+  };
+
+  const recentUsers = (recentUserRows.results || []).map(mapLbUser);
 
   const peakOnline = {
     subjectsPeak: Math.max(Number(cMap.peak_online_subjects || 0), pub.onlineTotal),
@@ -567,6 +612,8 @@ async function readAdminStats(db, now, days, subjectFilter) {
     uniqueUsersDaily: uniqueDaily,
     peakUniqueHour,
     recentUsers,
+    historicalModes,
+    leaderboards,
     backfill,
     subjects,
     tests,
@@ -824,13 +871,43 @@ export async function onRequestPost({ request, env }) {
     stmts.push(
       env.STATS_DB.prepare(
         'UPDATE backfill_log SET subjects_cnt = ?, tests_cnt = ?, answers_cnt = ?, submissions_cnt = ? WHERE uid = ?'
-      ).bind(subjectsVisited.length, validTests, totalAnswers, totalSubmissions, uid)
+      ).bind(subjectsVisited.length, validTests, totalAnswers, totalSubmissions, uid),
+      env.STATS_DB.prepare(
+        'UPDATE unique_users SET solved_qs = MAX(solved_qs, ?), submitted_tests = MAX(submitted_tests, ?) WHERE uid = ?'
+      ).bind(totalAnswers, totalSubmissions, uid)
     );
 
     for (let i = 0; i < stmts.length; i += 45) {
       await env.STATS_DB.batch(stmts.slice(i, i + 45));
     }
     return json({ ok: true, recoveredAnswers: totalAnswers, recoveredSubmissions: totalSubmissions, subjectsCount: subjectsVisited.length });
+  }
+
+  // 1b2) Profile Enrichment Backfill v2 (first_visit_at + historical Exam vs Instant + timer usage — NEVER double-counts counters!)
+  if (event === 'backfill_v2') {
+    const uid = cleanId(body.uid);
+    if (!uid) return json({ error: 'Missing uid' }, 400);
+    const rawFv = Number(body.firstVisitAt || 0);
+    const firstVisitAt = (rawFv === 1 || (rawFv > 1700000000000 && rawFv <= now + 86400000)) ? Math.floor(rawFv) : now;
+    const histInstantQs = Math.max(0, Math.min(5000, Math.floor(Number(body.histInstantQs) || 0)));
+    const histExamQs = Math.max(0, Math.min(5000, Math.floor(Number(body.histExamQs) || 0)));
+    const timerUsedTests = Math.max(0, Math.min(200, Math.floor(Number(body.timerUsedTests) || 0)));
+    const localSolved = Math.max(0, Math.min(5000, Math.floor(Number(body.totalSolvedLocal) || (histInstantQs + histExamQs))));
+    const localSubmitted = Math.max(0, Math.min(200, Math.floor(Number(body.totalSubmittedLocal) || 0)));
+
+    await env.STATS_DB.prepare(
+      `INSERT INTO unique_users (uid, first_seen, first_visit_at, last_seen, last_day, days_active, hist_instant_qs, hist_exam_qs, timer_used_tests, solved_qs, submitted_tests, v2_synced)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
+       ON CONFLICT(uid) DO UPDATE SET
+         first_visit_at = CASE WHEN excluded.first_visit_at = 1 THEN 1 WHEN unique_users.first_visit_at = 1 THEN 1 WHEN unique_users.first_visit_at > 0 AND unique_users.first_visit_at < excluded.first_visit_at THEN unique_users.first_visit_at ELSE excluded.first_visit_at END,
+         hist_instant_qs = MAX(unique_users.hist_instant_qs, excluded.hist_instant_qs),
+         hist_exam_qs = MAX(unique_users.hist_exam_qs, excluded.hist_exam_qs),
+         timer_used_tests = MAX(unique_users.timer_used_tests, excluded.timer_used_tests),
+         solved_qs = MAX(unique_users.solved_qs, excluded.solved_qs),
+         submitted_tests = MAX(unique_users.submitted_tests, excluded.submitted_tests),
+         v2_synced = 1`
+    ).bind(uid, now, firstVisitAt, now, day, firstVisitAt === 1 ? 2 : 1, histInstantQs, histExamQs, timerUsedTests, localSolved, localSubmitted).run();
+    return json({ ok: true });
   }
 
   // 1c) Instant Mode Live Batch Answers
@@ -857,6 +934,12 @@ export async function onRequestPost({ request, env }) {
     }
     const cnt = stmts.length;
     if (!cnt) return json({ ok: true });
+    const uid = cleanId(body.uid);
+    if (uid) {
+      stmts.push(
+        env.STATS_DB.prepare('UPDATE unique_users SET solved_qs = solved_qs + ?, hist_instant_qs = hist_instant_qs + ? WHERE uid = ?').bind(cnt, cnt, uid)
+      );
+    }
     stmts.unshift(
       env.STATS_DB.prepare(
         'INSERT INTO test_stats (subject, kid, title, starts, sum_correct, sum_total) VALUES (?, ?, ?, 1, ?, ?) ON CONFLICT(subject, kid) DO UPDATE SET sum_correct = sum_correct + excluded.sum_correct, sum_total = sum_total + excluded.sum_total, title = CASE WHEN excluded.title != \'\' THEN excluded.title ELSE title END'
@@ -940,6 +1023,7 @@ export async function onRequestPost({ request, env }) {
     const durationSec = Math.max(0, Math.min(14400, Math.floor(Number(body.durationSec) || 0)));
     const results = Array.isArray(body.results) ? body.results.slice(0, 250) : [];
     const answeredCount = results.length > 0 ? results.length : total;
+    const uid = cleanId(body.uid);
 
     const stmts = [
       env.STATS_DB.prepare(
@@ -961,6 +1045,13 @@ export async function onRequestPost({ request, env }) {
         'INSERT INTO counters (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value'
       ).bind('subj_answers_' + subject, answeredCount)
     ];
+    if (uid) {
+      stmts.push(
+        env.STATS_DB.prepare(
+          'UPDATE unique_users SET solved_qs = solved_qs + ?, submitted_tests = submitted_tests + 1, hist_exam_qs = hist_exam_qs + ? WHERE uid = ?'
+        ).bind(answeredCount, answeredCount, uid)
+      );
+    }
 
     for (const item of results) {
       const qIdx = Math.floor(Number(item && item.i));
@@ -1006,13 +1097,15 @@ export async function onRequestPost({ request, env }) {
   const lastSubject = body.lastSubject && SUBJECT_LIST.includes(cleanSubject(body.lastSubject)) ? cleanSubject(body.lastSubject) : (subject !== 'home' ? subject : '');
   const lastTest = cleanText(body.lastTest || '', 120);
 
+  const addVisit = (body.isNewSiteVisit === true || (body.isNewSubjectVisit === true && subject !== 'home')) ? 1 : 0;
   const stmts = [
     env.STATS_DB.prepare(
-      `INSERT INTO unique_users (uid, first_seen, last_seen, last_day, days_active, device, theme, answer_mode, is_pwa, os, browser, screen_tier, offline_ready, last_subject, last_test)
-       VALUES (?, ?, ?, ?, 1, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `INSERT INTO unique_users (uid, first_seen, first_visit_at, last_seen, last_day, days_active, visit_count, device, theme, answer_mode, is_pwa, os, browser, screen_tier, offline_ready, last_subject, last_test)
+       VALUES (?, ?, ?, ?, ?, 1, 1, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
        ON CONFLICT(uid) DO UPDATE SET
          last_seen = excluded.last_seen,
          days_active = CASE WHEN unique_users.last_day IS NULL OR unique_users.last_day != excluded.last_day THEN unique_users.days_active + 1 ELSE unique_users.days_active END,
+         visit_count = unique_users.visit_count + ?,
          last_day = excluded.last_day,
          device = CASE WHEN excluded.device != '' THEN excluded.device ELSE unique_users.device END,
          theme = CASE WHEN excluded.theme != '' THEN excluded.theme ELSE unique_users.theme END,
@@ -1024,7 +1117,7 @@ export async function onRequestPost({ request, env }) {
          offline_ready = MAX(unique_users.offline_ready, excluded.offline_ready),
          last_subject = CASE WHEN excluded.last_subject != '' THEN excluded.last_subject ELSE unique_users.last_subject END,
          last_test = CASE WHEN excluded.last_test != '' THEN excluded.last_test ELSE unique_users.last_test END`
-    ).bind(uid, now, now, day, device, theme, answerMode, isPwa, os, browser, screenTier, offlineReady, lastSubject, lastTest),
+    ).bind(uid, now, now, now, day, device, theme, answerMode, isPwa, os, browser, screenTier, offlineReady, lastSubject, lastTest, addVisit),
     env.STATS_DB.prepare(
       'INSERT INTO active_sessions (sid, uid, subject, last_seen) VALUES (?, ?, ?, ?) ON CONFLICT(sid) DO UPDATE SET uid = excluded.uid, subject = excluded.subject, last_seen = excluded.last_seen'
     ).bind(sid, uid, subject, now)

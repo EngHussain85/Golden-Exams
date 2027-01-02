@@ -598,6 +598,10 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
       <button class="nav-item" data-tab="radar" type="button">
         <span class="nav-item-main">🛰️ الجمهور والرادار</span>
       </button>
+      <button class="nav-item" data-tab="leaderboard" type="button">
+        <span class="nav-item-main">🏆 ليدربورد الطلاب</span>
+        <span class="nav-pill">Top 10</span>
+      </button>
       <button class="nav-item" data-tab="milestones" type="button">
         <span class="nav-item-main">🏅 الإنجازات (10 مستويات)</span>
         <span id="sbRankPill" class="nav-pill">Lv.--</span>
@@ -937,6 +941,86 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
                 </tr>
               </thead>
               <tbody id="errorRadarBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== WORKSPACE 4B: ADMIN LEADERBOARD & HISTORICAL MODES ==================== -->
+      <section class="view-pane" data-view="leaderboard" hidden>
+        <div class="grid-2">
+          <div class="panel">
+            <div class="p-head">
+              <div>
+                <h2>⚡ نسبة الحل تاريخيًا: Exam Mode مقابل Instant Mode</h2>
+                <div class="p-sub">تحليل فعلي للأسئلة المحلولة تاريخيًا وحاليًا + استخدام المؤقّت</div>
+              </div>
+              <span id="histModeBadge" class="badge b-info">—</span>
+            </div>
+            <div id="histModeBox"></div>
+          </div>
+
+          <div class="panel">
+            <div class="p-head">
+              <div>
+                <h2>📅 تاريخ أول زيارة للطلاب (First-Visit Cohorts)</h2>
+                <div class="p-sub">توزيع الطلاب حسب يوم دخولهم الأول للمنصة (الروّاد مقابل الجدد)</div>
+              </div>
+            </div>
+            <div id="cohortsBox" class="hbars"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="p-head">
+            <div>
+              <h2>🏆 ليدربورد أكثر 10 طلاب حلّوا أسئلة (Top 10 Solvers)</h2>
+              <div class="p-sub">ترتيب خاص بالأدمن لأعلى 10 أجهزة مجهولة الهوية في حل الأسئلة عبر المنصة</div>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">المركز</th>
+                  <th>المعرّف</th>
+                  <th class="num">الأسئلة المحلولة</th>
+                  <th class="num">التسليمات</th>
+                  <th class="num">المواد</th>
+                  <th class="num">Exam / Instant</th>
+                  <th>الجهاز والمتصفح</th>
+                  <th class="num">أول زيارة</th>
+                  <th class="num">آخر نشاط</th>
+                </tr>
+              </thead>
+              <tbody id="lbSolversBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="p-head">
+            <div>
+              <h2>🌟 ليدربورد أكثر 10 طلاب زيارة وتفاعلاً (Top 10 Visitors)</h2>
+              <div class="p-sub">أكثر 10 طلاب ترددًا وزيارةً ونشاطًا على المنصة</div>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th class="num">المركز</th>
+                  <th>المعرّف</th>
+                  <th class="num">الزيارات</th>
+                  <th class="num">أيام النشاط</th>
+                  <th class="num">الأسئلة</th>
+                  <th class="num">المواد</th>
+                  <th>آخر مادة واختبار</th>
+                  <th class="num">أول زيارة</th>
+                  <th class="num">آخر نشاط</th>
+                </tr>
+              </thead>
+              <tbody id="lbVisitorsBody"></tbody>
             </table>
           </div>
         </div>
@@ -1366,6 +1450,7 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
     subjects: '📚 المواد والاختبارات التفصيلية',
     questions: '🔥 أصعب الأسئلة وضغطات المزايا',
     radar: '🛰️ الجمهور، السرعة، ورادار الأخطاء',
+    leaderboard: '🏆 ليدربورد الطلاب وتحليل أنماط الحل',
     milestones: '🏅 إنجازات المنصة القياسية (10 مستويات)',
     alerts: '🔔 مركز إدارة التنبيهات الحية'
   };
@@ -1682,6 +1767,7 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
     renderRecentTests();
     renderInsights();
     renderRadarAndTelemetry();
+    renderLeaderboardAndModes();
     renderMilestones();
   }
 
@@ -1996,6 +2082,69 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
         return '<tr><td class="num">' + esc(formatAgoAr(r.ts)) + '</td><td>' + esc(r.subject === 'home' ? 'الرئيسية' : (SUBJ_NAMES[r.subject] || r.subject)) + '</td><td><span class="badge b-warn">' + esc(r.kind) + '</span></td><td style="max-width:280px;word-break:break-word">' + esc(r.message) + '</td><td style="max-width:190px;word-break:break-all;font-size:.76rem;color:var(--muted)">' + esc(r.source) + '</td><td>' + esc((r.device || '') + (r.browser ? ' · ' + r.browser : '')) + '</td></tr>';
       }).join('');
     }
+  }
+
+  function fmtFirstVisit(ts) {
+    if (!ts) return '—';
+    if (ts === 1) return '🌟 رائد (قبل 1/1)';
+    try { return new Date(ts).toLocaleDateString('ar-EG', { month: 'short', day: 'numeric' }); } catch (e) { return '—'; }
+  }
+
+  function renderLeaderboardAndModes() {
+    var hm = (state.data && state.data.historicalModes) || { instantQs: 0, examQs: 0, totalQs: 0, examPct: 0, instantPct: 0, timerUsedTests: 0, v2Devices: 0, cohorts: [] };
+    var lb = (state.data && state.data.leaderboards) || { topSolvers: [], topVisitors: [] };
+
+    var hBadge = $('histModeBadge');
+    if (hm.totalQs > 0) {
+      hBadge.className = 'badge b-good';
+      hBadge.textContent = fmt(hm.v2Devices) + ' جهاز · ' + fmt(hm.totalQs) + ' سؤال';
+      $('histModeBox').innerHTML =
+        '<div class="dm-stats-row" style="margin-bottom:14px">' +
+          '<div class="dm-mini"><strong class="c-green">' + hm.examPct + '%</strong><span>📝 Real Exam Mode (' + fmt(hm.examQs) + ' سؤال)</span></div>' +
+          '<div class="dm-mini"><strong class="c-cyan">' + hm.instantPct + '%</strong><span>⚡ Instant Mode (' + fmt(hm.instantQs) + ' سؤال)</span></div>' +
+          '<div class="dm-mini"><strong class="c-gold">' + fmt(hm.timerUsedTests) + '</strong><span>⏱ اختبارات استُخدم فيها التايمر</span></div>' +
+        '</div>' +
+        '<div style="height:14px;border-radius:999px;overflow:hidden;display:flex;background:rgba(148,163,184,.16);border:1px solid var(--border)">' +
+          '<div style="width:' + hm.examPct + '%;background:linear-gradient(90deg,#10b981,#34d399)" title="Exam Mode ' + hm.examPct + '%"></div>' +
+          '<div style="width:' + hm.instantPct + '%;background:linear-gradient(90deg,#0284c7,#38bdf8)" title="Instant Mode ' + hm.instantPct + '%"></div>' +
+        '</div>' +
+        '<div style="display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted);margin-top:6px;font-weight:700">' +
+          '<span>📝 Exam Mode (' + hm.examPct + '%)</span><span>⚡ Instant Mode (' + hm.instantPct + '%)</span>' +
+        '</div>';
+    } else {
+      hBadge.className = 'badge b-info';
+      hBadge.textContent = 'قيد التجميع (v73)';
+      $('histModeBox').innerHTML = '<div class="empty">ستظهر نسبة الحل التاريخية بين Exam Mode و Instant Mode فور دخول أول طالب بعد هذا التحديث.</div>';
+    }
+
+    var cohorts = hm.cohorts || [];
+    if (cohorts.length) {
+      var maxC = Math.max.apply(null, cohorts.map(function (c) { return c.count; }).concat([1]));
+      var totC = cohorts.reduce(function (s, c) { return s + c.count; }, 0) || 1;
+      $('cohortsBox').innerHTML = cohorts.map(function (c) {
+        var pct = Math.round((c.count / totC) * 100);
+        return '<div class="hbar-row"><div class="hbar-top"><span>' + esc(c.label) + '</span><span class="num">' + fmt(c.count) + ' طالب (' + pct + '%)</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + Math.max(6, Math.round((c.count / maxC) * 100)) + '%"></div></div></div>';
+      }).join('');
+    } else {
+      $('cohortsBox').innerHTML = '<div class="empty">قيد التجميع...</div>';
+    }
+
+    var medals = ['🥇', '🥈', '🥉'];
+    var solvers = lb.topSolvers || [];
+    $('lbSolversBody').innerHTML = solvers.length ? solvers.map(function (u, i) {
+      var rank = i < 3 ? medals[i] : ('#' + (i + 1));
+      var dev = (u.device === 'mobile' ? '📱' : '🖥️') + ' ' + [u.os, u.browser].filter(Boolean).join(' · ');
+      var mTot = u.histExamQs + u.histInstantQs;
+      var mTxt = mTot > 0 ? (Math.round((u.histExamQs / mTot) * 100) + '% Exam · ' + Math.round((u.histInstantQs / mTot) * 100) + '% Inst') : (u.answerMode || '—');
+      return '<tr><td class="num"><strong>' + rank + '</strong></td><td class="num" style="direction:ltr">' + esc(u.uid) + (u.isPwa ? ' <span class="badge b-info">PWA</span>' : '') + '</td><td class="num c-gold"><strong>' + fmt(u.solvedQs) + '</strong></td><td class="num c-violet">' + fmt(u.submittedTests) + '</td><td class="num">' + fmt(u.subjCnt) + '</td><td class="num" style="font-size:.76rem">' + esc(mTxt) + '</td><td>' + esc(dev) + '</td><td class="num">' + esc(fmtFirstVisit(u.firstVisitAt)) + '</td><td class="num">' + esc(formatAgoAr(u.lastSeen)) + '</td></tr>';
+    }).join('') : '<tr><td colspan="9" class="empty">لا توجد بيانات طلاب بعد.</td></tr>';
+
+    var visitors = lb.topVisitors || [];
+    $('lbVisitorsBody').innerHTML = visitors.length ? visitors.map(function (u, i) {
+      var rank = i < 3 ? medals[i] : ('#' + (i + 1));
+      var loc = u.lastSubject ? (SUBJ_NAMES[u.lastSubject] || u.lastSubject) : '—';
+      return '<tr><td class="num"><strong>' + rank + '</strong></td><td class="num" style="direction:ltr">' + esc(u.uid) + (u.isPwa ? ' <span class="badge b-info">PWA</span>' : '') + '</td><td class="num c-cyan"><strong>' + fmt(u.visitCount) + '</strong></td><td class="num c-green">' + fmt(u.daysActive) + ' يوم</td><td class="num c-gold">' + fmt(u.solvedQs) + '</td><td class="num">' + fmt(u.subjCnt) + '</td><td><strong>' + esc(loc) + '</strong>' + (u.lastTest ? ('<div style="font-size:.74rem;color:var(--muted)">' + esc(u.lastTest) + '</div>') : '') + '</td><td class="num">' + esc(fmtFirstVisit(u.firstVisitAt)) + '</td><td class="num">' + esc(formatAgoAr(u.lastSeen)) + '</td></tr>';
+    }).join('') : '<tr><td colspan="9" class="empty">لا توجد بيانات زيارات بعد.</td></tr>';
   }
 
   /* ================= 10-LEVEL MILESTONES ================= */

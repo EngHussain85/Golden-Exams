@@ -314,6 +314,7 @@
       if (!bucket || !bucket.items.length) continue;
       sendEvent({
         event: 'instant_batch',
+        uid: getUid(),
         subject: bucket.subject,
         kid: bucket.kid,
         title: bucket.title,
@@ -335,6 +336,7 @@
       flushInstantQueue();
       sendEvent({
         event: 'test_submit',
+        uid: getUid(),
         subject: SUBJECT,
         kid: String(info.kid),
         title: String(info.title || ''),
@@ -641,6 +643,72 @@
     else window.addEventListener('load', function () { setTimeout(sendPerf, 300); }, { once: true });
   }
 
+  // Profile Enrichment Backfill v2 (first_visit_at + historical Exam vs Instant + timer usage — zero double-counting)
+  function runBackfillV2Once() {
+    if (safeGet(localStorage, 'gx-backfill-v2') === '1') return;
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+    var PREFIXES = ['ob-chapters-v1-', 'dr-bank-v1-', 'el-dc-v1-', 'eng-bank-v1-', 'math1-bank-v1-', 'it-bank-v1-', 'phys-bank-v1-'];
+    var histInstantQs = 0, histExamQs = 0, timerUsedTests = 0, totalSolvedLocal = 0, totalSubmittedLocal = 0;
+
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k) continue;
+        for (var pi = 0; pi < PREFIXES.length; pi++) {
+          var p = PREFIXES[pi];
+          if (k.indexOf(p) !== 0) continue;
+          var rest = k.slice(p.length);
+          if (rest.indexOf('answers-') === 0) {
+            var kid = rest.slice('answers-'.length);
+            try {
+              var aObj = JSON.parse(localStorage.getItem(k) || '{}');
+              var rObj = {};
+              try { rObj = JSON.parse(localStorage.getItem(p + 'revealed-' + kid) || '{}') || {}; } catch (e) {}
+              if (aObj && typeof aObj === 'object') {
+                var qKeys = Object.keys(aObj);
+                for (var qi = 0; qi < qKeys.length; qi++) {
+                  var qk = qKeys[qi], v = aObj[qk];
+                  var solved = Array.isArray(v) ? v.length > 0 : (v !== undefined && v !== null);
+                  if (!solved) continue;
+                  totalSolvedLocal++;
+                  if (rObj[qk]) histInstantQs++;
+                  else histExamQs++;
+                }
+              }
+            } catch (e) {}
+          } else if (rest.indexOf('submitted-') === 0) {
+            if (localStorage.getItem(k) === '1') totalSubmittedLocal++;
+          } else if (rest.indexOf('remaining-') === 0) {
+            if (localStorage.getItem(k) !== null) timerUsedTests++;
+          }
+          break;
+        }
+      }
+    } catch (e) {}
+
+    var fvRaw = safeGet(localStorage, 'gx-first-visit');
+    var firstVisitAt = fvRaw === '1' ? 1 : (Number(fvRaw) > 1700000000000 ? Math.floor(Number(fvRaw)) : (safeGet(localStorage, 'gx-first-rel') === '1' ? 1 : Date.now()));
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      cache: 'no-store',
+      body: JSON.stringify({
+        event: 'backfill_v2',
+        uid: getUid(),
+        firstVisitAt: firstVisitAt,
+        histInstantQs: histInstantQs,
+        histExamQs: histExamQs,
+        timerUsedTests: timerUsedTests,
+        totalSolvedLocal: totalSolvedLocal,
+        totalSubmittedLocal: totalSubmittedLocal
+      })
+    })
+      .then(function (r) { return r && r.ok ? r.json() : null; })
+      .then(function (res) { if (res && res.ok) safeSet(localStorage, 'gx-backfill-v2', '1'); })
+      .catch(function () {});
+  }
+
   function ping() {
     if (document.visibilityState === 'hidden') { schedule(); return; }
     if (typeof navigator !== 'undefined' && navigator.onLine === false) { schedule(); return; }
@@ -706,6 +774,7 @@
     initPerfTelemetry();
     ping();
     setTimeout(runBackfillOnce, 450);
+    setTimeout(runBackfillV2Once, 950);
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'hidden') flushInstantQueue();
       else if (document.visibilityState === 'visible') ping();
@@ -714,7 +783,7 @@
     window.addEventListener('pageshow', function (ev) {
       if (ev && ev.persisted) ping();
     });
-    window.addEventListener('online', function () { ping(); runBackfillOnce(); });
+    window.addEventListener('online', function () { ping(); runBackfillOnce(); runBackfillV2Once(); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
