@@ -10,8 +10,8 @@
 
   var API_ENDPOINT = '/api/alert';
   var FALLBACK_ENDPOINT = '/live-alert.json';
-  var BASE_POLL_MS = 45000;
-  var MAX_POLL_MS = 180000;
+  var BASE_POLL_MS = 5000;
+  var MAX_POLL_MS = 60000;
   var FETCH_TIMEOUT_MS = 5000;
   var DISMISS_PREFIX = 'gx-live-alert-closed-';
 
@@ -625,6 +625,7 @@
       setTimeout(start, 600);
     }
     document.addEventListener('visibilitychange', wakePoll);
+    window.addEventListener('focus', wakePoll);
     window.addEventListener('online', wakePoll);
   }
 
