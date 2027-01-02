@@ -779,6 +779,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                 <label class="flbl" for="laAudience">شريحة الطلاب المستهدفة</label>
                 <select id="laAudience">
                   <option value="all">👥 كل الطلاب (الجميع)</option>
+                  <option value="online_now">🟢 الأونلاين حاليًا فقط (من فاتح المنصة لحظة التفعيل فقط)</option>
                   <option value="returning">🔁 الطلاب القدامى فقط (زاروا المنصة قبل التحديث)</option>
                   <option value="new">🆕 الطلاب الجدد فقط (أول زيارة للمنصة)</option>
                   <option value="solved_any">✅ من حلّوا أسئلة في أي مادة من قبل</option>
@@ -807,12 +808,6 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                 <label class="flbl" for="laMaxShows">أقصى عدد مرات ظهور للطالب</label>
                 <input id="laMaxShows" type="number" min="0" max="20" value="0">
                 <span class="la-hint">0 = افتراضي (حتى يغلقه) · مثلًا 2 = يظهر مرتين فقط ثم يتوقف تلقائيًا</span>
-              </div>
-              <div class="full">
-                <label class="la-chk" style="width:100%;justify-content:flex-start;padding:10px 14px;border-color:rgba(52,211,153,.42);background:rgba(16,185,129,.1)">
-                  <input id="laOnlineOnly" type="checkbox">
-                  <span>🟢 <strong>للأونلاين حاليًا فقط</strong> — يظهر فورًا لمن فاتح المنصة لحظة التفعيل فقط، ولا يظهر لأي طالب يدخل بعدها</span>
-                </label>
               </div>
               <div class="full">
                 <label class="flbl" for="laDelay">تأخير الظهور بعد فتح الصفحة (بالثواني)</label>
@@ -2155,7 +2150,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       active: activeFlag,
       priority: Math.max(1, Math.min(10, Number($('laPriority').value) || 5)),
       audience: $('laAudience').value,
-      onlineOnly: $('laOnlineOnly').checked,
+      onlineOnly: $('laAudience').value === 'online_now',
       device: $('laDevice').value,
       appMode: $('laAppMode').value,
       maxShows: Math.max(0, Math.min(20, Number($('laMaxShows').value) || 0)),
@@ -2193,8 +2188,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     if (!cfg) return;
     $('laId').value = cfg.id || genAlertId();
     $('laPriority').value = Number(cfg.priority) || 5;
-    $('laAudience').value = cfg.audience || 'all';
-    $('laOnlineOnly').checked = !!(cfg.onlineOnly || cfg.audience === 'online_now');
+    $('laAudience').value = (cfg.onlineOnly || cfg.audience === 'online_now') ? 'online_now' : (cfg.audience || 'all');
     $('laDevice').value = cfg.device || 'all';
     $('laAppMode').value = cfg.appMode || 'all';
     $('laMaxShows').value = Number(cfg.maxShows) || 0;
@@ -2321,10 +2315,10 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
         '📍 ' + (posMap[a.position] || a.position),
         '📄 ' + (Array.isArray(a.pages) && a.pages.indexOf('*') === -1 ? a.pages.join(' ، ') : 'كل المنصة')
       ];
-      var audMap = { returning: '🔁 القدامى فقط', new: '🆕 الجدد فقط', solved_any: '✅ من حلّوا سابقًا', solved_subject: '📚 من حلّوا بهذه المادة', not_solved: '🌱 لم يحلّوا بعد' };
+      var audMap = { online_now: '🟢 الأونلاين حاليًا فقط', returning: '🔁 القدامى فقط', new: '🆕 الجدد فقط', solved_any: '✅ من حلّوا سابقًا', solved_subject: '📚 من حلّوا بهذه المادة', not_solved: '🌱 لم يحلّوا بعد' };
       var devMap = { mobile: '📱 موبايل فقط', desktop: '💻 كمبيوتر فقط' };
       var appMap = { browser: '🌍 متصفح فقط', pwa: '📲 PWA فقط' };
-      if (a.onlineOnly || a.audience === 'online_now') chips.push('🟢 الأونلاين حاليًا فقط');
+      if (a.onlineOnly && a.audience !== 'online_now') chips.push('🟢 الأونلاين حاليًا فقط');
       if (a.audience && a.audience !== 'all' && audMap[a.audience]) chips.push(audMap[a.audience]);
       if (a.device && a.device !== 'all' && devMap[a.device]) chips.push(devMap[a.device]);
       if (a.appMode && a.appMode !== 'all' && appMap[a.appMode]) chips.push(appMap[a.appMode]);
