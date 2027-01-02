@@ -7,6 +7,7 @@
   var IDLE_HEARTBEAT_MS = 600000; // 10m when idle > 5m
   var IDLE_AFTER_MS = 300000;     // 5m without interaction
   var MIN_WAKE_GAP_MS = 120000;   // 2m cooldown on tab switch wake-up
+  var VISIT_COOLDOWN_MS = 180000; // 3m anti-spam cooldown per device for new sessions
   var TIMEOUT_MS = 6000;
   var inFlight = false;
   var timerId = null;
@@ -737,9 +738,14 @@
     inFlight = true;
     lastPingAt = Date.now();
 
-    var isNewSiteVisit = safeGet(sessionStorage, 'gx-site-visited') !== '1';
+    var siteCooldownKey = 'gx-last-site-visit-ts';
+    var subjCooldownKey = 'gx-last-subj-visit-ts-' + SUBJECT;
+    var nowMs = Date.now();
+    var lastSiteTs = Number(safeGet(localStorage, siteCooldownKey) || 0);
+    var lastSubjTs = Number(safeGet(localStorage, subjCooldownKey) || 0);
+    var isNewSiteVisit = safeGet(sessionStorage, 'gx-site-visited') !== '1' && (!lastSiteTs || (nowMs - lastSiteTs) >= VISIT_COOLDOWN_MS);
     var subjKey = 'gx-subj-visited-' + SUBJECT;
-    var isNewSubjectVisit = !IS_HOME && safeGet(sessionStorage, subjKey) !== '1';
+    var isNewSubjectVisit = !IS_HOME && safeGet(sessionStorage, subjKey) !== '1' && (!lastSubjTs || (nowMs - lastSubjTs) >= VISIT_COOLDOWN_MS);
 
     var clicksToSend = null;
     if (Object.keys(pendingClicks).length) {
@@ -788,8 +794,14 @@
       .then(function (r) { return r && r.ok ? r.json() : null; })
       .then(function (data) {
         if (!data) return;
-        if (isNewSiteVisit) safeSet(sessionStorage, 'gx-site-visited', '1');
-        if (isNewSubjectVisit) safeSet(sessionStorage, subjKey, '1');
+        if (isNewSiteVisit) {
+          safeSet(sessionStorage, 'gx-site-visited', '1');
+          safeSet(localStorage, siteCooldownKey, String(Date.now()));
+        }
+        if (isNewSubjectVisit) {
+          safeSet(sessionStorage, subjKey, '1');
+          safeSet(localStorage, subjCooldownKey, String(Date.now()));
+        }
         applyStats(data);
         if (Array.isArray(data.alerts)) {
           window.__GX_LAST_ALERTS = { alerts: data.alerts, serverNow: data.serverNow || Date.now() };

@@ -7,6 +7,7 @@
 const SUBJECT_LIST = ['behaviors', 'electronics', 'english', 'math1', 'drawing', 'it', 'physics'];
 const VALID_SUBJECTS = new Set(['home', ...SUBJECT_LIST]);
 const ACTIVE_WINDOW_MS = 270000; // 4.5 min (1.5x 3-min heartbeat — sharp online accuracy + ultra-low usage)
+const VISIT_COOLDOWN_MS = 180000; // 3 min anti-spam cooldown per device for new site/subject sessions
 const MAX_ADMIN_FAILS = 5;
 const ADMIN_LOCK_MS = 15 * 60 * 1000; // 15 minutes
 
@@ -1159,7 +1160,20 @@ export async function onRequestPost({ request, env }) {
   const lastSubject = body.lastSubject && SUBJECT_LIST.includes(cleanSubject(body.lastSubject)) ? cleanSubject(body.lastSubject) : (subject !== 'home' ? subject : '');
   const lastTest = cleanText(body.lastTest || '', 120);
 
-  const addVisit = (body.isNewSiteVisit === true || (body.isNewSubjectVisit === true && subject !== 'home')) ? 1 : 0;
+  // Server-side 3-minute anti-spam cooldown for site/subject sessions
+  let allowSiteVisit = body.isNewSiteVisit === true;
+  let allowSubjectVisit = body.isNewSubjectVisit === true && subject !== 'home';
+  if (allowSiteVisit || allowSubjectVisit) {
+    const cooldownSince = now - VISIT_COOLDOWN_MS;
+    const recentRows = await env.STATS_DB.prepare(
+      'SELECT subject, MAX(last_seen) AS ls FROM active_sessions WHERE uid = ? AND last_seen >= ? GROUP BY subject'
+    ).bind(uid, cooldownSince).all().catch(() => ({ results: [] }));
+    const rows = (recentRows && recentRows.results) || [];
+    if (allowSiteVisit && rows.length > 0) allowSiteVisit = false;
+    if (allowSubjectVisit && rows.some((r) => r.subject === subject)) allowSubjectVisit = false;
+  }
+
+  const addVisit = (allowSiteVisit || allowSubjectVisit) ? 1 : 0;
   const stmts = [
     env.STATS_DB.prepare(
       `INSERT INTO unique_users (uid, first_seen, first_visit_at, last_seen, last_day, days_active, visit_count, device, theme, answer_mode, is_pwa, os, browser, screen_tier, offline_ready, last_subject, last_test)
@@ -1194,7 +1208,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   let recordHit = false;
-  if (body.isNewSiteVisit === true) {
+  if (allowSiteVisit) {
     recordHit = true;
     stmts.push(
       env.STATS_DB.prepare(
@@ -1206,7 +1220,7 @@ export async function onRequestPost({ request, env }) {
     );
   }
 
-  if (body.isNewSubjectVisit === true && subject !== 'home') {
+  if (allowSubjectVisit) {
     recordHit = true;
     stmts.push(
       env.STATS_DB.prepare(
