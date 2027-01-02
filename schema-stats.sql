@@ -1,7 +1,15 @@
--- Golden Exams Live Stats & Private Analytics Schema (Cloudflare D1)
+-- Golden Exams — Cloudflare D1 Analytics & Multi-Alert Schema (binding: STATS_DB)
+
 CREATE TABLE IF NOT EXISTS counters (
   key TEXT PRIMARY KEY,
   value INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS active_sessions (
+  sid TEXT PRIMARY KEY,
+  uid TEXT NOT NULL,
+  subject TEXT NOT NULL,
+  last_seen INTEGER NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS unique_users (
@@ -13,7 +21,13 @@ CREATE TABLE IF NOT EXISTS unique_users (
   device TEXT,
   theme TEXT,
   answer_mode TEXT,
-  is_pwa INTEGER NOT NULL DEFAULT 0
+  is_pwa INTEGER NOT NULL DEFAULT 0,
+  os TEXT DEFAULT '',
+  browser TEXT DEFAULT '',
+  screen_tier TEXT DEFAULT '',
+  offline_ready INTEGER NOT NULL DEFAULT 0,
+  last_subject TEXT DEFAULT '',
+  last_test TEXT DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS subject_users (
@@ -21,13 +35,6 @@ CREATE TABLE IF NOT EXISTS subject_users (
   subject TEXT NOT NULL,
   first_seen INTEGER NOT NULL,
   PRIMARY KEY (uid, subject)
-);
-
-CREATE TABLE IF NOT EXISTS active_sessions (
-  sid TEXT PRIMARY KEY,
-  uid TEXT NOT NULL,
-  subject TEXT NOT NULL,
-  last_seen INTEGER NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS test_stats (
@@ -48,6 +55,7 @@ CREATE TABLE IF NOT EXISTS question_stats (
   q_idx INTEGER NOT NULL,
   attempts INTEGER NOT NULL DEFAULT 0,
   wrong_count INTEGER NOT NULL DEFAULT 0,
+  flag_count INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (subject, kid, q_idx)
 );
 
@@ -75,11 +83,34 @@ CREATE TABLE IF NOT EXISTS feature_clicks (
   PRIMARY KEY (day, subject, feature)
 );
 
-CREATE TABLE IF NOT EXISTS admin_login_attempts (
-  ip TEXT PRIMARY KEY,
-  fails INTEGER NOT NULL DEFAULT 0,
-  locked_until INTEGER NOT NULL DEFAULT 0,
-  last_attempt INTEGER NOT NULL
+CREATE TABLE IF NOT EXISTS backfill_log (
+  uid TEXT PRIMARY KEY,
+  synced_at INTEGER NOT NULL,
+  subjects_cnt INTEGER NOT NULL DEFAULT 0,
+  tests_cnt INTEGER NOT NULL DEFAULT 0,
+  answers_cnt INTEGER NOT NULL DEFAULT 0,
+  submissions_cnt INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS client_errors (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  ts INTEGER NOT NULL,
+  subject TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  message TEXT NOT NULL,
+  source TEXT NOT NULL DEFAULT '',
+  device TEXT NOT NULL DEFAULT '',
+  browser TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS perf_stats (
+  day TEXT NOT NULL,
+  subject TEXT NOT NULL,
+  device TEXT NOT NULL,
+  samples INTEGER NOT NULL DEFAULT 0,
+  sum_load_ms INTEGER NOT NULL DEFAULT 0,
+  sum_dom_ms INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, subject, device)
 );
 
 CREATE TABLE IF NOT EXISTS live_alerts (
@@ -95,9 +126,9 @@ CREATE TABLE IF NOT EXISTS live_alert_history (
   created_at INTEGER NOT NULL
 );
 
-CREATE INDEX IF NOT EXISTS idx_active_last_seen ON active_sessions(last_seen);
-CREATE INDEX IF NOT EXISTS idx_active_subject ON active_sessions(subject);
-CREATE INDEX IF NOT EXISTS idx_daily_day ON daily_stats(day);
-CREATE INDEX IF NOT EXISTS idx_hourly_day ON hourly_stats(day);
-CREATE INDEX IF NOT EXISTS idx_feature_day ON feature_clicks(day);
-CREATE INDEX IF NOT EXISTS idx_qstats_wrong ON question_stats(subject, wrong_count);
+CREATE TABLE IF NOT EXISTS admin_login_attempts (
+  ip TEXT PRIMARY KEY,
+  fails INTEGER NOT NULL DEFAULT 0,
+  locked_until INTEGER NOT NULL DEFAULT 0,
+  last_attempt INTEGER NOT NULL
+);
