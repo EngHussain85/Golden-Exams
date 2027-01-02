@@ -74,8 +74,14 @@ function sanitizeAlert(raw) {
   const position = ['modal', 'top', 'bottom'].includes(posRaw) ? posRaw : 'modal';
   const dirRaw = String(raw.dir || 'rtl').toLowerCase();
   const dir = ['rtl', 'ltr', 'auto'].includes(dirRaw) ? dirRaw : 'rtl';
-  const sigFontRaw = String(raw.sigFont || 'ruqaa').toLowerCase();
-  const sigFont = ['ruqaa', 'amiri', 'cairo', 'marhey', 'reem', 'lateef', 'mono', 'hand'].includes(sigFontRaw) ? sigFontRaw : 'ruqaa';
+  const ALLOWED_FONTS = ['cairo', 'ruqaa', 'amiri', 'reem', 'marhey', 'changa', 'lateef', 'mono'];
+  const pickFont = (v, def) => {
+    const s = String(v || def).toLowerCase();
+    return ALLOWED_FONTS.includes(s) ? s : def;
+  };
+  const titleFont = pickFont(raw.titleFont, 'cairo');
+  const bodyFont = pickFont(raw.bodyFont, 'cairo');
+  const sigFont = pickFont(raw.sigFont, 'ruqaa');
   const sigLineRaw = String(raw.sigUnderline || 'none').toLowerCase();
   const sigUnderline = ['none', 'gold', 'double', 'wave', 'badge'].includes(sigLineRaw) ? sigLineRaw : 'none';
   const ALLOWED_DECOR = new Set(['u-gold', 'u-double', 'u-wave', 'u-dashed', 'u-cyan', 'd-glow', 'd-grad', 'd-badge', 'd-glass', 'd-tilt', 'd-wings', 'd-crown']);
@@ -116,7 +122,9 @@ function sanitizeAlert(raw) {
     hideClose: Boolean(raw.hideClose),
     dir,
     title: String(raw.title || '').trim().slice(0, 160),
+    titleFont,
     body: String(raw.body || '').trim().slice(0, 2000),
+    bodyFont,
     signature: String(raw.signature || '').trim().slice(0, 100),
     sigSub: String(raw.sigSub || '').trim().slice(0, 100),
     sigIcon: String(raw.sigIcon || '').trim().slice(0, 12),

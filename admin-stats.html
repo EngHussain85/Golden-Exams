@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#050914">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/icons/icon-gold-64.png">
 <link rel="stylesheet" href="/assets/css/fonts-29ddd1df17.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@700&family=Lateef:wght@700&family=Marhey:wght@700&family=Reem+Kufi:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@700&family=Changa:wght@700&family=JetBrains+Mono:wght@700&family=Lateef:wght@700&family=Marhey:wght@700&family=Reem+Kufi:wght@700&display=swap">
 <style>
 :root{
   color-scheme:dark;
@@ -218,27 +218,28 @@ html.light-mode #liveAlertStudio select option{background:#ffffff;color:#0f172a}
 .la-prev-body{font-size:.92rem;line-height:1.85;white-space:pre-line;text-align:center;color:#f1f5f9}
 .la-prev-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(148,163,184,.22)}
 .la-prev-btn{padding:6px 14px;border-radius:999px;background:#38bdf8;color:#050914;font-size:.8rem;font-weight:800}
-.la-prev-sig-box{display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;margin-inline-start:auto}
-.la-prev-sig{font-family:'Aref Ruqaa','Amiri','Traditional Arabic',cursive;font-size:1.1rem;font-style:italic;color:#fde68a;font-weight:700;position:relative;padding-bottom:4px;display:inline-flex;align-items:center;gap:6px}
-.la-prev-sig.f-amiri{font-family:'Amiri',Georgia,serif;font-style:normal;font-size:1.14rem}
-.la-prev-sig.f-cairo{font-family:'Cairo',sans-serif;font-weight:800;font-style:normal;font-size:.98rem}
-.la-prev-sig.f-marhey{font-family:'Marhey','Cairo',cursive;font-style:normal;font-size:1.05rem}
-.la-prev-sig.f-reem{font-family:'Reem Kufi','Cairo',sans-serif;font-weight:700;font-style:normal;font-size:1.05rem}
-.la-prev-sig.f-lateef{font-family:'Lateef','Amiri',serif;font-style:normal;font-size:1.35rem}
-.la-prev-sig.f-mono{font-family:ui-monospace,Consolas,monospace;font-style:normal;font-size:.92rem}
-.la-prev-sig.f-hand{font-family:'Segoe Print','Aref Ruqaa',cursive;font-size:1.12rem}
-.la-prev-sig.u-gold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#fbbf24,#fde68a,transparent)}
-.la-prev-sig.u-cyan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#38bdf8,#a78bfa,transparent)}
+.la-f-cairo{font-family:'Cairo',sans-serif!important}
+.la-f-amiri{font-family:'Amiri',Georgia,serif!important;font-size:1.12em!important}
+.la-f-ruqaa{font-family:'Aref Ruqaa','Traditional Arabic',cursive!important;font-size:1.12em!important}
+.la-f-reem{font-family:'Reem Kufi','Cairo',sans-serif!important}
+.la-f-marhey{font-family:'Marhey','Cairo',cursive!important}
+.la-f-changa{font-family:'Changa','Cairo',sans-serif!important}
+.la-f-lateef{font-family:'Lateef','Amiri',serif!important;font-size:1.3em!important}
+.la-f-mono{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace!important;font-size:.92em!important}
+.la-prev-sig-box{display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px;margin-inline-start:auto}
+.la-prev-sig{font-size:1.08rem;color:#fde68a;font-weight:700;position:relative;padding:3px 6px 6px;display:inline-flex;align-items:center;gap:6px}
+.la-prev-sig.u-gold::after{content:"";position:absolute;left:2px;right:2px;bottom:0;height:2.5px;border-radius:999px;background:linear-gradient(90deg,transparent,#fbbf24,#fde68a,transparent)}
+.la-prev-sig.u-cyan{box-shadow:inset 0 -2.5px 0 0 #38bdf8}
 .la-prev-sig.u-double{border-bottom:3px double #fbbf24}
-.la-prev-sig.u-dashed{border-bottom:2px dashed #fbbf24}
+.la-prev-sig.u-dashed{border-bottom:2px dashed #f59e0b}
 .la-prev-sig.u-wave{text-decoration:underline wavy #fbbf24;text-underline-offset:6px}
-.la-prev-sig.d-glow{text-shadow:0 0 12px rgba(251,191,36,.75),0 0 24px rgba(56,189,248,.45)}
-.la-prev-sig.d-grad{background:linear-gradient(135deg,#fde68a,#38bdf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.la-prev-sig.d-badge,.la-prev-sig.u-badge{padding:4px 13px;border-radius:999px;border:1px solid rgba(251,191,36,.55);background:rgba(251,191,36,.13)}
-.la-prev-sig.d-glass{padding:5px 14px;border-radius:12px;border:1px solid rgba(148,163,184,.35);background:rgba(255,255,255,.08)}
+.la-prev-sig.d-glow{filter:drop-shadow(0 0 8px rgba(251,191,36,.8)) drop-shadow(0 0 16px rgba(56,189,248,.45))}
+.la-prev-sig.d-grad .la-sig-txt{background:linear-gradient(135deg,#fde68a,#38bdf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.la-prev-sig.d-badge,.la-prev-sig.u-badge{padding:5px 14px 7px;border-radius:999px;border:1px solid rgba(251,191,36,.6)}
+.la-prev-sig.d-glass{padding:5px 14px 7px;border-radius:12px;background:rgba(255,255,255,.11)}
+.la-prev-sig.d-crown{padding:5px 14px 7px;outline:1.5px solid #fbbf24;outline-offset:3px;border-radius:10px}
 .la-prev-sig.d-tilt{transform:rotate(-3deg)}
-.la-prev-sig.d-wings::before{content:"✦";color:#fbbf24;font-size:.85em;-webkit-text-fill-color:#fbbf24}
-.la-prev-sig.d-crown{padding:4px 14px;border-radius:10px;border:1.5px solid #fbbf24;box-shadow:inset 0 0 12px rgba(251,191,36,.22)}
+.la-prev-sig.d-wings::before{content:"✦";color:#fbbf24;font-size:.85em}
 .la-prev-sig-sub{font-size:.74rem;color:#94a3b8;font-weight:700}
 .gx-apple-em{display:inline-block;width:1.18em;height:1.18em;vertical-align:-0.2em;object-fit:contain;margin:0 1px;-webkit-text-fill-color:initial}
 .la-decor-grid{display:flex;flex-wrap:wrap;gap:6px}
@@ -496,9 +497,22 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
           <div class="la-group">
             <h3 class="la-group-h">1️⃣ المحتوى والصورة والتوقيع</h3>
             <div class="la-form">
-              <div class="full">
+              <div>
                 <label class="flbl" for="laTitle">عنوان التنبيه (الرأس / Head)</label>
                 <input id="laTitle" type="text" placeholder="مثال: تحديث كبير جديد للمنصة!!">
+              </div>
+              <div>
+                <label class="flbl" for="laTitleFont">خط العنوان</label>
+                <select id="laTitleFont">
+                  <option value="cairo">✨ كايرو عصري (Cairo)</option>
+                  <option value="reem">🏛️ ريم كوفي هندسي (Reem Kufi)</option>
+                  <option value="changa">⚡ تشانجا جريء حاد (Changa)</option>
+                  <option value="amiri">📜 أميري كلاسيك فخم (Amiri)</option>
+                  <option value="ruqaa">✒️ رقعة خط يدوي (Aref Ruqaa)</option>
+                  <option value="marhey">🎀 مرحي فني دائري (Marhey)</option>
+                  <option value="lateef">🖋️ لطيف ناعم (Lateef)</option>
+                  <option value="mono">💻 برمجي هندسي (JetBrains Mono)</option>
+                </select>
               </div>
               <div class="full">
                 <label class="flbl" for="laBody">رسالة التنبيه (النص الرئيسي)</label>
@@ -516,6 +530,19 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                   </div>
                   <span id="laCharCnt" class="la-char-cnt">0 / 2000</span>
                 </div>
+              </div>
+              <div class="full">
+                <label class="flbl" for="laBodyFont">خط نص الرسالة</label>
+                <select id="laBodyFont">
+                  <option value="cairo">✨ كايرو عصري واضح (Cairo)</option>
+                  <option value="amiri">📜 أميري نسخ فخم (Amiri)</option>
+                  <option value="changa">⚡ تشانجا جريء (Changa)</option>
+                  <option value="reem">🏛️ ريم كوفي هندسي (Reem Kufi)</option>
+                  <option value="ruqaa">✒️ رقعة خط يدوي (Aref Ruqaa)</option>
+                  <option value="marhey">🎀 مرحي فني دائري (Marhey)</option>
+                  <option value="lateef">🖋️ لطيف ناعم (Lateef)</option>
+                  <option value="mono">💻 برمجي هندسي (JetBrains Mono)</option>
+                </select>
               </div>
               <div>
                 <label class="flbl" for="laSig">التوقيع الرئيسي</label>
@@ -542,11 +569,11 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                   <option value="ruqaa">✒️ رقعة كلاسيك (Aref Ruqaa)</option>
                   <option value="amiri">📜 أميري نسخ فخم (Amiri)</option>
                   <option value="cairo">✨ كايرو عصري جريء (Cairo)</option>
-                  <option value="marhey">🎀 مرحي فني مميز (Marhey)</option>
+                  <option value="marhey">🎀 مرحي فني دائري (Marhey)</option>
                   <option value="reem">🏛️ ريم كوفي هندسي (Reem Kufi)</option>
+                  <option value="changa">⚡ تشانجا جريء حاد (Changa)</option>
                   <option value="lateef">🖋️ لطيف ناعم كلاسيك (Lateef)</option>
-                  <option value="hand">✍️ توقيع يدوي مائل (Handwritten)</option>
-                  <option value="mono">💻 خط هندسي / برمجي (Mono)</option>
+                  <option value="mono">💻 برمجي هندسي (JetBrains Mono)</option>
                 </select>
               </div>
               <div>
@@ -1845,7 +1872,9 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       hideClose: $('laHideClose').checked,
       dir: $('laDir').value,
       title: $('laTitle').value.trim(),
+      titleFont: $('laTitleFont').value,
       body: $('laBody').value.trim(),
+      bodyFont: $('laBodyFont').value,
       signature: $('laSig').value.trim(),
       sigSub: $('laSigSub').value.trim(),
       sigIcon: $('laSigIcon').value,
@@ -1876,7 +1905,9 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     $('laMaxShows').value = Number(cfg.maxShows) || 0;
     $('laDelay').value = Number(cfg.delaySeconds) || 0;
     $('laTitle').value = cfg.title || '';
+    $('laTitleFont').value = cfg.titleFont || 'cairo';
     $('laBody').value = cfg.body || '';
+    $('laBodyFont').value = cfg.bodyFont || 'cairo';
     $('laSig').value = cfg.signature || '';
     $('laSigSub').value = cfg.sigSub || '';
     $('laSigIcon').value = cfg.sigIcon || '';
@@ -1930,19 +1961,19 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     stage.style.alignItems = cfg.position === 'top' ? 'flex-start' : (cfg.position === 'bottom' ? 'flex-end' : 'center');
     var closeHtml = cfg.hideClose ? '' : '<span style="font-size:.74rem;padding:3px 10px;border-radius:999px;border:1px solid rgba(148,163,184,.35);color:#cbd5e1">' + (cfg.timerSeconds > 0 ? ('إغلاق بعد ' + cfg.timerSeconds + 'ث') : 'إغلاق ✕') + '</span>';
     var imgHtml = cfg.image ? ('<img class="la-prev-img" src="' + esc(cfg.image) + '" alt="معاينة">') : '';
-    var bodyHtml = cfg.body ? ('<div class="la-prev-body">' + esc(cfg.body) + '</div>') : '';
+    var bodyHtml = cfg.body ? ('<div class="la-prev-body la-f-' + esc(cfg.bodyFont || 'cairo') + '">' + esc(cfg.body) + '</div>') : '';
     var footBtn = (cfg.actionUrl && cfg.actionText) ? ('<span class="la-prev-btn">' + esc(cfg.actionText) + '</span>') : '';
     var decCls = Array.isArray(cfg.sigDecor) ? cfg.sigDecor.join(' ') : '';
     var wingsEnd = Array.isArray(cfg.sigDecor) && cfg.sigDecor.indexOf('d-wings') !== -1 ? ' ✦' : '';
     var footSig = cfg.signature
-      ? ('<span class="la-prev-sig-box"><span class="la-prev-sig f-' + esc(cfg.sigFont || 'ruqaa') + (decCls ? (' ' + esc(decCls)) : '') + '">' + appleEmojiHtml((cfg.sigIcon ? (cfg.sigIcon + ' ') : '') + cfg.signature + wingsEnd) + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + appleEmojiHtml(cfg.sigSub) + '</span>') : '') + '</span>')
+      ? ('<span class="la-prev-sig-box"><span class="la-prev-sig la-f-' + esc(cfg.sigFont || 'ruqaa') + (decCls ? (' ' + esc(decCls)) : '') + '">' + (cfg.sigIcon ? appleEmojiHtml(cfg.sigIcon + ' ') : '') + '<span class="la-sig-txt">' + appleEmojiHtml(cfg.signature) + '</span>' + wingsEnd + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + appleEmojiHtml(cfg.sigSub) + '</span>') : '') + '</span>')
       : '';
     var footHtml = (footBtn || footSig) ? ('<div class="la-prev-foot">' + footBtn + footSig + '</div>') : '';
     var thCls = cfg.cardTheme && cfg.cardTheme !== 'default' ? (' th-' + esc(cfg.cardTheme)) : '';
     var shCls = cfg.cardShape && cfg.cardShape !== 'rounded' ? (' sh-' + esc(cfg.cardShape)) : '';
     stage.innerHTML =
       '<div class="la-prev-card t-' + esc(cfg.type) + thCls + shCls + '" dir="' + esc(cfg.dir === 'auto' ? 'rtl' : cfg.dir) + '">' +
-        '<div class="la-prev-head"><span>● ' + esc(cfg.title || 'بدون عنوان') + '</span>' + closeHtml + '</div>' +
+        '<div class="la-prev-head la-f-' + esc(cfg.titleFont || 'cairo') + '"><span>● ' + esc(cfg.title || 'بدون عنوان') + '</span>' + closeHtml + '</div>' +
         imgHtml + bodyHtml + footHtml +
       '</div>';
   }
@@ -2193,7 +2224,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     renderAlertPreview();
   });
 
-  ['laTitle', 'laBody', 'laSig', 'laSigSub', 'laSigIcon', 'laSigFont', 'laCardTheme', 'laCardShape', 'laType', 'laPos', 'laBackdrop', 'laHideClose', 'laTimer', 'laDir', 'laActionText', 'laActionUrl'].forEach(function (id) {
+  ['laTitle', 'laTitleFont', 'laBody', 'laBodyFont', 'laSig', 'laSigSub', 'laSigIcon', 'laSigFont', 'laCardTheme', 'laCardShape', 'laType', 'laPos', 'laBackdrop', 'laHideClose', 'laTimer', 'laDir', 'laActionText', 'laActionUrl'].forEach(function (id) {
     $(id).addEventListener('input', renderAlertPreview);
     $(id).addEventListener('change', renderAlertPreview);
   });

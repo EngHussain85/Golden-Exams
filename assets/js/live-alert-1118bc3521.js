@@ -127,7 +127,17 @@
     return /[\u0600-\u06FF]/.test(sample) ? 'rtl' : 'ltr';
   }
 
+  function ensureAlertFonts() {
+    if (document.getElementById('gxLaFontsLink')) return;
+    var lk = document.createElement('link');
+    lk.id = 'gxLaFontsLink';
+    lk.rel = 'stylesheet';
+    lk.href = 'https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@700&family=Changa:wght@700&family=JetBrains+Mono:wght@700&family=Lateef:wght@700&family=Marhey:wght@700&family=Reem+Kufi:wght@700&display=swap';
+    document.head.appendChild(lk);
+  }
+
   function injectStyles() {
+    ensureAlertFonts();
     if (document.getElementById('gxLiveAlertStyle')) return;
     var st = document.createElement('style');
     st.id = 'gxLiveAlertStyle';
@@ -207,28 +217,28 @@
         'background:var(--la-accent);color:#0b1020;font-size:12.5px;font-weight:800;text-decoration:none;' +
         'transition:filter .15s,transform .15s}' +
       '.gx-la-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}' +
-      '.gx-la-sig-box{display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;margin-inline-start:auto}' +
-      '.gx-la-sig{font-family:"Aref Ruqaa","Amiri","Traditional Arabic","Segoe Print",cursive;font-size:17px;' +
-        'font-weight:700;font-style:italic;line-height:1.4;color:#fde68a;display:inline-flex;align-items:center;gap:6px;position:relative;padding-bottom:4px}' +
-      '.gx-la-sig.f-amiri{font-family:"Amiri","Traditional Arabic",Georgia,serif;font-style:normal;font-size:18px}' +
-      '.gx-la-sig.f-cairo{font-family:"Cairo","Tajawal",sans-serif;font-weight:800;font-style:normal;font-size:15.5px}' +
-      '.gx-la-sig.f-marhey{font-family:"Marhey","Cairo",cursive;font-style:normal;font-size:16.5px}' +
-      '.gx-la-sig.f-reem{font-family:"Reem Kufi","Cairo",sans-serif;font-weight:700;font-style:normal;font-size:16.5px}' +
-      '.gx-la-sig.f-lateef{font-family:"Lateef","Amiri",serif;font-style:normal;font-size:21px}' +
-      '.gx-la-sig.f-mono{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-style:normal;font-size:14.5px;letter-spacing:.02em}' +
-      '.gx-la-sig.f-hand{font-family:"Segoe Print","Brush Script MT","Aref Ruqaa",cursive;font-size:18px}' +
-      '.gx-la-sig.u-gold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#fbbf24,#fde68a,transparent)}' +
-      '.gx-la-sig.u-cyan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#38bdf8,#a78bfa,transparent)}' +
+      '.gx-la-sig-box{display:inline-flex;flex-direction:column;align-items:flex-end;gap:3px;margin-inline-start:auto}' +
+      '.gx-la-f-cairo{font-family:"Cairo","Tajawal",sans-serif!important}' +
+      '.gx-la-f-amiri{font-family:"Amiri","Traditional Arabic",Georgia,serif!important;font-size:1.12em!important}' +
+      '.gx-la-f-ruqaa{font-family:"Aref Ruqaa","Traditional Arabic",cursive!important;font-size:1.12em!important}' +
+      '.gx-la-f-reem{font-family:"Reem Kufi","Cairo",sans-serif!important;letter-spacing:.01em}' +
+      '.gx-la-f-marhey{font-family:"Marhey","Cairo",cursive!important}' +
+      '.gx-la-f-changa{font-family:"Changa","Cairo",sans-serif!important;font-weight:700!important}' +
+      '.gx-la-f-lateef{font-family:"Lateef","Amiri",serif!important;font-size:1.3em!important;line-height:1.5!important}' +
+      '.gx-la-f-mono{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace!important;font-size:.92em!important;letter-spacing:.02em}' +
+      '.gx-la-sig{font-size:17.5px;font-weight:700;line-height:1.45;color:#fde68a;display:inline-flex;align-items:center;gap:6px;position:relative;padding:3px 6px 6px}' +
+      '.gx-la-sig.u-gold::after{content:"";position:absolute;left:2px;right:2px;bottom:0;height:2.5px;border-radius:999px;background:linear-gradient(90deg,transparent,#fbbf24,#fde68a,transparent)}' +
+      '.gx-la-sig.u-cyan{box-shadow:inset 0 -2.5px 0 0 #38bdf8}' +
       '.gx-la-sig.u-double{border-bottom:3px double #fbbf24}' +
-      '.gx-la-sig.u-dashed{border-bottom:2px dashed #fbbf24}' +
+      '.gx-la-sig.u-dashed{border-bottom:2px dashed #f59e0b}' +
       '.gx-la-sig.u-wave{text-decoration:underline wavy #fbbf24;text-underline-offset:6px}' +
-      '.gx-la-sig.d-glow{text-shadow:0 0 12px rgba(251,191,36,.75),0 0 24px rgba(56,189,248,.45)}' +
-      '.gx-la-sig.d-grad{background:linear-gradient(135deg,#fde68a,#38bdf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}' +
-      '.gx-la-sig.d-badge,.gx-la-sig.u-badge{padding:4px 13px;border-radius:999px;border:1px solid rgba(251,191,36,.55);background:rgba(251,191,36,.12)}' +
-      '.gx-la-sig.d-glass{padding:5px 14px;border-radius:12px;border:1px solid rgba(148,163,184,.35);background:rgba(255,255,255,.08);box-shadow:0 8px 20px -10px rgba(0,0,0,.6)}' +
+      '.gx-la-sig.d-glow{filter:drop-shadow(0 0 8px rgba(251,191,36,.8)) drop-shadow(0 0 16px rgba(56,189,248,.45))}' +
+      '.gx-la-sig.d-grad .gx-la-sig-txt{background:linear-gradient(135deg,#fde68a,#38bdf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}' +
+      '.gx-la-sig.d-badge,.gx-la-sig.u-badge{padding:5px 14px 7px;border-radius:999px;border:1px solid rgba(251,191,36,.6)}' +
+      '.gx-la-sig.d-glass{padding:5px 14px 7px;border-radius:12px;background:rgba(255,255,255,.11);backdrop-filter:blur(6px)}' +
+      '.gx-la-sig.d-crown{padding:5px 14px 7px;outline:1.5px solid #fbbf24;outline-offset:3px;border-radius:10px}' +
       '.gx-la-sig.d-tilt{transform:rotate(-3deg)}' +
-      '.gx-la-sig.d-wings::before{content:"✦";color:#fbbf24;font-size:.85em;-webkit-text-fill-color:#fbbf24}' +
-      '.gx-la-sig.d-crown{padding:4px 14px;border-radius:10px;border:1.5px solid #fbbf24;box-shadow:inset 0 0 12px rgba(251,191,36,.22)}' +
+      '.gx-la-sig.d-wings::before{content:"✦";color:#fbbf24;font-size:.85em}' +
       '.gx-la-sig-sub{font-size:11.5px;font-weight:700;color:#94a3b8;font-style:normal;font-family:"Cairo",sans-serif}' +
       '.gx-apple-em{display:inline-block;width:1.18em;height:1.18em;vertical-align:-0.2em;object-fit:contain;margin:0 1px;-webkit-text-fill-color:initial}' +
       '.gx-la-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(148,163,184,.16);overflow:hidden}' +
@@ -291,7 +301,8 @@
     var sticky = !!data.sticky;
     if (!sticky && safeGet(DISMISS_PREFIX + id) === '1') return;
 
-    var key = id + '|' + String(data.title || '') + '|' + String(data.body || '') + '|' +
+    var key = id + '|' + String(data.title || '') + '|' + String(data.titleFont || '') + '|' +
+      String(data.body || '') + '|' + String(data.bodyFont || '') + '|' +
       String(data.signature || '') + '|' + String(data.sigSub || '') + '|' + String(data.sigIcon || '') + '|' +
       String(data.sigFont || '') + '|' + String(data.sigUnderline || '') + '|' +
       (Array.isArray(data.sigDecor) ? data.sigDecor.join(',') : '') + '|' +
@@ -335,7 +346,8 @@
 
     if (title) {
       var t = document.createElement('span');
-      t.className = 'gx-la-title';
+      var tf = String(data.titleFont || 'cairo');
+      t.className = 'gx-la-title gx-la-f-' + tf;
       var dot = document.createElement('span');
       dot.className = 'gx-la-dot';
       dot.setAttribute('aria-hidden', 'true');
@@ -369,7 +381,8 @@
     var bodyTxt = String(data.body || '').trim();
     if (bodyTxt) {
       var body = document.createElement('div');
-      body.className = 'gx-la-body';
+      var bf = String(data.bodyFont || 'cairo');
+      body.className = 'gx-la-body gx-la-f-' + bf;
       body.textContent = bodyTxt;
       card.appendChild(body);
     }
@@ -440,10 +453,15 @@
         var su = String(data.sigUnderline || 'none');
         var dec = Array.isArray(data.sigDecor) ? data.sigDecor.slice() : [];
         if (su && su !== 'none' && dec.indexOf('u-' + su) === -1) dec.push('u-' + su);
-        sp.className = 'gx-la-sig f-' + sf + (dec.length ? (' ' + dec.join(' ')) : '');
+        sp.className = 'gx-la-sig gx-la-f-' + sf + (dec.length ? (' ' + dec.join(' ')) : '');
         var sIco = String(data.sigIcon || '').trim();
         var wingsEnd = dec.indexOf('d-wings') !== -1 ? ' ✦' : '';
-        appendAppleText(sp, (sIco ? (sIco + ' ') : '') + sig + wingsEnd);
+        if (sIco) appendAppleText(sp, sIco + ' ');
+        var txtSpan = document.createElement('span');
+        txtSpan.className = 'gx-la-sig-txt';
+        appendAppleText(txtSpan, sig);
+        sp.appendChild(txtSpan);
+        if (wingsEnd) sp.appendChild(document.createTextNode(wingsEnd));
         sigBox.appendChild(sp);
         var sSub = String(data.sigSub || '').trim();
         if (sSub) {
