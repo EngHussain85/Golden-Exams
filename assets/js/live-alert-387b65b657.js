@@ -49,6 +49,70 @@
     return !isNaN(ms) && Date.now() >= ms;
   }
 
+  var SUBJ_PREFIXES = {
+    '/behaviors': 'ob-chapters-v1-',
+    '/electronics': 'el-dc-v1-',
+    '/english': 'eng-bank-v1-',
+    '/math1': 'math1-bank-v1-',
+    '/drawing': 'dr-bank-v1-',
+    '/it': 'it-bank-v1-',
+    '/physics': 'phys-bank-v1-'
+  };
+
+  function hasSolvedPrefix(prefix) {
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k || (prefix && k.indexOf(prefix) !== 0)) continue;
+        if (k.indexOf('-submitted-') !== -1 && localStorage.getItem(k) === '1') return true;
+        if (k.indexOf('-answers-') !== -1) {
+          var o = JSON.parse(localStorage.getItem(k) || '{}');
+          if (o && typeof o === 'object' && Object.keys(o).length > 0) return true;
+        }
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function hasPriorActivity() {
+    if (safeGet('gx-first-rel') === '1') return true;
+    return hasSolvedPrefix('');
+  }
+
+  function conditionsMatch(item) {
+    var aud = String(item.audience || 'all').toLowerCase();
+    if (aud === 'returning' && !hasPriorActivity()) return false;
+    if (aud === 'new' && hasPriorActivity()) return false;
+    if (aud === 'solved_any' && !hasSolvedPrefix('')) return false;
+    if (aud === 'not_solved' && hasSolvedPrefix('')) return false;
+    if (aud === 'solved_subject') {
+      var p = (window.location.pathname || '/').replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+      var pref = SUBJ_PREFIXES[p] || '';
+      if (!pref || !hasSolvedPrefix(pref)) return false;
+    }
+
+    var dev = String(item.device || 'all').toLowerCase();
+    if (dev === 'mobile' || dev === 'desktop') {
+      var isMob = /Mobi|Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '') || (window.innerWidth && window.innerWidth <= 820);
+      if (dev === 'mobile' && !isMob) return false;
+      if (dev === 'desktop' && isMob) return false;
+    }
+
+    var app = String(item.appMode || 'all').toLowerCase();
+    if (app === 'pwa' || app === 'browser') {
+      var isPwa = Boolean((window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true);
+      if (app === 'pwa' && !isPwa) return false;
+      if (app === 'browser' && isPwa) return false;
+    }
+
+    var maxS = parseInt(item.maxShows, 10) || 0;
+    if (maxS > 0) {
+      var views = parseInt(safeGet('gx-live-alert-views-' + String(item.id || '').trim()), 10) || 0;
+      if (views >= maxS) return false;
+    }
+    return true;
+  }
+
   function safeUrl(u) {
     var s = String(u || '').trim();
     if (!s) return '';
@@ -389,6 +453,10 @@
     wrap.appendChild(card);
     currentKey = key;
     currentCard = card;
+    if (parseInt(data.maxShows, 10) > 0) {
+      var vKey = 'gx-live-alert-views-' + id;
+      safeSet(vKey, String((parseInt(safeGet(vKey), 10) || 0) + 1));
+    }
     if (isModal) {
       prevOverflow = document.documentElement.style.overflow;
       document.documentElement.style.overflow = 'hidden';
@@ -434,6 +502,7 @@
           if (!item || !item.active || !item.id || (!item.body && !item.image)) continue;
           if (isNotStarted(item.startsAt) || isExpired(item.expiresAt) || !pageMatches(item.pages)) continue;
           if (!item.sticky && safeGet(DISMISS_PREFIX + String(item.id).trim()) === '1') continue;
+          if (!conditionsMatch(item)) continue;
           chosen = item;
           break;
         }
@@ -441,7 +510,12 @@
           removeCurrent();
           return;
         }
-        showAlert(chosen);
+        var dSec = parseInt(chosen.delaySeconds, 10) || 0;
+        if (dSec > 0 && currentKey === null) {
+          setTimeout(function () { showAlert(chosen); }, dSec * 1000);
+        } else {
+          showAlert(chosen);
+        }
       })
       .catch(function () {
         pollDelay = Math.min(MAX_POLL_MS, pollDelay * 2);

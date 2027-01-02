@@ -84,11 +84,24 @@ function sanitizeAlert(raw) {
   const actRaw = String(raw.actionUrl || '').trim().slice(0, 400);
   const actionUrl = (actRaw === '#refresh' || actRaw === '#reload' || actRaw.startsWith('/') || /^https?:\/\//i.test(actRaw)) ? actRaw : '';
   const priority = Math.max(1, Math.min(10, Math.floor(Number(raw.priority) || 5)));
+  const audRaw = String(raw.audience || 'all').toLowerCase();
+  const audience = ['all', 'returning', 'new', 'solved_any', 'solved_subject', 'not_solved'].includes(audRaw) ? audRaw : 'all';
+  const devRaw = String(raw.device || 'all').toLowerCase();
+  const device = ['all', 'mobile', 'desktop'].includes(devRaw) ? devRaw : 'all';
+  const appRaw = String(raw.appMode || 'all').toLowerCase();
+  const appMode = ['all', 'browser', 'pwa'].includes(appRaw) ? appRaw : 'all';
+  const maxShows = Math.max(0, Math.min(20, Math.floor(Number(raw.maxShows) || 0)));
+  const delaySeconds = Math.max(0, Math.min(120, Math.floor(Number(raw.delaySeconds) || 0)));
 
   return {
     id: String(raw.id || ('alert-' + Date.now())).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 80) || ('alert-' + Date.now()),
     active: Boolean(raw.active),
     priority,
+    audience,
+    device,
+    appMode,
+    maxShows,
+    delaySeconds,
     type,
     position,
     backdrop: position === 'modal' ? (raw.backdrop !== false) : Boolean(raw.backdrop),

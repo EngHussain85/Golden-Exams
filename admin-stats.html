@@ -662,6 +662,50 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
             </div>
           </div>
 
+          <div class="la-group">
+            <h3 class="la-group-h">4️⃣ شروط الجمهور الذكية (استهداف دقيق مثل تنبيهاتك السابقة)</h3>
+            <div class="la-form">
+              <div>
+                <label class="flbl" for="laAudience">شريحة الطلاب المستهدفة</label>
+                <select id="laAudience">
+                  <option value="all">👥 كل الطلاب (الجميع)</option>
+                  <option value="returning">🔁 الطلاب القدامى فقط (زاروا المنصة قبل التحديث)</option>
+                  <option value="new">🆕 الطلاب الجدد فقط (أول زيارة للمنصة)</option>
+                  <option value="solved_any">✅ من حلّوا أسئلة في أي مادة من قبل</option>
+                  <option value="solved_subject">📚 من حلّوا في هذه المادة تحديدًا فقط</option>
+                  <option value="not_solved">🌱 من لم يحلّوا أي أسئلة بعد</option>
+                </select>
+                <span class="la-hint">مثال: استهدف من حلّوا في Math 1 فقط عند إضافة فاينل جديد بدون إزعاج الزوار الجدد</span>
+              </div>
+              <div>
+                <label class="flbl" for="laDevice">الجهاز المستهدف</label>
+                <select id="laDevice">
+                  <option value="all">📱💻 الكل (موبايل + كمبيوتر)</option>
+                  <option value="mobile">📱 مستخدمو الموبايل فقط</option>
+                  <option value="desktop">💻 مستخدمو الكمبيوتر فقط</option>
+                </select>
+              </div>
+              <div>
+                <label class="flbl" for="laAppMode">وضع الاستخدام (تطبيق PWA أم متصفح)</label>
+                <select id="laAppMode">
+                  <option value="all">🌐 الكل (متصفح + تطبيق)</option>
+                  <option value="browser">🌍 مستخدمو المتصفح فقط (مثالي لدعوة تثبيت التطبيق)</option>
+                  <option value="pwa">📲 مثبّتو التطبيق (PWA) فقط</option>
+                </select>
+              </div>
+              <div>
+                <label class="flbl" for="laMaxShows">أقصى عدد مرات ظهور للطالب</label>
+                <input id="laMaxShows" type="number" min="0" max="20" value="0">
+                <span class="la-hint">0 = افتراضي (حتى يغلقه) · مثلًا 2 = يظهر مرتين فقط ثم يتوقف تلقائيًا</span>
+              </div>
+              <div class="full">
+                <label class="flbl" for="laDelay">تأخير الظهور بعد فتح الصفحة (بالثواني)</label>
+                <input id="laDelay" type="number" min="0" max="120" value="0">
+                <span class="la-hint">0 = يظهر فورًا · مثلًا 5 = يظهر بهدوء بعد 5 ثوانٍ من فتح الطالب للصفحة</span>
+              </div>
+            </div>
+          </div>
+
           <div style="display:flex;gap:10px;flex-wrap:wrap">
             <button id="laPublishBtn" class="btn primary" type="button" style="flex:1;min-width:200px;padding:12px 16px;font-size:.94rem">🚀 حفظ ونشر الآن (نشط)</button>
             <button id="laSaveDraftBtn" class="btn" type="button" style="padding:12px 14px">💾 حفظ كمسودة متوقفة</button>
@@ -1673,7 +1717,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     $('laEditModeTxt').textContent = '✨ وضع إنشاء تنبيه جديد';
     $('laEditorTabBtn').textContent = '➕ إنشاء تنبيه جديد';
     fillAlertForm({
-      id: genAlertId(), active: true, priority: 5, type: 'info', position: 'modal',
+      id: genAlertId(), active: true, priority: 5, audience: 'all', device: 'all', appMode: 'all', maxShows: 0, delaySeconds: 0,
+      type: 'info', position: 'modal',
       backdrop: true, hideClose: false, sticky: false, autoClose: false, timerSeconds: 0,
       dir: 'rtl', title: '', body: '', signature: 'م/حسين محمد', sigSub: '', sigIcon: '',
       sigFont: 'ruqaa', sigUnderline: 'gold', image: '', actionText: 'تحديث الصفحة الآن',
@@ -1715,6 +1760,11 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       id: $('laId').value.trim() || genAlertId(),
       active: activeFlag,
       priority: Math.max(1, Math.min(10, Number($('laPriority').value) || 5)),
+      audience: $('laAudience').value,
+      device: $('laDevice').value,
+      appMode: $('laAppMode').value,
+      maxShows: Math.max(0, Math.min(20, Number($('laMaxShows').value) || 0)),
+      delaySeconds: Math.max(0, Math.min(120, Number($('laDelay').value) || 0)),
       type: $('laType').value,
       position: $('laPos').value,
       backdrop: $('laBackdrop').checked,
@@ -1743,6 +1793,11 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     if (!cfg) return;
     $('laId').value = cfg.id || genAlertId();
     $('laPriority').value = Number(cfg.priority) || 5;
+    $('laAudience').value = cfg.audience || 'all';
+    $('laDevice').value = cfg.device || 'all';
+    $('laAppMode').value = cfg.appMode || 'all';
+    $('laMaxShows').value = Number(cfg.maxShows) || 0;
+    $('laDelay').value = Number(cfg.delaySeconds) || 0;
     $('laTitle').value = cfg.title || '';
     $('laBody').value = cfg.body || '';
     $('laSig').value = cfg.signature || '';
@@ -1845,6 +1900,14 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
         '📍 ' + (posMap[a.position] || a.position),
         '📄 ' + (Array.isArray(a.pages) && a.pages.indexOf('*') === -1 ? a.pages.join(' ، ') : 'كل المنصة')
       ];
+      var audMap = { returning: '🔁 القدامى فقط', new: '🆕 الجدد فقط', solved_any: '✅ من حلّوا سابقًا', solved_subject: '📚 من حلّوا بهذه المادة', not_solved: '🌱 لم يحلّوا بعد' };
+      var devMap = { mobile: '📱 موبايل فقط', desktop: '💻 كمبيوتر فقط' };
+      var appMap = { browser: '🌍 متصفح فقط', pwa: '📲 PWA فقط' };
+      if (a.audience && a.audience !== 'all' && audMap[a.audience]) chips.push(audMap[a.audience]);
+      if (a.device && a.device !== 'all' && devMap[a.device]) chips.push(devMap[a.device]);
+      if (a.appMode && a.appMode !== 'all' && appMap[a.appMode]) chips.push(appMap[a.appMode]);
+      if (a.maxShows > 0) chips.push('🔢 حد الظهور: ' + a.maxShows + ' مرات');
+      if (a.delaySeconds > 0) chips.push('⏳ تأخير: ' + a.delaySeconds + 'ث');
       if (a.hideClose) chips.push('🔒 إجباري');
       if (a.backdrop) chips.push('🌑 تعتيم');
       if (a.sticky) chips.push('📌 كل زيارة');
