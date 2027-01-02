@@ -131,8 +131,18 @@
         'background:var(--la-accent);color:#0b1020;font-size:12.5px;font-weight:800;text-decoration:none;' +
         'transition:filter .15s,transform .15s}' +
       '.gx-la-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}' +
-      '.gx-la-sig{font-family:"Aref Ruqaa","Amiri","Traditional Arabic","Segoe Print",cursive;font-size:16px;' +
-        'font-weight:700;font-style:italic;line-height:1.3;color:#fde68a;transform:rotate(-2deg);display:inline-block}' +
+      '.gx-la-sig-box{display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;margin-inline-start:auto}' +
+      '.gx-la-sig{font-family:"Aref Ruqaa","Amiri","Traditional Arabic","Segoe Print",cursive;font-size:17px;' +
+        'font-weight:700;font-style:italic;line-height:1.35;color:#fde68a;transform:rotate(-2deg);display:inline-flex;align-items:center;gap:6px;position:relative;padding-bottom:3px}' +
+      '.gx-la-sig.f-amiri{font-family:"Amiri","Traditional Arabic",Georgia,serif;font-style:normal;transform:none;font-size:18px}' +
+      '.gx-la-sig.f-cairo{font-family:"Cairo","Tajawal",sans-serif;font-weight:800;font-style:normal;transform:none;font-size:15.5px}' +
+      '.gx-la-sig.f-mono{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-style:normal;transform:none;font-size:14.5px;letter-spacing:.02em}' +
+      '.gx-la-sig.f-hand{font-family:"Segoe Print","Brush Script MT","Aref Ruqaa",cursive;font-size:18px;transform:rotate(-3deg)}' +
+      '.gx-la-sig.u-gold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#fbbf24,#fde68a,transparent)}' +
+      '.gx-la-sig.u-double{border-bottom:3px double #fbbf24}' +
+      '.gx-la-sig.u-wave{text-decoration:underline wavy #fbbf24;text-underline-offset:5px}' +
+      '.gx-la-sig.u-badge{padding:3px 12px;border-radius:999px;border:1px solid rgba(251,191,36,.48);background:rgba(251,191,36,.12);transform:none}' +
+      '.gx-la-sig-sub{font-size:11.5px;font-weight:700;color:#94a3b8;font-style:normal;font-family:"Cairo",sans-serif}' +
       '.gx-la-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(148,163,184,.16);overflow:hidden}' +
       '.gx-la-bar i{display:block;height:100%;width:100%;transform-origin:right center;' +
         'background:linear-gradient(90deg,var(--la-accent),var(--la-accent-2))}' +
@@ -194,7 +204,8 @@
     if (!sticky && safeGet(DISMISS_PREFIX + id) === '1') return;
 
     var key = id + '|' + String(data.title || '') + '|' + String(data.body || '') + '|' +
-      String(data.signature || '') + '|' + String(data.type || '') + '|' +
+      String(data.signature || '') + '|' + String(data.sigSub || '') + '|' + String(data.sigIcon || '') + '|' +
+      String(data.sigFont || '') + '|' + String(data.sigUnderline || '') + '|' + String(data.type || '') + '|' +
       String(data.actionUrl || '') + '|' + String(data.position || '') + '|' +
       String(data.hideClose || '') + '|' + String((data.image || '').length);
     if (currentKey === key) return;
@@ -302,10 +313,23 @@
         foot.appendChild(link);
       }
       if (sig) {
+        var sigBox = document.createElement('span');
+        sigBox.className = 'gx-la-sig-box';
         var sp = document.createElement('span');
-        sp.className = 'gx-la-sig';
-        sp.textContent = sig;
-        foot.appendChild(sp);
+        var sf = String(data.sigFont || 'ruqaa');
+        var su = String(data.sigUnderline || 'none');
+        sp.className = 'gx-la-sig f-' + sf + (su && su !== 'none' ? (' u-' + su) : '');
+        var sIco = String(data.sigIcon || '').trim();
+        sp.textContent = (sIco ? (sIco + ' ') : '') + sig;
+        sigBox.appendChild(sp);
+        var sSub = String(data.sigSub || '').trim();
+        if (sSub) {
+          var subEl = document.createElement('span');
+          subEl.className = 'gx-la-sig-sub';
+          subEl.textContent = sSub;
+          sigBox.appendChild(subEl);
+        }
+        foot.appendChild(sigBox);
       }
       card.appendChild(foot);
     }

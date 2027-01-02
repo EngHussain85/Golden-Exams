@@ -80,6 +80,11 @@ function sanitizeAlert(raw) {
   const actRaw = String(raw.actionUrl || '').trim().slice(0, 400);
   const actionUrl = (actRaw === '#refresh' || actRaw === '#reload' || actRaw.startsWith('/') || /^https?:\/\//i.test(actRaw)) ? actRaw : '';
 
+  const sigFontRaw = String(raw.sigFont || 'ruqaa').toLowerCase();
+  const sigFont = ['ruqaa', 'amiri', 'cairo', 'mono', 'hand'].includes(sigFontRaw) ? sigFontRaw : 'ruqaa';
+  const sigLineRaw = String(raw.sigUnderline || 'none').toLowerCase();
+  const sigUnderline = ['none', 'gold', 'double', 'wave', 'badge'].includes(sigLineRaw) ? sigLineRaw : 'none';
+
   return {
     id: String(raw.id || ('alert-' + Date.now())).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 80) || ('alert-' + Date.now()),
     active: Boolean(raw.active),
@@ -91,6 +96,10 @@ function sanitizeAlert(raw) {
     title: String(raw.title || '').trim().slice(0, 160),
     body: String(raw.body || '').trim().slice(0, 2000),
     signature: String(raw.signature || '').trim().slice(0, 100),
+    sigSub: String(raw.sigSub || '').trim().slice(0, 100),
+    sigIcon: String(raw.sigIcon || '').trim().slice(0, 12),
+    sigFont,
+    sigUnderline,
     image: sanitizeImage(raw.image),
     actionText: String(raw.actionText || '').trim().slice(0, 80),
     actionUrl,
