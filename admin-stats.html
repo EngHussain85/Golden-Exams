@@ -240,6 +240,7 @@ html.light-mode #liveAlertStudio select option{background:#ffffff;color:#0f172a}
 .la-prev-sig.d-wings::before{content:"✦";color:#fbbf24;font-size:.85em;-webkit-text-fill-color:#fbbf24}
 .la-prev-sig.d-crown{padding:4px 14px;border-radius:10px;border:1.5px solid #fbbf24;box-shadow:inset 0 0 12px rgba(251,191,36,.22)}
 .la-prev-sig-sub{font-size:.74rem;color:#94a3b8;font-weight:700}
+.gx-apple-em{display:inline-block;width:1.18em;height:1.18em;vertical-align:-0.2em;object-fit:contain;margin:0 1px;-webkit-text-fill-color:initial}
 .la-decor-grid{display:flex;flex-wrap:wrap;gap:6px}
 .la-dchip{padding:5px 11px;border-radius:999px;border:1px solid var(--card-b);background:rgba(148,163,184,.08);color:var(--txt);font-size:.77rem;font-weight:700;cursor:pointer;transition:all .16s;user-select:none}
 .la-dchip:hover{border-color:var(--card-hb);transform:translateY(-1px)}
@@ -1912,6 +1913,16 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     renderAlertPreview();
   }
 
+  function appleEmojiHtml(raw) {
+    var safe = esc(raw);
+    try {
+      return safe.replace(/(\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic})*)/gu, function (em) {
+        var cps = Array.from(em).map(function (ch) { return ch.codePointAt(0).toString(16); }).join('-');
+        return '<img class="gx-apple-em" src="https://cdn.jsdelivr.net/npm/emoji-datasource-apple@15.1.2/img/apple/64/' + cps + '.png" alt="' + em + '" onerror="if(!this._t&&this.src.indexOf(\'-fe0f\')!==-1){this._t=1;this.src=this.src.replace(/-fe0f/g,\'\');}else{this.replaceWith(this.alt);}">';
+      });
+    } catch (e) { return safe; }
+  }
+
   function renderAlertPreview() {
     if ($('laCharCnt')) $('laCharCnt').textContent = ($('laBody').value || '').length + ' / 2000';
     var cfg = collectAlertForm(true);
@@ -1924,7 +1935,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     var decCls = Array.isArray(cfg.sigDecor) ? cfg.sigDecor.join(' ') : '';
     var wingsEnd = Array.isArray(cfg.sigDecor) && cfg.sigDecor.indexOf('d-wings') !== -1 ? ' ✦' : '';
     var footSig = cfg.signature
-      ? ('<span class="la-prev-sig-box"><span class="la-prev-sig f-' + esc(cfg.sigFont || 'ruqaa') + (decCls ? (' ' + esc(decCls)) : '') + '">' + esc((cfg.sigIcon ? (cfg.sigIcon + ' ') : '') + cfg.signature + wingsEnd) + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + esc(cfg.sigSub) + '</span>') : '') + '</span>')
+      ? ('<span class="la-prev-sig-box"><span class="la-prev-sig f-' + esc(cfg.sigFont || 'ruqaa') + (decCls ? (' ' + esc(decCls)) : '') + '">' + appleEmojiHtml((cfg.sigIcon ? (cfg.sigIcon + ' ') : '') + cfg.signature + wingsEnd) + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + appleEmojiHtml(cfg.sigSub) + '</span>') : '') + '</span>')
       : '';
     var footHtml = (footBtn || footSig) ? ('<div class="la-prev-foot">' + footBtn + footSig + '</div>') : '';
     var thCls = cfg.cardTheme && cfg.cardTheme !== 'default' ? (' th-' + esc(cfg.cardTheme)) : '';
