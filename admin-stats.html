@@ -1138,8 +1138,11 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
 
   <section class="panel" data-sec="audience">
     <div class="p-head">
-      <h2>🏅 إنجازات وأرقام المنصة القياسية (Milestones)</h2>
-      <span class="p-sub">تُفتح تلقائيًا مع نمو المنصة</span>
+      <div>
+        <h2>🏅 إنجازات وأرقام المنصة القياسية (10 مستويات تلقائية)</h2>
+        <div class="p-sub">مُعايرة على جدول الامتحانات حتى 1/13 · يتفتح المستوى التالي تلقائيًا فور تحقيق الهدف — اضغط على أي مسار لعرض السلم الكامل</div>
+      </div>
+      <span id="seasonRankBadge" class="badge b-good">👑 المستوى العام</span>
     </div>
     <div id="achGrid" class="ach-grid"></div>
   </section>
@@ -2051,23 +2054,149 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     }).join('');
   }
 
-  function renderMilestones() {
+  var MILESTONE_RANKS = [
+    'الانطلاقة', 'الشرارة', 'الصعود', 'الزخم', 'التأثير',
+    'الهيمنة', 'القمة', 'الأسطورة', 'الإمبراطورية', 'تاج الدفعة 👑'
+  ];
+
+  function getMilestoneTracks() {
     var ov = state.data.overview, ins = state.data.insights || {};
-    var items = [
-      { title: '🎯 هدف 10,000 زيارة', cur: ov.totalVisits, goal: 10000, unit: 'زيارة' },
-      { title: '🧠 هدف 1,000 سؤال محلول', cur: ov.totalAnswers, goal: 1000, unit: 'سؤال' },
-      { title: '👥 هدف 500 مستخدم D1', cur: ov.trackedUniqueUsers, goal: 500, unit: 'طالب' },
-      { title: '📲 هدف 50 تثبيت PWA', cur: ins.pwaUsers || 0, goal: 50, unit: 'تثبيت' }
+    return [
+      {
+        id: 'visits',
+        title: '🌐 إجمالي الزيارات',
+        unit: 'زيارة',
+        cur: ov.totalVisits || 0,
+        levels: [
+          { goal: 500, tag: 'انطلاقة OB (12/24)' },
+          { goal: 1500, tag: 'بداية الانتشار' },
+          { goal: 3500, tag: 'موجة Electronics (12/29)' },
+          { goal: 6000, tag: 'موجة English 1 (12/31)' },
+          { goal: 8500, tag: 'حاجز 8.5K (محقق قبل Math 1)' },
+          { goal: 11500, tag: 'ذروة Math 1 (1/4)' },
+          { goal: 14000, tag: 'بعد الرسم باليد (1/5)' },
+          { goal: 17500, tag: 'ذروة IT Fundamentals (1/9)' },
+          { goal: 21000, tag: 'ذروة Physics 1 (1/13)' },
+          { goal: 25000, tag: 'تاج الموسم الأقصى 👑' }
+        ]
+      },
+      {
+        id: 'answers',
+        title: '🧠 الأسئلة المحلولة',
+        unit: 'سؤال',
+        cur: ov.totalAnswers || 0,
+        levels: [
+          { goal: 100, tag: 'أول 100 إجابة' },
+          { goal: 500, tag: 'نصف ألف إجابة' },
+          { goal: 1500, tag: 'تفاعل نشط' },
+          { goal: 3500, tag: 'زخم المراجعة' },
+          { goal: 7000, tag: 'موجة Backfill + Math 1' },
+          { goal: 12000, tag: 'بعد Math 1 والرسم' },
+          { goal: 20000, tag: '20 ألف سؤال محلول' },
+          { goal: 30000, tag: 'موجة IT (1/9)' },
+          { goal: 40000, tag: 'موجة Physics 1 (1/13)' },
+          { goal: 50000, tag: 'نصف مئة ألف سؤال 👑' }
+        ]
+      },
+      {
+        id: 'users',
+        title: '👥 المستخدمون الفريدون (D1)',
+        unit: 'طالب',
+        cur: ov.trackedUniqueUsers || 0,
+        levels: [
+          { goal: 25, tag: 'أول 25 جهازًا' },
+          { goal: 75, tag: 'دفعة أولى نشطة' },
+          { goal: 150, tag: 'توسّع سريع' },
+          { goal: 300, tag: 'نصف الدفعة تقريبًا' },
+          { goal: 500, tag: 'حاجز 500 طالب فريد' },
+          { goal: 700, tag: 'ذروة Math 1 (1/4)' },
+          { goal: 900, tag: 'ما يقرب من 1K جهاز' },
+          { goal: 1100, tag: 'تخطي حاجز الألف (IT)' },
+          { goal: 1300, tag: 'انتشار عبر الكليات' },
+          { goal: 1500, tag: '1,500 جهاز فريد 👑' }
+        ]
+      },
+      {
+        id: 'pwa',
+        title: '📲 تثبيتات التطبيق (PWA)',
+        unit: 'تثبيت',
+        cur: ins.pwaUsers || 0,
+        levels: [
+          { goal: 5, tag: 'أول 5 مثبّتين' },
+          { goal: 15, tag: 'بداية التثبيت' },
+          { goal: 30, tag: 'جمهور مخلص' },
+          { goal: 50, tag: '50 تطبيقًا مثبّتًا' },
+          { goal: 75, tag: 'انتشار PWA' },
+          { goal: 100, tag: 'نادي المئة تطبيق' },
+          { goal: 130, tag: 'نمو مستمر' },
+          { goal: 165, tag: 'ولاء مرتفع' },
+          { goal: 200, tag: '200 تطبيق على الموبايل' },
+          { goal: 250, tag: 'إنجاز PWA الأقصى 👑' }
+        ]
+      }
     ];
-    $('achGrid').innerHTML = items.map(function (a) {
-      var pct = Math.min(100, Math.round((a.cur / a.goal) * 100));
-      var ok = a.cur >= a.goal;
-      return '<div class="ach ' + (ok ? 'unlocked' : '') + '">' +
-        '<div class="ach-head"><span>' + a.title + '</span><span class="badge ' + (ok ? 'b-good' : 'b-info') + '">' + (ok ? 'مكتمل ✓' : pct + '%') + '</span></div>' +
-        '<div class="ach-sub">' + fmt(a.cur) + ' / ' + fmt(a.goal) + ' ' + a.unit + '</div>' +
-        '<div class="hbar-track"><div class="hbar-fill" style="width:' + Math.max(pct, a.cur > 0 ? 4 : 0) + '%"></div></div>' +
+  }
+
+  function openMilestoneModal(trackId) {
+    var tracks = getMilestoneTracks();
+    var tr = tracks.find(function (t) { return t.id === trackId; });
+    if (!tr) return;
+    $('dmTitle').innerHTML = tr.title + ' — سلم الـ 10 مستويات الكامل';
+    var completed = 0;
+    tr.levels.forEach(function (lv) { if (tr.cur >= lv.goal) completed++; });
+    var rows = tr.levels.map(function (lv, i) {
+      var done = tr.cur >= lv.goal;
+      var isNext = !done && i === completed;
+      var prevGoal = i === 0 ? 0 : tr.levels[i - 1].goal;
+      var pct = done ? 100 : (isNext ? Math.min(99, Math.max(2, Math.round(((tr.cur - prevGoal) / Math.max(1, lv.goal - prevGoal)) * 100))) : 0);
+      var statusBadge = done
+        ? '<span class="badge b-good">✅ محقق</span>'
+        : (isNext ? '<span class="badge b-warn">🔥 المستوى الحالي (' + pct + '%)</span>' : '<span class="badge b-info">🔒 قادم</span>');
+      return '<tr style="' + (isNext ? 'background:rgba(240,204,114,.08)' : '') + '">' +
+        '<td class="num"><strong>Lv.' + (i + 1) + '</strong></td>' +
+        '<td><strong>' + esc(MILESTONE_RANKS[i]) + '</strong><div style="font-size:.76rem;color:var(--muted)">' + esc(lv.tag) + '</div></td>' +
+        '<td class="num c-gold"><strong>' + fmt(lv.goal) + '</strong> ' + tr.unit + '</td>' +
+        '<td class="num">' + (done ? '—' : ('متبقي ' + fmt(Math.max(0, lv.goal - tr.cur)))) + '</td>' +
+        '<td class="num">' + statusBadge + '</td>' +
+      '</tr>';
+    }).join('');
+    $('dmBody').innerHTML =
+      '<div class="dm-stats-row">' +
+        '<div class="dm-mini"><strong class="c-gold">Lv.' + completed + ' / 10</strong><span>المستوى المحقق حاليًا</span></div>' +
+        '<div class="dm-mini"><strong class="c-cyan">' + fmt(tr.cur) + ' ' + tr.unit + '</strong><span>الرصيد الفعلي الآن</span></div>' +
+        '<div class="dm-mini"><strong class="c-green">' + (completed < 10 ? fmt(tr.levels[completed].goal) : 'مكتمل 👑') + '</strong><span>الهدف التالي</span></div>' +
+      '</div>' +
+      '<div class="tbl-wrap"><table><thead><tr><th class="num">المستوى</th><th>الرتبة والمرحلة</th><th class="num">الهدف</th><th class="num">المتبقي</th><th class="num">الحالة</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    $('detailModal').hidden = false;
+  }
+
+  function renderMilestones() {
+    var tracks = getMilestoneTracks();
+    var totalUnlocked = 0;
+    $('achGrid').innerHTML = tracks.map(function (tr) {
+      var lvDone = 0;
+      for (var i = 0; i < tr.levels.length; i++) {
+        if (tr.cur >= tr.levels[i].goal) lvDone++;
+        else break;
+      }
+      totalUnlocked += lvDone;
+      var maxed = lvDone >= 10;
+      var nextIdx = maxed ? 9 : lvDone;
+      var nextLv = tr.levels[nextIdx];
+      var prevGoal = nextIdx === 0 ? 0 : tr.levels[nextIdx - 1].goal;
+      var pct = maxed ? 100 : Math.min(99, Math.max(0, Math.round(((tr.cur - prevGoal) / Math.max(1, nextLv.goal - prevGoal)) * 100)));
+      var rem = Math.max(0, nextLv.goal - tr.cur);
+      return '<div class="ach ' + (lvDone > 0 ? 'unlocked' : '') + '" data-ms-track="' + tr.id + '" style="cursor:pointer" title="اضغط لعرض الـ 10 مستويات">' +
+        '<div class="ach-head"><span>' + tr.title + '</span><span class="badge ' + (maxed ? 'b-good' : 'b-warn') + '">Lv.' + lvDone + '/10 · ' + (maxed ? '👑 مكتمل' : esc(MILESTONE_RANKS[nextIdx])) + '</span></div>' +
+        '<div class="ach-sub" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span>الحالي: <strong class="c-gold">' + fmt(tr.cur) + '</strong> / ' + fmt(nextLv.goal) + ' ' + tr.unit + '</span><span>' + (maxed ? 'تم تحقيق جميع المستويات!' : ('متبقي ' + fmt(rem) + ' لـ Lv.' + (lvDone + 1))) + '</span></div>' +
+        '<div style="font-size:.74rem;color:var(--muted);margin-bottom:5px">🎯 ' + esc(nextLv.tag) + ' · <span class="c-cyan">اضغط لعرض الـ 10 مستويات ↗</span></div>' +
+        '<div class="hbar-track"><div class="hbar-fill" style="width:' + Math.max(pct, tr.cur > 0 ? 4 : 0) + '%"></div></div>' +
       '</div>';
     }).join('');
+    var avgLv = (totalUnlocked / 4).toFixed(1);
+    var rankIdx = Math.min(9, Math.max(0, Math.floor(totalUnlocked / 4)));
+    var rb = $('seasonRankBadge');
+    if (rb) rb.textContent = '👑 الرتبة العامة: Lv.' + avgLv + '/10 (' + totalUnlocked + '/40 إنجاز مفتوح · ' + MILESTONE_RANKS[rankIdx] + ')';
   }
 
   function donutCard(title, aLbl, aVal, aCol, bLbl, bVal, bCol) {
@@ -2119,6 +2248,12 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     loadDashboard(false);
   });
 
+  if ($('achGrid')) {
+    $('achGrid').addEventListener('click', function (e) {
+      var card = e.target.closest('[data-ms-track]');
+      if (card) openMilestoneModal(card.getAttribute('data-ms-track'));
+    });
+  }
   if ($('kpiGrid')) {
     $('kpiGrid').addEventListener('click', function (e) {
       var card = e.target.closest('.kpi[data-kpi]');
