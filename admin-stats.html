@@ -482,6 +482,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       <div id="laEditModeBanner" class="la-active-card" style="padding:11px 15px;margin-bottom:14px;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap">
         <strong id="laEditModeTxt" style="color:var(--txt)">✨ وضع إنشاء تنبيه جديد</strong>
         <div class="tb-actions">
+          <button id="laEditorToggleBtn" class="btn" type="button" hidden style="padding:5px 11px;font-size:.8rem">⏸️ إيقاف التنبيه</button>
           <button id="laResetNewBtn" class="btn" type="button" style="padding:5px 11px;font-size:.8rem">➕ تفريغ لإنشاء جديد</button>
           <button id="laBackListBtn" class="btn" type="button" style="padding:5px 11px;font-size:.8rem">↩️ رجوع لقائمة التنبيهات</button>
         </div>
@@ -1805,8 +1806,21 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     });
   }
 
+  var laEditingActive = true;
+  function syncEditorToggleBtn() {
+    var b = $('laEditorToggleBtn');
+    if (!b) return;
+    if (!laEditingRowKey) { b.hidden = true; return; }
+    b.hidden = false;
+    b.textContent = laEditingActive ? '⏸️ إيقاف التنبيه الآن' : '▶️ تشغيل التنبيه الآن';
+    b.classList.toggle('danger', laEditingActive);
+    b.classList.toggle('primary', !laEditingActive);
+  }
+
   function resetEditorForNew() {
     laEditingRowKey = null;
+    laEditingActive = true;
+    syncEditorToggleBtn();
     $('laEditModeTxt').textContent = '✨ وضع إنشاء تنبيه جديد';
     $('laEditorTabBtn').textContent = '➕ إنشاء تنبيه جديد';
     fillAlertForm({
@@ -2101,6 +2115,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     try {
       await apiAlertPost(cfg);
       laEditingRowKey = cfg.id;
+      laEditingActive = activeFlag;
+      syncEditorToggleBtn();
       $('laEditModeTxt').textContent = '✏️ وضع تعديل تنبيه حالي (#' + cfg.id + ')';
       $('laStatusMsg').textContent = activeFlag ? '✅ تم النشر بنجاح! التنبيه نشط الآن ويظهر للطلاب.' : '💾 تم الحفظ كمسودة متوقفة في قائمة التنبيهات.';
       $('laStatusMsg').style.color = 'var(--green)';
@@ -2123,6 +2139,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       await apiAlertPost({ action: 'toggle', rowKey: key, active: !item.active }).catch(function () {});
     } else if (act === 'edit') {
       laEditingRowKey = key;
+      laEditingActive = !!item.active;
+      syncEditorToggleBtn();
       $('laEditModeTxt').textContent = '✏️ وضع تعديل تنبيه حالي (#' + item.id + ')';
       $('laEditorTabBtn').textContent = '✏️ تعديل التنبيه';
       fillAlertForm(item);
@@ -2154,6 +2172,20 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     renderAlertsList();
   });
   $('laNewAlertBtn').addEventListener('click', function () { resetEditorForNew(); switchLaSubTab('editor'); });
+  $('laEditorToggleBtn').addEventListener('click', async function () {
+    if (!laEditingRowKey) return;
+    var nextState = !laEditingActive;
+    $('laEditorToggleBtn').disabled = true;
+    try {
+      await apiAlertPost({ action: 'toggle', rowKey: laEditingRowKey, active: nextState });
+      laEditingActive = nextState;
+      syncEditorToggleBtn();
+      $('laStatusMsg').textContent = nextState ? '▶️ تم تشغيل التنبيه بنجاح!' : '⏸️ تم إيقاف التنبيه مؤقتًا.';
+      $('laStatusMsg').style.color = nextState ? 'var(--green)' : 'var(--amber)';
+    } catch (e) {} finally {
+      $('laEditorToggleBtn').disabled = false;
+    }
+  });
   $('laResetNewBtn').addEventListener('click', resetEditorForNew);
   $('laBackListBtn').addEventListener('click', function () { switchLaSubTab('list'); });
   $('laStopAllBtn').addEventListener('click', async function () {
