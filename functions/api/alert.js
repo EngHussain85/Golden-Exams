@@ -96,7 +96,7 @@ function sanitizeAlert(raw) {
     ? raw.pages.map(p => String(p || '').trim()).filter(Boolean).slice(0, 20)
     : ['*'];
   const actRaw = String(raw.actionUrl || '').trim().slice(0, 400);
-  const actionUrl = (actRaw === '#refresh' || actRaw === '#reload' || actRaw.startsWith('/') || /^https?:\/\//i.test(actRaw)) ? actRaw : '';
+  const actionUrl = (actRaw === '#refresh' || actRaw === '#reload' || actRaw === '#close' || actRaw.startsWith('/') || /^https?:\/\//i.test(actRaw)) ? actRaw : '';
   const priority = Math.max(1, Math.min(10, Math.floor(Number(raw.priority) || 5)));
   const audRaw = String(raw.audience || 'all').toLowerCase();
   const audience = ['all', 'returning', 'new', 'solved_any', 'solved_subject', 'not_solved'].includes(audRaw) ? audRaw : 'all';

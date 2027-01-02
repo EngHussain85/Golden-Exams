@@ -683,6 +683,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                 <label class="flbl" for="laActionMode">الزر داخل التنبيه</label>
                 <select id="laActionMode">
                   <option value="refresh">🔄 زر تحديث الصفحة الآن (Refresh)</option>
+                  <option value="close">✅ زر إغلاق التنبيه فقط (Close)</option>
                   <option value="none">بدون زر إجرائي</option>
                   <option value="custom">🔗 زر يفتح رابطًا مخصصًا</option>
                 </select>
@@ -1855,7 +1856,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
 
   function collectAlertForm(activeFlag) {
     var actMode = $('laActionMode').value;
-    var actUrl = actMode === 'refresh' ? '#refresh' : (actMode === 'custom' ? $('laActionUrl').value.trim() : '');
+    var actUrl = actMode === 'refresh' ? '#refresh' : (actMode === 'close' ? '#close' : (actMode === 'custom' ? $('laActionUrl').value.trim() : ''));
     var actText = actMode === 'none' ? '' : $('laActionText').value.trim();
     return {
       action: 'save',
@@ -1931,6 +1932,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       $('laActionMode').value = 'none'; $('laActionText').value = ''; $('laActionUrl').value = '';
     } else if (cfg.actionUrl === '#refresh' || cfg.actionUrl === '#reload') {
       $('laActionMode').value = 'refresh'; $('laActionText').value = cfg.actionText || 'تحديث الصفحة الآن'; $('laActionUrl').value = '';
+    } else if (cfg.actionUrl === '#close') {
+      $('laActionMode').value = 'close'; $('laActionText').value = cfg.actionText || 'حسنًا، إغلاق التنبيه'; $('laActionUrl').value = '';
     } else {
       $('laActionMode').value = 'custom'; $('laActionText').value = cfg.actionText || 'افتح الرابط'; $('laActionUrl').value = cfg.actionUrl || '';
     }
@@ -2222,7 +2225,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
 
   $('laActionMode').addEventListener('change', function () {
     $('laCustomUrlWrap').hidden = this.value !== 'custom';
-    if (this.value === 'refresh' && !$('laActionText').value) $('laActionText').value = 'تحديث الصفحة الآن';
+    if (this.value === 'refresh') $('laActionText').value = 'تحديث الصفحة الآن';
+    else if (this.value === 'close') $('laActionText').value = 'حسنًا، إغلاق التنبيه';
     renderAlertPreview();
   });
 

@@ -390,7 +390,8 @@
     var sig = String(data.signature || '').trim();
     var actRaw = String(data.actionUrl || '').trim();
     var isReloadAct = actRaw === '#refresh' || actRaw === '#reload';
-    var actUrl = isReloadAct ? '#refresh' : safeUrl(actRaw);
+    var isCloseAct = actRaw === '#close';
+    var actUrl = isReloadAct ? '#refresh' : (isCloseAct ? '#close' : safeUrl(actRaw));
     var actText = String(data.actionText || '').trim();
     if (sig || (actUrl && actText)) {
       var foot = document.createElement('div');
@@ -405,6 +406,11 @@
             ev.preventDefault();
             if (!sticky) safeSet(DISMISS_PREFIX + id, '1');
             window.location.reload();
+          });
+        } else if (isCloseAct) {
+          link.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            dismissCard();
           });
         } else {
           if (/^https?:\/\//i.test(actUrl)) {
