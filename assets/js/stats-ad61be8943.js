@@ -3,16 +3,18 @@
   'use strict';
 
   var ENDPOINT = '/api/stats';
-  var HEARTBEAT_MS = 240000;      // 4m when active (~98% fewer Function requests — handles 200+ concurrent students!)
+  var HEARTBEAT_MS = 180000;      // 3m when active (balanced accuracy + handles 250-300+ concurrent students!)
   var IDLE_HEARTBEAT_MS = 600000; // 10m when idle > 5m
   var IDLE_AFTER_MS = 300000;     // 5m without interaction
-  var MIN_WAKE_GAP_MS = 180000;   // 3m cooldown on tab switch wake-up
+  var MIN_WAKE_GAP_MS = 120000;   // 2m cooldown on tab switch wake-up
   var TIMEOUT_MS = 6000;
   var inFlight = false;
   var timerId = null;
   var lastPingAt = 0;
   var lastInteractionAt = Date.now();
   var pendingClicks = {};
+  var pendingFlags = [];
+  var pendingPerf = null;
 
   var SUBJ_AR = {
     behaviors: 'الـ <bdi>OB</bdi>',
@@ -360,15 +362,15 @@
       var bKey = SUBJECT + '::' + kid;
       if (!instantQueue[bKey]) instantQueue[bKey] = { subject: SUBJECT, kid: String(kid), title: String(title || ''), items: [] };
       instantQueue[bKey].items.push({ i: Number(qi), ok: !!ok });
-      if (instantQueue[bKey].items.length >= 30) {
+      if (instantQueue[bKey].items.length >= 20) {
         flushInstantQueue();
       } else if (!instantTimer) {
-        instantTimer = setTimeout(flushInstantQueue, 180000);
+        instantTimer = setTimeout(flushInstantQueue, 120000);
       }
     },
     trackFlag: function (kid, qi) {
       if (IS_HOME || !kid) return;
-      sendEvent({ event: 'flag', subject: SUBJECT, kid: String(kid), qIdx: Number(qi) });
+      if (pendingFlags.length < 30) pendingFlags.push({ kid: String(kid), qIdx: Number(qi) });
     },
     trackClick: function (feature) {
       if (!feature) return;
@@ -378,11 +380,14 @@
   };
 
   function flushPendingClicksBeacon() {
-    var keys = Object.keys(pendingClicks);
-    if (!keys.length) return;
-    var batch = pendingClicks;
+    var hasClicks = Object.keys(pendingClicks).length > 0;
+    var hasFlags = pendingFlags.length > 0;
+    if (!hasClicks && !hasFlags) return;
+    var batch = hasClicks ? pendingClicks : null;
+    var flBatch = hasFlags ? pendingFlags.slice(0, 20) : null;
     pendingClicks = {};
-    sendEvent({ event: 'click_batch', subject: SUBJECT, clicks: batch });
+    pendingFlags = [];
+    sendEvent({ event: 'click_batch', subject: SUBJECT, clicks: batch, flags: flBatch });
   }
 
   function bindClickTracking() {
@@ -632,11 +637,11 @@
     });
   }
 
-  // Real Page Speed Telemetry
+  // Real Page Speed Telemetry (piggybacked onto next ping — zero extra Function requests!)
   function initPerfTelemetry() {
     var pk = 'gx-perf-sent-' + SUBJECT;
     if (safeGet(sessionStorage, pk) === '1') return;
-    function sendPerf() {
+    function capturePerf() {
       try {
         if (safeGet(sessionStorage, pk) === '1') return;
         var nav = performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
@@ -650,12 +655,12 @@
         }
         if (loadMs > 0 && loadMs < 60000) {
           safeSet(sessionStorage, pk, '1');
-          sendEvent({ event: 'perf', subject: SUBJECT, device: detectDevice(), loadMs: loadMs, domMs: domMs });
+          pendingPerf = { loadMs: loadMs, domMs: domMs };
         }
       } catch (e) {}
     }
-    if (document.readyState === 'complete') setTimeout(sendPerf, 300);
-    else window.addEventListener('load', function () { setTimeout(sendPerf, 300); }, { once: true });
+    if (document.readyState === 'complete') setTimeout(capturePerf, 300);
+    else window.addEventListener('load', function () { setTimeout(capturePerf, 300); }, { once: true });
   }
 
   // Profile Enrichment Backfill v2 (first_visit_at + historical Exam vs Instant + timer usage — zero double-counting)
@@ -741,6 +746,13 @@
       clicksToSend = pendingClicks;
       pendingClicks = {};
     }
+    var flagsToSend = null;
+    if (pendingFlags.length) {
+      flagsToSend = pendingFlags.slice(0, 15);
+      pendingFlags = pendingFlags.slice(15);
+    }
+    var perfToSend = pendingPerf;
+    pendingPerf = null;
 
     var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
     var tid = ctrl ? setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, TIMEOUT_MS) : null;
@@ -768,7 +780,9 @@
         offlineReady: detectOfflineReady(),
         lastSubject: last.lastSubject || (IS_HOME ? '' : SUBJECT),
         lastTest: last.lastTest,
-        clicks: clicksToSend
+        clicks: clicksToSend,
+        flags: flagsToSend,
+        perf: perfToSend
       })
     })
       .then(function (r) { return r && r.ok ? r.json() : null; })

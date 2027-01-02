@@ -10,8 +10,8 @@
 
   var API_ENDPOINT = '/api/alert';
   var FALLBACK_ENDPOINT = '/live-alert.json';
-  var BASE_POLL_MS = 240000;        // 4m fallback polling (when stats ping doesn't deliver alerts)
-  var MERGED_FALLBACK_MS = 420000;  // 7m safety fallback (never fires while stats.js pings every 4m!)
+  var BASE_POLL_MS = 180000;        // 3m fallback polling (when stats ping doesn't deliver alerts)
+  var MERGED_FALLBACK_MS = 300000;  // 5m safety fallback (never fires while stats.js pings every 3m!)
   var MAX_POLL_MS = 600000;
   var FETCH_TIMEOUT_MS = 5000;
   var DISMISS_PREFIX = 'gx-live-alert-closed-';

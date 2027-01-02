@@ -6,7 +6,7 @@
 
 const SUBJECT_LIST = ['behaviors', 'electronics', 'english', 'math1', 'drawing', 'it', 'physics'];
 const VALID_SUBJECTS = new Set(['home', ...SUBJECT_LIST]);
-const ACTIVE_WINDOW_MS = 540000; // 9 min (2.25x 4-min heartbeat for ultra-low Function usage)
+const ACTIVE_WINDOW_MS = 270000; // 4.5 min (1.5x 3-min heartbeat — sharp online accuracy + ultra-low usage)
 const MAX_ADMIN_FAILS = 5;
 const ADMIN_LOCK_MS = 15 * 60 * 1000; // 15 minutes
 
@@ -1108,16 +1108,35 @@ export async function onRequestPost({ request, env }) {
 
   if (event === 'click_batch') {
     const clicks = body.clicks && typeof body.clicks === 'object' ? body.clicks : null;
-    if (!clicks) return json({ ok: true });
+    const flags = Array.isArray(body.flags) ? body.flags.slice(0, 20) : [];
     const cStmts = [];
-    for (const [featRaw, cntRaw] of Object.entries(clicks).slice(0, 30)) {
-      const feat = cleanId(featRaw, 48).toLowerCase();
-      const cnt = Math.max(1, Math.min(50, Math.floor(Number(cntRaw) || 0)));
-      if (!feat || !cnt) continue;
+    if (clicks) {
+      for (const [featRaw, cntRaw] of Object.entries(clicks).slice(0, 30)) {
+        const feat = cleanId(featRaw, 48).toLowerCase();
+        const cnt = Math.max(1, Math.min(50, Math.floor(Number(cntRaw) || 0)));
+        if (!feat || !cnt) continue;
+        cStmts.push(
+          env.STATS_DB.prepare(
+            'INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, ?, ?) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + excluded.clicks'
+          ).bind(day, subject, feat, cnt)
+        );
+      }
+    }
+    if (subject !== 'home' && flags.length) {
+      for (const fl of flags) {
+        const fKid = cleanId(fl && fl.kid, 80);
+        const fQi = Math.floor(Number(fl && fl.qIdx));
+        if (!fKid || !Number.isFinite(fQi) || fQi < 0 || fQi > 500) continue;
+        cStmts.push(
+          env.STATS_DB.prepare(
+            'INSERT INTO question_stats (subject, kid, q_idx, attempts, wrong_count, flag_count) VALUES (?, ?, ?, 0, 0, 1) ON CONFLICT(subject, kid, q_idx) DO UPDATE SET flag_count = flag_count + 1'
+          ).bind(subject, fKid, fQi)
+        );
+      }
       cStmts.push(
         env.STATS_DB.prepare(
-          'INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, ?, ?) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + excluded.clicks'
-        ).bind(day, subject, feat, cnt)
+          "INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, 'flag_question', ?) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + excluded.clicks"
+        ).bind(day, subject, flags.length)
       );
     }
     if (cStmts.length) await env.STATS_DB.batch(cStmts);
@@ -1207,7 +1226,7 @@ export async function onRequestPost({ request, env }) {
     );
   }
 
-  // Also flush any bundled clicks inside ping (zero extra requests!)
+  // Also flush any bundled clicks, flags, and page-speed perf inside ping (zero extra requests!)
   if (body.clicks && typeof body.clicks === 'object') {
     for (const [featRaw, cntRaw] of Object.entries(body.clicks).slice(0, 25)) {
       const feat = cleanId(featRaw, 48).toLowerCase();
@@ -1221,7 +1240,45 @@ export async function onRequestPost({ request, env }) {
     }
   }
 
-  await env.STATS_DB.batch(stmts);
+  if (subject !== 'home' && Array.isArray(body.flags) && body.flags.length) {
+    let validFlags = 0;
+    for (const fl of body.flags.slice(0, 15)) {
+      const fKid = cleanId(fl && fl.kid, 80);
+      const fQi = Math.floor(Number(fl && fl.qIdx));
+      if (!fKid || !Number.isFinite(fQi) || fQi < 0 || fQi > 500) continue;
+      validFlags++;
+      stmts.push(
+        env.STATS_DB.prepare(
+          'INSERT INTO question_stats (subject, kid, q_idx, attempts, wrong_count, flag_count) VALUES (?, ?, ?, 0, 0, 1) ON CONFLICT(subject, kid, q_idx) DO UPDATE SET flag_count = flag_count + 1'
+        ).bind(subject, fKid, fQi)
+      );
+    }
+    if (validFlags > 0) {
+      stmts.push(
+        env.STATS_DB.prepare(
+          "INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, 'flag_question', ?) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + excluded.clicks"
+        ).bind(day, subject, validFlags)
+      );
+    }
+  }
+
+  if (body.perf && typeof body.perf === 'object') {
+    const pLoad = Math.floor(Number(body.perf.loadMs) || 0);
+    const pDom = Math.floor(Number(body.perf.domMs) || 0);
+    if (pLoad > 0 && pLoad <= 60000) {
+      const safeDom = pDom > 0 && pDom <= 60000 ? pDom : pLoad;
+      const pDev = device === 'mobile' ? 'mobile' : 'desktop';
+      stmts.push(
+        env.STATS_DB.prepare(
+          'INSERT INTO perf_stats (day, subject, device, samples, sum_load_ms, sum_dom_ms) VALUES (?, ?, ?, 1, ?, ?) ON CONFLICT(day, subject, device) DO UPDATE SET samples = samples + 1, sum_load_ms = sum_load_ms + excluded.sum_load_ms, sum_dom_ms = sum_dom_ms + excluded.sum_dom_ms'
+        ).bind(day, subject, pDev, pLoad, safeDom)
+      );
+    }
+  }
+
+  for (let i = 0; i < stmts.length; i += 45) {
+    await env.STATS_DB.batch(stmts.slice(i, i + 45));
+  }
   const pub = await readPublicStats(env.STATS_DB, now, true);
   return json({
     onlineTotal: pub.onlineTotal,

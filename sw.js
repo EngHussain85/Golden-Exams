@@ -3,7 +3,7 @@
    - Cache-First with background revalidation (SWR) for images & icons
    - Fast Network-First (3.5s timeout) with cache fallback for HTML pages & JSON exam banks
    - Supports CACHE_URLS message for per-subject "Download for Offline Use" */
-var CACHE = 'golden-exams-v74';
+var CACHE = 'golden-exams-v75';
 var NET_TIMEOUT = 3500;
 
 var OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' +
