@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>مركز قيادة الإحصائيات — Golden Exams</title>
+<title>Golden Exams · Leader Console</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#050914">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/icons/icon-gold-64.png">
@@ -384,9 +384,9 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   <form id="loginForm" class="lock-card" autocomplete="on">
     <div class="lock-brand">
       <img src="/assets/icons/icon-gold-64.png" alt="Golden Exams">
-      <h1>مركز قيادة Golden Exams</h1>
+      <h1>Golden Exams · Leader Console</h1>
     </div>
-    <p class="lock-sub">لوحة الإحصائيات السرية · تحقق مشفّر عبر خادم Cloudflare</p>
+    <p class="lock-sub">لوحة Leader Console السرية · تحقق مشفّر عبر خادم Cloudflare</p>
     <div class="field">
       <label for="uInput">اسم المستخدم</label>
       <input id="uInput" type="text" dir="ltr" required autocomplete="username" placeholder="Username">
@@ -406,7 +406,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     <div class="tb-left">
       <img src="/assets/icons/icon-gold-64.png" alt="Golden Exams">
       <div>
-        <h1 class="tb-title">مركز قيادة Golden Exams <span id="liveClock" class="live-clock">--:--:--</span> <button id="topAlertPill" class="pill" type="button" style="font-size:.74rem;padding:3px 10px" hidden>🔔 تنبيه نشط</button></h1>
+        <h1 class="tb-title">Golden Exams · Leader Console <span id="liveClock" class="live-clock">--:--:--</span> <button id="topAlertPill" class="pill" type="button" style="font-size:.74rem;padding:3px 10px" hidden>🔔 تنبيه نشط</button></h1>
         <div id="metaLine" class="tb-meta">جاري تحميل البيانات...</div>
       </div>
     </div>
@@ -453,6 +453,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     <button class="vtab" data-tab="overview" type="button">📈 الرسوم والذروة</button>
     <button class="vtab" data-tab="subjects" type="button">📚 المواد والاختبارات</button>
     <button class="vtab" data-tab="questions" type="button">🔥 أصعب الأسئلة</button>
+    <button class="vtab" data-tab="radar" type="button">🛰️ الرادار والسرعة</button>
     <button class="vtab" data-tab="audience" type="button">🎯 الجمهور والإنجازات</button>
   </nav>
 
@@ -835,6 +836,17 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   <section class="highlights" id="highlightsBar"></section>
   <section class="kpis" id="kpiGrid"></section>
 
+  <section class="panel" id="backfillPanel" data-sec="overview" style="margin-bottom:14px">
+    <div class="p-head">
+      <div>
+        <h2>🔄 سحب البيانات التاريخية اللحظي (Live Backfill Sync)</h2>
+        <div class="p-sub">يتحدث تلقائيًا بمجرد ما يفتح أي طالب المنصة أو يعمل Refresh (محمي ضد التكرار على السيرفر)</div>
+      </div>
+      <span id="bfStatusBadge" class="badge b-info">بانتظار المزامنة</span>
+    </div>
+    <div class="kpis" id="backfillGrid" style="margin-bottom:0"></div>
+  </section>
+
   <section class="grid-3" data-sec="overview">
     <div class="panel">
       <div class="p-head">
@@ -1002,6 +1014,107 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     </div>
   </section>
 
+  <section class="grid-2" data-sec="questions">
+    <div class="panel">
+      <div class="p-head">
+        <div>
+          <h2>🔖 أكثر الأسئلة تعليماً للمراجعة (Flagged)</h2>
+          <div class="p-sub">الأسئلة التي يضع عليها الطلاب علامة مراجعة حتى لو أجابوها صح</div>
+        </div>
+      </div>
+      <div class="tbl-wrap" style="max-height:320px;overflow-y:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>المادة</th>
+              <th>الاختبار</th>
+              <th class="num">سؤال #</th>
+              <th class="num">علامات المراجعة</th>
+              <th class="num">الأخطاء</th>
+            </tr>
+          </thead>
+          <tbody id="flaggedQBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="p-head">
+        <div>
+          <h2>🧭 آخر المواد والاختبارات المفتوحة</h2>
+          <div class="p-sub">ما يذاكره الطلاب الآن أو فتحوه مؤخرًا</div>
+        </div>
+      </div>
+      <div id="recentTestsBox" class="hbars" style="max-height:320px;overflow-y:auto"></div>
+    </div>
+  </section>
+
+  <section class="grid-2" data-sec="radar">
+    <div class="panel">
+      <div class="p-head">
+        <div>
+          <h2>📚 عمق استخدام المواد لكل طالب (Multi-Subject Depth)</h2>
+          <div class="p-sub">توزيع الطلاب حسب عدد المواد التي يذاكرونها على المنصة</div>
+        </div>
+      </div>
+      <div id="depthBox" class="hbars"></div>
+    </div>
+
+    <div class="panel">
+      <div class="p-head">
+        <div>
+          <h2>⚡ سرعة التحميل الحقيقية (Real Page Speed)</h2>
+          <div class="p-sub">متوسط سرعة تحميل الصفحات الفعلي على أجهزة الطلاب بالملي ثانية</div>
+        </div>
+        <span id="perfSummaryBadge" class="badge b-info">—</span>
+      </div>
+      <div id="perfBox" class="hbars"></div>
+    </div>
+  </section>
+
+  <section class="grid-3" data-sec="radar">
+    <div class="panel">
+      <div class="p-head"><h2>💻 أنظمة التشغيل (OS)</h2></div>
+      <div id="osBox" class="hbars"></div>
+    </div>
+    <div class="panel">
+      <div class="p-head"><h2>🌐 المتصفحات (Browsers)</h2></div>
+      <div id="browserBox" class="hbars"></div>
+    </div>
+    <div class="panel">
+      <div class="p-head"><h2>📐 مقاسات الشاشة والأوفلاين</h2></div>
+      <div id="screenBox" class="hbars"></div>
+    </div>
+  </section>
+
+  <section class="panel" data-sec="radar">
+    <div class="p-head">
+      <div>
+        <h2>🛡️ رادار الأخطاء الصامت (Silent Error Radar)</h2>
+        <div class="p-sub">يلتقط تلقائيًا أي خطأ برمجي أو صورة/ملف فشل تحميله عند أي طالب</div>
+      </div>
+      <div class="tb-actions">
+        <span id="errRadarBadge" class="badge b-good">0 أخطاء</span>
+        <button id="clearErrorsBtn" class="btn danger" type="button" style="padding:5px 11px;font-size:.8rem">🧹 مسح السجل</button>
+      </div>
+    </div>
+    <div class="tbl-wrap" style="max-height:300px;overflow-y:auto">
+      <table>
+        <thead>
+          <tr>
+            <th>الوقت</th>
+            <th>المادة</th>
+            <th>النوع</th>
+            <th>الرسالة</th>
+            <th>المصدر</th>
+            <th>الجهاز</th>
+          </tr>
+        </thead>
+        <tbody id="errorRadarBody"></tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="panel" data-sec="audience">
     <div class="p-head">
       <h2>🏅 إنجازات وأرقام المنصة القياسية (Milestones)</h2>
@@ -1047,7 +1160,18 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     guide: 'ℹ️ شرح تفاصيل الاختبار',
     telegram: '✈️ زر تليجرام',
     github: '💻 زر GitHub',
-    linkedin: '🔗 زر LinkedIn'
+    linkedin: '🔗 زر LinkedIn',
+    flag_question: '🔖 تعليم سؤال للمراجعة (Flag)',
+    retry_wrong: '🔄 إعادة الأسئلة الخاطئة',
+    filter_wrong: '❌ فلتر الأخطاء فقط',
+    filter_flagged: '🔖 فلتر المراجعة فقط',
+    filter_unanswered: '❓ فلتر غير المحلول',
+    filter_all: '📋 فلتر الكل',
+    mistakes_bank: '🗂️ بنك الأخطاء',
+    mock_exam: '🧪 اختبار تجريبي مخصص',
+    reset_test: '♻️ إعادة ضبط الاختبار',
+    nav_chip: '🧭 شريط التنقل السريع',
+    search_q: '🔍 البحث في الأسئلة'
   };
 
   function readCred(k) {
@@ -1190,6 +1314,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
         timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
       }).format(new Date()) + ' CAI';
     } catch (e) {}
+    if (typeof updateBackfillAgoTick === 'function') updateBackfillAgoTick();
   }
   setInterval(tickClock, 1000);
   tickClock();
@@ -1398,6 +1523,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       '<div class="kpi" style="animation-delay:.27s"><div class="kpi-lbl">🎯 متوسط الدرجات</div><div class="kpi-val-row"><div class="kpi-val c-green"' + (ov.overallAvgScorePct != null ? (' data-count="' + ov.overallAvgScorePct + '" data-suffix="%"') : '') + '>' + (ov.overallAvgScorePct != null ? ov.overallAvgScorePct + '%' : '—') + '</div></div><div class="kpi-sub">دقة الإجابات الكلية</div></div>';
 
     animateNumbers($('kpiGrid'));
+    renderBackfill();
     renderGauge();
     renderSubjectShare();
     renderDayPeriods();
@@ -1406,7 +1532,10 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     renderSubjectsTable();
     renderTestsTable();
     renderHardQuestions();
+    renderFlaggedQuestions();
+    renderRecentTests();
     renderFeatures();
+    renderRadarAndTelemetry();
     renderMilestones();
     renderInsights();
     bindTiltCards($('dash'));
@@ -1639,6 +1768,122 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     }).join('');
   }
 
+  function formatAgoAr(tsMs) {
+    if (!tsMs) return 'بانتظار أول جهاز';
+    var sec = Math.max(0, Math.floor((Date.now() - tsMs) / 1000));
+    if (sec < 60) return 'منذ ' + sec + ' ثانية';
+    var min = Math.floor(sec / 60);
+    if (min < 60) return 'منذ ' + min + ' دقيقة و ' + (sec % 60) + ' ث';
+    var hr = Math.floor(min / 60);
+    if (hr < 24) return 'منذ ' + hr + ' ساعة و ' + (min % 60) + ' د';
+    return 'منذ ' + Math.floor(hr / 24) + ' يوم';
+  }
+
+  function updateBackfillAgoTick() {
+    var el = $('bfLastAgoVal');
+    var bf = state.data && state.data.backfill;
+    if (el && bf) el.textContent = formatAgoAr(bf.lastSyncedAt);
+  }
+
+  function renderBackfill() {
+    var bf = (state.data && state.data.backfill) || { devices: 0, answers: 0, submissions: 0, tests: 0, lastSyncedAt: 0 };
+    var pbf = state.prevBackfill;
+    state.prevBackfill = bf;
+    var badge = $('bfStatusBadge');
+    if (badge) {
+      if (bf.devices > 0) {
+        badge.className = 'badge b-good';
+        badge.textContent = 'نشط · ' + fmt(bf.devices) + ' جهاز تزامن';
+      } else {
+        badge.className = 'badge b-info';
+        badge.textContent = 'جاهز لاستقبال الأجهزة';
+      }
+    }
+    $('backfillGrid').innerHTML =
+      '<div class="kpi"><div class="kpi-lbl">📱 أجهزة تم سحب بياناتها</div><div class="kpi-val-row"><div class="kpi-val c-cyan" data-count="' + bf.devices + '">0</div>' + deltaTag(bf.devices, pbf && pbf.devices) + '</div><div class="kpi-sub">أجهزة فريدة متزامنة (مرة واحدة لكل جهاز)</div></div>' +
+      '<div class="kpi"><div class="kpi-lbl">🧠 إجمالي الأسئلة التاريخية المستردة</div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + bf.answers + '">0</div>' + deltaTag(bf.answers, pbf && pbf.answers) + '</div><div class="kpi-sub">أُضيفت تلقائيًا للعداد الكلي</div></div>' +
+      '<div class="kpi"><div class="kpi-lbl">✅ اختبارات تاريخية مستردة</div><div class="kpi-val-row"><div class="kpi-val c-violet" data-count="' + bf.submissions + '">0</div>' + deltaTag(bf.submissions, pbf && pbf.submissions) + '</div><div class="kpi-sub">من أصل ' + fmt(bf.tests) + ' اختبار مبدوء</div></div>' +
+      '<div class="kpi"><div class="kpi-lbl">⏱ آخر جهاز تزامن</div><div class="kpi-val-row"><div class="kpi-val c-green" id="bfLastAgoVal" style="font-size:1.35rem">' + esc(formatAgoAr(bf.lastSyncedAt)) + '</div></div><div class="kpi-sub">' + (bf.lastSyncedAt ? new Date(bf.lastSyncedAt).toLocaleTimeString('ar-EG') : 'بمجرد ما يفتح أول طالب بعد التحديث') + '</div></div>';
+    animateNumbers($('backfillGrid'));
+  }
+
+  function renderFlaggedQuestions() {
+    var rows = (state.data && state.data.flaggedQuestions) || [];
+    if (!rows.length) { $('flaggedQBody').innerHTML = '<tr><td colspan="5" class="empty">لا توجد أسئلة مُعلّمة للمراجعة بعد.</td></tr>'; return; }
+    $('flaggedQBody').innerHTML = rows.slice(0, 30).map(function (r) {
+      return '<tr><td>' + esc(SUBJ_NAMES[r.subject] || r.subject) + '</td><td>' + esc(r.title) + '</td><td class="num">Q' + (r.qIdx + 1) + '</td><td class="num c-gold">' + fmt(r.flagCount) + '</td><td class="num c-red">' + fmt(r.wrongCount) + '</td></tr>';
+    }).join('');
+  }
+
+  function renderRecentTests() {
+    var rows = (state.data && state.data.recentTests) || [];
+    if (!rows.length) { $('recentTestsBox').innerHTML = '<div class="empty">تظهر هنا آخر الاختبارات المفتوحة فور بدء الطلاب.</div>'; return; }
+    var maxU = Math.max.apply(null, rows.map(function (r) { return r.users; }).concat([1]));
+    $('recentTestsBox').innerHTML = rows.map(function (r) {
+      var w = Math.max(8, Math.round((r.users / maxU) * 100));
+      return '<div class="hbar-row"><div class="hbar-top"><span><strong>' + esc(SUBJ_NAMES[r.subject] || r.subject) + '</strong> · ' + esc(r.test) + '</span><span class="num">' + fmt(r.users) + ' طالب · ' + esc(formatAgoAr(r.lastSeen)) + '</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + w + '%"></div></div></div>';
+    }).join('');
+  }
+
+  function renderMapBars(containerId, mapObj, labelMap) {
+    var entries = Object.entries(mapObj || {}).filter(function (e) { return e[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
+    if (!entries.length) { $(containerId).innerHTML = '<div class="empty">قيد التجميع...</div>'; return; }
+    var tot = entries.reduce(function (s, e) { return s + e[1]; }, 0) || 1;
+    $(containerId).innerHTML = entries.map(function (e) {
+      var pct = Math.round((e[1] / tot) * 100);
+      var lbl = (labelMap && labelMap[e[0]]) || e[0];
+      return '<div class="hbar-row"><div class="hbar-top"><span>' + esc(lbl) + '</span><span class="num">' + fmt(e[1]) + ' (' + pct + '%)</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + Math.max(5, pct) + '%"></div></div></div>';
+    }).join('');
+  }
+
+  function renderRadarAndTelemetry() {
+    var ins = (state.data && state.data.insights) || {};
+    var depth = ins.multiSubjectDepth || { '1': 0, '2': 0, '3': 0, '4+': 0 };
+    renderMapBars('depthBox', depth, { '1': '📘 مادة واحدة', '2': '📗 مادتان', '3': '📙 3 مواد', '4+': '🏆 4 مواد فأكثر' });
+    renderMapBars('osBox', ins.os, { Android: '🤖 Android', iOS: '🍎 iOS (iPhone/iPad)', Windows: '🪟 Windows', macOS: '🍏 macOS', Linux: '🐧 Linux', Other: 'أخرى', unknown: 'غير محدد' });
+    renderMapBars('browserBox', ins.browsers, { Telegram: '✈️ متصفح تيليجرام', Chrome: '🌐 Chrome', Safari: '🧭 Safari', Edge: '🔷 Edge', Samsung: '📱 Samsung Internet', Firefox: '🦊 Firefox', Opera: '🔴 Opera', Other: 'أخرى', unknown: 'غير محدد' });
+
+    var screenMap = Object.assign({}, ins.screenTiers || {});
+    renderMapBars('screenBox', screenMap, { small_mobile: '📱 موبايل صغير (≤380px)', mobile: '📱 موبايل عادي', tablet: '📲 تابلت', desktop: '🖥️ شاشة كمبيوتر', unknown: 'غير محدد' });
+    if (ins.offlineReadyUsers != null) {
+      $('screenBox').innerHTML += '<div class="hbar-top" style="margin-top:10px;padding-top:8px;border-top:1px solid var(--card-b)"><span>📡 جاهزون للأوفلاين (Service Worker)</span><span class="num c-green">' + fmt(ins.offlineReadyUsers) + ' جهاز</span></div>';
+    }
+
+    var pf = (state.data && state.data.perf) || {};
+    var pBadge = $('perfSummaryBadge');
+    if (pf.avgLoadMs != null) {
+      pBadge.className = 'badge ' + (pf.avgLoadMs <= 1500 ? 'b-good' : (pf.avgLoadMs <= 3000 ? 'b-warn' : 'b-bad'));
+      pBadge.textContent = 'متوسط: ' + fmt(pf.avgLoadMs) + 'ms (' + fmt(pf.totalSamples) + ' قياس)';
+      var rowsHtml = (pf.byDevice || []).map(function (r) {
+        var w = Math.min(100, Math.max(10, Math.round((r.avgLoadMs / 4000) * 100)));
+        return '<div class="hbar-row"><div class="hbar-top"><span>' + (r.device === 'mobile' ? '📱 موبايل' : '🖥️ كمبيوتر') + ' (' + fmt(r.samples) + ')</span><span class="num">' + fmt(r.avgLoadMs) + 'ms (DOM: ' + fmt(r.avgDomMs) + 'ms)</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + w + '%"></div></div></div>';
+      }).join('');
+      rowsHtml += (pf.bySubject || []).slice(0, 6).map(function (r) {
+        var w = Math.min(100, Math.max(10, Math.round((r.avgLoadMs / 4000) * 100)));
+        return '<div class="hbar-row"><div class="hbar-top"><span>' + esc(r.subject === 'home' ? '🏠 الرئيسية' : (SUBJ_NAMES[r.subject] || r.subject)) + '</span><span class="num">' + fmt(r.avgLoadMs) + 'ms</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + w + '%"></div></div></div>';
+      }).join('');
+      $('perfBox').innerHTML = rowsHtml;
+    } else {
+      pBadge.className = 'badge b-info';
+      pBadge.textContent = 'قيد التجميع';
+      $('perfBox').innerHTML = '<div class="empty">تظهر قياسات سرعة التحميل الحقيقية فور دخول الطلاب.</div>';
+    }
+
+    var errs = (state.data && state.data.clientErrors) || [];
+    var eBadge = $('errRadarBadge');
+    if (!errs.length) {
+      eBadge.className = 'badge b-good';
+      eBadge.textContent = '0 أخطاء · المنصة سليمة 100%';
+      $('errorRadarBody').innerHTML = '<tr><td colspan="6" class="empty">✅ لا توجد أي أخطاء مسجّلة عند الطلاب.</td></tr>';
+    } else {
+      eBadge.className = 'badge b-bad';
+      eBadge.textContent = fmt(errs.length) + ' خطأ مسجّل';
+      $('errorRadarBody').innerHTML = errs.map(function (r) {
+        return '<tr><td class="num">' + esc(formatAgoAr(r.ts)) + '</td><td>' + esc(r.subject === 'home' ? 'الرئيسية' : (SUBJ_NAMES[r.subject] || r.subject)) + '</td><td><span class="badge b-warn">' + esc(r.kind) + '</span></td><td style="max-width:300px;word-break:break-word">' + esc(r.message) + '</td><td style="max-width:200px;word-break:break-all;font-size:.78rem;color:var(--muted)">' + esc(r.source) + '</td><td>' + esc((r.device || '') + (r.browser ? ' · ' + r.browser : '')) + '</td></tr>';
+      }).join('');
+    }
+  }
+
   function renderHardQuestions() {
     var rows = ((state.data && state.data.hardestQuestions) || []).filter(function (r) { return r.attempts >= state.minAttempts; });
     if (!rows.length) { $('hardQBody').innerHTML = '<tr><td colspan="6" class="empty">لا توجد إحصائيات أسئلة مطابقة بعد.</td></tr>'; return; }
@@ -1724,6 +1969,17 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     saveCred(state.user, state.pass, $('rememberChk').checked);
     loadDashboard(false);
   });
+
+  if ($('clearErrorsBtn')) {
+    $('clearErrorsBtn').addEventListener('click', function () {
+      if (!confirm('مسح سجل الأخطاء بالكامل؟')) return;
+      fetch('/api/stats', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Admin-User': state.user, 'X-Admin-Pass': state.pass },
+        body: JSON.stringify({ event: 'clear_errors' })
+      }).then(function (r) { if (r && r.ok) loadDashboard(true); }).catch(function () {});
+    });
+  }
 
   $('logoutBtn').addEventListener('click', function () {
     clearCred();

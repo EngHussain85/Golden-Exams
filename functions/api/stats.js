@@ -203,27 +203,46 @@ async function readAdminStats(db, now, days, subjectFilter) {
     deviceRows,
     themeRows,
     modeRows,
+    osRows,
+    browserRows,
+    screenRows,
+    depthRows,
+    recentTestRows,
     testRows,
     qRows,
+    flaggedRows,
     dailyRows,
     hourlyRows,
-    featureRows
+    featureRows,
+    backfillAgg,
+    perfRows,
+    errorRows
   ] = await Promise.all([
-    db.prepare('SELECT COUNT(*) AS total, SUM(CASE WHEN days_active >= 2 THEN 1 ELSE 0 END) AS returning_cnt, SUM(CASE WHEN is_pwa = 1 THEN 1 ELSE 0 END) AS pwa_cnt, AVG(days_active) AS avg_days FROM unique_users').first(),
+    db.prepare('SELECT COUNT(*) AS total, SUM(CASE WHEN days_active >= 2 THEN 1 ELSE 0 END) AS returning_cnt, SUM(CASE WHEN is_pwa = 1 THEN 1 ELSE 0 END) AS pwa_cnt, SUM(CASE WHEN offline_ready = 1 THEN 1 ELSE 0 END) AS offline_cnt, AVG(days_active) AS avg_days FROM unique_users').first(),
     db.prepare('SELECT subject, COUNT(*) AS cnt FROM subject_users GROUP BY subject').all(),
     db.prepare("SELECT COALESCE(NULLIF(device,''), 'unknown') AS k, COUNT(*) AS cnt FROM unique_users GROUP BY k").all(),
     db.prepare("SELECT COALESCE(NULLIF(theme,''), 'unknown') AS k, COUNT(*) AS cnt FROM unique_users GROUP BY k").all(),
     db.prepare("SELECT COALESCE(NULLIF(answer_mode,''), 'unknown') AS k, COUNT(*) AS cnt FROM unique_users GROUP BY k").all(),
+    db.prepare("SELECT COALESCE(NULLIF(os,''), 'unknown') AS k, COUNT(*) AS cnt FROM unique_users GROUP BY k ORDER BY cnt DESC").all(),
+    db.prepare("SELECT COALESCE(NULLIF(browser,''), 'unknown') AS k, COUNT(*) AS cnt FROM unique_users GROUP BY k ORDER BY cnt DESC").all(),
+    db.prepare("SELECT COALESCE(NULLIF(screen_tier,''), 'unknown') AS k, COUNT(*) AS cnt FROM unique_users GROUP BY k ORDER BY cnt DESC").all(),
+    db.prepare('SELECT cnt AS subj_cnt, COUNT(*) AS users FROM (SELECT uid, COUNT(*) AS cnt FROM subject_users GROUP BY uid) GROUP BY cnt ORDER BY cnt ASC').all(),
+    db.prepare("SELECT last_subject AS subject, last_test AS test, COUNT(*) AS users, MAX(last_seen) AS last_seen FROM unique_users WHERE COALESCE(last_subject,'') != '' AND COALESCE(last_test,'') != '' GROUP BY last_subject, last_test ORDER BY last_seen DESC LIMIT 18").all(),
     db.prepare(`SELECT subject, kid, title, starts, submissions, sum_correct, sum_total, sum_duration_sec FROM test_stats ${testWhere} ORDER BY submissions DESC, starts DESC`).bind(...testParams).all(),
-    db.prepare(`SELECT q.subject, q.kid, COALESCE(t.title, q.kid) AS title, q.q_idx, q.attempts, q.wrong_count FROM question_stats q LEFT JOIN test_stats t ON t.subject = q.subject AND t.kid = q.kid ${subj !== 'all' ? 'WHERE q.subject = ?' : ''} ORDER BY (CAST(q.wrong_count AS REAL) / MAX(q.attempts, 1)) DESC, q.wrong_count DESC, q.attempts DESC LIMIT 80`).bind(...testParams).all(),
+    db.prepare(`SELECT q.subject, q.kid, COALESCE(t.title, q.kid) AS title, q.q_idx, q.attempts, q.wrong_count, q.flag_count FROM question_stats q LEFT JOIN test_stats t ON t.subject = q.subject AND t.kid = q.kid ${subj !== 'all' ? 'WHERE q.subject = ? AND q.attempts > 0' : 'WHERE q.attempts > 0'} ORDER BY (CAST(q.wrong_count AS REAL) / MAX(q.attempts, 1)) DESC, q.wrong_count DESC, q.attempts DESC LIMIT 80`).bind(...testParams).all(),
+    db.prepare(`SELECT q.subject, q.kid, COALESCE(t.title, q.kid) AS title, q.q_idx, q.flag_count, q.attempts, q.wrong_count FROM question_stats q LEFT JOIN test_stats t ON t.subject = q.subject AND t.kid = q.kid ${subj !== 'all' ? 'WHERE q.subject = ? AND q.flag_count > 0' : 'WHERE q.flag_count > 0'} ORDER BY q.flag_count DESC, q.attempts DESC LIMIT 40`).bind(...testParams).all(),
     db.prepare(`SELECT day, subject, visits, submissions, answers FROM daily_stats ${dayWhere} ORDER BY day ASC`).bind(...dayParams).all(),
     db.prepare(`SELECT hour, SUM(hits) AS hits FROM hourly_stats ${dayWhere} GROUP BY hour ORDER BY hour ASC`).bind(...dayParams).all(),
-    db.prepare(`SELECT feature, SUM(clicks) AS clicks FROM feature_clicks ${featWhere} GROUP BY feature ORDER BY clicks DESC`).bind(...featParams).all()
+    db.prepare(`SELECT feature, SUM(clicks) AS clicks FROM feature_clicks ${featWhere} GROUP BY feature ORDER BY clicks DESC`).bind(...featParams).all(),
+    db.prepare('SELECT COUNT(*) AS devices, COALESCE(SUM(answers_cnt), 0) AS answers, COALESCE(SUM(submissions_cnt), 0) AS submissions, COALESCE(SUM(tests_cnt), 0) AS tests, MAX(synced_at) AS last_synced_at FROM backfill_log').first(),
+    db.prepare(`SELECT subject, device, SUM(samples) AS samples, SUM(sum_load_ms) AS sum_load_ms, SUM(sum_dom_ms) AS sum_dom_ms FROM perf_stats ${featWhere} GROUP BY subject, device`).bind(...featParams).all(),
+    db.prepare('SELECT id, ts, subject, kind, message, source, device, browser FROM client_errors ORDER BY id DESC LIMIT 50').all()
   ]);
 
   const trackedUniqueUsers = Number(userSummary?.total || 0);
   const returningUsers = Number(userSummary?.returning_cnt || 0);
   const pwaUsers = Number(userSummary?.pwa_cnt || 0);
+  const offlineReadyUsers = Number(userSummary?.offline_cnt || 0);
   const avgDaysActive = trackedUniqueUsers > 0 ? Number(Number(userSummary?.avg_days || 1).toFixed(2)) : 0;
 
   const uniqueUsersBySubject = {};
@@ -350,9 +369,87 @@ async function readAdminStats(db, now, days, subjectFilter) {
     return out;
   };
 
+  const multiSubjectDepth = { '1': 0, '2': 0, '3': 0, '4+': 0 };
+  for (const r of (depthRows.results || [])) {
+    const c = Number(r.subj_cnt || 0);
+    const u = Number(r.users || 0);
+    if (c >= 4) multiSubjectDepth['4+'] += u;
+    else if (c >= 1) multiSubjectDepth[String(c)] += u;
+  }
+
+  const flaggedQuestions = (flaggedRows.results || []).map((r) => ({
+    subject: r.subject,
+    kid: r.kid,
+    title: r.title || r.kid,
+    qIdx: Number(r.q_idx || 0),
+    flagCount: Number(r.flag_count || 0),
+    attempts: Number(r.attempts || 0),
+    wrongCount: Number(r.wrong_count || 0)
+  }));
+
+  const recentTests = (recentTestRows.results || []).map((r) => ({
+    subject: r.subject,
+    test: r.test,
+    users: Number(r.users || 0),
+    lastSeen: Number(r.last_seen || 0)
+  }));
+
+  let perfSamples = 0, perfLoadSum = 0, perfDomSum = 0;
+  const perfByDeviceMap = {};
+  const perfBySubjMap = {};
+  for (const r of (perfRows.results || [])) {
+    const s = Number(r.samples || 0);
+    const lm = Number(r.sum_load_ms || 0);
+    const dm = Number(r.sum_dom_ms || 0);
+    perfSamples += s; perfLoadSum += lm; perfDomSum += dm;
+    const dk = r.device || 'unknown';
+    if (!perfByDeviceMap[dk]) perfByDeviceMap[dk] = { device: dk, samples: 0, loadSum: 0, domSum: 0 };
+    perfByDeviceMap[dk].samples += s; perfByDeviceMap[dk].loadSum += lm; perfByDeviceMap[dk].domSum += dm;
+    const sk = r.subject || 'home';
+    if (!perfBySubjMap[sk]) perfBySubjMap[sk] = { subject: sk, samples: 0, loadSum: 0, domSum: 0 };
+    perfBySubjMap[sk].samples += s; perfBySubjMap[sk].loadSum += lm; perfBySubjMap[sk].domSum += dm;
+  }
+  const perf = {
+    totalSamples: perfSamples,
+    avgLoadMs: perfSamples > 0 ? Math.round(perfLoadSum / perfSamples) : null,
+    avgDomMs: perfSamples > 0 ? Math.round(perfDomSum / perfSamples) : null,
+    byDevice: Object.values(perfByDeviceMap).map((x) => ({
+      device: x.device,
+      samples: x.samples,
+      avgLoadMs: x.samples > 0 ? Math.round(x.loadSum / x.samples) : 0,
+      avgDomMs: x.samples > 0 ? Math.round(x.domSum / x.samples) : 0
+    })),
+    bySubject: Object.values(perfBySubjMap).map((x) => ({
+      subject: x.subject,
+      samples: x.samples,
+      avgLoadMs: x.samples > 0 ? Math.round(x.loadSum / x.samples) : 0,
+      avgDomMs: x.samples > 0 ? Math.round(x.domSum / x.samples) : 0
+    })).sort((a, b) => b.samples - a.samples)
+  };
+
+  const clientErrors = (errorRows.results || []).map((r) => ({
+    id: Number(r.id),
+    ts: Number(r.ts || 0),
+    subject: r.subject,
+    kind: r.kind,
+    message: r.message,
+    source: r.source,
+    device: r.device,
+    browser: r.browser
+  }));
+
+  const backfill = {
+    devices: Number(backfillAgg?.devices || 0),
+    answers: Number(backfillAgg?.answers || 0),
+    submissions: Number(backfillAgg?.submissions || 0),
+    tests: Number(backfillAgg?.tests || 0),
+    lastSyncedAt: Number(backfillAgg?.last_synced_at || 0)
+  };
+
   return {
     meta: {
       generatedAt: new Date(now).toISOString(),
+      serverNow: now,
       cairoDay,
       cairoHour,
       days: validDays,
@@ -376,17 +473,27 @@ async function readAdminStats(db, now, days, subjectFilter) {
       totalAnswers: cMap.total_answers || 0,
       overallAvgScorePct: grandTotal > 0 ? Number(((grandCorrect / grandTotal) * 100).toFixed(1)) : null
     },
+    backfill,
     subjects,
     tests,
     hardestQuestions,
+    flaggedQuestions,
+    recentTests,
     daily,
     hourly,
     features,
+    perf,
+    clientErrors,
     insights: {
       devices: toMap(deviceRows),
       themes: toMap(themeRows),
       answerModes: toMap(modeRows),
+      os: toMap(osRows),
+      browsers: toMap(browserRows),
+      screenTiers: toMap(screenRows),
+      multiSubjectDepth,
       pwaUsers,
+      offlineReadyUsers,
       avgDaysActive
     }
   };
@@ -460,9 +567,271 @@ export async function onRequestPost({ request, env }) {
     const kid = cleanId(body.kid, 80);
     if (!kid) return json({ error: 'Missing kid' }, 400);
     const title = cleanText(body.title, 120);
+    const uid = cleanId(body.uid);
+    const stmts = [
+      env.STATS_DB.prepare(
+        'INSERT INTO test_stats (subject, kid, title, starts) VALUES (?, ?, ?, 1) ON CONFLICT(subject, kid) DO UPDATE SET starts = starts + 1, title = CASE WHEN excluded.title != \'\' THEN excluded.title ELSE title END'
+      ).bind(subject, kid, title)
+    ];
+    if (uid) {
+      stmts.push(
+        env.STATS_DB.prepare(
+          'UPDATE unique_users SET last_subject = ?, last_test = ?, last_seen = ? WHERE uid = ?'
+        ).bind(subject, title || kid, now, uid)
+      );
+    }
+    await env.STATS_DB.batch(stmts);
+    return json({ ok: true });
+  }
+
+  // 1b) Historical Backfill event (idempotent per uid — zero double-counting)
+  if (event === 'backfill') {
+    const uid = cleanId(body.uid);
+    if (!uid) return json({ error: 'Missing uid' }, 400);
+
+    const device = body.device === 'mobile' ? 'mobile' : (body.device === 'desktop' ? 'desktop' : '');
+    const theme = body.theme === 'light' ? 'light' : (body.theme === 'dark' ? 'dark' : '');
+    const answerMode = body.answerMode === 'instant' ? 'instant' : (body.answerMode === 'exam' ? 'exam' : '');
+    const isPwa = body.isPwa === true ? 1 : 0;
+    const offlineReady = body.offlineReady === true ? 1 : 0;
+    const os = cleanText(body.os || '', 32);
+    const browser = cleanText(body.browser || '', 32);
+    const screenTier = cleanText(body.screenTier || '', 24);
+    const lastSubject = body.lastSubject && SUBJECT_LIST.includes(cleanSubject(body.lastSubject)) ? cleanSubject(body.lastSubject) : '';
+    const lastTest = cleanText(body.lastTest || '', 120);
+    const isHistorical = body.isHistorical === true;
+
+    const subjectsVisited = Array.isArray(body.subjectsVisited)
+      ? Array.from(new Set(body.subjectsVisited.map(cleanSubject).filter((s) => s !== 'home')))
+      : [];
+    const testsIn = Array.isArray(body.tests) ? body.tests.slice(0, 120) : [];
+
+    // Atomic claim on backfill_log so concurrent tabs or repeated refreshes NEVER double-count
+    const claim = await env.STATS_DB.prepare(
+      'INSERT OR IGNORE INTO backfill_log (uid, synced_at, subjects_cnt, tests_cnt, answers_cnt, submissions_cnt) VALUES (?, ?, 0, 0, 0, 0)'
+    ).bind(uid, now).run();
+    if (!claim?.meta?.changes) {
+      return json({ ok: true, alreadySynced: true });
+    }
+
+    const stmts = [
+      env.STATS_DB.prepare(
+        `INSERT INTO unique_users (uid, first_seen, last_seen, last_day, days_active, device, theme, answer_mode, is_pwa, os, browser, screen_tier, offline_ready, last_subject, last_test)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+         ON CONFLICT(uid) DO UPDATE SET
+           last_seen = excluded.last_seen,
+           days_active = MAX(unique_users.days_active, excluded.days_active),
+           device = CASE WHEN excluded.device != '' THEN excluded.device ELSE unique_users.device END,
+           theme = CASE WHEN excluded.theme != '' THEN excluded.theme ELSE unique_users.theme END,
+           answer_mode = CASE WHEN excluded.answer_mode != '' THEN excluded.answer_mode ELSE unique_users.answer_mode END,
+           is_pwa = MAX(unique_users.is_pwa, excluded.is_pwa),
+           os = CASE WHEN excluded.os != '' THEN excluded.os ELSE unique_users.os END,
+           browser = CASE WHEN excluded.browser != '' THEN excluded.browser ELSE unique_users.browser END,
+           screen_tier = CASE WHEN excluded.screen_tier != '' THEN excluded.screen_tier ELSE unique_users.screen_tier END,
+           offline_ready = MAX(unique_users.offline_ready, excluded.offline_ready),
+           last_subject = CASE WHEN excluded.last_subject != '' THEN excluded.last_subject ELSE unique_users.last_subject END,
+           last_test = CASE WHEN excluded.last_test != '' THEN excluded.last_test ELSE unique_users.last_test END`
+      ).bind(uid, now, now, day, isHistorical ? 2 : 1, device, theme, answerMode, isPwa, os, browser, screenTier, offlineReady, lastSubject, lastTest)
+    ];
+
+    for (const s of subjectsVisited) {
+      stmts.push(
+        env.STATS_DB.prepare('INSERT OR IGNORE INTO subject_users (uid, subject, first_seen) VALUES (?, ?, ?)').bind(uid, s, now)
+      );
+    }
+
+    let totalAnswers = 0;
+    let totalSubmissions = 0;
+    let validTests = 0;
+    const subjAnswers = {};
+    const subjSubmissions = {};
+
+    for (const t of testsIn) {
+      if (!t || typeof t !== 'object') continue;
+      const tSubj = cleanSubject(t.subject);
+      if (tSubj === 'home') continue;
+      const kid = cleanId(t.kid, 80);
+      if (!kid) continue;
+      const title = cleanText(t.title || '', 120);
+      const submitted = t.submitted === true;
+      const total = Math.max(0, Math.min(250, Math.floor(Number(t.total) || 0)));
+      const points = Math.max(0, Math.min(total || 250, Math.floor(Number(t.points) || 0)));
+      const answeredCount = Math.max(0, Math.min(250, Math.floor(Number(t.answeredCount) || 0)));
+      const wrongIndices = Array.isArray(t.wrongIndices) ? t.wrongIndices.slice(0, 120) : [];
+      const flaggedIndices = Array.isArray(t.flaggedIndices) ? t.flaggedIndices.slice(0, 100) : [];
+
+      const effectiveAnswers = Math.max(answeredCount, submitted ? total : 0);
+      if (!submitted && effectiveAnswers === 0 && wrongIndices.length === 0 && flaggedIndices.length === 0) continue;
+
+      validTests++;
+      if (submitted) {
+        totalSubmissions++;
+        subjSubmissions[tSubj] = (subjSubmissions[tSubj] || 0) + 1;
+        stmts.push(
+          env.STATS_DB.prepare(
+            'INSERT INTO test_stats (subject, kid, title, starts, submissions, sum_correct, sum_total, sum_duration_sec) VALUES (?, ?, ?, 1, 1, ?, ?, 0) ON CONFLICT(subject, kid) DO UPDATE SET starts = starts + 1, submissions = submissions + 1, sum_correct = sum_correct + excluded.sum_correct, sum_total = sum_total + excluded.sum_total, title = CASE WHEN excluded.title != \'\' THEN excluded.title ELSE title END'
+          ).bind(tSubj, kid, title, points, total)
+        );
+      } else if (effectiveAnswers > 0) {
+        stmts.push(
+          env.STATS_DB.prepare(
+            'INSERT INTO test_stats (subject, kid, title, starts) VALUES (?, ?, ?, 1) ON CONFLICT(subject, kid) DO UPDATE SET starts = starts + 1, title = CASE WHEN excluded.title != \'\' THEN excluded.title ELSE title END'
+          ).bind(tSubj, kid, title)
+        );
+      }
+
+      if (effectiveAnswers > 0) {
+        totalAnswers += effectiveAnswers;
+        subjAnswers[tSubj] = (subjAnswers[tSubj] || 0) + effectiveAnswers;
+      }
+
+      for (const qiRaw of wrongIndices) {
+        const qi = Math.floor(Number(qiRaw));
+        if (!Number.isFinite(qi) || qi < 0 || qi > 500) continue;
+        stmts.push(
+          env.STATS_DB.prepare(
+            'INSERT INTO question_stats (subject, kid, q_idx, attempts, wrong_count) VALUES (?, ?, ?, 1, 1) ON CONFLICT(subject, kid, q_idx) DO UPDATE SET attempts = attempts + 1, wrong_count = wrong_count + 1'
+          ).bind(tSubj, kid, qi)
+        );
+      }
+
+      for (const qiRaw of flaggedIndices) {
+        const qi = Math.floor(Number(qiRaw));
+        if (!Number.isFinite(qi) || qi < 0 || qi > 500) continue;
+        stmts.push(
+          env.STATS_DB.prepare(
+            'INSERT INTO question_stats (subject, kid, q_idx, attempts, wrong_count, flag_count) VALUES (?, ?, ?, 0, 0, 1) ON CONFLICT(subject, kid, q_idx) DO UPDATE SET flag_count = flag_count + 1'
+          ).bind(tSubj, kid, qi)
+        );
+      }
+    }
+
+    if (totalSubmissions > 0) {
+      stmts.push(
+        env.STATS_DB.prepare("INSERT INTO counters (key, value) VALUES ('total_submissions', ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value").bind(totalSubmissions)
+      );
+    }
+    if (totalAnswers > 0) {
+      stmts.push(
+        env.STATS_DB.prepare("INSERT INTO counters (key, value) VALUES ('total_answers', ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value").bind(totalAnswers)
+      );
+    }
+    for (const [s, cnt] of Object.entries(subjSubmissions)) {
+      stmts.push(
+        env.STATS_DB.prepare('INSERT INTO counters (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value').bind('subj_submissions_' + s, cnt)
+      );
+    }
+    for (const [s, cnt] of Object.entries(subjAnswers)) {
+      stmts.push(
+        env.STATS_DB.prepare('INSERT INTO counters (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value').bind('subj_answers_' + s, cnt)
+      );
+    }
+
+    stmts.push(
+      env.STATS_DB.prepare(
+        'UPDATE backfill_log SET subjects_cnt = ?, tests_cnt = ?, answers_cnt = ?, submissions_cnt = ? WHERE uid = ?'
+      ).bind(subjectsVisited.length, validTests, totalAnswers, totalSubmissions, uid)
+    );
+
+    for (let i = 0; i < stmts.length; i += 45) {
+      await env.STATS_DB.batch(stmts.slice(i, i + 45));
+    }
+    return json({ ok: true, recoveredAnswers: totalAnswers, recoveredSubmissions: totalSubmissions, subjectsCount: subjectsVisited.length });
+  }
+
+  // 1c) Instant Mode Live Batch Answers
+  if (event === 'instant_batch') {
+    if (subject === 'home') return json({ ok: false }, 400);
+    const kid = cleanId(body.kid, 80);
+    if (!kid) return json({ error: 'Missing kid' }, 400);
+    const title = cleanText(body.title || '', 120);
+    const items = Array.isArray(body.items) ? body.items.slice(0, 100) : [];
+    if (!items.length) return json({ ok: true });
+
+    let okCnt = 0;
+    const stmts = [];
+    for (const it of items) {
+      const qi = Math.floor(Number(it && it.i));
+      if (!Number.isFinite(qi) || qi < 0 || qi > 500) continue;
+      const isOk = !!(it && it.ok);
+      if (isOk) okCnt++;
+      stmts.push(
+        env.STATS_DB.prepare(
+          'INSERT INTO question_stats (subject, kid, q_idx, attempts, wrong_count) VALUES (?, ?, ?, 1, ?) ON CONFLICT(subject, kid, q_idx) DO UPDATE SET attempts = attempts + 1, wrong_count = wrong_count + excluded.wrong_count'
+        ).bind(subject, kid, qi, isOk ? 0 : 1)
+      );
+    }
+    const cnt = stmts.length;
+    if (!cnt) return json({ ok: true });
+    stmts.unshift(
+      env.STATS_DB.prepare(
+        'INSERT INTO test_stats (subject, kid, title, starts, sum_correct, sum_total) VALUES (?, ?, ?, 1, ?, ?) ON CONFLICT(subject, kid) DO UPDATE SET sum_correct = sum_correct + excluded.sum_correct, sum_total = sum_total + excluded.sum_total, title = CASE WHEN excluded.title != \'\' THEN excluded.title ELSE title END'
+      ).bind(subject, kid, title, okCnt, cnt),
+      env.STATS_DB.prepare(
+        'INSERT INTO daily_stats (day, subject, visits, submissions, answers) VALUES (?, ?, 0, 0, ?) ON CONFLICT(day, subject) DO UPDATE SET answers = answers + excluded.answers'
+      ).bind(day, subject, cnt),
+      env.STATS_DB.prepare("INSERT INTO counters (key, value) VALUES ('total_answers', ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value").bind(cnt),
+      env.STATS_DB.prepare('INSERT INTO counters (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = value + excluded.value').bind('subj_answers_' + subject, cnt)
+    );
+    for (let i = 0; i < stmts.length; i += 45) {
+      await env.STATS_DB.batch(stmts.slice(i, i + 45));
+    }
+    return json({ ok: true, count: cnt });
+  }
+
+  // 1d) Question Flag event
+  if (event === 'flag') {
+    if (subject === 'home') return json({ ok: false }, 400);
+    const kid = cleanId(body.kid, 80);
+    const qi = Math.floor(Number(body.qIdx));
+    if (!kid || !Number.isFinite(qi) || qi < 0 || qi > 500) return json({ error: 'Invalid flag' }, 400);
+    await env.STATS_DB.batch([
+      env.STATS_DB.prepare(
+        'INSERT INTO question_stats (subject, kid, q_idx, attempts, wrong_count, flag_count) VALUES (?, ?, ?, 0, 0, 1) ON CONFLICT(subject, kid, q_idx) DO UPDATE SET flag_count = flag_count + 1'
+      ).bind(subject, kid, qi),
+      env.STATS_DB.prepare(
+        "INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, 'flag_question', 1) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + 1"
+      ).bind(day, subject)
+    ]);
+    return json({ ok: true });
+  }
+
+  // 1e) Silent Client Error Radar
+  if (event === 'client_error') {
+    const kind = cleanId(body.kind || 'js', 24).toLowerCase();
+    const message = cleanText(body.message || '', 220);
+    if (!message) return json({ ok: false }, 400);
+    const source = cleanText(body.source || '', 160);
+    const device = body.device === 'mobile' ? 'mobile' : (body.device === 'desktop' ? 'desktop' : '');
+    const browser = cleanText(body.browser || '', 32);
+    await env.STATS_DB.batch([
+      env.STATS_DB.prepare(
+        'INSERT INTO client_errors (ts, subject, kind, message, source, device, browser) VALUES (?, ?, ?, ?, ?, ?, ?)'
+      ).bind(now, subject, kind, message, source, device, browser),
+      env.STATS_DB.prepare(
+        'DELETE FROM client_errors WHERE id NOT IN (SELECT id FROM client_errors ORDER BY id DESC LIMIT 100)'
+      )
+    ]);
+    return json({ ok: true });
+  }
+
+  // 1f) Admin Clear Client Errors
+  if (event === 'clear_errors') {
+    if (!isAdminAuthorized(request, env)) return json({ error: 'Unauthorized' }, 401);
+    await env.STATS_DB.prepare('DELETE FROM client_errors').run();
+    return json({ ok: true });
+  }
+
+  // 1g) Real Page Speed Telemetry
+  if (event === 'perf') {
+    const loadMs = Math.floor(Number(body.loadMs) || 0);
+    const domMs = Math.floor(Number(body.domMs) || 0);
+    if (loadMs <= 0 || loadMs > 60000) return json({ ok: false }, 400);
+    const safeDom = domMs > 0 && domMs <= 60000 ? domMs : loadMs;
+    const device = body.device === 'mobile' ? 'mobile' : 'desktop';
     await env.STATS_DB.prepare(
-      'INSERT INTO test_stats (subject, kid, title, starts) VALUES (?, ?, ?, 1) ON CONFLICT(subject, kid) DO UPDATE SET starts = starts + 1, title = CASE WHEN excluded.title != \'\' THEN excluded.title ELSE title END'
-    ).bind(subject, kid, title).run();
+      'INSERT INTO perf_stats (day, subject, device, samples, sum_load_ms, sum_dom_ms) VALUES (?, ?, ?, 1, ?, ?) ON CONFLICT(day, subject, device) DO UPDATE SET samples = samples + 1, sum_load_ms = sum_load_ms + excluded.sum_load_ms, sum_dom_ms = sum_dom_ms + excluded.sum_dom_ms'
+    ).bind(day, subject, device, loadMs, safeDom).run();
     return json({ ok: true });
   }
 
@@ -536,11 +905,17 @@ export async function onRequestPost({ request, env }) {
   const theme = body.theme === 'light' ? 'light' : (body.theme === 'dark' ? 'dark' : '');
   const answerMode = body.answerMode === 'instant' ? 'instant' : (body.answerMode === 'exam' ? 'exam' : '');
   const isPwa = body.isPwa === true ? 1 : 0;
+  const offlineReady = body.offlineReady === true ? 1 : 0;
+  const os = cleanText(body.os || '', 32);
+  const browser = cleanText(body.browser || '', 32);
+  const screenTier = cleanText(body.screenTier || '', 24);
+  const lastSubject = body.lastSubject && SUBJECT_LIST.includes(cleanSubject(body.lastSubject)) ? cleanSubject(body.lastSubject) : (subject !== 'home' ? subject : '');
+  const lastTest = cleanText(body.lastTest || '', 120);
 
   const stmts = [
     env.STATS_DB.prepare(
-      `INSERT INTO unique_users (uid, first_seen, last_seen, last_day, days_active, device, theme, answer_mode, is_pwa)
-       VALUES (?, ?, ?, ?, 1, ?, ?, ?, ?)
+      `INSERT INTO unique_users (uid, first_seen, last_seen, last_day, days_active, device, theme, answer_mode, is_pwa, os, browser, screen_tier, offline_ready, last_subject, last_test)
+       VALUES (?, ?, ?, ?, 1, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
        ON CONFLICT(uid) DO UPDATE SET
          last_seen = excluded.last_seen,
          days_active = CASE WHEN unique_users.last_day IS NULL OR unique_users.last_day != excluded.last_day THEN unique_users.days_active + 1 ELSE unique_users.days_active END,
@@ -548,8 +923,14 @@ export async function onRequestPost({ request, env }) {
          device = CASE WHEN excluded.device != '' THEN excluded.device ELSE unique_users.device END,
          theme = CASE WHEN excluded.theme != '' THEN excluded.theme ELSE unique_users.theme END,
          answer_mode = CASE WHEN excluded.answer_mode != '' THEN excluded.answer_mode ELSE unique_users.answer_mode END,
-         is_pwa = MAX(unique_users.is_pwa, excluded.is_pwa)`
-    ).bind(uid, now, now, day, device, theme, answerMode, isPwa),
+         is_pwa = MAX(unique_users.is_pwa, excluded.is_pwa),
+         os = CASE WHEN excluded.os != '' THEN excluded.os ELSE unique_users.os END,
+         browser = CASE WHEN excluded.browser != '' THEN excluded.browser ELSE unique_users.browser END,
+         screen_tier = CASE WHEN excluded.screen_tier != '' THEN excluded.screen_tier ELSE unique_users.screen_tier END,
+         offline_ready = MAX(unique_users.offline_ready, excluded.offline_ready),
+         last_subject = CASE WHEN excluded.last_subject != '' THEN excluded.last_subject ELSE unique_users.last_subject END,
+         last_test = CASE WHEN excluded.last_test != '' THEN excluded.last_test ELSE unique_users.last_test END`
+    ).bind(uid, now, now, day, device, theme, answerMode, isPwa, os, browser, screenTier, offlineReady, lastSubject, lastTest),
     env.STATS_DB.prepare(
       'INSERT INTO active_sessions (sid, uid, subject, last_seen) VALUES (?, ?, ?, ?) ON CONFLICT(sid) DO UPDATE SET uid = excluded.uid, subject = excluded.subject, last_seen = excluded.last_seen'
     ).bind(sid, uid, subject, now)

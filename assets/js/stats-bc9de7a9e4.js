@@ -227,6 +227,64 @@
     return false;
   }
 
+  function detectOs() {
+    try {
+      var ua = navigator.userAgent || '';
+      if (/iPhone|iPad|iPod/i.test(ua)) return 'iOS';
+      if (/Android/i.test(ua)) return 'Android';
+      if (/Windows/i.test(ua)) return 'Windows';
+      if (/Macintosh|Mac OS X/i.test(ua)) return 'macOS';
+      if (/Linux/i.test(ua)) return 'Linux';
+    } catch (e) {}
+    return 'Other';
+  }
+
+  function detectBrowser() {
+    try {
+      var ua = navigator.userAgent || '';
+      if (window.TelegramWebviewProxy || /Telegram/i.test(ua)) return 'Telegram';
+      if (/Edg\//i.test(ua)) return 'Edge';
+      if (/SamsungBrowser/i.test(ua)) return 'Samsung';
+      if (/Firefox|FxiOS/i.test(ua)) return 'Firefox';
+      if (/OPR|Opera/i.test(ua)) return 'Opera';
+      if (/Chrome|CriOS/i.test(ua)) return 'Chrome';
+      if (/Safari/i.test(ua)) return 'Safari';
+    } catch (e) {}
+    return 'Other';
+  }
+
+  function detectScreenTier() {
+    try {
+      var w = Math.min(window.innerWidth || 0, (window.screen && window.screen.width) || 9999) || window.innerWidth || 0;
+      if (w > 0 && w <= 380) return 'small_mobile';
+      if (w > 0 && w <= 600) return 'mobile';
+      if (w > 0 && w <= 1024) return 'tablet';
+    } catch (e) {}
+    return 'desktop';
+  }
+
+  function detectOfflineReady() {
+    try {
+      return !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+    } catch (e) { return false; }
+  }
+
+  function readLastOpened() {
+    var out = { lastSubject: '', lastTest: '' };
+    try {
+      var raw = safeGet(localStorage, 'gx-progress-v1');
+      if (raw) {
+        var st = JSON.parse(raw);
+        if (st && st.last) {
+          var r = String(st.last.route || '').toLowerCase();
+          out.lastSubject = r === 'math' ? 'math1' : r;
+          out.lastTest = String(st.last.testTitle || '').slice(0, 120);
+        }
+      }
+    } catch (e) {}
+    return out;
+  }
+
   function sendEvent(payload) {
     if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
     try {
@@ -240,16 +298,41 @@
     } catch (e) {}
   }
 
+  // Instant Answer Mode Live Batch Buffer
+  var instantQueue = {};
+  var instantSentSet = {};
+  var instantTimer = null;
+
+  function flushInstantQueue() {
+    if (instantTimer) { clearTimeout(instantTimer); instantTimer = null; }
+    var keys = Object.keys(instantQueue);
+    if (!keys.length) return;
+    for (var kIdx = 0; kIdx < keys.length; kIdx++) {
+      var k = keys[kIdx];
+      var bucket = instantQueue[k];
+      delete instantQueue[k];
+      if (!bucket || !bucket.items.length) continue;
+      sendEvent({
+        event: 'instant_batch',
+        subject: bucket.subject,
+        kid: bucket.kid,
+        title: bucket.title,
+        items: bucket.items
+      });
+    }
+  }
+
   window.GX_STATS = {
     trackStart: function (kid, title) {
       if (IS_HOME || !kid) return;
       var k = 'gx-started-' + SUBJECT + '-' + kid;
       if (safeGet(sessionStorage, k) === '1') return;
       safeSet(sessionStorage, k, '1');
-      sendEvent({ event: 'test_start', subject: SUBJECT, kid: String(kid), title: String(title || '') });
+      sendEvent({ event: 'test_start', uid: getUid(), subject: SUBJECT, kid: String(kid), title: String(title || '') });
     },
     trackSubmit: function (info) {
       if (IS_HOME || !info || !info.kid) return;
+      flushInstantQueue();
       sendEvent({
         event: 'test_submit',
         subject: SUBJECT,
@@ -260,6 +343,24 @@
         durationSec: Number(info.durationSec) || 0,
         results: Array.isArray(info.results) ? info.results : []
       });
+    },
+    trackInstantAnswer: function (kid, title, qi, ok) {
+      if (IS_HOME || !kid) return;
+      var dedupKey = SUBJECT + ':' + kid + ':' + qi;
+      if (instantSentSet[dedupKey]) return;
+      instantSentSet[dedupKey] = 1;
+      var bKey = SUBJECT + '::' + kid;
+      if (!instantQueue[bKey]) instantQueue[bKey] = { subject: SUBJECT, kid: String(kid), title: String(title || ''), items: [] };
+      instantQueue[bKey].items.push({ i: Number(qi), ok: !!ok });
+      if (instantQueue[bKey].items.length >= 10) {
+        flushInstantQueue();
+      } else if (!instantTimer) {
+        instantTimer = setTimeout(flushInstantQueue, 15000);
+      }
+    },
+    trackFlag: function (kid, qi) {
+      if (IS_HOME || !kid) return;
+      sendEvent({ event: 'flag', subject: SUBJECT, kid: String(kid), qIdx: Number(qi) });
     },
     trackClick: function (feature) {
       if (!feature) return;
@@ -283,7 +384,261 @@
       if (t.closest('.hdr-split-github')) { window.GX_STATS.trackClick('github'); return; }
       if (t.closest('.hdr-split-linkedin')) { window.GX_STATS.trackClick('linkedin'); return; }
       if (t.closest('[data-offline-btn], .offline-btn, #offlineBtn, #homeOfflineAll')) { window.GX_STATS.trackClick('offline_download'); return; }
+      if (t.closest('#retryWrongBtn')) { window.GX_STATS.trackClick('retry_wrong'); return; }
+      if (t.closest('#filterWrongBtn')) { window.GX_STATS.trackClick('filter_wrong'); return; }
+      if (t.closest('#mistakesBtn')) { window.GX_STATS.trackClick('mistakes_bank'); return; }
+      if (t.closest('#mockBtn, #customExamBtn')) { window.GX_STATS.trackClick('mock_exam'); return; }
+      if (t.closest('#reset')) { window.GX_STATS.trackClick('reset_test'); return; }
+      if (t.closest('.nav-chip, #navChip')) { window.GX_STATS.trackClick('nav_chip'); return; }
+      var fBtn = t.closest('.filter-btn[data-f]');
+      if (fBtn) { window.GX_STATS.trackClick('filter_' + fBtn.getAttribute('data-f')); return; }
     }, { passive: true });
+    var searchTracked = false;
+    document.addEventListener('focusin', function (ev) {
+      if (searchTracked) return;
+      var t = ev.target;
+      if (t && (t.id === 'qSearch' || (t.matches && t.matches('input[type="search"]')))) {
+        searchTracked = true;
+        window.GX_STATS.trackClick('search_q');
+      }
+    }, { passive: true });
+  }
+
+  // Historical localStorage Backfill (runs ONCE per device)
+  function runBackfillOnce() {
+    if (safeGet(localStorage, 'gx-backfill-v1') === '1') return;
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+    var PREFIXES = [
+      { subj: 'behaviors', p: 'ob-chapters-v1-' },
+      { subj: 'drawing', p: 'dr-bank-v1-' },
+      { subj: 'electronics', p: 'el-dc-v1-' },
+      { subj: 'english', p: 'eng-bank-v1-' },
+      { subj: 'math1', p: 'math1-bank-v1-' },
+      { subj: 'it', p: 'it-bank-v1-' },
+      { subj: 'physics', p: 'phys-bank-v1-' }
+    ];
+    var subjectsMap = {};
+    var testsMap = {};
+    function ensureTest(subj, kid) {
+      var key = subj + '::' + kid;
+      if (!testsMap[key]) {
+        testsMap[key] = { subject: subj, kid: kid, title: '', submitted: false, points: 0, total: 0, answeredCount: 0, wrongIndices: [], flaggedIndices: [] };
+      }
+      return testsMap[key];
+    }
+
+    var hadAnyData = false;
+    try {
+      var progRaw = safeGet(localStorage, 'gx-progress-v1');
+      if (progRaw) {
+        var prog = JSON.parse(progRaw);
+        if (prog && prog.subjects && typeof prog.subjects === 'object') {
+          var sKeys = Object.keys(prog.subjects);
+          for (var i = 0; i < sKeys.length; i++) {
+            var sk = sKeys[i] === 'math' ? 'math1' : sKeys[i];
+            var rec = prog.subjects[sKeys[i]];
+            if (!rec || typeof rec !== 'object') continue;
+            subjectsMap[sk] = 1;
+            hadAnyData = true;
+            if (rec.bestScores && typeof rec.bestScores === 'object') {
+              var bKeys = Object.keys(rec.bestScores);
+              for (var j = 0; j < bKeys.length; j++) {
+                var kid = bKeys[j];
+                var sc = rec.bestScores[kid];
+                if (!sc || typeof sc !== 'object') continue;
+                var t = ensureTest(sk, kid);
+                t.submitted = true;
+                t.points = Math.max(t.points, Number(sc.points) || 0);
+                t.total = Math.max(t.total, Number(sc.total) || 0);
+              }
+            }
+          }
+        }
+      }
+    } catch (e) {}
+
+    try {
+      for (var idx = 0; idx < localStorage.length; idx++) {
+        var lsKey = localStorage.key(idx);
+        if (!lsKey) continue;
+        for (var pi = 0; pi < PREFIXES.length; pi++) {
+          var pr = PREFIXES[pi];
+          if (lsKey.indexOf(pr.p) !== 0) continue;
+          var rest = lsKey.slice(pr.p.length);
+          if (rest === 'mistakes-v1') {
+            try {
+              var mObj = JSON.parse(localStorage.getItem(lsKey) || '{}');
+              if (mObj && typeof mObj === 'object') {
+                var mkids = Object.keys(mObj);
+                for (var mi = 0; mi < mkids.length; mi++) {
+                  var mk = mkids[mi];
+                  var qMap = mObj[mk];
+                  if (!qMap || typeof qMap !== 'object') continue;
+                  var wKeys = Object.keys(qMap);
+                  if (wKeys.length) {
+                    subjectsMap[pr.subj] = 1; hadAnyData = true;
+                    var mt = ensureTest(pr.subj, mk);
+                    for (var wi = 0; wi < wKeys.length; wi++) {
+                      var qn = Number(wKeys[wi]);
+                      if (isFinite(qn) && qn >= 0 && mt.wrongIndices.indexOf(qn) === -1) mt.wrongIndices.push(qn);
+                    }
+                  }
+                }
+              }
+            } catch (e) {}
+          } else if (rest.indexOf('submitted-') === 0) {
+            if (localStorage.getItem(lsKey) === '1') {
+              var skid = rest.slice('submitted-'.length);
+              if (skid) {
+                subjectsMap[pr.subj] = 1; hadAnyData = true;
+                ensureTest(pr.subj, skid).submitted = true;
+              }
+            }
+          } else if (rest.indexOf('answers-') === 0) {
+            var akid = rest.slice('answers-'.length);
+            if (akid) {
+              try {
+                var aObj = JSON.parse(localStorage.getItem(lsKey) || '{}');
+                if (aObj && typeof aObj === 'object') {
+                  var aKeys = Object.keys(aObj);
+                  var solved = 0;
+                  for (var ai = 0; ai < aKeys.length; ai++) {
+                    var v = aObj[aKeys[ai]];
+                    if (Array.isArray(v) ? v.length > 0 : (v !== undefined && v !== null)) solved++;
+                  }
+                  if (solved > 0) {
+                    subjectsMap[pr.subj] = 1; hadAnyData = true;
+                    var at = ensureTest(pr.subj, akid);
+                    at.answeredCount = Math.max(at.answeredCount, solved);
+                  }
+                }
+              } catch (e) {}
+            }
+          } else if (rest.indexOf('flags-') === 0) {
+            var fkid = rest.slice('flags-'.length);
+            if (fkid) {
+              try {
+                var fObj = JSON.parse(localStorage.getItem(lsKey) || '{}');
+                if (fObj && typeof fObj === 'object') {
+                  var fKeys = Object.keys(fObj);
+                  if (fKeys.length) {
+                    subjectsMap[pr.subj] = 1; hadAnyData = true;
+                    var ft = ensureTest(pr.subj, fkid);
+                    for (var fi = 0; fi < fKeys.length; fi++) {
+                      var fq = Number(fKeys[fi]);
+                      if (isFinite(fq) && fq >= 0 && ft.flaggedIndices.indexOf(fq) === -1) ft.flaggedIndices.push(fq);
+                    }
+                  }
+                }
+              } catch (e) {}
+            }
+          }
+          break;
+        }
+      }
+    } catch (e) {}
+
+    if (!IS_HOME) subjectsMap[SUBJECT] = 1;
+    var last = readLastOpened();
+    var isHistorical = hadAnyData || safeGet(localStorage, 'gx-first-rel') === '1' || !!safeGet(localStorage, 'gx-first-visit');
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      cache: 'no-store',
+      body: JSON.stringify({
+        event: 'backfill',
+        uid: getUid(),
+        subject: SUBJECT,
+        device: detectDevice(),
+        os: detectOs(),
+        browser: detectBrowser(),
+        screenTier: detectScreenTier(),
+        theme: detectTheme(),
+        answerMode: detectAnswerMode(),
+        isPwa: detectPwa(),
+        offlineReady: detectOfflineReady(),
+        isHistorical: isHistorical,
+        lastSubject: last.lastSubject || (IS_HOME ? '' : SUBJECT),
+        lastTest: last.lastTest,
+        subjectsVisited: Object.keys(subjectsMap),
+        tests: Object.keys(testsMap).map(function (k) { return testsMap[k]; })
+      })
+    })
+      .then(function (r) { return r && r.ok ? r.json() : null; })
+      .then(function (res) {
+        if (res && res.ok) safeSet(localStorage, 'gx-backfill-v1', '1');
+      })
+      .catch(function () {});
+  }
+
+  // Silent Client Error Radar
+  function initErrorRadar() {
+    var sent = {};
+    var count = 0;
+    function report(kind, msg, src) {
+      if (count >= 5) return;
+      var m = String(msg || '').trim().slice(0, 200);
+      var s = String(src || '').trim().slice(0, 150);
+      if (!m) return;
+      var sig = kind + '|' + m + '|' + s;
+      if (sent[sig]) return;
+      sent[sig] = 1;
+      count++;
+      sendEvent({
+        event: 'client_error',
+        subject: SUBJECT,
+        kind: kind,
+        message: m,
+        source: s,
+        device: detectDevice(),
+        browser: detectBrowser()
+      });
+    }
+    window.addEventListener('error', function (ev) {
+      if (!ev) return;
+      var target = ev.target;
+      if (target && target !== window && target.tagName) {
+        var tag = String(target.tagName).toLowerCase();
+        if (tag === 'img' || tag === 'script' || tag === 'link') {
+          var url = target.src || target.href || '';
+          if (url && url.indexOf('/api/') === -1) report('resource', 'Failed to load <' + tag + '>', url);
+        }
+        return;
+      }
+      if (ev.message) report('js', ev.message, (ev.filename || '') + (ev.lineno ? ':' + ev.lineno : ''));
+    }, true);
+    window.addEventListener('unhandledrejection', function (ev) {
+      var reason = ev && ev.reason;
+      var msg = reason ? (reason.message || String(reason)) : 'Unhandled promise rejection';
+      if (msg && msg.indexOf('AbortError') === -1) report('promise', msg, location.pathname || '');
+    });
+  }
+
+  // Real Page Speed Telemetry
+  function initPerfTelemetry() {
+    var pk = 'gx-perf-sent-' + SUBJECT;
+    if (safeGet(sessionStorage, pk) === '1') return;
+    function sendPerf() {
+      try {
+        if (safeGet(sessionStorage, pk) === '1') return;
+        var nav = performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var loadMs = 0, domMs = 0;
+        if (nav && nav.loadEventEnd > 0) {
+          loadMs = Math.round(nav.loadEventEnd - nav.startTime);
+          domMs = Math.round((nav.domContentLoadedEventEnd || nav.loadEventEnd) - nav.startTime);
+        } else if (performance && performance.timing && performance.timing.loadEventEnd > 0) {
+          loadMs = performance.timing.loadEventEnd - performance.timing.navigationStart;
+          domMs = (performance.timing.domContentLoadedEventEnd || performance.timing.loadEventEnd) - performance.timing.navigationStart;
+        }
+        if (loadMs > 0 && loadMs < 60000) {
+          safeSet(sessionStorage, pk, '1');
+          sendEvent({ event: 'perf', subject: SUBJECT, device: detectDevice(), loadMs: loadMs, domMs: domMs });
+        }
+      } catch (e) {}
+    }
+    if (document.readyState === 'complete') setTimeout(sendPerf, 300);
+    else window.addEventListener('load', function () { setTimeout(sendPerf, 300); }, { once: true });
   }
 
   function ping() {
@@ -299,6 +654,7 @@
     var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
     var tid = ctrl ? setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, TIMEOUT_MS) : null;
 
+    var last = readLastOpened();
     fetch(ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -312,9 +668,15 @@
         isNewSiteVisit: isNewSiteVisit,
         isNewSubjectVisit: isNewSubjectVisit,
         device: detectDevice(),
+        os: detectOs(),
+        browser: detectBrowser(),
+        screenTier: detectScreenTier(),
         theme: detectTheme(),
         answerMode: detectAnswerMode(),
-        isPwa: detectPwa()
+        isPwa: detectPwa(),
+        offlineReady: detectOfflineReady(),
+        lastSubject: last.lastSubject || (IS_HOME ? '' : SUBJECT),
+        lastTest: last.lastTest
       })
     })
       .then(function (r) { return r && r.ok ? r.json() : null; })
@@ -340,14 +702,19 @@
   function init() {
     ensureUI();
     bindClickTracking();
+    initErrorRadar();
+    initPerfTelemetry();
     ping();
+    setTimeout(runBackfillOnce, 450);
     document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'visible') ping();
+      if (document.visibilityState === 'hidden') flushInstantQueue();
+      else if (document.visibilityState === 'visible') ping();
     });
+    window.addEventListener('pagehide', flushInstantQueue);
     window.addEventListener('pageshow', function (ev) {
       if (ev && ev.persisted) ping();
     });
-    window.addEventListener('online', ping);
+    window.addEventListener('online', function () { ping(); runBackfillOnce(); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

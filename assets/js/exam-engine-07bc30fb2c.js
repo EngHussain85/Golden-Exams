@@ -744,6 +744,9 @@
     rv[qi] = 1;
     setRevealed(rv);
     if (!ok) recordMistakeForQuestion(q, qi);
+    if (!restore && !customSession && window.GX_STATS && window.GX_STATS.trackInstantAnswer) {
+      window.GX_STATS.trackInstantAnswer(kidOf(active), activeTitle(), qi, ok);
+    }
     updateFilterCounts();
     if (!restore && !ok) {
       card.classList.remove('flash');
@@ -1098,6 +1101,9 @@
       flagBtn.querySelector('svg').setAttribute('fill', on ? 'currentColor' : 'none');
       card.classList.toggle('is-flagged', on);
       updateFilterCounts();
+      if (on && !customSession && window.GX_STATS && window.GX_STATS.trackFlag) {
+        window.GX_STATS.trackFlag(kidOf(active), qi);
+      }
       if (currentFilter === 'flagged') applyFiltersAndSearch();
       toast(on ? '🔖 Question #' + qNumLabel + ' flagged for review' : 'Flag removed');
     });
