@@ -102,7 +102,7 @@
     },
     {
       route: 'physics', href: '/physics', name: 'Physics 1', keyPrefix: 'phys-bank-v1-',
-      kids: ['phys-ch1', 'phys-ch2', 'phys-ch3', 'phys-mid-2026-cs', 'phys-mid-2025', 'phys-mid-2024', 'phys-ch4', 'phys-ch5', 'phys-heat-ch1', 'phys-heat-ch2', 'phys-final-2026-eng', 'phys-final-2021-fci', 'phys-final-fci', 'phys-final-general']
+      kids: ['phys-ch1', 'phys-ch2', 'phys-ch3', 'phys-mid-2026-cs', 'phys-mid-2025', 'phys-mid-2024', 'phys-ch4', 'phys-ch5', 'phys-heat-ch1', 'phys-heat-ch2', 'phys-final-2026-eng', 'phys-final-fci', 'phys-final-general', 'phys-final-2021-fci']
     }
   ];
 
