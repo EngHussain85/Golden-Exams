@@ -422,14 +422,26 @@
         if (r && r.ok) return r.json();
         return fetch(FALLBACK_ENDPOINT + tParam, opts).then(function (r2) { return r2 && r2.ok ? r2.json() : null; });
       })
-      .then(function (data) {
+      .then(function (payload) {
         pollDelay = BASE_POLL_MS;
-        if (!data || !data.active || !data.id || (!data.body && !data.image) ||
-            isNotStarted(data.startsAt) || isExpired(data.expiresAt) || !pageMatches(data.pages)) {
+        var list = [];
+        if (payload && Array.isArray(payload.alerts)) list = payload.alerts;
+        else if (payload && typeof payload === 'object') list = [payload];
+
+        var chosen = null;
+        for (var i = 0; i < list.length; i++) {
+          var item = list[i];
+          if (!item || !item.active || !item.id || (!item.body && !item.image)) continue;
+          if (isNotStarted(item.startsAt) || isExpired(item.expiresAt) || !pageMatches(item.pages)) continue;
+          if (!item.sticky && safeGet(DISMISS_PREFIX + String(item.id).trim()) === '1') continue;
+          chosen = item;
+          break;
+        }
+        if (!chosen) {
           removeCurrent();
           return;
         }
-        showAlert(data);
+        showAlert(chosen);
       })
       .catch(function () {
         pollDelay = Math.min(MAX_POLL_MS, pollDelay * 2);

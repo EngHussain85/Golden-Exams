@@ -1,11 +1,12 @@
 // Golden Exams — Cloudflare Pages Function: /api/alert (D1 binding: STATS_DB)
-// Public GET: returns live alert JSON from D1 (404 if not yet configured so client falls back to /live-alert.json)
-// Admin GET (?mode=admin): returns { current, history }
-// Admin POST: publishes/updates/disables the live alert in real-time (supports text + optional image)
+// Multi-Alert Manager backed by D1 `live_alerts` table
+// Public GET: returns { alerts: [...] } of all currently active alerts (404 if D1 has 0 rows so client falls back to /live-alert.json)
+// Admin GET (?mode=admin): returns { alerts: [...] } of ALL alerts (active, paused, scheduled, expired)
+// Admin POST: actions = save (create/update), toggle (pause/resume), delete, stop_all
 
 const MAX_ADMIN_FAILS = 5;
 const ADMIN_LOCK_MS = 15 * 60 * 1000;
-const MAX_IMAGE_CHARS = 520000; // ~380KB binary after base64
+const MAX_IMAGE_CHARS = 520000;
 
 function json(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), {
@@ -60,8 +61,7 @@ async function verifyAdminWithRateLimit(request, env) {
 
 function sanitizeImage(raw) {
   const s = String(raw || '').trim();
-  if (!s) return '';
-  if (s.length > MAX_IMAGE_CHARS) return '';
+  if (!s || s.length > MAX_IMAGE_CHARS) return '';
   if (/^data:image\/(webp|jpeg|jpg|png|gif);base64,[A-Za-z0-9+/=]+$/.test(s)) return s;
   if (s.startsWith('/') || /^https?:\/\//i.test(s)) return s.slice(0, 600);
   return '';
@@ -74,20 +74,21 @@ function sanitizeAlert(raw) {
   const position = ['modal', 'top', 'bottom'].includes(posRaw) ? posRaw : 'modal';
   const dirRaw = String(raw.dir || 'rtl').toLowerCase();
   const dir = ['rtl', 'ltr', 'auto'].includes(dirRaw) ? dirRaw : 'rtl';
+  const sigFontRaw = String(raw.sigFont || 'ruqaa').toLowerCase();
+  const sigFont = ['ruqaa', 'amiri', 'cairo', 'mono', 'hand'].includes(sigFontRaw) ? sigFontRaw : 'ruqaa';
+  const sigLineRaw = String(raw.sigUnderline || 'gold').toLowerCase();
+  const sigUnderline = ['none', 'gold', 'double', 'wave', 'badge'].includes(sigLineRaw) ? sigLineRaw : 'gold';
   const pages = Array.isArray(raw.pages) && raw.pages.length
     ? raw.pages.map(p => String(p || '').trim()).filter(Boolean).slice(0, 20)
     : ['*'];
   const actRaw = String(raw.actionUrl || '').trim().slice(0, 400);
   const actionUrl = (actRaw === '#refresh' || actRaw === '#reload' || actRaw.startsWith('/') || /^https?:\/\//i.test(actRaw)) ? actRaw : '';
-
-  const sigFontRaw = String(raw.sigFont || 'ruqaa').toLowerCase();
-  const sigFont = ['ruqaa', 'amiri', 'cairo', 'mono', 'hand'].includes(sigFontRaw) ? sigFontRaw : 'ruqaa';
-  const sigLineRaw = String(raw.sigUnderline || 'none').toLowerCase();
-  const sigUnderline = ['none', 'gold', 'double', 'wave', 'badge'].includes(sigLineRaw) ? sigLineRaw : 'none';
+  const priority = Math.max(1, Math.min(10, Math.floor(Number(raw.priority) || 5)));
 
   return {
     id: String(raw.id || ('alert-' + Date.now())).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 80) || ('alert-' + Date.now()),
     active: Boolean(raw.active),
+    priority,
     type,
     position,
     backdrop: position === 'modal' ? (raw.backdrop !== false) : Boolean(raw.backdrop),
@@ -112,6 +113,23 @@ function sanitizeAlert(raw) {
   };
 }
 
+async function listAllAlerts(db) {
+  const rows = await db.prepare('SELECT id, config, updated_at FROM live_alerts ORDER BY updated_at DESC').all();
+  const list = [];
+  for (const r of (rows.results || [])) {
+    try {
+      const cfg = JSON.parse(r.config);
+      if (cfg && typeof cfg === 'object') {
+        cfg._rowKey = r.id;
+        cfg._updatedAt = Number(r.updated_at || 0);
+        list.push(cfg);
+      }
+    } catch (e) {}
+  }
+  list.sort((a, b) => (Number(b.priority || 5) - Number(a.priority || 5)) || (Number(b._updatedAt || 0) - Number(a._updatedAt || 0)));
+  return list;
+}
+
 export async function onRequestGet({ request, env }) {
   if (!env.STATS_DB) return json({ error: 'STATS_DB not bound' }, 503);
   const url = new URL(request.url);
@@ -120,29 +138,22 @@ export async function onRequestGet({ request, env }) {
   if (mode === 'admin') {
     const auth = await verifyAdminWithRateLimit(request, env);
     if (!auth.ok) return auth.res;
-    const [curRow, histRows] = await Promise.all([
-      env.STATS_DB.prepare("SELECT config, updated_at FROM live_alerts WHERE id = 'current'").first(),
-      env.STATS_DB.prepare('SELECT id, title, config, created_at FROM live_alert_history ORDER BY created_at DESC LIMIT 12').all()
-    ]);
-    let current = null;
-    try { if (curRow && curRow.config) current = JSON.parse(curRow.config); } catch (e) {}
-    const history = (histRows.results || []).map(r => {
-      let cfg = null;
-      try { cfg = JSON.parse(r.config); } catch (e) {}
-      return { id: r.id, title: r.title, createdAt: r.created_at, config: cfg };
-    }).filter(r => r.config);
-    return json({ current, updatedAt: curRow ? curRow.updated_at : null, history });
+    const alerts = await listAllAlerts(env.STATS_DB);
+    return json({ alerts });
   }
 
-  const row = await env.STATS_DB.prepare("SELECT config FROM live_alerts WHERE id = 'current'").first();
-  if (!row || !row.config) return json({ error: 'Not configured in D1' }, 404);
-  return new Response(row.config, {
-    status: 200,
-    headers: {
-      'Content-Type': 'application/json; charset=utf-8',
-      'Cache-Control': 'no-store'
-    }
+  const all = await listAllAlerts(env.STATS_DB);
+  if (all.length === 0) {
+    // No alerts managed in D1 yet -> let client seamlessly fall back to static /live-alert.json
+    return json({ error: 'Not configured in D1' }, 404);
+  }
+  const active = all.filter(a => a.active && (a.body || a.image)).map(a => {
+    const clean = { ...a };
+    delete clean._rowKey;
+    delete clean._updatedAt;
+    return clean;
   });
+  return json({ alerts: active });
 }
 
 export async function onRequestPost({ request, env }) {
@@ -153,34 +164,57 @@ export async function onRequestPost({ request, env }) {
   let raw = {};
   try { raw = await request.json(); } catch (e) { return json({ error: 'Invalid JSON' }, 400); }
 
-  if (raw.action === 'delete_history' && raw.historyId) {
-    await env.STATS_DB.prepare('DELETE FROM live_alert_history WHERE id = ?').bind(String(raw.historyId).slice(0, 120)).run();
-    return json({ ok: true });
+  const action = String(raw.action || 'save').toLowerCase();
+  const now = Date.now();
+
+  if (action === 'delete') {
+    const rowKey = String(raw.rowKey || raw.id || '').slice(0, 120);
+    if (!rowKey) return json({ error: 'Missing id' }, 400);
+    await env.STATS_DB.prepare('DELETE FROM live_alerts WHERE id = ?').bind(rowKey).run();
+    return json({ ok: true, alerts: await listAllAlerts(env.STATS_DB) });
   }
 
+  if (action === 'toggle') {
+    const rowKey = String(raw.rowKey || raw.id || '').slice(0, 120);
+    if (!rowKey) return json({ error: 'Missing id' }, 400);
+    const row = await env.STATS_DB.prepare('SELECT config FROM live_alerts WHERE id = ?').bind(rowKey).first();
+    if (!row || !row.config) return json({ error: 'Alert not found' }, 404);
+    const cfg = JSON.parse(row.config);
+    cfg.active = raw.active !== undefined ? Boolean(raw.active) : !cfg.active;
+    await env.STATS_DB.prepare('UPDATE live_alerts SET config = ?, updated_at = ? WHERE id = ?')
+      .bind(JSON.stringify(cfg), now, rowKey).run();
+    return json({ ok: true, alert: cfg, alerts: await listAllAlerts(env.STATS_DB) });
+  }
+
+  if (action === 'stop_all') {
+    const all = await listAllAlerts(env.STATS_DB);
+    const stmts = all.filter(a => a.active).map(a => {
+      const copy = { ...a, active: false };
+      const key = copy._rowKey || copy.id;
+      delete copy._rowKey;
+      delete copy._updatedAt;
+      return env.STATS_DB.prepare('UPDATE live_alerts SET config = ?, updated_at = ? WHERE id = ?')
+        .bind(JSON.stringify(copy), now, key);
+    });
+    if (stmts.length) await env.STATS_DB.batch(stmts);
+    return json({ ok: true, stopped: stmts.length, alerts: await listAllAlerts(env.STATS_DB) });
+  }
+
+  // Default action: save (create new or update existing)
   if (raw.image && String(raw.image).length > MAX_IMAGE_CHARS) {
     return json({ error: 'Image too large (max ~380KB compressed)' }, 413);
   }
-
   const cfg = sanitizeAlert(raw);
-  const now = Date.now();
-  const cfgStr = JSON.stringify(cfg);
-
-  const stmts = [
-    env.STATS_DB.prepare(
-      "INSERT INTO live_alerts (id, config, updated_at) VALUES ('current', ?, ?) ON CONFLICT(id) DO UPDATE SET config = excluded.config, updated_at = excluded.updated_at"
-    ).bind(cfgStr, now)
-  ];
-
-  if (cfg.active && (cfg.body || cfg.image)) {
-    const histId = cfg.id + '_' + now;
-    stmts.push(
-      env.STATS_DB.prepare(
-        'INSERT OR REPLACE INTO live_alert_history (id, title, config, created_at) VALUES (?, ?, ?, ?)'
-      ).bind(histId, cfg.title || cfg.id, cfgStr, now)
-    );
+  const oldRowKey = String(raw.oldRowKey || '').slice(0, 120);
+  const stmts = [];
+  if (oldRowKey && oldRowKey !== cfg.id) {
+    stmts.push(env.STATS_DB.prepare('DELETE FROM live_alerts WHERE id = ?').bind(oldRowKey));
   }
-
+  stmts.push(
+    env.STATS_DB.prepare(
+      'INSERT INTO live_alerts (id, config, updated_at) VALUES (?, ?, ?) ON CONFLICT(id) DO UPDATE SET config = excluded.config, updated_at = excluded.updated_at'
+    ).bind(cfg.id, JSON.stringify(cfg), now)
+  );
   await env.STATS_DB.batch(stmts);
-  return json({ ok: true, alert: cfg, updatedAt: now });
+  return json({ ok: true, alert: cfg, alerts: await listAllAlerts(env.STATS_DB) });
 }
