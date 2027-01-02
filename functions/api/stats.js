@@ -3,7 +3,7 @@
 // Private metrics (only with ?admin=<STATS_ADMIN_KEY>): trackedUniqueUsers, estimatedTotalUniqueUsers, uniqueUsersBySubject
 
 const VALID_SUBJECTS = new Set(['home', 'behaviors', 'electronics', 'english', 'math1', 'drawing', 'it', 'physics']);
-const ACTIVE_WINDOW_MS = 120000; // 2 minutes
+const ACTIVE_WINDOW_MS = 75000; // 75 seconds (2.5x 30s heartbeat)
 
 // Historical Cloudflare Web Analytics baselines (from Dec 21, 2026 to Jan 1, 2027)
 const BASE_SITE_VISITS = 8430;
@@ -47,15 +47,13 @@ async function readStats(db, now, includePrivate) {
     db.prepare('SELECT key, value FROM counters').all()
   ]);
 
-  const totalOnlineRow = await db.prepare('SELECT COUNT(DISTINCT uid) AS cnt FROM active_sessions WHERE last_seen >= ?').bind(cutoff).first();
-  const onlineTotal = Number(totalOnlineRow?.cnt || 0);
-
   const onlineBySubject = { behaviors: 0, electronics: 0, english: 0, math1: 0, drawing: 0, it: 0, physics: 0 };
   for (const r of (onlineRows.results || [])) {
     if (r.subject && r.subject !== 'home' && Object.prototype.hasOwnProperty.call(onlineBySubject, r.subject)) {
       onlineBySubject[r.subject] = Number(r.cnt || 0);
     }
   }
+  const onlineTotal = Object.values(onlineBySubject).reduce((sum, n) => sum + Number(n || 0), 0);
 
   const cMap = {};
   for (const r of (counterRows.results || [])) {

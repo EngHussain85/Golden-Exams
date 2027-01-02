@@ -3,7 +3,7 @@
   'use strict';
 
   var ENDPOINT = '/api/stats';
-  var HEARTBEAT_MS = 45000;
+  var HEARTBEAT_MS = 30000;
   var TIMEOUT_MS = 6000;
   var inFlight = false;
   var timerId = null;
@@ -150,16 +150,16 @@
     if (IS_HOME) {
       var elOn = document.getElementById('gxOnlineTotal');
       var elVis = document.getElementById('gxTotalVisits');
-      if (elOn) elOn.textContent = fmtNum(data.onlineTotal);
-      if (elVis) elVis.textContent = fmtNum(data.totalVisits);
       var bySubj = data.onlineBySubject || {};
       var visSubj = data.subjectVisits || {};
       var cards = document.querySelectorAll('.card.is-open[data-route]');
+      var totalSubjOnline = 0;
       for (var i = 0; i < cards.length; i++) {
         var c = cards[i];
         var rt = String(c.getAttribute('data-route') || '').toLowerCase();
         var key = rt === 'math' ? 'math1' : rt;
         var cnt = Number(bySubj[key] || 0);
+        totalSubjOnline += cnt;
         var ses = Number(visSubj[key] || 0);
         var row = c.querySelector('.gx-card-stats');
         if (!row) {
@@ -173,6 +173,8 @@
           '<span class="gx-cs-item gx-cs-live"><i class="gx-live-dot" aria-hidden="true"></i><b>' + fmtNum(cnt) + '</b> يذاكرون ' + subjLabel(key) + ' الآن</span>' +
           '<span class="gx-cs-item"><b>' + fmtNum(ses) + '</b> جلسات مذاكرة</span>';
       }
+      if (elOn) elOn.textContent = fmtNum(cards.length ? totalSubjOnline : data.onlineTotal);
+      if (elVis) elVis.textContent = fmtNum(data.totalVisits);
     } else {
       var sOn = document.getElementById('gxSubjOnline');
       var sSes = document.getElementById('gxSubjSessions');
@@ -234,6 +236,9 @@
     ping();
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'visible') ping();
+    });
+    window.addEventListener('pageshow', function (ev) {
+      if (ev && ev.persisted) ping();
     });
     window.addEventListener('online', ping);
   }

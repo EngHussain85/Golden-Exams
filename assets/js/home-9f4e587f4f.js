@@ -90,7 +90,7 @@
     },
     {
       route: 'math', href: '/math1', progKey: 'math1', name: 'Math 1', keyPrefix: 'math1-bank-v1-',
-      kids: ['math-ch3', 'math-ch4', 'math-ch5', 'math-ch7', 'math-ch8', 'math-ch9', 'math-final-2022', 'math-final-2021', 'math-final-2022-ahliya', 'math-final-2026-ahliya']
+      kids: ['math-ch3', 'math-ch4', 'math-ch5', 'math-ch7', 'math-ch8', 'math-ch9', 'math-final-2026-ahliya', 'math-final-2022-ahliya', 'math-final-2022', 'math-final-2021']
     },
     {
       route: 'drawing', href: '/drawing', name: 'الرسم باليد', keyPrefix: 'dr-bank-v1-',
