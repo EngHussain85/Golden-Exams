@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#050914">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/icons/icon-gold-64.png">
 <link rel="stylesheet" href="/assets/css/fonts-29ddd1df17.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@700&family=Lateef:wght@700&family=Marhey:wght@700&family=Reem+Kufi:wght@700&display=swap">
 <style>
 :root{
   color-scheme:dark;
@@ -207,16 +207,31 @@ html.light-mode #liveAlertStudio select option{background:#ffffff;color:#0f172a}
 .la-prev-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(148,163,184,.22)}
 .la-prev-btn{padding:6px 14px;border-radius:999px;background:#38bdf8;color:#050914;font-size:.8rem;font-weight:800}
 .la-prev-sig-box{display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;margin-inline-start:auto}
-.la-prev-sig{font-family:'Aref Ruqaa','Amiri','Traditional Arabic',cursive;font-size:1.08rem;font-style:italic;color:#fde68a;font-weight:700;position:relative;padding-bottom:3px;display:inline-flex;align-items:center;gap:6px;transform:rotate(-2deg)}
-.la-prev-sig.f-amiri{font-family:'Amiri',Georgia,serif;font-style:normal;transform:none;font-size:1.12rem}
-.la-prev-sig.f-cairo{font-family:'Cairo',sans-serif;font-weight:800;font-style:normal;transform:none;font-size:.98rem}
-.la-prev-sig.f-mono{font-family:ui-monospace,Consolas,monospace;font-style:normal;transform:none;font-size:.9rem}
-.la-prev-sig.f-hand{font-family:'Segoe Print','Aref Ruqaa',cursive;font-size:1.12rem;transform:rotate(-3deg)}
+.la-prev-sig{font-family:'Aref Ruqaa','Amiri','Traditional Arabic',cursive;font-size:1.1rem;font-style:italic;color:#fde68a;font-weight:700;position:relative;padding-bottom:4px;display:inline-flex;align-items:center;gap:6px}
+.la-prev-sig.f-amiri{font-family:'Amiri',Georgia,serif;font-style:normal;font-size:1.14rem}
+.la-prev-sig.f-cairo{font-family:'Cairo',sans-serif;font-weight:800;font-style:normal;font-size:.98rem}
+.la-prev-sig.f-marhey{font-family:'Marhey','Cairo',cursive;font-style:normal;font-size:1.05rem}
+.la-prev-sig.f-reem{font-family:'Reem Kufi','Cairo',sans-serif;font-weight:700;font-style:normal;font-size:1.05rem}
+.la-prev-sig.f-lateef{font-family:'Lateef','Amiri',serif;font-style:normal;font-size:1.35rem}
+.la-prev-sig.f-mono{font-family:ui-monospace,Consolas,monospace;font-style:normal;font-size:.92rem}
+.la-prev-sig.f-hand{font-family:'Segoe Print','Aref Ruqaa',cursive;font-size:1.12rem}
 .la-prev-sig.u-gold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#fbbf24,#fde68a,transparent)}
+.la-prev-sig.u-cyan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#38bdf8,#a78bfa,transparent)}
 .la-prev-sig.u-double{border-bottom:3px double #fbbf24}
-.la-prev-sig.u-wave{text-decoration:underline wavy #fbbf24;text-underline-offset:5px}
-.la-prev-sig.u-badge{padding:3px 12px;border-radius:999px;border:1px solid rgba(251,191,36,.5);background:rgba(251,191,36,.13);transform:none}
+.la-prev-sig.u-dashed{border-bottom:2px dashed #fbbf24}
+.la-prev-sig.u-wave{text-decoration:underline wavy #fbbf24;text-underline-offset:6px}
+.la-prev-sig.d-glow{text-shadow:0 0 12px rgba(251,191,36,.75),0 0 24px rgba(56,189,248,.45)}
+.la-prev-sig.d-grad{background:linear-gradient(135deg,#fde68a,#38bdf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.la-prev-sig.d-badge,.la-prev-sig.u-badge{padding:4px 13px;border-radius:999px;border:1px solid rgba(251,191,36,.55);background:rgba(251,191,36,.13)}
+.la-prev-sig.d-glass{padding:5px 14px;border-radius:12px;border:1px solid rgba(148,163,184,.35);background:rgba(255,255,255,.08)}
+.la-prev-sig.d-tilt{transform:rotate(-3deg)}
+.la-prev-sig.d-wings::before{content:"✦";color:#fbbf24;font-size:.85em;-webkit-text-fill-color:#fbbf24}
+.la-prev-sig.d-crown{padding:4px 14px;border-radius:10px;border:1.5px solid #fbbf24;box-shadow:inset 0 0 12px rgba(251,191,36,.22)}
 .la-prev-sig-sub{font-size:.74rem;color:#94a3b8;font-weight:700}
+.la-decor-grid{display:flex;flex-wrap:wrap;gap:6px}
+.la-dchip{padding:5px 11px;border-radius:999px;border:1px solid var(--card-b);background:rgba(148,163,184,.08);color:var(--txt);font-size:.77rem;font-weight:700;cursor:pointer;transition:all .16s;user-select:none}
+.la-dchip:hover{border-color:var(--card-hb);transform:translateY(-1px)}
+.la-dchip.active{background:linear-gradient(135deg,#f0cc72,#d4a442);color:#050914;border-color:transparent;box-shadow:0 6px 16px -8px rgba(240,204,114,.8)}
 .la-hist{display:flex;flex-direction:column;gap:8px;margin-top:14px;max-height:240px;overflow-y:auto}
 .la-hist-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:11px;background:rgba(148,163,184,.07);border:1px solid var(--card-b);font-size:.81rem}
 .la-status-msg{min-height:22px;font-size:.85rem;font-weight:800;margin-top:10px}
@@ -509,23 +524,16 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                 <span class="la-hint">يظهر بخط صغير وأنيق أسفل التوقيع مباشرة</span>
               </div>
               <div>
-                <label class="flbl" for="laSigFont">خط التوقيع</label>
+                <label class="flbl" for="laSigFont">خط التوقيع (8 خطوط)</label>
                 <select id="laSigFont">
                   <option value="ruqaa">✒️ رقعة كلاسيك (Aref Ruqaa)</option>
                   <option value="amiri">📜 أميري نسخ فخم (Amiri)</option>
                   <option value="cairo">✨ كايرو عصري جريء (Cairo)</option>
-                  <option value="hand">🖋️ توقيع يدوي مائل (Handwritten)</option>
+                  <option value="marhey">🎀 مرحي فني مميز (Marhey)</option>
+                  <option value="reem">🏛️ ريم كوفي هندسي (Reem Kufi)</option>
+                  <option value="lateef">🖋️ لطيف ناعم كلاسيك (Lateef)</option>
+                  <option value="hand">✍️ توقيع يدوي مائل (Handwritten)</option>
                   <option value="mono">💻 خط هندسي / برمجي (Mono)</option>
-                </select>
-              </div>
-              <div>
-                <label class="flbl" for="laSigUnderline">خط / زخرفة تحت التوقيع</label>
-                <select id="laSigUnderline">
-                  <option value="gold">✨ خط ذهبي متدرج تحت التوقيع</option>
-                  <option value="none">بدون خط سفلي</option>
-                  <option value="double">═ خط ذهبي مزدوج</option>
-                  <option value="wave">〰️ خط متموج فني</option>
-                  <option value="badge">🏷️ إطار ذهبي حول التوقيع</option>
                 </select>
               </div>
               <div>
@@ -541,9 +549,28 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                   <option value="🎓">🎓 قبعة تخرج</option>
                   <option value="♡">♡ قلب</option>
                   <option value="★">★ نجمة</option>
+                  <option value="🔥">🔥 شعلة</option>
                 </select>
               </div>
-              <div>
+              <div class="full">
+                <label class="flbl">زخارف وخطوط وتأثيرات التوقيع (اضغط لاختيار أكثر من شكل معًا — واضغط ثانيةً للإلغاء)</label>
+                <div class="la-decor-grid" id="laSigDecorBar">
+                  <button type="button" class="la-dchip active" data-dec="u-gold">✨ خط ذهبي متدرج</button>
+                  <button type="button" class="la-dchip" data-dec="u-cyan">💎 خط سماوي مضيء</button>
+                  <button type="button" class="la-dchip" data-dec="u-double">═ خط مزدوج</button>
+                  <button type="button" class="la-dchip" data-dec="u-dashed">┄ خط متقطع</button>
+                  <button type="button" class="la-dchip" data-dec="u-wave">〰️ خط متموج</button>
+                  <button type="button" class="la-dchip" data-dec="d-glow">🌟 توهج ذهبي</button>
+                  <button type="button" class="la-dchip" data-dec="d-grad">🌈 تدرج لوني للنص</button>
+                  <button type="button" class="la-dchip" data-dec="d-badge">🏷️ إطار كبسولي</button>
+                  <button type="button" class="la-dchip" data-dec="d-glass">🪟 خلفية زجاجية</button>
+                  <button type="button" class="la-dchip" data-dec="d-crown">👑 إطار ملكي</button>
+                  <button type="button" class="la-dchip" data-dec="d-wings">✦ أجنحة زخرفية ✦</button>
+                  <button type="button" class="la-dchip" data-dec="d-tilt">📐 ميلان فني</button>
+                </div>
+                <span class="la-hint">يمكنك دمج عدة تأثيرات معًا مثل: (خط ذهبي + توهج + أجنحة + ميلان) أو إلغاء أي منها بضغطة واحدة</span>
+              </div>
+              <div class="full">
                 <label class="flbl" for="laDir">اتجاه الكتابة</label>
                 <select id="laDir">
                   <option value="rtl">عربي (من اليمين لليسار)</option>
@@ -1750,6 +1777,17 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + 'T' + pad(d.getHours()) + ':' + pad(d.getMinutes());
   }
 
+  function getSelectedDecor() {
+    return Array.from($('laSigDecorBar').querySelectorAll('.la-dchip.active')).map(function (b) { return b.getAttribute('data-dec'); });
+  }
+  function setSelectedDecor(arr, legacyUnderline) {
+    var set = new Set(Array.isArray(arr) ? arr : []);
+    if (!set.size && legacyUnderline && legacyUnderline !== 'none') set.add('u-' + legacyUnderline);
+    $('laSigDecorBar').querySelectorAll('.la-dchip').forEach(function (b) {
+      b.classList.toggle('active', set.has(b.getAttribute('data-dec')));
+    });
+  }
+
   function collectAlertForm(activeFlag) {
     var actMode = $('laActionMode').value;
     var actUrl = actMode === 'refresh' ? '#refresh' : (actMode === 'custom' ? $('laActionUrl').value.trim() : '');
@@ -1776,7 +1814,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       sigSub: $('laSigSub').value.trim(),
       sigIcon: $('laSigIcon').value,
       sigFont: $('laSigFont').value,
-      sigUnderline: $('laSigUnderline').value,
+      sigUnderline: 'none',
+      sigDecor: getSelectedDecor(),
       image: laImageData,
       actionText: actText,
       actionUrl: actUrl,
@@ -1804,7 +1843,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     $('laSigSub').value = cfg.sigSub || '';
     $('laSigIcon').value = cfg.sigIcon || '';
     $('laSigFont').value = cfg.sigFont || 'ruqaa';
-    $('laSigUnderline').value = cfg.sigUnderline || 'gold';
+    setSelectedDecor(cfg.sigDecor, cfg.sigUnderline);
     $('laType').value = cfg.type || 'info';
     $('laPos').value = cfg.position || 'modal';
     $('laBackdrop').checked = cfg.backdrop !== false && (cfg.position === 'modal' || !!cfg.backdrop);
@@ -1843,8 +1882,10 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     var imgHtml = cfg.image ? ('<img class="la-prev-img" src="' + esc(cfg.image) + '" alt="معاينة">') : '';
     var bodyHtml = cfg.body ? ('<div class="la-prev-body">' + esc(cfg.body) + '</div>') : '';
     var footBtn = (cfg.actionUrl && cfg.actionText) ? ('<span class="la-prev-btn">' + esc(cfg.actionText) + '</span>') : '';
+    var decCls = Array.isArray(cfg.sigDecor) ? cfg.sigDecor.join(' ') : '';
+    var wingsEnd = Array.isArray(cfg.sigDecor) && cfg.sigDecor.indexOf('d-wings') !== -1 ? ' ✦' : '';
     var footSig = cfg.signature
-      ? ('<span class="la-prev-sig-box"><span class="la-prev-sig f-' + esc(cfg.sigFont || 'ruqaa') + (cfg.sigUnderline && cfg.sigUnderline !== 'none' ? (' u-' + esc(cfg.sigUnderline)) : '') + '">' + esc((cfg.sigIcon ? (cfg.sigIcon + ' ') : '') + cfg.signature) + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + esc(cfg.sigSub) + '</span>') : '') + '</span>')
+      ? ('<span class="la-prev-sig-box"><span class="la-prev-sig f-' + esc(cfg.sigFont || 'ruqaa') + (decCls ? (' ' + esc(decCls)) : '') + '">' + esc((cfg.sigIcon ? (cfg.sigIcon + ' ') : '') + cfg.signature + wingsEnd) + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + esc(cfg.sigSub) + '</span>') : '') + '</span>')
       : '';
     var footHtml = (footBtn || footSig) ? ('<div class="la-prev-foot">' + footBtn + footSig + '</div>') : '';
     stage.innerHTML =
@@ -2100,9 +2141,15 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     renderAlertPreview();
   });
 
-  ['laTitle', 'laBody', 'laSig', 'laSigSub', 'laSigIcon', 'laSigFont', 'laSigUnderline', 'laType', 'laPos', 'laBackdrop', 'laHideClose', 'laTimer', 'laDir', 'laActionText', 'laActionUrl'].forEach(function (id) {
+  ['laTitle', 'laBody', 'laSig', 'laSigSub', 'laSigIcon', 'laSigFont', 'laType', 'laPos', 'laBackdrop', 'laHideClose', 'laTimer', 'laDir', 'laActionText', 'laActionUrl'].forEach(function (id) {
     $(id).addEventListener('input', renderAlertPreview);
     $(id).addEventListener('change', renderAlertPreview);
+  });
+  $('laSigDecorBar').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-dec]');
+    if (!b) return;
+    b.classList.toggle('active');
+    renderAlertPreview();
   });
   $('laSigSymBar').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-sym]');

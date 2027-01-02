@@ -75,9 +75,13 @@ function sanitizeAlert(raw) {
   const dirRaw = String(raw.dir || 'rtl').toLowerCase();
   const dir = ['rtl', 'ltr', 'auto'].includes(dirRaw) ? dirRaw : 'rtl';
   const sigFontRaw = String(raw.sigFont || 'ruqaa').toLowerCase();
-  const sigFont = ['ruqaa', 'amiri', 'cairo', 'mono', 'hand'].includes(sigFontRaw) ? sigFontRaw : 'ruqaa';
-  const sigLineRaw = String(raw.sigUnderline || 'gold').toLowerCase();
-  const sigUnderline = ['none', 'gold', 'double', 'wave', 'badge'].includes(sigLineRaw) ? sigLineRaw : 'gold';
+  const sigFont = ['ruqaa', 'amiri', 'cairo', 'marhey', 'reem', 'lateef', 'mono', 'hand'].includes(sigFontRaw) ? sigFontRaw : 'ruqaa';
+  const sigLineRaw = String(raw.sigUnderline || 'none').toLowerCase();
+  const sigUnderline = ['none', 'gold', 'double', 'wave', 'badge'].includes(sigLineRaw) ? sigLineRaw : 'none';
+  const ALLOWED_DECOR = new Set(['u-gold', 'u-double', 'u-wave', 'u-dashed', 'u-cyan', 'd-glow', 'd-grad', 'd-badge', 'd-glass', 'd-tilt', 'd-wings', 'd-crown']);
+  const sigDecor = Array.isArray(raw.sigDecor)
+    ? Array.from(new Set(raw.sigDecor.map(x => String(x || '').toLowerCase()).filter(x => ALLOWED_DECOR.has(x)))).slice(0, 12)
+    : [];
   const pages = Array.isArray(raw.pages) && raw.pages.length
     ? raw.pages.map(p => String(p || '').trim()).filter(Boolean).slice(0, 20)
     : ['*'];
@@ -114,6 +118,7 @@ function sanitizeAlert(raw) {
     sigIcon: String(raw.sigIcon || '').trim().slice(0, 12),
     sigFont,
     sigUnderline,
+    sigDecor,
     image: sanitizeImage(raw.image),
     actionText: String(raw.actionText || '').trim().slice(0, 80),
     actionUrl,
