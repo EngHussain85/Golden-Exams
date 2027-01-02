@@ -1,0 +1,856 @@
+{
+  "title": "Final 2021",
+  "minutes": 120,
+  "questions": [
+    {
+      "text": "A projectile is fired in such a way that its horizontal range is equal to twice its maximum height (R = 2h). What is the angle of projection?",
+      "options": [
+        "63.4°",
+        "15.1°",
+        "31.2°",
+        "126.8°"
+      ],
+      "answer": 0,
+      "why": "القانون: R = 2v₀² sin θ cos θ / g، و h = v₀² sin² θ / (2g).\nبمساواة R = 2h: 2 sin θ cos θ = sin² θ ⇒ tan θ = 2 ⇒ θ = tan⁻¹(2) = 63.4°.",
+      "topic": "Projectile Motion · Angle",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q9 (PDF p. 4)",
+      "srcLabel": "Final 2021 · Q9 (PDF p. 4)",
+      "loc": "الكتاب العام · Ch 4 · Projectile Motion (Printed pp. 13–17 / PDF pp. 94–98)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "If the initial speed of the projectile is 20 m/s and using θ = 63.4° obtained in Q9, find the horizontal range (R).",
+      "options": [
+        "R = 32.68 m",
+        "R = 16.34 m",
+        "R = 65.36 m",
+        "Neither of these"
+      ],
+      "answer": 0,
+      "why": "القانون: R = v₀² sin(2θ) / g.\nالتعويض: R = 20² × sin(126.87°) / 9.8 = 400 × 0.800 / 9.8 = 32.65 ≈ 32.68 m.",
+      "topic": "Projectile Motion · Range",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q10 (PDF p. 5)",
+      "srcLabel": "Final 2021 · Q10 (PDF p. 5)",
+      "loc": "الكتاب العام · Ch 4 · Horizontal Range (Printed pp. 14–16 / PDF pp. 95–97)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "If the initial speed of the projectile is 20 m/s and using θ = 63.4° obtained in Q9, find the maximum height (h).",
+      "options": [
+        "h = 32.64 m",
+        "h = 16.32 m",
+        "h = 65.26 m",
+        "h = 8.16 m"
+      ],
+      "answer": 1,
+      "why": "القانون: h = (v₀ sin θ)² / (2g).\nالتعويض (وبما أن R = 2h): h = R / 2 = 32.65 / 2 = 16.32 m.",
+      "topic": "Projectile Motion · Max Height",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q11 (PDF p. 5)",
+      "srcLabel": "Final 2021 · Q11 (PDF p. 5)",
+      "loc": "الكتاب العام · Ch 4 · Maximum Height (Printed pp. 14–16 / PDF pp. 95–97)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A traffic light weighing 100 N hangs from a cable tied to two other cables fastened to a support. The upper cables make angles of 37° and 53° with the horizontal. Find the tension T₃.",
+      "options": [
+        "T₃ = T₁ + T₂ = 100 N",
+        "T₃ = T₁ sin 37° + T₂ sin 53° = 100 N",
+        "T₃ = T₁ cos 37° + T₂ cos 53° = 100 N",
+        "Neither of these"
+      ],
+      "answer": 1,
+      "why": "من شرط الاتزان الرأسي للعقدة (ΣF_y = 0):\nT₃ = mg = 100 N، وتساوي مجموع المركبتين الرأسيتين للحبلين العلويين: T₁ sin 37° + T₂ sin 53° = 100 N.",
+      "topic": "Static Equilibrium · Traffic Light",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q12 (PDF p. 6)",
+      "srcLabel": "Final 2021 · Q12 (PDF p. 6)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.4 (Printed pp. 18–20 / PDF pp. 143–145)",
+      "figure": "final21_q12",
+      "group": "final"
+    },
+    {
+      "text": "Using Q12 (100 N traffic light at 37° and 53°), the value of T₁ is:",
+      "options": [
+        "T₁ = 73.4 N",
+        "T₁ = 79.87 N",
+        "T₁ = 60.18 N",
+        "T₁ = 97.4 N"
+      ],
+      "answer": 2,
+      "why": "ΣF_x = 0 ⇒ T₂ = T₁ (cos 37° / cos 53°).\nبالتعويض في ΣF_y = 0: T₁ sin 37° + T₁(cos 37°/cos 53°) sin 53° = 100 ⇒ T₁(1/cos 53°) = 100 ⇒ T₁ = 100 sin 37° = 60.18 N.",
+      "topic": "Static Equilibrium · T₁",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q13 (PDF p. 6)",
+      "srcLabel": "Final 2021 · Q13 (PDF p. 6)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.4 (Printed pp. 18–20 / PDF pp. 143–145)",
+      "figure": "final21_q12",
+      "group": "final"
+    },
+    {
+      "text": "Using Q12 (100 N traffic light at 37° and 53°), the value of T₂ is:",
+      "options": [
+        "T₂ = 73.4 N",
+        "T₂ = 97.4 N",
+        "T₂ = 60.18 N",
+        "T₂ = 79.87 N"
+      ],
+      "answer": 3,
+      "why": "بما أن 37° + 53° = 90° فإن T₁ = 100 sin 37° = 60.18 N، و T₂ = 100 sin 53° = 79.86 ≈ 79.87 N.",
+      "topic": "Static Equilibrium · T₂",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q14 (PDF p. 7)",
+      "srcLabel": "Final 2021 · Q14 (PDF p. 7)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.4 (Printed pp. 18–20 / PDF pp. 143–145)",
+      "figure": "final21_q12",
+      "group": "final"
+    },
+    {
+      "text": "A stone thrown from the top of a building is given an initial velocity of 30 m/s straight upward. The building is 40 m high, and the stone just misses the edge of the roof on its way down. Using t_A = 0, find the time at which the stone reaches its maximum height.",
+      "options": [
+        "T = 1.02 s",
+        "T = 2.04 s",
+        "T = 3.06 s",
+        "T = 4.08 s"
+      ],
+      "answer": 2,
+      "why": "عند أقصى ارتفاع v = 0.\nالقانون: v = v₀ − gt ⇒ t = v₀ / g = 30 / 9.8 = 3.06 s.",
+      "topic": "Free Fall · Time to Peak",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q15 (PDF p. 7)",
+      "srcLabel": "Final 2021 · Q15 (PDF p. 7)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Using Q15 (v₀ = 30 m/s upward from a 40 m building), find the maximum height above the roof.",
+      "options": [
+        "20.4 m",
+        "55.1 m",
+        "10.2 m",
+        "45.9 m"
+      ],
+      "answer": 3,
+      "why": "القانون: h = v₀² / (2g).\nالتعويض: h = 30² / (2 × 9.8) = 900 / 19.6 = 45.9 m.",
+      "topic": "Free Fall · Max Height",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q16 (PDF p. 8)",
+      "srcLabel": "Final 2021 · Q16 (PDF p. 8)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Using Q15 (v₀ = 30 m/s upward from a 40 m building), find the velocity of the stone just before it hits the ground.",
+      "options": [
+        "v = 30 m/s",
+        "v = 37.1 m/s",
+        "v = −41.04 m/s",
+        "v = −37.1 m/s"
+      ],
+      "answer": 2,
+      "why": "القانون: v² = v₀² − 2g(y − y₀) حيث y − y₀ = −40 m.\nالتعويض: v² = 30² − 2(9.8)(−40) = 900 + 784 = 1684 ⇒ v = −√1684 = −41.04 m/s (لأسفل).",
+      "topic": "Free Fall · Impact Velocity",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q17 (PDF p. 8)",
+      "srcLabel": "Final 2021 · Q17 (PDF p. 8)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Using Q15 (v₀ = 30 m/s upward from a 40 m building), find the total time the stone is in the air.",
+      "options": [
+        "T = 3.83 s",
+        "T = 7.24 s",
+        "T = 5.83 s",
+        "T = 4.16 s"
+      ],
+      "answer": 1,
+      "why": "القانون: v = v₀ − gt ⇒ t = (v₀ − v) / g.\nالتعويض: t = (30 − (−41.04)) / 9.8 = 71.04 / 9.8 = 7.249 ≈ 7.24 s.",
+      "topic": "Free Fall · Total Time",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q18 (PDF p. 9)",
+      "srcLabel": "Final 2021 · Q18 (PDF p. 9)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A 3 kg object undergoes an acceleration given by a = (2.00î + 5.00ĵ) m/s². Find the magnitude of the resultant force acting on it.",
+      "options": [
+        "21 N",
+        "16.16 N",
+        "18.24 N",
+        "5.39 N"
+      ],
+      "answer": 1,
+      "why": "القانون: F = ma.\nالتعويض: F = 3(2.00î + 5.00ĵ) = (6.00î + 15.0ĵ) N ⇒ |F| = √(6² + 15²) = √261 = 16.16 N.",
+      "topic": "Newton’s 2nd Law · Magnitude",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q19 (PDF p. 10)",
+      "srcLabel": "Final 2021 · Q19 (PDF p. 10)",
+      "loc": "الكتاب العام · Ch 5 · HW-5 Problem 3 (Printed p. 54 / PDF p. 179)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Using Q19 (F = (6.00î + 15.0ĵ) N), find the direction of the force.",
+      "options": [
+        "21.8°",
+        "68.2°",
+        "31.2°",
+        "58.8°"
+      ],
+      "answer": 1,
+      "why": "القانون: θ = tan⁻¹(F_y / F_x).\nالتعويض: θ = tan⁻¹(15.0 / 6.00) = tan⁻¹(2.5) = 68.2°.",
+      "topic": "Newton’s 2nd Law · Direction",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q20 (PDF p. 10)",
+      "srcLabel": "Final 2021 · Q20 (PDF p. 10)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s 2nd Law (Printed pp. 9–11 / PDF pp. 134–136)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A long-jumper leaves the ground at an angle of 30° above the horizontal and at a speed of 10 m/s. What is the maximum height?",
+      "options": [
+        "10.2 m",
+        "5.1 m",
+        "1.275 m",
+        "2.55 m"
+      ],
+      "answer": 2,
+      "why": "القانون: h = (v₀ sin θ)² / (2g).\nالتعويض: h = (10 × sin 30°)² / (2 × 9.8) = 25 / 19.6 = 1.275 m.",
+      "topic": "Projectile Motion · Max Height",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q21 (PDF p. 11)",
+      "srcLabel": "Final 2021 · Q21 (PDF p. 11)",
+      "loc": "الكتاب العام · Ch 4 · Example 4.3 (Printed pp. 16–17 / PDF pp. 97–98)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "In Atwood’s machine, if m₁ = 3 kg and m₂ = 5 kg, find the tension T in the string.",
+      "options": [
+        "T = 36.75 N",
+        "T = 3.75 N",
+        "T = 26.1 N",
+        "T = 0.25 N"
+      ],
+      "answer": 0,
+      "why": "القانون: T = 2m₁m₂g / (m₁ + m₂).\nالتعويض: T = 2(3)(5)(9.8) / (3 + 5) = 294 / 8 = 36.75 N.",
+      "topic": "Atwood’s Machine · Tension",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q22 (PDF p. 11)",
+      "srcLabel": "Final 2021 · Q22 (PDF p. 11)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.9 (Printed pp. 28–30 / PDF pp. 153–155)",
+      "figure": "final21_atwood",
+      "group": "final"
+    },
+    {
+      "text": "An object in motion will continue in motion with a constant velocity when it experiences a net external force.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "حسب قانون نيوتن الأول، يستمر الجسم بسرعة ثابتة فقط عندما تكون القوة المحصلة الخارجية تساوي صفرًا (ΣF = 0). وجود قوة محصلة غير صفرية يسبب عجلة.",
+      "topic": "Newton’s 1st Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q23 (PDF p. 12)",
+      "srcLabel": "Final 2021 · Q23 (PDF p. 12)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s First Law (Printed pp. 3–5 / PDF pp. 128–130)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Which of the following quantities has the same dimensions as kinetic energy ½mv²? (Note: [a] = [g] = LT⁻², [h] = L, [v] = LT⁻¹)",
+      "options": [
+        "ma",
+        "mvx",
+        "mv",
+        "mgh"
+      ],
+      "answer": 3,
+      "why": "أبعاد طاقة الحركة: [½mv²] = ML²T⁻².\nأبعاد طاقة الوضع: [mgh] = M(LT⁻²)(L) = ML²T⁻² (متطابقتان).",
+      "topic": "Dimensional Analysis · Energy",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q24 (PDF p. 12)",
+      "srcLabel": "Final 2021 · Q24 (PDF p. 12)",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–12)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "When the velocity of a particle does not change with time, the particle is said to be accelerating.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "القانون: a = dv/dt.\nعندما لا تتغير السرعة مع الزمن فإن العجلة تساوي صفرًا، إذن الجسم لا يتسارع.",
+      "topic": "1D Motion · Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q25 (PDF p. 12)",
+      "srcLabel": "Final 2021 · Q25 (PDF p. 12)",
+      "loc": "الكتاب العام · Ch 2 · Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The displacement vector is defined as the summation of the final and the initial position vectors.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "القانون: Δr = r_f − r_i.\nالإزاحة هي الفرق (الطرح) بين متجه الموقع النهائي ومتجه الموقع الابتدائي، وليست الجمع.",
+      "topic": "Vectors · Displacement",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q26 (PDF p. 13)",
+      "srcLabel": "Final 2021 · Q26 (PDF p. 13)",
+      "loc": "الكتاب العام · Ch 2 · Displacement (Printed pp. 2–4 / PDF pp. 22–24)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The position of a particle moving along the x-axis is given by x(t) = 7 − 3t − 6t² where t is in seconds. What is the magnitude of the acceleration?",
+      "options": [
+        "27 m/s²",
+        "−27 m/s²",
+        "12 m/s²",
+        "Neither of these"
+      ],
+      "answer": 2,
+      "why": "نشتق الموقع مرتين:\nv(t) = dx/dt = −3 − 12t.\na(t) = dv/dt = −12 m/s².\nمقدار العجلة |a| = 12 m/s².",
+      "topic": "1D Motion · Derivatives",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q27 (PDF p. 13)",
+      "srcLabel": "Final 2021 · Q27 (PDF p. 13)",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "If a fly collides with the windshield of a fast-moving bus, the bus experiences the greater acceleration.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "حسب قانون نيوتن الثالث، القوة المتبادلة متساوية على كليهما؛ وبما أن a = F/m فإن الذبابة (الكتلة الأصغر بكثير) تتعرض للعجلة الأكبر، وليس الحافلة.",
+      "topic": "Newton’s 3rd Law · Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q28 (PDF p. 13)",
+      "srcLabel": "Final 2021 · Q28 (PDF p. 13)",
+      "loc": "الكتاب العام · Ch 5 · Quick Quiz 5.8 (Printed p. 49 / PDF p. 174)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The velocity–time graph represents the straight-line motion of a car. What is the acceleration between t = 5 s and t = 9 s?",
+      "options": [
+        "3 m/s²",
+        "36 m/s²",
+        "−3 m/s²",
+        "18 m/s²"
+      ],
+      "answer": 2,
+      "why": "القانون: a = Δv / Δt = ميل المنحنى.\nالتعويض: بين t = 5 s (v = 12 m/s) و t = 9 s (v = 0 m/s): a = (0 − 12) / (9 − 5) = −12 / 4 = −3 m/s².",
+      "topic": "Motion Graphs · Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q29 (PDF p. 14)",
+      "srcLabel": "Final 2021 · Q29 (PDF p. 14)",
+      "loc": "الكتاب العام · Ch 2 · Velocity–Time Graph (Printed pp. 12–15 / PDF pp. 32–35)",
+      "figure": "exam2425_graph",
+      "group": "final"
+    },
+    {
+      "text": "The action and reaction forces have the same magnitude and are in the opposite direction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "هذا هو نص قانون نيوتن الثالث: F₁₂ = −F₂₁ (نفس المقدار وعكس الاتجاه وعلى جسمين مختلفين).",
+      "topic": "Newton’s 3rd Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q30 (PDF p. 14)",
+      "srcLabel": "Final 2021 · Q30 (PDF p. 14)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s Third Law (Printed pp. 14–16 / PDF pp. 139–141)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The acceleration is the second derivative of the velocity vector with respect to time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العجلة هي المشتقة الأولى للسرعة (dv/dt)، والمشتقة الثانية للموقع (d²r/dt²).",
+      "topic": "Kinematics · Definition",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q31 (PDF p. 14)",
+      "srcLabel": "Final 2021 · Q31 (PDF p. 14)",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Acceleration (Printed pp. 11–13 / PDF pp. 31–33)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A particle moves in a circular path of radius r with speed v, then increases its speed to 2v and the radius to 2r. The centripetal acceleration has changed by a factor of:",
+      "options": [
+        "4",
+        "2",
+        "0.5",
+        "The same"
+      ],
+      "answer": 1,
+      "why": "القانون: a_c = v² / r.\nالتعويض: a_c′ = (2v)² / (2r) = 4v² / (2r) = 2(v²/r) = 2 a_c.",
+      "topic": "Circular Motion · Scaling",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q32 (PDF p. 15)",
+      "srcLabel": "Final 2021 · Q32 (PDF p. 15)",
+      "loc": "الكتاب العام · Ch 4 · Uniform Circular Motion (Printed pp. 22–24 / PDF pp. 103–105)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "1 Newton = 10⁵ gm·cm/s.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "القانون: 1 N = 1 kg·m/s² = 10³ g × 10² cm / s² = 10⁵ g·cm/s² (التربيع على الزمن s² مفقود في العبارة).",
+      "topic": "Units · Newton Conversion",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q33 (PDF p. 15)",
+      "srcLabel": "Final 2021 · Q33 (PDF p. 15)",
+      "loc": "الكتاب العام · Ch 5 · Force Units (Printed pp. 9–10 / PDF pp. 134–135)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The radial component of the acceleration points toward the center.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العجلة المركزية/القطرية (a_r = −v²/r) تشير دائمًا نحو مركز المسار الدائري.",
+      "topic": "Circular Motion · Radial Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q34 (PDF p. 15)",
+      "srcLabel": "Final 2021 · Q34 (PDF p. 15)",
+      "loc": "الكتاب العام · Ch 4 · Tangential & Radial Acceleration (Printed pp. 25–27 / PDF pp. 106–108)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Motion in two dimensions with constant acceleration can be considered as two dependent motions, one along x-direction and the second along y-direction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "الحركة في بُعدين بعجلة ثابتة تُعامل كحركتين **مستقلتين تمامًا (independent)** إحداهما على محور x والأخرى على محور y، وليستا معتمدتين على بعضهما.",
+      "topic": "2D Motion · Independence",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q35 (PDF p. 16)",
+      "srcLabel": "Final 2021 · Q35 (PDF p. 16)",
+      "loc": "الكتاب العام · Ch 4 · 2D Constant Acceleration (Printed pp. 6–8 / PDF pp. 87–89)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The tangential acceleration arises from the change in speed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العجلة المماسية a_t = d|v|/dt تنتج عن تغيّر مقدار السرعة (speed)، بينما العجلة المركزية تنتج عن تغيّر اتجاه السرعة.",
+      "topic": "Circular Motion · Tangential Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q36 (PDF p. 16)",
+      "srcLabel": "Final 2021 · Q36 (PDF p. 16)",
+      "loc": "الكتاب العام · Ch 4 · Tangential & Radial Acceleration (Printed pp. 25–27 / PDF pp. 106–108)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "An object cannot accelerate if a single force acts on it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "قوة منفردة غير صفرية لا يمكن أن تتزن مع الصفر، لذا فهي تولّد محصلة ΣF ≠ 0 وتُكسِب الجسم عجلة a = F/m.",
+      "topic": "Newton’s 2nd Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q37 (PDF p. 16)",
+      "srcLabel": "Final 2021 · Q37 (PDF p. 16)",
+      "loc": "الكتاب العام · Ch 5 · Quick Quiz 5.2 (Printed p. 47 / PDF p. 172)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Starting at time t = 0, an object moves along a straight line. Its coordinate in meters is given by x(t) = 75t − t³, where t is in seconds. The acceleration when it is suddenly stopped is:",
+      "options": [
+        "−30 m/s²",
+        "0 m/s²",
+        "−9.8 m/s²",
+        "Neither of these"
+      ],
+      "answer": 0,
+      "why": "نشتق الموقع: v(t) = dx/dt = 75 − 3t².\nيتوقف الجسم لحظيًا عند v = 0 ⇒ 3t² = 75 ⇒ t² = 25 ⇒ t = 5 s.\nنشتق السرعة: a(t) = −6t ⇒ a(5) = −6(5) = −30 m/s².",
+      "topic": "1D Motion · Calculus",
+      "difficulty": "Medium",
+      "pages": "Final 2021 · Q38 (PDF p. 17)",
+      "srcLabel": "Final 2021 · Q38 (PDF p. 17)",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The acceleration of an object is in the same direction as the net force acting on it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "حسب قانون نيوتن الثاني ΣF = ma، متجه العجلة a دائمًا في نفس اتجاه متجه القوة المحصلة ΣF.",
+      "topic": "Newton’s 2nd Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q39 (PDF p. 17)",
+      "srcLabel": "Final 2021 · Q39 (PDF p. 17)",
+      "loc": "الكتاب العام · Ch 5 · Quick Quiz 5.3 (Printed p. 47 / PDF p. 172)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Consider the two vectors A = 3î − 2ĵ and B = −î − 4ĵ. Calculate the magnitude of A + B.",
+      "options": [
+        "6.32",
+        "−4",
+        "8",
+        "Neither of these"
+      ],
+      "answer": 0,
+      "why": "A + B = (3 − 1)î + (−2 − 4)ĵ = 2î − 6ĵ.\n|A + B| = √(2² + (−6)²) = √40 = 6.32.",
+      "topic": "Vectors · Addition Magnitude",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q40 (PDF p. 18)",
+      "srcLabel": "Final 2021 · Q40 (PDF p. 18)",
+      "loc": "الكتاب العام · Ch 3 · HW-3 Problem 31 (Printed p. 22 / PDF p. 77)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The dimensions of force are ML²T⁻².",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "أبعاد القوة [F] = [m][a] = MLT⁻²، أما ML²T⁻² فهي أبعاد الشغل والطاقة.",
+      "topic": "Dimensional Analysis · Force",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q41 (PDF p. 18)",
+      "srcLabel": "Final 2021 · Q41 (PDF p. 18)",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–11)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "In projectile motion, the effect of air resistance is negligible.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "في نموذج حركة المقذوفات القياسي يُفترض إهمال مقاومة الهواء وتُعامل الجاذبية كقوة وحيدة ثابتة لأسفل.",
+      "topic": "Projectile Motion · Assumptions",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q42 (PDF p. 18)",
+      "srcLabel": "Final 2021 · Q42 (PDF p. 18)",
+      "loc": "الكتاب العام · Ch 4 · Projectile Motion (Printed pp. 11–13 / PDF pp. 92–94)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The object accelerates if the net force acting on it does not equal zero.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "حسب ΣF = ma، إذا كانت ΣF ≠ 0 فإن a ≠ 0 فيتسارع الجسم.",
+      "topic": "Newton’s 2nd Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q43 (PDF p. 19)",
+      "srcLabel": "Final 2021 · Q43 (PDF p. 19)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s Second Law (Printed pp. 7–9 / PDF pp. 132–134)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "If vector B is added to vector A, under what condition does the resultant vector A + B equal zero?",
+      "options": [
+        "A and B are parallel and in the same direction",
+        "A and B have the same magnitude and are in opposite directions",
+        "A and B are perpendicular",
+        "A and B have the same magnitude and are in the same direction"
+      ],
+      "answer": 1,
+      "why": "يتحقق A + B = 0 فقط عندما B = −A، أي نفس المقدار واتجاهان متعاكسان.",
+      "topic": "Vectors · Zero Resultant",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q44 (PDF p. 19)",
+      "srcLabel": "Final 2021 · Q44 (PDF p. 19)",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.4 (Printed p. 20 / PDF p. 75)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "After a ball is thrown upward and is in the air, its speed:",
+      "options": [
+        "Increases",
+        "Decreases",
+        "Decreases and then increases",
+        "Increases and then decreases"
+      ],
+      "answer": 2,
+      "why": "تتناقص السرعة أثناء الصعود حتى تصل للصفر عند القمة، ثم تزداد أثناء الهبوط.",
+      "topic": "Free Fall · Speed",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q45 (PDF p. 20)",
+      "srcLabel": "Final 2021 · Q45 (PDF p. 20)",
+      "loc": "الكتاب العام · Ch 2 · Quick Quiz 2.7 (Printed p. 6 / PDF p. 26)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The units of the universal gravitation constant (G) are m³/(kg·s²).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "من F = GMm/r² ⇒ G = Fr²/(Mm).\nوحدات SI: (kg·m/s²)(m²)/(kg²) = m³/(kg·s²). إذن العبارة صحيحة (True).",
+      "topic": "Units · Universal Gravitation",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q46 (PDF p. 20)",
+      "srcLabel": "Final 2021 · Q46 (PDF p. 20)",
+      "loc": "الكتاب العام · Ch 1 · HW-1 Problem 17 (PDF p. 16 / Sol. p. 19)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A unit vector is a vector of magnitude unity and has units.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "متجه الوحدة مقداره يساوي 1 ولكنه عديم الأبعاد والوحدات (dimensionless, no units)، وظيفته تحديد الاتجاه فقط.",
+      "topic": "Vectors · Unit Vector",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q47 (PDF p. 20)",
+      "srcLabel": "Final 2021 · Q47 (PDF p. 20)",
+      "loc": "الكتاب العام · Ch 3 · Unit Vectors (Printed pp. 13–15 / PDF pp. 68–70)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "It is possible to have forces on an object in the absence of motion of the object.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "نعم، يمكن أن تؤثر عدة قوى متزنة (محصلتها صفر) على جسم ساكن مثل كتاب موضوع على طاولة.",
+      "topic": "Newton’s 1st Law · Equilibrium",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q48 (PDF p. 21)",
+      "srcLabel": "Final 2021 · Q48 (PDF p. 21)",
+      "loc": "الكتاب العام · Ch 5 · Quick Quiz 5.1 (Printed p. 47 / PDF p. 172)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The magnitude of a vector may equal one of its components.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "نعم، إذا كان المتجه ينطبق على أحد المحاور (فتكون المركبات الأخرى صفرًا)، فإن مقداره يساوي القيمة المطلقة لتلك المركبة.",
+      "topic": "Vectors · Components",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q49 (PDF p. 21)",
+      "srcLabel": "Final 2021 · Q49 (PDF p. 21)",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.8 (Printed p. 20 / PDF p. 75)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "An object can accelerate if its velocity is constant.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "ثبات السرعة المتجهة (velocity) يعني ثبات المقدار والاتجاه معًا، فتكون العجلة صفرًا دائمًا.",
+      "topic": "Kinematics · Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q50 (PDF p. 21)",
+      "srcLabel": "Final 2021 · Q50 (PDF p. 21)",
+      "loc": "الكتاب العام · Ch 4 · Quick Quiz 4.1 (Printed p. 28 / PDF p. 109)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Mass is that property of an object that specifies how much resistance an object exhibits to changes in its velocity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "هذا هو التعريف الدقيق للكتلة كقياس للقصور الذاتي (inertia).",
+      "topic": "Mass & Inertia",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q51 (PDF p. 21)",
+      "srcLabel": "Final 2021 · Q51 (PDF p. 21)",
+      "loc": "الكتاب العام · Ch 5 · Mass (Printed p. 6 / PDF p. 131)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The weight of an object is the magnitude of its gravitational force.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "الوزن F_g = mg يُعرَّف بأنه مقدار قوة الجاذبية الأرضية المؤثرة على الجسم.",
+      "topic": "Weight & Gravity",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q52 (PDF p. 22)",
+      "srcLabel": "Final 2021 · Q52 (PDF p. 22)",
+      "loc": "الكتاب العام · Ch 5 · Gravitational Force & Weight (Printed pp. 12–13 / PDF pp. 137–138)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A baseball of mass m is thrown upward; the gravitational force is exerted on the ball only at the maximum height.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "قوة الجاذبية الأرضية تؤثر على الكرة في جميع نقاط مسارها (أثناء الصعود وأقصى ارتفاع والهبوط).",
+      "topic": "Gravity · Free Fall",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q53 (PDF p. 22)",
+      "srcLabel": "Final 2021 · Q53 (PDF p. 22)",
+      "loc": "الكتاب العام · Ch 5 · Quick Quiz 5.5 (Printed p. 48 / PDF p. 173)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "An object at rest remains at rest unless it experiences a net external force.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "هذا هو نص قانون نيوتن الأول (قانون القصور الذاتي).",
+      "topic": "Newton’s 1st Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q54 (PDF p. 22)",
+      "srcLabel": "Final 2021 · Q54 (PDF p. 22)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s First Law (Printed pp. 3–5 / PDF pp. 128–130)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The acceleration of an object is directly proportional to the force acting on it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "حسب قانون نيوتن الثاني a = F/m، تتناسب العجلة طرديًا مع القوة المحصلة عند ثبات الكتلة.",
+      "topic": "Newton’s 2nd Law",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q55 (PDF p. 22)",
+      "srcLabel": "Final 2021 · Q55 (PDF p. 22)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s Second Law (Printed pp. 7–9 / PDF pp. 132–134)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A golf ball is released from rest from the top of a very tall building. Neglecting air resistance, calculate its position relative to the release point after 3 s.",
+      "options": [
+        "44.1 m",
+        "−44.1 m",
+        "14.7 m",
+        "−14.7 m"
+      ],
+      "answer": 1,
+      "why": "القانون (مع اعتبار الأعلى موجبًا): y = −½gt².\nالتعويض: y = −½(9.8)(3²) = −4.9 × 9 = −44.1 m.",
+      "topic": "Free Fall · Position",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q56 (PDF p. 23)",
+      "srcLabel": "Final 2021 · Q56 (PDF p. 23)",
+      "loc": "الكتاب العام · Ch 2 · HW-2 Problem 40 (Printed p. 29 / PDF p. 49)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "In Atwood’s machine, if m₁ = 3 kg and m₂ = 5 kg, find the acceleration a_y.",
+      "options": [
+        "a_y = 0.25 m/s²",
+        "a_y = 2.45 m/s²",
+        "a_y = −2.45 m/s²",
+        "a_y = 3.27 m/s²"
+      ],
+      "answer": 1,
+      "why": "القانون: a_y = g(m₂ − m₁) / (m₁ + m₂).\nالتعويض: a_y = 9.8(5 − 3) / (3 + 5) = 19.6 / 8 = 2.45 m/s².",
+      "topic": "Atwood’s Machine · Acceleration",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q57 (PDF p. 23)",
+      "srcLabel": "Final 2021 · Q57 (PDF p. 23)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.9 (Printed pp. 28–30 / PDF pp. 153–155)",
+      "figure": "final21_atwood",
+      "group": "final"
+    },
+    {
+      "text": "Which of the following equations is dimensionally correct?",
+      "options": [
+        "v_f = v_i + ax",
+        "y = A(m) sin θ + at²",
+        "F = mgh",
+        "x_f = x_i + v_i t + ½at"
+      ],
+      "answer": 1,
+      "why": "نختبر الأبعاد:\n• y لها بُعد L.\n• A(m) sin θ لها بُعد L.\n• at² لها بُعد (LT⁻²)(T²) = L.\nأما باقي المعادلات فحدودها غير متجانسة بعديًا.",
+      "topic": "Dimensional Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021 · Q58 (PDF p. 24)",
+      "srcLabel": "Final 2021 · Q58 (PDF p. 24)",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–12)",
+      "figure": null,
+      "group": "final"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Heat — Chapter 1 · Temperature and Heat",
+  "minutes": 15,
+  "questions": [
+    {
+      "text": "Lecture Example (p. 9): On a day when the temperature reaches 50°F, what is the temperature in degrees Celsius and in kelvins?",
+      "options": [
+        "10°C and 283 K",
+        "18°C and 291 K",
+        "28°C and 301 K",
+        "10°C and 263 K"
+      ],
+      "answer": 0,
+      "why": "القوانين: T_C = (5/9)(T_F − 32)، و T_K = T_C + 273.\nالتعويض:\n• T_C = (5/9)(50 − 32) = (5/9)(18) = 10°C.\n• T_K = 10 + 273 = 283 K.",
+      "topic": "Temperature Scale Conversion",
+      "difficulty": "Easy",
+      "pages": "ملف الحرارة · Ch 1 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 1 · Lecture Example",
+      "loc": "PDF / Printed p. 9",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (p. 10): A pan of water is heated from 25°C to 80°C. What is the change in its temperature on the Kelvin scale and on the Fahrenheit scale?",
+      "options": [
+        "ΔT = 55 K and 99°F",
+        "ΔT = 55 K and 131°F",
+        "ΔT = 328 K and 99°F",
+        "ΔT = 30.6 K and 55°F"
+      ],
+      "answer": 0,
+      "why": "القوانين: ΔT_K = ΔT_C، و ΔT_F = (9/5) ΔT_C.\nالتعويض:\n• ΔT_C = 80 − 25 = 55°C ⇒ ΔT_K = 55 K.\n• ΔT_F = (9/5)(55) = 99°F.",
+      "topic": "Temperature Intervals",
+      "difficulty": "Easy",
+      "pages": "ملف الحرارة · Ch 1 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 1 · Lecture Example",
+      "loc": "PDF / Printed p. 10",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (p. 16): A segment of steel railroad track has a length of 30.0 m when the temperature is 10.0°C. What is its length when the temperature rises to 40.0°C? (α_steel = 11 × 10⁻⁶ °C⁻¹)",
+      "options": [
+        "30.0099 m (ΔL = 0.0099 m)",
+        "30.099 m (ΔL = 0.099 m)",
+        "30.0033 m (ΔL = 0.0033 m)",
+        "30.0132 m (ΔL = 0.0132 m)"
+      ],
+      "answer": 0,
+      "why": "القانون: ΔL = α·L_i·ΔT، و L_f = L_i + ΔL.\nالتعويض:\n• ΔT = 40.0 − 10.0 = 30.0°C.\n• ΔL = (11 × 10⁻⁶)(30.0)(30.0) = 0.0099 m.\n• L_f = 30.0 + 0.0099 = 30.0099 m.",
+      "topic": "Linear Thermal Expansion",
+      "difficulty": "Easy",
+      "pages": "ملف الحرارة · Ch 1 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 1 · Lecture Example",
+      "loc": "PDF / Printed p. 16",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (p. 20): An ideal gas occupies a volume of 100 cm³ at 20°C and 100 Pa. Find the number of moles of gas in the container. (R = 8.314 J/mol·K)",
+      "options": [
+        "4.11 × 10⁻⁶ mol",
+        "4.11 × 10⁻³ mol",
+        "6.02 × 10⁻⁵ mol",
+        "1.20 × 10⁻⁴ mol"
+      ],
+      "answer": 0,
+      "why": "القانون: PV = nRT ⇒ n = PV / (RT).\nالتحويل والتعويض:\n• P = 100 Pa، V = 100 × 10⁻⁶ m³ = 1.00 × 10⁻⁴ m³.\n• T = 20 + 273 = 293 K.\n• n = (100 × 10⁻⁴) / (8.314 × 293) = 4.11 × 10⁻⁶ mol.",
+      "topic": "Ideal Gas Law",
+      "difficulty": "Medium",
+      "pages": "ملف الحرارة · Ch 1 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 1 · Lecture Example",
+      "loc": "PDF / Printed p. 20",
+      "figure": null,
+      "group": "heat_ex"
+    }
+  ]
+}

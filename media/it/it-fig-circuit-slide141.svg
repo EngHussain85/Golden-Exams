@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190">
+  <rect width="440" height="190" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="46" y1="42" x2="106" y2="42"/>
+    <line x1="46" y1="70" x2="106" y2="70"/>
+    <path d="M102,30 Q116,56 102,82 L134,82 Q160,82 174,56 Q160,30 134,30 Z" fill="#ffffff"/>
+    <polyline points="174,56 226,56 226,84 268,84"/>
+    <line x1="46" y1="142" x2="112" y2="142"/>
+    <polygon points="112,124 112,160 150,142" fill="#ffffff"/>
+    <circle cx="155" cy="142" r="4.5" fill="#ffffff"/>
+    <polyline points="160,142 226,142 226,114 268,114"/>
+    <path d="M268,72 L302,72 A27,27 0 0 1 302,126 L268,126 Z" fill="#ffffff"/>
+    <line x1="329" y1="99" x2="394" y2="99"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" font-style="italic" fill="#0f172a">
+    <text x="20" y="48">x</text>
+    <text x="20" y="76">y</text>
+    <text x="20" y="148">y</text>
+    <text x="404" y="105" font-style="normal">F</text>
+  </g>
+</svg>

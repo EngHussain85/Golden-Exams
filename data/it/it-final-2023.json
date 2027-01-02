@@ -1,0 +1,905 @@
+{
+  "title": "FCI IT Final Exam · 2022–2023",
+  "minutes": 120,
+  "questions": [
+    {
+      "text": "Which component is the main processing unit that executes instructions in a computer?",
+      "options": [
+        "CPU",
+        "RAM",
+        "Printer",
+        "Scanner"
+      ],
+      "answer": 0,
+      "why": "وحدة المعالجة المركزية (CPU) هي المسؤولة عن تفسير وتنفيذ التعليمات الأساسية في الحاسب.",
+      "topic": "CPU",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q8",
+      "srcLabel": "Final 2022-2023 · Q8",
+      "loc": "Lecture 1&2&3 · p. 19, 44",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The ________ is the component of the processor that performs arithmetic, comparison, and other logical operations.",
+      "options": [
+        "System Clock",
+        "Arithmetic Logic Unit (ALU)",
+        "Control Unit (CU)",
+        "ROM"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q9 عن الطرح الثنائي) لأن محتواه خارج تحديد الفاينل.",
+      "why": "وحدة الحساب والمنطق (ALU - Arithmetic Logic Unit) هي المسؤولة داخل المعالج عن إجراء العمليات الحسابية وعمليات المقارنة والعمليات المنطقية.",
+      "topic": "Processor Architecture",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q9 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q9 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 44",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "For the following circuit and truth-table — For the second row (a = 1, b = 0, c = 1):",
+      "options": [
+        "x = 1 & y = 0",
+        "x = 0 & y = 0",
+        "x = 0 & y = 1",
+        "x = 1 & y = 1"
+      ],
+      "answer": 3,
+      "why": "عند a=1, b=0, c=1: b'=1، إذن NOR(1,1)=0 و y=AND(1,1)=1 و x=OR(0,1)=1.",
+      "topic": "Circuit Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q10",
+      "srcLabel": "Final 2022-2023 · Q10",
+      "loc": "Lecture 1&2&3 · p. 134–141",
+      "figure": "it_circuit_abc",
+      "group": "exam"
+    },
+    {
+      "text": "According to Boolean laws, (A OR B) OR (A' AND B') = ________.",
+      "options": [
+        "B",
+        "A",
+        "True (1)",
+        "False (0)"
+      ],
+      "answer": 2,
+      "why": "بتطبيق دي مورجان: (A' AND B') = (A OR B)'؛ وبالتالي التعبير هو X + X' = 1 (True) دائمًا.",
+      "topic": "Boolean Algebra",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q11",
+      "srcLabel": "Final 2022-2023 · Q11",
+      "loc": "Lecture 1&2&3 · p. 139",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The circuit of the given figure realizes the function ________.",
+      "options": [
+        "Y = AB + C + DE",
+        "Y = A' + B' + C' + D' + E'",
+        "Y = AB + C(D + E)",
+        "Y = (A' + B')C + (DE)'"
+      ],
+      "answer": 3,
+      "why": "الفرع العلوي يعطي ((A'+B')C)' والسفلي يعطي DE، وبوابة NAND الأخيرة تجمعهما وتعكسهما بتطبيق دي مورجان إلى Y = (A' + B')C + (DE)'. (ملحوظة: تم عرض رسم الدائرة الكامل ذي الـ 5 بوابات NAND المطابق تمامًا لاختيارات السؤال في الفاينل).",
+      "topic": "NAND Circuits",
+      "difficulty": "Hard",
+      "pages": "Final 2022-2023 · Q12",
+      "srcLabel": "Final 2022-2023 · Q12",
+      "loc": "Lecture 1&2&3 · p. 138–141",
+      "figure": "it_circuit_nand5",
+      "group": "exam"
+    },
+    {
+      "text": "For the truth table of the given figure, Y = ________.",
+      "options": [
+        "B'",
+        "A + B",
+        "A'",
+        "C'"
+      ],
+      "answer": 0,
+      "why": "قيمة Y في الجدول دائمًا معكوس قيمة B، إذن Y = B'.",
+      "topic": "Truth Tables",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q13",
+      "srcLabel": "Final 2022-2023 · Q13",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": "it_table_notb",
+      "group": "exam"
+    },
+    {
+      "text": "Solve the network in the figure given below for X.",
+      "options": [
+        "X = A + B + C + D",
+        "X = (A + B)(C + D)",
+        "X = ((A + B)C) + D",
+        "X = (AB + C)D"
+      ],
+      "answer": 2,
+      "why": "بوابة OR تجمع A+B، ثم AND تضربها في C، ثم OR تجمعها مع D فيكون X = ((A+B)C) + D.",
+      "topic": "Logic Diagrams",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q14",
+      "srcLabel": "Final 2022-2023 · Q14",
+      "loc": "Lecture 1&2&3 · p. 141",
+      "figure": "it_circuit_abcd",
+      "group": "exam"
+    },
+    {
+      "text": "Solid-state drives (SSDs) use flash memory chips and contain no moving mechanical parts.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q15 عن Windows ReadyBoost) لأن محتواه خارج تحديد الفاينل.",
+      "why": "العبارة صحيحة: أقراص الحالة الصلبة (SSDs) تعتمد على شرائح ذاكرة الفلاش ولا تحتوي على أجزاء ميكانيكية متحركة، مما يجعلها أسرع وأكثر مقاومة للصدمات من الأقراص الصلبة التقليدية.",
+      "topic": "Storage Devices",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q15 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q15 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 37–38",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Flash memory is nonvolatile memory that can be erased electronically and rewritten.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: ذاكرة الفلاش (Flash memory) هي ذاكرة غير متطايرة (Nonvolatile) يمكن مسحها وإعادة الكتابة عليها إلكترونيًا.",
+      "topic": "Memory & Storage",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q16",
+      "srcLabel": "Final 2022-2023 · Q16",
+      "loc": "Lecture 1&2&3 · p. 37, 99",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Access time is the amount of time it takes the processor to read from memory.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: زمن الوصول (Access time) هو الوقت الذي يستغرقه المعالج لقراءة البيانات أو التعليمات أو المعلومات من الذاكرة (ويُقاس بالنانو ثانية).",
+      "topic": "Memory Performance",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q17",
+      "srcLabel": "Final 2022-2023 · Q17",
+      "loc": "Lecture 1&2&3 · p. 100",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A set of programs that coordinates all the activities among computer hardware devices is called ________.",
+      "options": [
+        "Spreadsheets programs",
+        "Operating System",
+        "Media programs",
+        "Utility Programs"
+      ],
+      "answer": 1,
+      "why": "نظام التشغيل (Operating System) هو مجموعة البرامج التي تنسق كافة الأنشطة بين مكونات العتاد المادي للحاسب.",
+      "topic": "System Software",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q18",
+      "srcLabel": "Final 2022-2023 · Q18",
+      "loc": "Lecture 1&2&3 · p. 55",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Word Processing is considered ________.",
+      "options": [
+        "System Software",
+        "Operating System",
+        "Application Software",
+        "Utility Programs"
+      ],
+      "answer": 2,
+      "why": "برامج معالجة النصوص (Word Processing) هي من أمثلة البرامج التطبيقية (Application Software) المصممة لزيادة إنتاجية المستخدم. (ملحوظة: في نموذج الفورم الأصلي لفاينل 2023 تكررت اختيارات Q18 بالخطأ في Q19، فتم ضبط الاختيارات لتشمل الإجابة الصحيحة).",
+      "topic": "Application Software",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q19",
+      "srcLabel": "Final 2022-2023 · Q19",
+      "loc": "Lecture 1&2&3 · p. 56",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A program is translated once into machine code and can then be executed many times without re-translating. This describes a ________.",
+      "options": [
+        "Interpreted programming language",
+        "Compiled programming language",
+        "Markup language",
+        "Utility program"
+      ],
+      "answer": 1,
+      "why": "في لغات البرمجة المترجمة (Compiled languages) يقوم المترجم (Compiler) بترجمة الكود مرة واحدة إلى لغة الآلة ثم يمكن تشغيله مرات عديدة بسرعة.",
+      "topic": "Compiled vs Interpreted",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q20",
+      "srcLabel": "Final 2022-2023 · Q20",
+      "loc": "Lecture 1&2&3 · p. 68",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Using cracks to bypass software licensing is considered non-ethical and illegal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: استخدام الكراكات (Cracks) لقرصنة البرمجيات المدفوعة يُعد سلوكًا غير أخلاقي وغير قانوني (انتهاك لحقوق الملكية الفكرية).",
+      "topic": "Software Ethics",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q21",
+      "srcLabel": "Final 2022-2023 · Q21",
+      "loc": "Lecture 1&2&3 · p. 69",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The ________ is considered the brain of the computer.",
+      "options": [
+        "CPU",
+        "Monitor",
+        "Hard disk",
+        "Keyboard"
+      ],
+      "answer": 0,
+      "why": "وحدة المعالجة المركزية (CPU) تُعرف بعقل الكمبيوتر لأنها تدير وتنفذ كافة التعليمات.",
+      "topic": "CPU",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q22",
+      "srcLabel": "Final 2022-2023 · Q22",
+      "loc": "Lecture 1&2&3 · p. 19",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Software whose license grants users the right to study, modify, and distribute the source code is called ________ software.",
+      "options": [
+        "Proprietary",
+        "Closed source",
+        "Shareware",
+        "Open source"
+      ],
+      "answer": 3,
+      "why": "البرمجيات مفتوحة المصدر (Open source software) تمنح المستخدم الحق في الاطلاع على الكود المصدري وتعديله وتوزيعه.",
+      "topic": "Open-Source Software",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q23",
+      "srcLabel": "Final 2022-2023 · Q23",
+      "loc": "Lecture 1&2&3 · p. 71",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The ________ is the main circuit board of the system unit that holds adapter cards, processor chips, and memory chips.",
+      "options": [
+        "Hard disk",
+        "Motherboard",
+        "Drive bay",
+        "Power supply"
+      ],
+      "answer": 1,
+      "why": "اللوحة الأم (Motherboard) هي لوحة الدوائر الرئيسية داخل وحدة النظام وتحتوي على شرائح المعالج والذاكرة وبطاقات التوسعة.",
+      "topic": "System Unit",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q24",
+      "srcLabel": "Final 2022-2023 · Q24",
+      "loc": "Lecture 1&2&3 · p. 24",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Shutting down the computer clears the contents of ________.",
+      "options": [
+        "RAM",
+        "Flash drive",
+        "ROM",
+        "Hard disk"
+      ],
+      "answer": 0,
+      "why": "ذاكرة RAM هي ذاكرة متطايرة (Volatile memory) تفقد محتوياتها فور إيقاف تشغيل الجهاز أو انقطاع الكهرباء.",
+      "topic": "Volatile Memory",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q25",
+      "srcLabel": "Final 2022-2023 · Q25",
+      "loc": "Lecture 1&2&3 · p. 27, 91",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A ________ is a small, high-speed storage location inside the processor that temporarily holds data and instructions.",
+      "options": [
+        "Hard disk",
+        "Bus",
+        "Register",
+        "CD-ROM"
+      ],
+      "answer": 2,
+      "why": "السجل (Register) هو موقع تخزين صغير وسريع جدًا داخل المعالج يحتفظ مؤقتًا بالبيانات والتعليمات.",
+      "topic": "Registers",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q26",
+      "srcLabel": "Final 2022-2023 · Q26",
+      "loc": "Lecture 1&2&3 · p. 47",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The ________ controls the timing of all computer operations by generating regular electronic pulses (ticks).",
+      "options": [
+        "Control Unit",
+        "ALU",
+        "Bus",
+        "System Clock"
+      ],
+      "answer": 3,
+      "why": "ساعة النظام (System Clock) هي شريحة كوارتز صغيرة تولد نبضات إلكترونية منتظمة لضبط توقيت جميع عمليات الحاسب.",
+      "topic": "System Clock",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q27",
+      "srcLabel": "Final 2022-2023 · Q27",
+      "loc": "Lecture 1&2&3 · p. 48",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "________ uses multiple processors simultaneously to execute a single program or task.",
+      "options": [
+        "Serial transmission",
+        "Multiprogramming",
+        "Parallel processing",
+        "Pipelining"
+      ],
+      "answer": 2,
+      "why": "المعالجة المتوازية (Parallel processing) تستخدم عدة معالجات في وقت واحد لتقسيم وتنفيذ مهمة أو برنامج واحد بسرعة أعلى.",
+      "topic": "Parallel Processing",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q28",
+      "srcLabel": "Final 2022-2023 · Q28",
+      "loc": "Lecture 1&2&3 · p. 51",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Computers are digital devices that recognize three discrete states (0, 1, and 2).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: الحواسيب أجهزة رقمية تعتمد على النظام الثنائي وتتعرف على حالتين متميزتين فقط (Two discrete states): إيقاف (0) وتشغيل (1).",
+      "topic": "Data Representation",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q29",
+      "srcLabel": "Final 2022-2023 · Q29",
+      "loc": "Lecture 1&2&3 · p. 85",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "MRAM (Magnetoresistive RAM) stores data using magnetic charges instead of electrical charges and retains its contents after power is removed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: ذاكرة MRAM تخزن البيانات باستخدام الشحنات المغناطيسية بدلًا من الكهربائية وتحتفظ ببياناتها حتى بعد فصل الطاقة.",
+      "topic": "Memory Types",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q30",
+      "srcLabel": "Final 2022-2023 · Q30",
+      "loc": "Lecture 1&2&3 · p. 93, 96",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "________ memory speeds up processing time by storing frequently used instructions and data.",
+      "options": [
+        "ROM",
+        "Optical",
+        "Hard disk",
+        "Cache (Cash)"
+      ],
+      "answer": 3,
+      "why": "ذاكرة الكاش (Cache memory) تسرّع عملية المعالجة لأنها تحتفظ بالتعليمات والبيانات الأكثر استخدامًا بالقرب من المعالج.",
+      "topic": "Cache Memory",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q31",
+      "srcLabel": "Final 2022-2023 · Q31",
+      "loc": "Lecture 1&2&3 · p. 98",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A ________ connects devices that can transfer more than one bit at a time.",
+      "options": [
+        "MIDI port",
+        "Parallel port",
+        "Serial port",
+        "IrDA port"
+      ],
+      "answer": 1,
+      "why": "المنفذ المتوازي (Parallel port) ينقل أكثر من بت واحد في نفس الوقت، بخلاف المنفذ التسلسلي (Serial port) الذي ينقل بتًا واحدًا في المرة.",
+      "topic": "Ports & Connectors",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q32",
+      "srcLabel": "Final 2022-2023 · Q32",
+      "loc": "Lecture 1&2&3 · p. 107",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A ________ is a more powerful and larger computer than a workstation that typically supports up to a few thousand connected computers at the same time.",
+      "options": [
+        "Midrange server",
+        "Tablet PC",
+        "PDA",
+        "Desktop PC"
+      ],
+      "answer": 0,
+      "why": "الخادم المتوسط (Midrange server) أكبر وأقوى من الحاسب الشخصي ويدعم عادةً اتصال عدة آلاف من الحواسيب في وقت واحد.",
+      "topic": "Categories of Computers",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q33",
+      "srcLabel": "Final 2022-2023 · Q33",
+      "loc": "Lecture 1&2&3 · p. 119",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A ________ is a diagram that depicts the flow of a program.",
+      "options": [
+        "Graph",
+        "Algorithm",
+        "Hash Table",
+        "Flowchart"
+      ],
+      "answer": 3,
+      "why": "المخطط الانسيابي (Flowchart) هو الرسم التخطيطي الذي يوضح تدفق البرنامج.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q34",
+      "srcLabel": "Final 2022-2023 · Q34",
+      "loc": "Lecture 4&5&6 · p. 163, 166",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart represents a ________ structure.",
+      "options": [
+        "Case",
+        "Decision",
+        "Repetition",
+        "Sequential"
+      ],
+      "answer": 2,
+      "why": "المخطط يوضح حلقة تكرار (Repetition) بعودة السهم من العملية إلى ما قبل صندوق الشرط.",
+      "topic": "Flowchart Structures",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q35",
+      "srcLabel": "Final 2022-2023 · Q35",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_repetition",
+      "group": "exam"
+    },
+    {
+      "text": "What will be printed by the following algorithm?\nStep 1: Set a = 3, b = 4\nStep 2: While a < b do:\n    Print a, b\n    Add 2 to a\nStep 3: Stop",
+      "options": [
+        "3 4",
+        "Nothing",
+        "3 4\n5 4",
+        "5 4"
+      ],
+      "answer": 0,
+      "why": "يدخل الحلقة عند 3 < 4، يطبع 3 4 ثم تصبح a = 5، وعندها يفشل الشرط 5 < 4 فتتوقف الحلقة.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q36",
+      "srcLabel": "Final 2022-2023 · Q36",
+      "loc": "Lecture 4&5&6 · p. 202–203",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Given a list of numbers N1, N2, ..., Nk, what does the following statement inside a loop do?\n    If Ni = Ni-1 then Print Ni",
+      "options": [
+        "Prints out an element if it is larger than the element following it in the list",
+        "Prints out an element if it is equal to the element preceding it in the list",
+        "Prints out an element if it is equal to the element following it in the list",
+        "Prints out the first element only"
+      ],
+      "answer": 1,
+      "why": "يطبع العنصر Ni إذا كان مساويًا للعنصر الذي يسبقه مباشرة (Ni-1) في القائمة.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q37",
+      "srcLabel": "Final 2022-2023 · Q37",
+      "loc": "Lecture 4&5&6 · p. 178, 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following box denotes ________.",
+      "options": [
+        "Decision",
+        "Initialization",
+        "Initiation",
+        "I/O"
+      ],
+      "answer": 0,
+      "why": "شكل المعين يمثل صندوق القرار والمقارنة (Decision).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q38",
+      "srcLabel": "Final 2022-2023 · Q38",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": "it_fc_diamond",
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart solves which problem?",
+      "options": [
+        "To find the average of A, B and C",
+        "To find the largest value of A, B and C",
+        "To find the sum of A, B and C",
+        "To find the smallest value of A, B and C"
+      ],
+      "answer": 1,
+      "why": "يجد المخطط أكبر قيمة بين A و B و C ويخزنها في LARGEST ثم يطبعها.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q39",
+      "srcLabel": "Final 2022-2023 · Q39",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "exam"
+    },
+    {
+      "text": "The C programming language was developed at Bell Labs in 1972 by ________.",
+      "options": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Tim Berners-Lee",
+        "Dennis M. Ritchie"
+      ],
+      "answer": 3,
+      "why": "طوّر العالم دينيس ريتشي (Dennis M. Ritchie) لغة البرمجة C في معامل بيل عام 1972.",
+      "topic": "History of C",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q40",
+      "srcLabel": "Final 2022-2023 · Q40",
+      "loc": "Lecture 8 (Intro) · p. 220",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which programming construct is FORBIDDEN in structured programming because it causes unstructured jumps in program flow?",
+      "options": [
+        "Selection (If-Else)",
+        "Looping (While)",
+        "Unconditional branch (Goto)",
+        "Sequence"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q41 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "التفرع غير المشروط (Unconditional branch / Goto) ممنوع في البرمجة المهيكلة (Structured programming) لأنه يسبب فوضى في تدفق البرنامج وصعوبة صيانته.",
+      "topic": "Structured Programming",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q41 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q41 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 175–176",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which planning tool graphically shows how different modules of a program relate to each other in a top-down manner (also known as HIPO or VTOC chart)?",
+      "options": [
+        "Truth table",
+        "Memory map",
+        "Logic gate",
+        "Hierarchy chart"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q42 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "المخطط الهرمي (Hierarchy chart / Structure chart / HIPO / VTOC) يوضح بشكل رسومي علاقة الوحدات البرمجية ببعضها بطريقة تنازلية (Top-down).",
+      "topic": "Program Design Tools",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q42 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q42 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 164–165",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which of the following is an English-like representation of an algorithm that focuses on program logic rather than strict programming language syntax?",
+      "options": [
+        "Binary code",
+        "Machine code",
+        "Pseudocode",
+        "Compiler"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q43 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "الكود الزائف (Pseudocode) هو تمثيل مختصر يشبه اللغة الإنجليزية يركز على منطق الحل والخوارزمية دون التقيد بقواعد الصياغة الصارمة للغة برمجة معينة.",
+      "topic": "Pseudocode",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q43 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q43 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 169",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What is the key difference between a WHILE loop and a DO-WHILE loop?",
+      "options": [
+        "A DO-WHILE loop executes its body at least once because the condition is checked at the bottom",
+        "A WHILE loop runs only a fixed number of times",
+        "A DO-WHILE loop cannot use relational operators",
+        "A WHILE loop always executes at least once"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q44 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "حلقة DO-WHILE تفحص الشرط في النهاية (Post-test) لذا تُنفِّذ جسم الحلقة مرة واحدة على الأقل، بينما WHILE تفحص الشرط في البداية (Pre-test) وقد لا تُنفَّذ ولا مرة.",
+      "topic": "Loops",
+      "difficulty": "Medium",
+      "pages": "Final 2022-2023 · Q44 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q44 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 202–205",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which selection structure is best suited for choosing among multiple discrete branches based on the value of a single expression?",
+      "options": [
+        "FOR loop",
+        "Multiple selection (SWITCH / CASE)",
+        "Sequence",
+        "Single selection (IF)"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q45 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "الاختيار المتعدد (Multiple selection / SWITCH) يُستخدم للاختيار بين عدة مسارات بديلة بناءً على قيمة تعبير واحد.",
+      "topic": "Selection Statements",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q45 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q45 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 199–200",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "In an Information System, which five elements work together to generate useful information?",
+      "options": [
+        "CPU, RAM, ROM, cache, and registers",
+        "Monitor, keyboard, mouse, printer, and speakers",
+        "AND, OR, NOT, NAND, and NOR",
+        "Hardware, software, data, people, and procedures"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q46 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "يتكون نظام المعلومات (Information System) من 5 عناصر متكاملة: العتاد (Hardware)، البرمجيات (Software)، البيانات (Data)، الأفراد (People)، والإجراءات (Procedures).",
+      "topic": "Information System Elements",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q46 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q46 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 122",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "________ allows you to insert and remove a device while the computer is running without turning off the power.",
+      "options": [
+        "Hot plugging",
+        "Pipelining",
+        "Booting",
+        "Compiling"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q47 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "خاصية التوصيل الساخن (Hot plugging) تسمح بتوصيل أو فصل بطاقات وأجهزة طرفية أثناء تشغيل الكمبيوتر دون الحاجة لإغلاقه.",
+      "topic": "System Unit & Expansion",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q47 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q47 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 104",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which port is a high-speed special-purpose port specifically designed to connect musical instruments to a computer?",
+      "options": [
+        "FireWire port",
+        "MIDI port",
+        "SCSI port",
+        "Serial port"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q48 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "منفذ MIDI (Musical Instrument Digital Interface) هو منفذ خاص يُستخدم لتوصيل الآلات الموسيقية الإلكترونية بالكمبيوتر.",
+      "topic": "Ports & Connectors",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q48 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q48 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 109",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What are the three components of the IPO model used in problem solving?",
+      "options": [
+        "Integer, Pointer, and Object",
+        "Install, Print, and Open",
+        "Input, Processing, and Output",
+        "Internet, Protocol, and Operations"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q49 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "نموذج IPO يمثل المراحل الأساسية الثلاث لأي برنامج: المدخلات (Input)، والمعالجة (Processing)، والمخرجات (Output).",
+      "topic": "Problem Solving (IPO)",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q49 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q49 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 154",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which of the following is the FIRST step in the Program Development Cycle?",
+      "options": [
+        "Code the program",
+        "Test and debug",
+        "Complete the documentation",
+        "Analyze the problem"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q50 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "أول خطوة في دورة تطوير البرنامج هي تحليل المشكلة (Analyze the problem) لتحديد المدخلات والمخرجات ومعالجة الحل بدقة.",
+      "topic": "Program Development Cycle",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q50 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q50 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 159–161",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "In logic gates, a NAND gate produces a 0 output ONLY when ________.",
+      "options": [
+        "At least one input is 0",
+        "Its inputs are different",
+        "All of its inputs are 1",
+        "All of its inputs are 0"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q51 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "بوابة NAND هي عكس AND؛ وبما أن AND تعطي 1 فقط عندما تكون كل المدخلات 1، فإن NAND تعطي 0 فقط عندما تكون كل المدخلات 1.",
+      "topic": "NAND Gate",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q51 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q51 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 138, 140",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which of the following is NOT a relational operator used in decision conditions?",
+      "options": [
+        "+",
+        "!=",
+        "==",
+        "<="
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q52 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "العلامة (+) هي معامل حسابي (Arithmetic operator)، بينما <= و == و != هي معاملات علائقية/مقارنة (Relational operators).",
+      "topic": "Operators",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q52 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q52 (مستبدل من المنهج)",
+      "loc": "Lecture 4&5&6 · p. 180–182",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which category of computers is the fastest, most powerful, and most expensive, capable of processing more than 100 trillion instructions in a single second?",
+      "options": [
+        "Midrange server",
+        "Supercomputer",
+        "Mainframe",
+        "Workstation"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q53 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "الحاسوب الفائق (Supercomputer) هو أسرع وأقوى وأغلى فئة من الحواسيب، ويُستخدم في التطبيقات العلمية المعقدة ومحاكاة الطقس والأبحاث.",
+      "topic": "Categories of Computers",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q53 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q53 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 119",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "C was originally developed to write the UNIX operating system.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q54 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "العبارة صحيحة: طُوّرت لغة C في معامل بيل عام 1972 أساسًا لكتابة نظام التشغيل UNIX.",
+      "topic": "Introduction to C",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q54 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q54 (مستبدل من المنهج)",
+      "loc": "Lecture 8 (Intro) · p. 220",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "C++ was developed as an extension of C that adds support for classes and objects.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q55 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "العبارة صحيحة: لغة C++ أضافت مفهوم الكلاسات والكائنات (Classes and objects) إلى لغة C لتدعم البرمجة كائنية التوجه.",
+      "topic": "C vs C++",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q55 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q55 (مستبدل من المنهج)",
+      "loc": "Lecture 8 (Intro) · p. 222, 224",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The syntax of C is very similar to many modern languages such as Java, C++, and C#.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q56 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "العبارة صحيحة: من أبرز أسباب تعلم لغة C أن صياغتها (Syntax) قريبة جدًا من لغات حديثة شهيرة مثل Java و C++ و C#.",
+      "topic": "Introduction to C",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q56 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q56 (مستبدل من المنهج)",
+      "loc": "Lecture 8 (Intro) · p. 221",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "C is an object-oriented programming language.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q57 عن كود لغة C) لأن محتواه خارج تحديد الفاينل.",
+      "why": "العبارة خطأ: لغة C هي لغة برمجة مهيكلة (Structured) وليست كائنية التوجه (Not object-oriented)؛ بل C++ هي التي تدعم البرمجة كائنية التوجه.",
+      "topic": "Introduction to C",
+      "difficulty": "Easy",
+      "pages": "Final 2022-2023 · Q57 (مستبدل من المنهج)",
+      "srcLabel": "Final 2022-2023 · Q57 (مستبدل من المنهج)",
+      "loc": "Lecture 8 (Intro) · p. 222–224",
+      "figure": null,
+      "group": "exam"
+    }
+  ]
+}

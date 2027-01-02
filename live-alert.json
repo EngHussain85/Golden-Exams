@@ -1,19 +1,21 @@
 {
-  "id": "math1-new-finals-2027-01",
+  "id": "big-update-it-physics-2027-03",
   "active": true,
-  "type": "success",
-  "position": "top",
+  "type": "info",
+  "position": "modal",
+  "backdrop": true,
+  "hideClose": true,
   "dir": "rtl",
-  "title": "إضافة امتحانات فاينل جديدة",
-  "body": "تمت إضافة امتحاني فاينل جديدين في مادة ماث 1 (Final Exam 2021 و Final Exam 2022-2023 الأهلية) بإجاباتهما الكاملة والمشروحة بالصور، مع ضبط جميع الأسئلة لتطابق تحديد الفاينل 2026-2027.",
-  "signature": "بالتوفيق ♡",
-  "actionText": "اعمل Refresh للصفحة",
-  "actionUrl": "/math1?updated=1",
+  "title": "تحديث كبير جديد للمنصة!!",
+  "body": "تم إضافة مادة الـ IT و Physics 1 و إضافة بعض المزايا الأخرى للمنصة.\nجرب كل الجديد و قولي رأيك ، و متنساش تدعيلي♡.",
+  "signature": "م/حسين محمد",
+  "actionText": "تحديث الصفحة الآن",
+  "actionUrl": "#refresh",
   "timerSeconds": 0,
   "autoClose": false,
   "sticky": false,
   "pages": [
-    "/math1"
+    "*"
   ],
   "startsAt": "",
   "expiresAt": ""

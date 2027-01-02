@@ -1,0 +1,390 @@
+{
+  "title": "Midterm 2026–2027 · حاسبات أهلية",
+  "minutes": 45,
+  "questions": [
+    {
+      "text": "A particle moves in a circular path of radius 4 m with a constant speed of 10 m/s. Its radial acceleration is:",
+      "options": [
+        "5 m/s²",
+        "25 m/s²",
+        "50 m/s²",
+        "100 m/s²"
+      ],
+      "answer": 1,
+      "why": "القانون: العجلة المركزية a_r = v² / r.\nالتعويض: a_r = 10² / 4 = 100 / 4 = 25 m/s².",
+      "topic": "Exam Question 1 · Circular Motion",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q1",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q1",
+      "loc": "الكتاب العام · Ch 4 · Uniform Circular Motion (Printed pp. 22–24 / PDF pp. 103–105)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The displacement and the velocity are negative when the object is moving to left.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "الحركة يسارًا تعني الحركة في الاتجاه السالب لمحور x، لذا تكون كل من الإزاحة Δx والسرعة v سالبتين.\nالنتيجة: True.",
+      "topic": "Exam Question 2 · 1D Kinematics · Sign Convention",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q2",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q2",
+      "loc": "الكتاب العام · Ch 2 · Position & Velocity (Printed pp. 2–5 / PDF pp. 22–25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An object moving with a constant velocity has an acceleration of:",
+      "options": [
+        "A positive value",
+        "A negative value",
+        "Zero",
+        "A variable value"
+      ],
+      "answer": 2,
+      "why": "القانون: a = dv/dt.\nعندما تكون السرعة ثابتة لا يحدث تغيّر في السرعة مع الزمن، إذن العجلة = 0 (Zero).",
+      "topic": "Exam Question 3 · 1D Kinematics · Acceleration",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q3",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q3",
+      "loc": "الكتاب العام · Ch 2 · Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For an object in free fall (ignoring air resistance), its acceleration is:",
+      "options": [
+        "Increasing",
+        "Decreasing",
+        "Constant",
+        "Zero"
+      ],
+      "answer": 2,
+      "why": "في السقوط الحر (مع إهمال مقاومة الهواء) تؤثر الجاذبية الأرضية فقط، فتكون العجلة ثابتة (g ≈ 9.8 m/s² لأسفل).\nالنتيجة: Constant.",
+      "topic": "Exam Question 4 · Free Fall",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q4",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q4",
+      "loc": "الكتاب العام · Ch 2 · Quick Quiz 2.6 (Printed p. 5 / PDF p. 25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A long jumper leaves the ground at an angle of 20.0° above the horizontal by a speed of 22.0 m/s. What is the maximum height reached?",
+      "options": [
+        "2.88 m",
+        "1.44 m",
+        "0.722 m",
+        "0.36 m"
+      ],
+      "answer": 0,
+      "why": "القانون: H = (v₀ sin θ)² / (2g).\nالتعويض: H = (22.0 × sin 20.0°)² / (2 × 9.8) = (7.524)² / 19.6 = 2.89 m ≈ 2.88 m.",
+      "topic": "Exam Question 5 · Projectile Motion · Maximum Height",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q5",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q5",
+      "loc": "الكتاب العام · Ch 4 · Example 4.3 (Printed pp. 16–17 / PDF pp. 97–98)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "From the top of a 490 m high building, a boy kicked a ball horizontally with an initial speed of 15 m/s. What is the time taken by the ball to reach the ground?",
+      "options": [
+        "5 s",
+        "10 s",
+        "12 s",
+        "15 s"
+      ],
+      "answer": 1,
+      "why": "في القذف الأفقي تكون السرعة الرأسية الابتدائية v_y0 = 0.\nالقانون: h = ½gt² ⇒ t = √(2h/g).\nالتعويض: t = √(2 × 490 / 9.8) = √100 = 10 s.",
+      "topic": "Exam Question 6 · Projectile Motion · Horizontal Launch",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q6",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q6",
+      "loc": "الكتاب العام · Ch 4 · Example 4.6 (Printed p. 20 / PDF p. 101)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An object is thrown vertically upwards with a velocity of 19.6 m/s. The time taken to reach maximum height is:",
+      "options": [
+        "1 s",
+        "2 s",
+        "3 s",
+        "4 s"
+      ],
+      "answer": 1,
+      "why": "عند أقصى ارتفاع v_y = 0.\nالقانون: v = v₀ − gt ⇒ t = v₀ / g.\nالتعويض: t = 19.6 / 9.8 = 2 s.",
+      "topic": "Exam Question 7 · Vertical Motion",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q7",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q7",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Displacement is a vector quantity and has no direction.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "الإزاحة كمية متجهة (Vector)، وبالتالي فهي تمتلك مقدارًا واتجاهًا معًا. العبارة خاطئة.\nالنتيجة: False.",
+      "topic": "Exam Question 8 · Scalars and Vectors",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q8",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q8",
+      "loc": "الكتاب العام · Ch 3 · Vectors & Scalars (Printed p. 4 / PDF p. 59)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The trajectory of a projectile moving under the influence of gravity alone is Parabolic.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "السرعة الأفقية ثابتة والعجلة الرأسية ثابتة (−g)، فتكون معادلة المسار تربيعية على شكل قطع مكافئ (Parabolic).\nالنتيجة: True.",
+      "topic": "Exam Question 9 · Projectile Motion · Trajectory",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q9",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q9",
+      "loc": "الكتاب العام · Ch 4 · Projectile Motion (Printed pp. 11–14 / PDF pp. 92–95)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "What are the dimensions of Momentum (P = mv) in terms of the basic mechanical quantities?",
+      "options": [
+        "MLT⁻²",
+        "ML²T⁻²",
+        "MLT⁻¹",
+        "LT⁻¹"
+      ],
+      "answer": 2,
+      "why": "القانون: P = m·v.\nالأبعاد: [P] = [m]·[v] = M · (L·T⁻¹) = MLT⁻¹.",
+      "topic": "Exam Question 10 · Dimensional Analysis",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q10",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q10",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–11)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The coordinate of an object is given as a function of time by x = 4t² − 9t, where x is in meters and t is in seconds. Its average acceleration over the interval from t = 0 to t = 2 s is:",
+      "options": [
+        "−1 m/s²",
+        "8 m/s²",
+        "1 m/s²",
+        "−8 m/s²"
+      ],
+      "answer": 1,
+      "why": "نشتق الإزاحة للحصول على السرعة: v(t) = dx/dt = 8t − 9.\n• v(0) = −9 m/s، v(2) = 16 − 9 = 7 m/s.\n• a_avg = (7 − (−9)) / (2 − 0) = 16 / 2 = 8 m/s².",
+      "topic": "Exam Question 11 · 1D Kinematics · Average Acceleration",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q11",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q11",
+      "loc": "الكتاب العام · Ch 2 · Example 2.5 (Printed pp. 13–14 / PDF pp. 33–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The vector (cross) product of two vectors is commutative, meaning that A×B = B×A.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "الضرب الاتجاهي (Cross product) غير تبادلي، بل عكس تبادلي: A × B = −(B × A).\nالنتيجة: False.",
+      "topic": "Exam Question 12 · Vectors · Cross Product",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q12",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q12",
+      "loc": "الكتاب العام · Ch 3 · Cross Product (Printed pp. 13–15 / PDF pp. 68–70)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A solid cube has a mass of 856 g and each edge has a length of 5.35 cm. What is the density of the cube in basic SI units?",
+      "options": [
+        "1.53×10⁻⁴ kg/m³",
+        "5.59×10³ kg/m³",
+        "160 kg/m³",
+        "0.856 kg/m³"
+      ],
+      "answer": 1,
+      "why": "القانون: ρ = m / V = m / L³.\nالتعويض: m = 0.856 kg، L = 0.0535 m ⇒ V = 1.53 × 10⁻⁴ m³ ⇒ ρ = 0.856 / (1.53 × 10⁻⁴) = 5.59 × 10³ kg/m³.",
+      "topic": "Exam Question 13 · Density · Unit Conversion",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q13",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q13",
+      "loc": "الكتاب العام · Ch 1 · Example 1.4 (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Why is the ratio of the densities of Lead (Pb) and Aluminum (Al) not equal to the ratio of their atomic masses?",
+      "options": [
+        "Because their volumes are always equal",
+        "Because their atomic spacing and atomic arrangements are different",
+        "Because Lead is a scalar quantity while Aluminum is a vector quantity",
+        "Because Avogadro's number changes depending on the element"
+      ],
+      "answer": 1,
+      "why": "الكثافة تعتمد على كتلة الذرة الواحدة وعلى مدى تقارب الذرات وطريقة ترصيصها (المسافات البينية). لذلك تختلف نسبة الكثافتين عن نسبة الكتل الذرية.",
+      "topic": "Exam Question 14 · Density · Atomic Structure",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q14",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q14",
+      "loc": "الكتاب العام · Ch 1 · Density & Atomic Mass (PDF pp. 7–8)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A projectile is launched at an angle of 30° with an initial speed of 20 m/s. Its horizontal range is approximately:",
+      "options": [
+        "35.3 m",
+        "70.6 m",
+        "100.0 m",
+        "141.4 m"
+      ],
+      "answer": 0,
+      "why": "القانون: R = v₀² sin(2θ) / g.\nالتعويض: R = 20² × sin(60°) / 9.8 = 400 × 0.866 / 9.8 = 35.3 m.",
+      "topic": "Exam Question 15 · Projectile Motion · Range",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q15",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q15",
+      "loc": "الكتاب العام · Ch 4 · Horizontal Range (Printed pp. 14–16 / PDF pp. 95–97)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which of the following is a supplementary unit in the International System (SI) of units?",
+      "options": [
+        "Candela (cd)",
+        "Mole (mol)",
+        "Steradian (sr)",
+        "Kelvin (K)"
+      ],
+      "answer": 2,
+      "why": "الوحدتان التكميليتان (Supplementary SI units) هما الراديان (rad) والاستراديان (sr)، أما candela وmole وkelvin فهي وحدات أساسية.",
+      "topic": "Exam Question 16 · SI Units",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q16",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q16",
+      "loc": "الكتاب العام · Ch 1 · SI Units (PDF pp. 3–6)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A particle moves at constant speed in a circular path. The velocity vector and the acceleration vectors at any instant are perpendicular to each other.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "في الحركة الدائرية المنتظمة تكون السرعة مماسية للمسار بينما العجلة المركزية تتجه نحو المركز، فالزاوية بينهما 90° دائمًا.\nالنتيجة: True.",
+      "topic": "Exam Question 17 · Circular Motion",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q17",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q17",
+      "loc": "الكتاب العام · Ch 4 · Uniform Circular Motion (Printed pp. 22–24 / PDF pp. 103–105)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "In the case of a projectile motion, what is the angle between the velocity vector and acceleration vector at the highest point?",
+      "options": [
+        "0°",
+        "45°",
+        "90°",
+        "180°"
+      ],
+      "answer": 2,
+      "why": "عند أقصى ارتفاع تنعدم المركبة الرأسية للسرعة فتبقى السرعة أفقية فقط، بينما عجلة الجاذبية رأسية لأسفل، فالزاوية بينهما 90°.",
+      "topic": "Exam Question 18 · Projectile Motion · Highest Point",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q18",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q18",
+      "loc": "الكتاب العام · Ch 4 · Quick Quiz 4.4 (Printed p. 29 / PDF p. 110)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A car travels at a speed of 72 km/h. What is its speed in m/s?",
+      "options": [
+        "15 m/s",
+        "20 m/s",
+        "25 m/s",
+        "30 m/s"
+      ],
+      "answer": 1,
+      "why": "التحويل من km/h إلى m/s نقسم على 3.6.\nالتعويض: 72 / 3.6 = 20 m/s.",
+      "topic": "Exam Question 19 · Unit Conversion",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q19",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q19",
+      "loc": "الكتاب العام · Ch 1 · Unit Conversion (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Dimensional analysis can be used to determine the numerical value of dimensionless constants of proportionality in an algebraic equation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "التحليل البعدي يتحقق من صحة الوحدات فقط ولا يستطيع تحديد القيم العددية للثوابت عديمة الأبعاد.\nالنتيجة: False.",
+      "topic": "Exam Question 20 · Dimensional Analysis",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q20",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q20",
+      "loc": "الكتاب العام · Ch 1 · Quick Quiz 1.2 (PDF p. 14)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Given the two vectors A = 2î + 3ĵ and B = −î + 2ĵ, what is their scalar (dot) product?",
+      "options": [
+        "4",
+        "7k̂",
+        "−8",
+        "−7k̂"
+      ],
+      "answer": 0,
+      "why": "القانون: A · B = A_x·B_x + A_y·B_y (كمية قياسية).\nالتعويض: (2)(−1) + (3)(2) = −2 + 6 = 4.",
+      "topic": "Exam Question 21 · Vectors · Dot Product",
+      "difficulty": "Easy",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q21",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q21",
+      "loc": "الكتاب العام · Ch 3 · Dot Product (Printed pp. 13–15 / PDF pp. 68–70)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A particle moves in a plane with velocity components Vx = 6t and Vy = 8t. The magnitude of its acceleration is:",
+      "options": [
+        "2 m/s²",
+        "6 m/s²",
+        "8 m/s²",
+        "10 m/s²"
+      ],
+      "answer": 3,
+      "why": "القانون: a = (dv_x/dt, dv_y/dt).\nالتعويض: a_x = 6 m/s²، a_y = 8 m/s² ⇒ |a| = √(6² + 8²) = √100 = 10 m/s².",
+      "topic": "Exam Question 22 · 2D Kinematics · Acceleration",
+      "difficulty": "Medium",
+      "pages": "Midterm 2026–2027 (حاسبات أهلية) · Q22",
+      "srcLabel": "Midterm 2026–2027 (حاسبات أهلية) · Q22",
+      "loc": "الكتاب العام · Ch 4 · 2D Acceleration (Printed pp. 4–8 / PDF pp. 85–89)",
+      "figure": null,
+      "group": "mid"
+    }
+  ]
+}

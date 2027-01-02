@@ -59,7 +59,7 @@
     try {
       if (!localStorage.getItem('gx-first-rel')) {
         var hadPrior = false;
-        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-)/;
+        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-|it-bank-v1-|phys-bank-v1-)/;
         for (var i = 0; i < localStorage.length; i++) {
           var k = localStorage.key(i);
           if (k && k !== 'gx-first-rel' && k !== 'gx-first-visit' && re.test(k)) { hadPrior = true; break; }
@@ -1970,8 +1970,14 @@
   if ($('lightboxClose')) $('lightboxClose').addEventListener('click', closeFigure);
   if (lightbox) lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeFigure(); });
 
-  /* Answer Mode Switch (Real Exam vs Instant Answer) */
-  var instantMode = safeGet(KEY + 'mode') === 'instant';
+  /* Answer Mode Switch (Real Exam vs Instant Answer — saved globally across all subjects) */
+  var GLOBAL_MODE_KEY = 'gx-answer-mode';
+  var savedGlobalMode = safeGet(GLOBAL_MODE_KEY);
+  var initialMode = (savedGlobalMode === 'instant' || savedGlobalMode === 'exam')
+    ? savedGlobalMode
+    : (safeGet(KEY + 'mode') === 'instant' ? 'instant' : 'exam');
+  if (!savedGlobalMode && initialMode === 'instant') safeSet(GLOBAL_MODE_KEY, 'instant');
+  var instantMode = initialMode === 'instant';
   var modeSw = $('modeSwitch');
   var modeTip = $('modeTip');
   var tipTimer = 0;
@@ -2027,6 +2033,7 @@
       var m = b.dataset.m;
       if (m === (instantMode ? 'instant' : 'exam')) { showModeTip(m); return; }
       applyMode(m, true);
+      safeSet(GLOBAL_MODE_KEY, m);
       safeSet(KEY + 'mode', m);
       showModeTip(m);
       if (m === 'instant') {
@@ -2037,6 +2044,11 @@
       }
     });
   }
+  window.addEventListener('storage', function (e) {
+    if (e.key === GLOBAL_MODE_KEY && (e.newValue === 'instant' || e.newValue === 'exam')) {
+      applyMode(e.newValue, false);
+    }
+  });
   document.addEventListener('pointerdown', function (e) {
     if (modeTip && !e.target.closest('.modewrap')) modeTip.classList.remove('show');
   });

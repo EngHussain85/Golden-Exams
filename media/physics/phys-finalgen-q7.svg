@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" width="420" height="210">
+  <rect width="420" height="210" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="35" y1="160" x2="385" y2="160" stroke="#334155" stroke-width="2.5"/>
+    <rect x="125" y="88" width="80" height="72" rx="6" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="165" y="128" text-anchor="middle" class="lbl">M = 5.0 kg</text>
+    <line x1="205" y1="138" x2="292" y2="78" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arrR)"/>
+    <line x1="205" y1="138" x2="296" y2="138" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <text x="278" y="68" class="lbl" fill="#dc2626">F = 14 N</text>
+    <text x="250" y="128" class="sub">θ = 35°</text>
+    <text x="210" y="180" text-anchor="middle" class="sub">Rough horizontal surface (constant speed)</text>
+    <text x="210" y="198" text-anchor="middle" class="ttl">Final General · Q7 Block Pulled at Angle θ</text>
+  
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 195" width="440" height="195">
+  <rect width="440" height="195" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="35" y1="145" x2="405" y2="145" stroke="#334155" stroke-width="2.5"/>
+    <rect x="155" y="75" width="76" height="70" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="193" y="106" text-anchor="middle" class="lbl">m₁</text><text x="193" y="126" text-anchor="middle" class="sub">4 kg</text>
+    <rect x="231" y="90" width="64" height="55" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+    <text x="263" y="114" text-anchor="middle" class="lbl">m₂</text><text x="263" y="132" text-anchor="middle" class="sub">3 kg</text>
+    <line x1="78" y1="110" x2="152" y2="110" stroke="#059669" stroke-width="3" marker-end="url(#arrG)"/>
+    <text x="80" y="98" class="lbl" fill="#059669">F = 9 N</text>
+    <text x="220" y="164" text-anchor="middle" class="sub">Frictionless surface</text>
+    <text x="220" y="185" text-anchor="middle" class="ttl">Final 2026–2027 · Q3 Two Blocks in Contact</text>
+  
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250">
+  <rect width="460" height="250" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <polygon points="70,210 310,210 310,80" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="125" y="200" class="sub">θ</text>
+    <circle cx="318" cy="72" r="16" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <g transform="translate(185,130) rotate(-28.4)">
+      <rect x="-25" y="-28" width="50" height="28" rx="4" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="0" y="-9" text-anchor="middle" class="lbl">m₂</text>
+    </g>
+    <line x1="205" y1="120" x2="306" y2="63" stroke="#1d4ed8" stroke-width="2.2"/>
+    <line x1="334" y1="72" x2="334" y2="145" stroke="#1d4ed8" stroke-width="2.2"/>
+    <rect x="312" y="145" width="44" height="40" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+    <text x="334" y="170" text-anchor="middle" class="lbl">m₁</text>
+    <text x="230" y="238" text-anchor="middle" class="ttl">Example 5.10 · Connected Objects on Incline</text>
+  
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250">
+  <rect width="460" height="250" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="50" y1="35" x2="410" y2="35" stroke="#334155" stroke-width="4"/>
+    <line x1="90" y1="35" x2="230" y2="135" stroke="#1d4ed8" stroke-width="2.5"/>
+    <line x1="340" y1="35" x2="230" y2="135" stroke="#1d4ed8" stroke-width="2.5"/>
+    <line x1="230" y1="135" x2="230" y2="178" stroke="#0f172a" stroke-width="2.5"/>
+    <rect x="204" y="178" width="52" height="44" rx="6" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+    <text x="230" y="205" text-anchor="middle" class="sub">100 N</text>
+    <circle cx="230" cy="135" r="4" fill="#dc2626"/>
+    <text x="125" y="56" class="sub">37.0°</text>
+    <text x="295" y="56" class="sub">53.0°</text>
+    <text x="135" y="102" class="lbl" fill="#1d4ed8">T₁</text>
+    <text x="295" y="102" class="lbl" fill="#1d4ed8">T₂</text>
+    <text x="240" y="162" class="lbl">T₃</text>
+    <text x="230" y="242" text-anchor="middle" class="ttl">Final 2021 · Q12–Q14 Traffic Light (100 N)</text>
+  
+</svg>

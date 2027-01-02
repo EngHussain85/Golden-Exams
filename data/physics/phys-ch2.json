@@ -1,0 +1,295 @@
+{
+  "title": "Chapter 2 · Motion in One Dimension",
+  "minutes": 40,
+  "questions": [
+    {
+      "text": "Under which of the following conditions is the magnitude of the average velocity of a particle moving in one dimension smaller than the average speed over some time interval?",
+      "options": [
+        "A particle moves in the +x direction without reversing.",
+        "A particle moves in the −x direction without reversing.",
+        "A particle moves in the +x direction and then reverses the direction of its motion.",
+        "There are no conditions for which this is true."
+      ],
+      "answer": 2,
+      "why": "القانون: |v_avg| = |Δx|/Δt، بينما Average speed = distance/Δt.\nعندما يعكس الجسيم اتجاه حركته، تكون الإزاحة |Δx| أقل من المسافة الكلية المقطوعة.\nالنتيجة: مقدار السرعة المتوسطة المتجهة يكون أصغر من السرعة القياسية المتوسطة.",
+      "topic": "Quick Quiz 2.1 · Average Velocity and Speed",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 2 · Quick Quiz 2.1",
+      "srcLabel": "الكتاب العام · Ch 2 · Quick Quiz 2.1",
+      "loc": "Printed p. 5 / PDF p. 25",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "If a car is traveling eastward and slowing down, what is the direction of the force on the car that causes it to slow down?",
+      "options": [
+        "eastward",
+        "westward",
+        "neither of these"
+      ],
+      "answer": 1,
+      "why": "القانون: F = ma.\nبما أن السيارة تتباطأ أثناء حركتها شرقًا، فإن العجلة والقوة المؤثرة تكونان في عكس اتجاه الحركة.\nالنتيجة: westward (غربًا).",
+      "topic": "Quick Quiz 2.2 · Motion and Force",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 2 · Quick Quiz 2.2",
+      "srcLabel": "الكتاب العام · Ch 2 · Quick Quiz 2.2",
+      "loc": "Printed p. 5 / PDF p. 25",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "A ball is thrown upward. While the ball is in free fall, does its acceleration",
+      "options": [
+        "increase",
+        "decrease",
+        "increase and then decrease",
+        "decrease and then increase",
+        "remain constant"
+      ],
+      "answer": 4,
+      "why": "في السقوط الحر مع إهمال مقاومة الهواء، يخضع الجسم لعجلة الجاذبية الأرضية الثابتة g ≈ 9.80 m/s² لأسفل طوال مدة الطيران.\nالنتيجة: remain constant.",
+      "topic": "Quick Quiz 2.6 · Free Fall",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 2 · Quick Quiz 2.6",
+      "srcLabel": "الكتاب العام · Ch 2 · Quick Quiz 2.6",
+      "loc": "Printed p. 5 / PDF p. 25",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "After a ball is thrown upward and is in the air, its speed",
+      "options": [
+        "increases",
+        "decreases",
+        "increases and then decreases",
+        "decreases and then increases",
+        "remains the same"
+      ],
+      "answer": 3,
+      "why": "أثناء الصعود تعمل الجاذبية عكس السرعة فتتناقص حتى تصل إلى الصفر عند أقصى ارتفاع، ثم أثناء الهبوط تعمل مع السرعة فتزداد.\nالنتيجة: decreases and then increases.",
+      "topic": "Quick Quiz 2.7 · Free Fall",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 2 · Quick Quiz 2.7",
+      "srcLabel": "الكتاب العام · Ch 2 · Quick Quiz 2.7",
+      "loc": "Printed p. 6 / PDF p. 26",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Which values represent the ball’s vertical velocity and acceleration at points A, C, and E in Figure 2.13a?",
+      "options": [
+        "vᵧ = 0, aᵧ = −9.80 m/s²",
+        "vᵧ = 0, aᵧ = +9.80 m/s²",
+        "vᵧ = 0, aᵧ = 0",
+        "vᵧ = −9.80 m/s, aᵧ = 0"
+      ],
+      "answer": 0,
+      "why": "عند القمم (A, C, E) تتوقف الكرة لحظيًا قبل الهبوط فتكون السرعة الرأسية v_y = 0.\nلكنها ما زالت في حالة سقوط حر، لذلك تبقى العجلة ثابتة: a_y = −g = −9.80 m/s².",
+      "topic": "Quick Quiz 2.8 · Free-Fall Graph",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 2 · Quick Quiz 2.8",
+      "srcLabel": "الكتاب العام · Ch 2 · Quick Quiz 2.8",
+      "loc": "Printed p. 6 / PDF p. 26",
+      "figure": "q28",
+      "group": "qq"
+    },
+    {
+      "text": "Ex. 2.1: A car is moving along the x-axis from point A to point F. Point A: xᵢ = 30 m, tᵢ = 0 sec. Point B: x = 52 m, t = 10 sec. Point F: x_f = −53 m, t_f = 50 sec. Find (i) Displacement (ii) Average velocity (iii) Average speed.",
+      "options": [
+        "Δx = −83 m, average velocity = −1.7 m/s, average speed = 2.5 m/s",
+        "Δx = +83 m, average velocity = +1.7 m/s, average speed = 2.5 m/s",
+        "Δx = −83 m, average velocity = +1.7 m/s, average speed = 1.7 m/s",
+        "Δx = +22 m, average velocity = +2.5 m/s, average speed = 1.7 m/s"
+      ],
+      "answer": 0,
+      "why": "القوانين: Δx = x_f − x_i، وv_avg = Δx/Δt، والسرعة القياسية المتوسطة = المسافة / Δt.\nالتعويض:\n• Δx = −53 − 30 = −83 m.\n• v_avg = −83 / 50 = −1.66 ≈ −1.7 m/s.\n• المسافة = |52 − 30| + |−53 − 52| = 22 + 105 = 127 m.\n• Average speed = 127 / 50 = 2.54 ≈ 2.5 m/s.",
+      "topic": "Worked Example 2.1 · Displacement and Speed",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 2 · Example 2.1",
+      "srcLabel": "الكتاب العام · Ch 2 · Example 2.1",
+      "loc": "Printed p. 5 / PDF p. 25",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Ex. 2.2: A particle moves along the x-axis. Its x-coordinate varies with time according to the expression x = −4t + 2t² where x is in meters and t is in seconds. (a) Determine the displacement of the particle in the time intervals (i) t = 0 to t = 1 s and (ii) t = 1 s to t = 3 s. (b) Calculate the average velocity during these two time intervals. (c) Find the instantaneous velocity of the particle at t = 2.5 s.",
+      "options": [
+        "Δx = −2 m and +8 m; average velocities = −2 m/s and +4 m/s; v(2.5 s) = 6 m/s",
+        "Δx = +2 m and +8 m; average velocities = +2 m/s and +4 m/s; v(2.5 s) = 6 m/s",
+        "Δx = −2 m and −8 m; average velocities = −2 m/s and −4 m/s; v(2.5 s) = −6 m/s",
+        "Δx = −2 m and +8 m; average velocities = −4 m/s and +2 m/s; v(2.5 s) = 4 m/s"
+      ],
+      "answer": 0,
+      "why": "المعطى: x(t) = −4t + 2t²، إذن v(t) = dx/dt = −4 + 4t.\nالتعويض:\n• x(0) = 0، x(1) = −2 m، x(3) = 6 m.\n• الإزاحات: Δx₁ = −2 m، وΔx₂ = 6 − (−2) = +8 m.\n• السرعات المتوسطة: −2/1 = −2 m/s، و8/2 = +4 m/s.\n• عند t = 2.5 s: v(2.5) = −4 + 4(2.5) = 6 m/s.",
+      "topic": "Worked Example 2.2 · Instantaneous Velocity",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 2 · Example 2.2",
+      "srcLabel": "الكتاب العام · Ch 2 · Example 2.2",
+      "loc": "Printed pp. 9–10 / PDF pp. 29–30",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 2.5: The velocity of a particle moving along the x-axis varies in time according to the expression vₓ = 40 − 5t² m/s, where t is in seconds. (a) Find the average acceleration in the time interval t = 0 to t = 2.0 s. (b) Determine the acceleration at t = 2.0 s.",
+      "options": [
+        "Average acceleration = −10 m/s²; acceleration at 2.0 s = −20 m/s²",
+        "Average acceleration = +10 m/s²; acceleration at 2.0 s = −20 m/s²",
+        "Average acceleration = −20 m/s²; acceleration at 2.0 s = −10 m/s²",
+        "Average acceleration = +20 m/s²; acceleration at 2.0 s = +10 m/s²"
+      ],
+      "answer": 0,
+      "why": "المعطى: v_x(t) = 40 − 5t².\n• العجلة المتوسطة: v(0) = 40 m/s، v(2) = 40 − 20 = 20 m/s ⇒ a_avg = (20 − 40)/2 = −10 m/s².\n• العجلة اللحظية: a(t) = dv/dt = −10t ⇒ a(2.0) = −20 m/s².",
+      "topic": "Worked Example 2.5 · Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 2 · Example 2.5",
+      "srcLabel": "الكتاب العام · Ch 2 · Example 2.5",
+      "loc": "Printed pp. 13–14 / PDF pp. 33–34",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 2.7 · Carrier Landing: A jet lands at about 63 m/s and stops in 2.0 s, with constant acceleration. Find its acceleration and its displacement while stopping.",
+      "options": [
+        "aₓ = −31.5 m/s²; displacement = 63 m.",
+        "aₓ = −31.5 m/s²; displacement = 126 m.",
+        "aₓ = +31.5 m/s²; displacement = 63 m.",
+        "aₓ = −63 m/s²; displacement = 31.5 m."
+      ],
+      "answer": 0,
+      "why": "القوانين: a = (v_f − v_i)/t، وΔx = ½(v_i + v_f)t.\nالتعويض:\n• a = (0 − 63) / 2.0 = −31.5 m/s².\n• Δx = ½(63 + 0)(2.0) = 63 m.",
+      "topic": "Worked Example 2.7 · Constant Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 2 · Example 2.7",
+      "srcLabel": "الكتاب العام · Ch 2 · Example 2.7",
+      "loc": "Printed p. 19 / PDF p. 39",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Conceptual Example 2.11: A tennis ball is dropped from shoulder height (about 1.5 m), bounces three times, and is caught. Which description matches the graphs of y, vᵧ, and aᵧ versus time?",
+      "options": [
+        "Between impacts, y follows curved flight arcs, vᵧ decreases linearly with slope −g, and aᵧ = −g; at each bounce, vᵧ changes abruptly upward.",
+        "y decreases in a straight line, vᵧ stays constant, and aᵧ = 0 throughout.",
+        "Between impacts, vᵧ increases linearly with slope +g and aᵧ = +g; the ball reverses direction without a velocity change.",
+        "The ball remains at y = 0 after its first impact, so all three graphs are constant afterward."
+      ],
+      "answer": 0,
+      "why": "بين كل ارتداد والآخر تكون الكرة في سقوط حر بعجلة ثابتة a_y = −g.\nلذلك يكون منحنى الموقع y قطعًا مكافئًا، ومنحنى السرعة v_y خطًا مستقيمًا بميل −g، وعند كل ارتداد تنعكس السرعة للأعلى بشكل فجائي (مع ارتفاعات أقل نتيجة فقد الطاقة).",
+      "topic": "Conceptual Example 2.11 · Motion Graphs",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 2 · Conceptual Example 2.11",
+      "srcLabel": "الكتاب العام · Ch 2 · Conceptual Example 2.11",
+      "loc": "Printed p. 21 / PDF p. 41",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "HW-2 · Serway Version 6, Problem 4: A particle moves according to x = 10t², with x in meters and t in seconds. Find its average velocity (a) from 2.00 s to 3.00 s and (b) from 2.00 s to 2.10 s.",
+      "options": [
+        "(a) 50.0 m/s; (b) 41.0 m/s.",
+        "(a) 90.0 m/s; (b) 44.1 m/s.",
+        "(a) 10.0 m/s; (b) 20.0 m/s.",
+        "(a) 50.0 m/s; (b) 50.0 m/s."
+      ],
+      "answer": 0,
+      "why": "القانون: v_avg = Δx / Δt مع x = 10t².\nالتعويض:\n• (a) من 2 إلى 3 s: x(2) = 40 m، x(3) = 90 m ⇒ v_avg = (90 − 40)/1.00 = 50.0 m/s.\n• (b) من 2 إلى 2.10 s: x(2.10) = 44.1 m ⇒ v_avg = (44.1 − 40)/0.10 = 41.0 m/s.",
+      "topic": "HW-2 · Problem 4 · Average Velocity",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-2 · Problem 4 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-2 · Problem 4 (Serway v6)",
+      "loc": "Printed p. 28 / PDF p. 48 (Sol. p. 30 / 50)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-2 · Serway Version 6, Problem 12: A particle starts from rest and has the acceleration aₓ shown in Figure P2.12. Determine (a) its speed at t=10.0 s and t=20.0 s, and (b) the distance traveled in the first 20.0 s.",
+      "options": [
+        "v(10 s)=20.0 m/s; v(20 s)=5.00 m/s; distance=262.5 m.",
+        "v(10 s)=10.0 m/s; v(20 s)=20.0 m/s; distance=200 m.",
+        "v(10 s)=20.0 m/s; v(20 s)=−5.00 m/s; distance=237.5 m.",
+        "v(10 s)=5.00 m/s; v(20 s)=20.0 m/s; distance=262.5 m."
+      ],
+      "answer": 0,
+      "why": "من الرسم: a = +2.00 m/s² (من 0 إلى 10 s)، ثم 0 (من 10 إلى 15 s)، ثم −3.00 m/s² (من 15 إلى 20 s).\n• السرعات: v(10) = 0 + 2(10) = 20.0 m/s؛ v(15) = 20.0 m/s؛ v(20) = 20 − 3(5) = 5.00 m/s.\n• المسافات: x₁ = ½(2)(10²) = 100 m؛ x₂ = 20(5) = 100 m؛ x₃ = 20(5) − ½(3)(5²) = 62.5 m.\n• المسافة الكلية = 100 + 100 + 62.5 = 262.5 m.",
+      "topic": "HW-2 · Problem 12 · Acceleration-Time Graph",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-2 · Problem 12 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-2 · Problem 12 (Serway v6)",
+      "loc": "Printed p. 28 / PDF p. 48 (Sol. p. 31 / 51)",
+      "figure": "hw212",
+      "group": "hw"
+    },
+    {
+      "text": "HW-2 · Serway Version 6, Problem 21: An object with uniform acceleration has velocity +12.0 cm/s at x=3.00 cm. Two seconds later its coordinate is x=−5.00 cm. Find its acceleration.",
+      "options": [
+        "−16.0 cm/s².",
+        "−8.00 cm/s².",
+        "+16.0 cm/s².",
+        "+4.00 cm/s²."
+      ],
+      "answer": 0,
+      "why": "القانون: Δx = v_i·t + ½at².\nالتعويض: Δx = −5.00 − 3.00 = −8.00 cm.\n−8.00 = (12.0)(2.00) + ½a(2.00)² = 24 + 2a ⇒ 2a = −32 ⇒ a = −16.0 cm/s².",
+      "topic": "HW-2 · Problem 21 · Constant Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-2 · Problem 21 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-2 · Problem 21 (Serway v6)",
+      "loc": "Printed p. 29 / PDF p. 49 (Sol. p. 32 / 52)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-2 · Serway Version 6, Problem 25: A particle moves along the x-axis with x=2+3t−4t², where x is in meters and t in seconds. Find (a) its position when it changes direction and (b) its velocity when it returns to its position at t=0.",
+      "options": [
+        "(a) x=2.56 m; (b) v=−3.00 m/s.",
+        "(a) x=3.13 m; (b) v=+3.00 m/s.",
+        "(a) x=2.00 m; (b) v=−6.00 m/s.",
+        "(a) x=2.56 m; (b) v=+6.00 m/s."
+      ],
+      "answer": 0,
+      "why": "المعطى: x(t) = 2 + 3t − 4t² ⇒ v(t) = dx/dt = 3 − 8t.\n• (a) يعكس اتجاهه عند v = 0 ⇒ t = 3/8 = 0.375 s ⇒ x = 2 + 3(0.375) − 4(0.375)² = 2.56 m.\n• (b) يعود لنقطة x(0) = 2 m عند 3t − 4t² = 0 ⇒ t = 0.75 s ⇒ v(0.75) = 3 − 8(0.75) = −3.00 m/s.",
+      "topic": "HW-2 · Problem 25 · Position and Velocity",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-2 · Problem 25 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-2 · Problem 25 (Serway v6)",
+      "loc": "Printed p. 29 / PDF p. 49 (Sol. p. 33 / 53)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-2 · Serway Version 6, Problem 40: A golf ball is released from rest from the top of a very tall building. Neglect air resistance. Find its position relative to the release point and its velocity after 1.00 s, 2.00 s, and 3.00 s. Take upward as positive.",
+      "options": [
+        "At 1 s: y=−4.90 m, v=−9.80 m/s; at 2 s: y=−19.6 m, v=−19.6 m/s; at 3 s: y=−44.1 m, v=−29.4 m/s.",
+        "At 1 s: y=−9.80 m, v=−4.90 m/s; at 2 s: y=−19.6 m, v=−9.80 m/s; at 3 s: y=−29.4 m, v=−14.7 m/s.",
+        "At 1 s: y=+4.90 m, v=+9.80 m/s; at 2 s: y=+19.6 m, v=+19.6 m/s; at 3 s: y=+44.1 m, v=+29.4 m/s.",
+        "At all three times the position and velocity are zero because the ball is released from rest."
+      ],
+      "answer": 0,
+      "why": "القوانين (الاتجاه الموجب للأعلى، v₀ = 0): y = −½gt²، v = −gt (حيث g = 9.80 m/s²).\nالتعويض:\n• t = 1 s: y = −4.90 m، v = −9.80 m/s.\n• t = 2 s: y = −19.6 m، v = −19.6 m/s.\n• t = 3 s: y = −44.1 m، v = −29.4 m/s.",
+      "topic": "HW-2 · Problem 40 · Free Fall",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-2 · Problem 40 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-2 · Problem 40 (Serway v6)",
+      "loc": "Printed p. 29 / PDF p. 49 (Sol. p. 34 / 54)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-2 · Serway Version 6, Problem 46: A ball is dropped from rest from height h. At the same instant, a second ball is thrown vertically upward from the ground. What initial speed must the second ball have for the balls to meet at height h/2?",
+      "options": [
+        "√(gh).",
+        "√(gh/2).",
+        "2√(gh).",
+        "gh."
+      ],
+      "answer": 0,
+      "why": "للكرة الساقطة حتى منتصف الارتفاع: h/2 = ½gt² ⇒ t = √(h/g).\nللكرة المقذوفة لأعلى: h/2 = u·t − ½gt².\nبما أن ½gt² = h/2 فإن u·t = h ⇒ u = h / √(h/g) = √(gh).",
+      "topic": "HW-2 · Problem 46 · Free-Fall Meeting Point",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-2 · Problem 46 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-2 · Problem 46 (Serway v6)",
+      "loc": "Printed p. 29 / PDF p. 49 (Sol. p. 35 / 55)",
+      "figure": null,
+      "group": "hw"
+    }
+  ]
+}

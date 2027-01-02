@@ -1,0 +1,296 @@
+{
+  "title": "Chapter 3 · Vectors",
+  "minutes": 40,
+  "questions": [
+    {
+      "text": "Which of the following are vector quantities and which are scalar quantities? (a) your age (b) acceleration (c) velocity (d) speed (e) mass",
+      "options": [
+        "Scalars: (a), (d), (e). Vectors: (b), (c).",
+        "Scalars: (b), (c). Vectors: (a), (d), (e).",
+        "All are vectors.",
+        "All are scalars."
+      ],
+      "answer": 0,
+      "why": "الكمية القياسية (Scalar) لها مقدار فقط: العمر (a)، السرعة القياسية (d)، والكتلة (e).\nالكمية المتجهة (Vector) لها مقدار واتجاه: العجلة (b) والسرعة المتجهة (c).",
+      "topic": "Quick Quiz 3.1 · Scalars and Vectors",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 3 · Quick Quiz 3.1",
+      "srcLabel": "الكتاب العام · Ch 3 · Quick Quiz 3.1",
+      "loc": "Printed p. 19 / PDF p. 74",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "The magnitudes of two vectors A and B are A = 12 units and B = 8 units. Which of the following pairs of numbers represents the largest and smallest possible values for the magnitude of the resultant vector R = A + B?",
+      "options": [
+        "14.4 units, 4 units",
+        "12 units, 8 units",
+        "20 units, 4 units",
+        "none of these answers"
+      ],
+      "answer": 2,
+      "why": "أكبر محصلة تكون عند توازي المتجهين في نفس الاتجاه: R_max = A + B = 12 + 8 = 20 units.\nأصغر محصلة تكون عند توازيهما في اتجاهين متعاكسين: R_min = |A − B| = 12 − 8 = 4 units.",
+      "topic": "Quick Quiz 3.2 · Resultant Vectors",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 3 · Quick Quiz 3.2",
+      "srcLabel": "الكتاب العام · Ch 3 · Quick Quiz 3.2",
+      "loc": "Printed p. 19 / PDF p. 74",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "If vector B is added to vector A, under what condition does the resultant vector A + B have magnitude A + B?",
+      "options": [
+        "A and B are parallel and in the same direction.",
+        "A and B are parallel and in opposite directions.",
+        "A and B are perpendicular."
+      ],
+      "answer": 0,
+      "why": "القانون: |A + B| = √(A² + B² + 2AB cos θ).\nيتحقق |A + B| = A + B فقط عندما cos θ = 1، أي θ = 0° (متوازيان وفي نفس الاتجاه).",
+      "topic": "Quick Quiz 3.3 · Vector Addition",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 3 · Quick Quiz 3.3",
+      "srcLabel": "الكتاب العام · Ch 3 · Quick Quiz 3.3",
+      "loc": "Printed p. 19 / PDF p. 74",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "If vector B is added to vector A, which two of the following choices must be true in order for the resultant vector to be equal to zero? (a) A and B are parallel and in the same direction. (b) A and B are parallel and in opposite directions. (c) A and B have the same magnitude. (d) A and B are perpendicular.",
+      "options": [
+        "(a) A and B are parallel and in the same direction.",
+        "(b) A and B are parallel and in opposite directions.",
+        "(c) A and B have the same magnitude.",
+        "(d) A and B are perpendicular."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "why": "لكي تكون المحصلة A + B = 0 يجب أن يتحقق شرطان معًا:\n1) أن يكون المتجهان متوازيين وفي اتجاهين متعاكسين: الاختيار (b).\n2) أن يكون لهما نفس المقدار (|A| = |B|): الاختيار (c).",
+      "topic": "Quick Quiz 3.4 · Negative Vectors",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 3 · Quick Quiz 3.4",
+      "srcLabel": "الكتاب العام · Ch 3 · Quick Quiz 3.4",
+      "loc": "Printed p. 20 / PDF p. 75",
+      "figure": null,
+      "group": "qq",
+      "multiAnswer": true
+    },
+    {
+      "text": "Choose the correct response to make the sentence true: A component of a vector is (a) always, (b) never, or (c) sometimes larger than the magnitude of the vector.",
+      "options": [
+        "always",
+        "never",
+        "sometimes"
+      ],
+      "answer": 1,
+      "why": "بما أن A = √(A_x² + A_y²)، فإن القيمة المطلقة لأي مركبة لا تتجاوز مقدار المتجه الأصلي أبدًا (قد تساويه فقط إذا كانت المركبات الأخرى صفرًا).\nالنتيجة: never.",
+      "topic": "Quick Quiz 3.5 · Components",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 3 · Quick Quiz 3.5",
+      "srcLabel": "الكتاب العام · Ch 3 · Quick Quiz 3.5",
+      "loc": "Printed p. 20 / PDF p. 75",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "For which of the following vectors is the magnitude of the vector equal to one of the components of the vector? (a) A = 2î + 5ĵ (b) B = −5ĵ (c) C = +5k̂",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B and C"
+      ],
+      "answer": 3,
+      "why": "• A = 2î + 5ĵ ⇒ |A| = √29 ≠ 2 و≠ 5.\n• B = −5ĵ ⇒ |B| = 5 (يساوي مقدار مركبته y).\n• C = +5k̂ ⇒ |C| = 5 (يساوي مقدار مركبته z).\nالنتيجة: B and C.",
+      "topic": "Quick Quiz 3.8 · Unit Vectors",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 3 · Quick Quiz 3.8",
+      "srcLabel": "الكتاب العام · Ch 3 · Quick Quiz 3.8",
+      "loc": "Printed p. 20 / PDF p. 75",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Ex. 3.1: The Cartesian coordinates of a point in the x-y plane are (−3.50, −2.50) m. Find its polar coordinates.",
+      "options": [
+        "r = 4.3 m, θ = 216°",
+        "r = 4.3 m, θ = 36°",
+        "r = 6.0 m, θ = 144°",
+        "r = 5.0 m, θ = 216°"
+      ],
+      "answer": 0,
+      "why": "القوانين: r = √(x² + y²)، وθ = tan⁻¹(y/x).\nالتعويض:\n• r = √((−3.50)² + (−2.50)²) = √18.5 ≈ 4.3 m.\n• بما أن النقطة في الربع الثالث (x < 0, y < 0): θ = 180° + tan⁻¹(2.50/3.50) = 180° + 35.5° ≈ 216°.",
+      "topic": "Worked Example 3.1 · Coordinate Systems",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 3 · Example 3.1",
+      "srcLabel": "الكتاب العام · Ch 3 · Example 3.1",
+      "loc": "Printed p. 3 / PDF p. 58",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 3.2: A car travels 20.0 km due north, then 35.0 km in a direction 60.0° west of north. Find the magnitude and direction of its resultant displacement.",
+      "options": [
+        "48.2 km, 38.9° west of north.",
+        "55.0 km, 60.0° west of north.",
+        "48.2 km, 38.9° east of north.",
+        "15.0 km, 60.0° west of north."
+      ],
+      "answer": 0,
+      "why": "قانون جيب التمام (مع الزاوية المكملة بين المتجهين 120°، أو بصيغة الجمع R² = A² + B² + 2AB cos 60°):\n• R = √(20² + 35² + 2×20×35×cos 60°) = √2325 ≈ 48.2 km.\n• قانون الجيب: sin β = (35 sin 60°) / 48.22 ⇒ β ≈ 38.9° west of north.",
+      "topic": "Worked Example 3.2 · Resultant Vectors",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 3 · Example 3.2",
+      "srcLabel": "الكتاب العام · Ch 3 · Example 3.2",
+      "loc": "Printed p. 10 / PDF p. 65",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Ex. 3.3: Find the sum of two vectors A and B lying in the x-y plane and given by A = 2î + 2ĵ and B = 2î − 4ĵ. Find the magnitude and direction of R = A + B.",
+      "options": [
+        "R = 4î − 2ĵ; |R| = 4.47; θ = 333.4° (−26.6°)",
+        "R = 4î + 6ĵ; |R| = 7.21; θ = 56.3°",
+        "R = 2î − 2ĵ; |R| = 2.83; θ = 315°",
+        "R = 0; |R| = 0; direction undefined"
+      ],
+      "answer": 0,
+      "why": "القانون: R = A + B = (A_x + B_x)î + (A_y + B_y)ĵ.\nالتعويض:\n• R = (2 + 2)î + (2 − 4)ĵ = 4î − 2ĵ.\n• |R| = √(4² + (−2)²) = √20 = 4.47.\n• في الربع الرابع: θ = tan⁻¹(−2/4) = −26.6° (أي 333.4° عكس عقارب الساعة من +x).",
+      "topic": "Worked Example 3.3 · Vector Components",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 3 · Example 3.3",
+      "srcLabel": "الكتاب العام · Ch 3 · Example 3.3",
+      "loc": "Printed p. 16 / PDF p. 71",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Ex. 3.4: A particle undergoes three consecutive displacements: d₁ = (15î + 30ĵ + 12k̂) cm, d₂ = (23î − 14ĵ − 5.0k̂) cm, and d₃ = (−13î + 15ĵ) cm. Find the components of the resultant displacement and its magnitude.",
+      "options": [
+        "R = (25î + 31ĵ + 7k̂) cm and |R| = 40 cm",
+        "R = (25î + 31ĵ + 17k̂) cm and |R| = 50 cm",
+        "R = (15î + 31ĵ + 7k̂) cm and |R| = 35 cm",
+        "R = (25î + 29ĵ + 7k̂) cm and |R| = 39 cm"
+      ],
+      "answer": 0,
+      "why": "نجمع المركبات:\n• R_x = 15 + 23 − 13 = 25 cm.\n• R_y = 30 − 14 + 15 = 31 cm.\n• R_z = 12 − 5 + 0 = 7 cm.\nالمقدار: |R| = √(25² + 31² + 7²) = √1635 ≈ 40.4 ≈ 40 cm.",
+      "topic": "Worked Example 3.4 · Three-Dimensional Vectors",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · Ch 3 · Example 3.4",
+      "srcLabel": "الكتاب العام · Ch 3 · Example 3.4",
+      "loc": "Printed p. 17 / PDF p. 72",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 3.5 · Taking a Hike: A hiker walks 25.0 km southeast on the first day, then 40.0 km at 60.0° north of east on the second day. Find each day’s displacement components and the resultant displacement.",
+      "options": [
+        "Day 1: (17.7, −17.7) km; Day 2: (20.0, 34.6) km; resultant: (37.7, 16.9) km, about 41.3 km at 24.2° north of east.",
+        "Day 1: (17.7, 17.7) km; Day 2: (34.6, 20.0) km; resultant: (52.3, 37.7) km.",
+        "Day 1: (−17.7, −17.7) km; Day 2: (20.0, 34.6) km; resultant: (2.3, 16.9) km.",
+        "Day 1: (25.0, 0) km; Day 2: (40.0, 0) km; resultant: (65.0, 0) km."
+      ],
+      "answer": 0,
+      "why": "تحليل الإزاحتين:\n• اليوم 1 (جنوب شرق، −45°): (25 cos 45°, −25 sin 45°) = (17.7, −17.7) km.\n• اليوم 2 (60° شمال شرق): (40 cos 60°, 40 sin 60°) = (20.0, 34.6) km.\n• المحصلة: R = (37.7, 16.9) km، المقدار |R| = √(37.68² + 16.96²) ≈ 41.3 km، والاتجاه θ = tan⁻¹(16.96/37.68) ≈ 24.2° north of east.",
+      "topic": "Worked Example 3.5 · Vector Components",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 3 · Example 3.5",
+      "srcLabel": "الكتاب العام · Ch 3 · Example 3.5",
+      "loc": "Printed p. 18 / PDF p. 73",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "HW-3 · Serway Version 6, Problem 5: A point has rectangular coordinates (2,y) and polar coordinates (r,30°). Determine y and r.",
+      "options": [
+        "y=2/√3≈1.15 and r=4/√3≈2.31.",
+        "y=√3≈1.73 and r=2.00.",
+        "y=2.00 and r=4.00.",
+        "y=−2/√3≈−1.15 and r=4/√3≈2.31."
+      ],
+      "answer": 0,
+      "why": "القوانين: x = r cos θ و y = r sin θ.\nالتعويض:\n• 2 = r cos 30° ⇒ r = 2 / (√3/2) = 4/√3 ≈ 2.31.\n• y = r sin 30° = (4/√3)(1/2) = 2/√3 ≈ 1.15.",
+      "topic": "HW-3 · Problem 5 · Polar Coordinates",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-3 · Problem 5 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-3 · Problem 5 (Serway v6)",
+      "loc": "Printed p. 22 / PDF p. 77",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-3 · Serway Version 6, Problem 15: In Figure P3.15, vectors A and B each have magnitude 3.00 m; A is 30.0° above +x and B points along +y. Find (a) A+B, (b) A−B, (c) B−A and (d) A−2B. Give each resultant’s magnitude and its angle counterclockwise from +x.",
+      "options": [
+        "(a) 5.20 m at 60.0°; (b) 3.00 m at 330°; (c) 3.00 m at 150°; (d) 5.20 m at 300°.",
+        "(a) 6.00 m at 30.0°; (b) 0 m; (c) 0 m; (d) 3.00 m at 90°.",
+        "(a) 5.20 m at 30.0°; (b) 3.00 m at 150°; (c) 3.00 m at 330°; (d) 5.20 m at 60.0°.",
+        "(a) 3.00 m at 60.0°; (b) 5.20 m at 330°; (c) 5.20 m at 150°; (d) 3.00 m at 300°."
+      ],
+      "answer": 0,
+      "why": "تحليل المتجهين: A = (3 cos 30°, 3 sin 30°) = (2.598, 1.500) m، وB = (0, 3.000) m.\n• (a) A + B = (2.598, 4.500) ⇒ 5.20 m at 60.0°.\n• (b) A − B = (2.598, −1.500) ⇒ 3.00 m at 330°.\n• (c) B − A = (−2.598, 1.500) ⇒ 3.00 m at 150°.\n• (d) A − 2B = (2.598, −4.500) ⇒ 5.20 m at 300°.",
+      "topic": "HW-3 · Problem 15 · Vector Operations",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-3 · Problem 15 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-3 · Problem 15 (Serway v6)",
+      "loc": "Printed p. 22 / PDF p. 77 (Fig. P3.15)",
+      "figure": "hw315",
+      "group": "hw"
+    },
+    {
+      "text": "HW-3 · Serway Version 6, Problem 31: Let A=3î−2ĵ and B=−î−4ĵ. Find (a) A+B, (b) A−B, (c) |A+B|, (d) |A−B|, and (e) the directions of A+B and A−B measured counterclockwise from +x.",
+      "options": [
+        "A+B=2î−6ĵ, |A+B|=6.32 at 288.4°; A−B=4î+2ĵ, |A−B|=4.47 at 26.6°.",
+        "A+B=4î+2ĵ, |A+B|=4.47 at 26.6°; A−B=2î−6ĵ, |A−B|=6.32 at 288.4°.",
+        "A+B=2î−2ĵ, |A+B|=2.83 at 315°; A−B=4î−6ĵ, |A−B|=7.21 at 303.7°.",
+        "A+B=−2î−6ĵ, |A+B|=6.32 at 251.6°; A−B=2î+2ĵ, |A−B|=2.83 at 45°."
+      ],
+      "answer": 0,
+      "why": "المعطى: A = 3î − 2ĵ، B = −î − 4ĵ.\n• A + B = (3 − 1)î + (−2 − 4)ĵ = 2î − 6ĵ ⇒ |A+B| = √40 = 6.32، وθ = 360° + tan⁻¹(−6/2) = 288.4°.\n• A − B = (3 + 1)î + (−2 + 4)ĵ = 4î + 2ĵ ⇒ |A−B| = √20 = 4.47، وθ = tan⁻¹(2/4) = 26.6°.",
+      "topic": "HW-3 · Problem 31 · Vector Addition and Subtraction",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-3 · Problem 31 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-3 · Problem 31 (Serway v6)",
+      "loc": "Printed p. 22 / PDF p. 77",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-3 · Serway Version 6, Problem 37: Use the component method with vectors A and B in Figure P3.15 to express A+B in unit-vector notation.",
+      "options": [
+        "A+B=(2.60î+4.50ĵ) m.",
+        "A+B=(4.50î+2.60ĵ) m.",
+        "A+B=(−2.60î+4.50ĵ) m.",
+        "A+B=(2.60î−1.50ĵ) m."
+      ],
+      "answer": 0,
+      "why": "المعطى: A = (2.598î + 1.500ĵ) m، B = 3.000ĵ m.\nالتعويض: A + B = (2.598î + 4.500ĵ) m ≈ (2.60î + 4.50ĵ) m.",
+      "topic": "HW-3 · Problem 37 · Component Method",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-3 · Problem 37 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-3 · Problem 37 (Serway v6)",
+      "loc": "Printed p. 22 / PDF p. 77 (Fig. P3.15)",
+      "figure": "hw315",
+      "group": "hw"
+    },
+    {
+      "text": "HW-3 · Serway Version 6, Problem 43: Given A=(3î−4ĵ+4k̂) m and B=(2î+3ĵ−7k̂) m, find the rectangular components and magnitudes of (a) C=A+B and (b) D=2A−B.",
+      "options": [
+        "C=(5î−ĵ−3k̂) m, |C|=√35≈5.92 m; D=(4î−11ĵ+15k̂) m, |D|=√362≈19.0 m.",
+        "C=(5î−ĵ+11k̂) m, |C|=√147≈12.1 m; D=(8î−5ĵ+1k̂) m, |D|=√90≈9.49 m.",
+        "C=(î−7ĵ+3k̂) m, |C|=√59≈7.68 m; D=(4î−11ĵ−k̂) m, |D|=√138≈11.7 m.",
+        "C=(5î+ĵ−3k̂) m, |C|=√35≈5.92 m; D=(4î−11ĵ+15k̂) m, |D|=√362≈19.0 m."
+      ],
+      "answer": 0,
+      "why": "المعطى: A = (3î − 4ĵ + 4k̂) m، B = (2î + 3ĵ − 7k̂) m.\n• (a) C = A + B = (5î − ĵ − 3k̂) m ⇒ |C| = √(25 + 1 + 9) = √35 ≈ 5.92 m.\n• (b) D = 2A − B = (6−2, −8−3, 8+7) = (4î − 11ĵ + 15k̂) m ⇒ |D| = √(16 + 121 + 225) = √362 ≈ 19.0 m.",
+      "topic": "HW-3 · Problem 43 · Three-Dimensional Vectors",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-3 · Problem 43 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-3 · Problem 43 (Serway v6)",
+      "loc": "Printed p. 22 / PDF p. 77",
+      "figure": null,
+      "group": "hw"
+    }
+  ]
+}

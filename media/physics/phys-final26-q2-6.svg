@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" width="420" height="210">
+  <rect width="420" height="210" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="35" y1="165" x2="385" y2="165" stroke="#334155" stroke-width="2.5"/>
+    <rect x="125" y="105" width="85" height="60" rx="6" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="167" y="140" text-anchor="middle" class="lbl">20.0 kg</text>
+    <line x1="210" y1="115" x2="305" y2="45" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arrR)"/>
+    <line x1="210" y1="115" x2="305" y2="115" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <text x="278" y="42" class="lbl" fill="#dc2626">F = 35.0 N</text>
+    <text x="255" y="105" class="lbl">θ</text>
+    <line x1="125" y1="158" x2="65" y2="158" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+    <text x="48" y="148" class="sub" fill="#059669">f = 20.0 N</text>
+    <text x="210" y="195" text-anchor="middle" class="ttl">Final 2026–2027 · Q2.6 Suitcase Pulled at Angle θ</text>
+  
+</svg>

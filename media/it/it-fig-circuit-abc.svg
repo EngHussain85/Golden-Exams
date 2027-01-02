@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310" width="500" height="310">
+  <rect width="500" height="310" fill="#ffffff"/>
+  <rect x="64" y="18" width="372" height="156" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="36" y1="44" x2="178" y2="44"/>
+    <line x1="36" y1="74" x2="86" y2="74"/>
+    <polygon points="86,62 86,86 110,74" fill="#ffffff"/>
+    <circle cx="115" cy="74" r="4.5" fill="#ffffff"/>
+    <line x1="120" y1="74" x2="178" y2="74"/>
+    <circle cx="144" cy="74" r="3.5" fill="#1e293b"/>
+    <polyline points="144,74 144,122 206,122"/>
+    <line x1="36" y1="146" x2="206" y2="146"/>
+    <path d="M174,34 Q188,59 174,84 L206,84 Q232,84 246,59 Q232,34 206,34 Z" fill="#ffffff"/>
+    <circle cx="252" cy="59" r="4.5" fill="#ffffff"/>
+    <path d="M206,112 L232,112 A22,22 0 0 1 232,156 L206,156 Z" fill="#ffffff"/>
+    <line x1="254" y1="134" x2="464" y2="134"/>
+    <circle cx="288" cy="134" r="3.5" fill="#1e293b"/>
+    <polyline points="288,134 288,89 318,89"/>
+    <line x1="257" y1="59" x2="318" y2="59"/>
+    <path d="M314,49 Q328,74 314,99 L346,99 Q372,99 386,74 Q372,49 346,49 Z" fill="#ffffff"/>
+    <line x1="386" y1="74" x2="464" y2="74"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">
+    <text x="18" y="49">a</text>
+    <text x="18" y="79">b</text>
+    <text x="18" y="151">c</text>
+    <text x="472" y="79">x</text>
+    <text x="472" y="139">y</text>
+    <text x="206" y="65" font-size="18">+</text>
+    <text x="225" y="140" font-size="22">·</text>
+    <text x="346" y="80" font-size="18">+</text>
+  </g>
+  <g transform="translate(115, 194)" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f172a">
+    <rect x="0" y="0" width="270" height="100" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="0" y="0" width="270" height="25" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="0" y="25" width="270" height="25" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+    <line x1="162" y1="0" x2="162" y2="100" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="54" y1="25" x2="54" y2="100" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="108" y1="25" x2="108" y2="100" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="216" y1="25" x2="216" y2="100" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="0" y1="75" x2="270" y2="75" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="81" y="17" text-anchor="middle" font-weight="700">Input</text>
+    <text x="216" y="17" text-anchor="middle" font-weight="700">Output</text>
+    <text x="27" y="42" text-anchor="middle" font-weight="700">a</text>
+    <text x="81" y="42" text-anchor="middle" font-weight="700">b</text>
+    <text x="135" y="42" text-anchor="middle" font-weight="700">c</text>
+    <text x="189" y="42" text-anchor="middle" font-weight="700">x</text>
+    <text x="243" y="42" text-anchor="middle" font-weight="700">y</text>
+    <text x="27" y="67" text-anchor="middle">0</text>
+    <text x="81" y="67" text-anchor="middle">0</text>
+    <text x="135" y="67" text-anchor="middle">0</text>
+    <text x="27" y="92" text-anchor="middle">1</text>
+    <text x="81" y="92" text-anchor="middle">0</text>
+    <text x="135" y="92" text-anchor="middle">1</text>
+  </g>
+</svg>

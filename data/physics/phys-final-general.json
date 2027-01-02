@@ -1,0 +1,618 @@
+{
+  "title": "Final",
+  "minutes": 75,
+  "questions": [
+    {
+      "text": "The work done by the gravitational force on a body being lifted upward is:",
+      "options": [
+        "Positive",
+        "Negative",
+        "Zero",
+        "Maximum"
+      ],
+      "answer": 1,
+      "why": "القانون: W = F_g · d · cos θ.\nعند الرفع لأعلى تكون قوة الجاذبية لأسفل والإزاحة لأعلى (θ = 180°)، إذن cos 180° = −1 والشغل سالب (Negative).",
+      "topic": "Work · Gravity",
+      "difficulty": "Easy",
+      "pages": "Final · Q1 (PDF p. 1)",
+      "srcLabel": "Final · Q1 (PDF p. 1)",
+      "loc": "الكتاب العام · Ch 7 · Work Done by a Constant Force",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "At the top of the trajectory of a projectile, the directions of its velocity and acceleration vectors are:",
+      "options": [
+        "Perpendicular to each other",
+        "Parallel to each other",
+        "Inclined to each other at an angle of 45°",
+        "Antiparallel to each other"
+      ],
+      "answer": 0,
+      "why": "عند القمة تكون السرعة أفقية تمامًا والعجلة (g) رأسية لأسفل، إذن الزاوية بينهما 90° (Perpendicular).",
+      "topic": "Projectile Motion · Highest Point",
+      "difficulty": "Easy",
+      "pages": "Final · Q2 (PDF p. 2)",
+      "srcLabel": "Final · Q2 (PDF p. 2)",
+      "loc": "الكتاب العام · Ch 4 · Quick Quiz 4.4 (Printed p. 29 / PDF p. 110)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The horizontal surface on which the objects slide is frictionless. If M = 1.0 kg and the magnitude of the force of the small block (2M) on the large block (4M) is 5.2 N, determine the magnitude of F.",
+      "options": [
+        "6 N",
+        "9 N",
+        "7.8 N",
+        "4.8 N"
+      ],
+      "answer": 2,
+      "why": "للـ 4M: P = 4M·a ⇒ a = 5.2 / 4.0 = 1.3 m/s².\nللنظام كاملًا: F = (2M + 4M)a = 6.0 × 1.3 = 7.8 N.",
+      "topic": "Newton’s 2nd Law · Contact Force",
+      "difficulty": "Medium",
+      "pages": "Final · Q3 (PDF p. 3)",
+      "srcLabel": "Final · Q3 (PDF p. 3)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.7 (Printed pp. 24–25 / PDF pp. 149–150)",
+      "figure": "finalgen_q3",
+      "group": "final"
+    },
+    {
+      "text": "The vectors A = 5î + 8ĵ and B = 2î + 7ĵ are added. The magnitude of the resultant vector is:",
+      "options": [
+        "√274",
+        "38",
+        "238",
+        "560"
+      ],
+      "answer": 0,
+      "why": "R = A + B = (5 + 2)î + (8 + 7)ĵ = 7î + 15ĵ.\n|R| = √(7² + 15²) = √(49 + 225) = √274.",
+      "topic": "Vectors · Addition",
+      "difficulty": "Easy",
+      "pages": "Final · Q4 (PDF p. 4)",
+      "srcLabel": "Final · Q4 (PDF p. 4)",
+      "loc": "الكتاب العام · Ch 3 · Example 3.3 (Printed p. 16 / PDF p. 71)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Knowing that the heat of fusion of water is 3.3 × 10⁵ J/kg and the specific heat is 4200 J/kg·K. A 50 g block of ice at 0°C is placed in a thermos bottle containing 100 g of water at 6°C. How many grams of ice will melt?",
+      "options": [
+        "7.6 g",
+        "2.0 g",
+        "8.3 g",
+        "17 g"
+      ],
+      "answer": 0,
+      "why": "أقصى حرارة يمكن أن يفقدها الماء ليبرد إلى 0°C:\nQ = m_w c_w ΔT = 0.100 × 4200 × 6 = 2520 J.\nكتلة الثلج المنصهرة: m = Q / L_f = 2520 / (3.3 × 10⁵) = 0.00764 kg = 7.6 g.",
+      "topic": "Heat · Latent Heat of Fusion",
+      "difficulty": "Medium",
+      "pages": "Final · Q5 (PDF p. 5)",
+      "srcLabel": "Final · Q5 (PDF p. 5)",
+      "loc": "ملف الحرارة · Ch 2 · Latent Heat & Calorimetry (pp. 27–33)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The temperature of a substance increases by 30°C. On the Fahrenheit scale this increase equals:",
+      "options": [
+        "50°F",
+        "40°F",
+        "30°F",
+        "54°F"
+      ],
+      "answer": 3,
+      "why": "القانون: ΔT_F = (9/5) ΔT_C.\nالتعويض: ΔT_F = (9/5)(30) = 54°F.",
+      "topic": "Heat · Temperature Interval",
+      "difficulty": "Easy",
+      "pages": "Final · Q6 (PDF p. 6)",
+      "srcLabel": "Final · Q6 (PDF p. 6)",
+      "loc": "ملف الحرارة · Ch 1 · Lecture Example (p. 10)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The block shown is pulled across the horizontal surface at a constant speed by the force F as shown. If M = 5.0 kg, F = 14 N, and θ = 35°, what is the coefficient of kinetic friction between the block and the horizontal surface?",
+      "options": [
+        "0.44",
+        "0.33",
+        "0.38",
+        "0.28"
+      ],
+      "answer": 3,
+      "why": "ΣF_x = 0 ⇒ f_k = F cos 35° = 14 × 0.8192 = 11.47 N.\nΣF_y = 0 ⇒ n = Mg − F sin 35° = 49.0 − 8.03 = 40.97 N.\nμ_k = f_k / n = 11.47 / 40.97 = 0.28.",
+      "topic": "Friction · Angled Pull",
+      "difficulty": "Medium",
+      "pages": "Final · Q7 (PDF p. 7)",
+      "srcLabel": "Final · Q7 (PDF p. 7)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.14 (Printed pp. 43–46 / PDF pp. 168–171)",
+      "figure": "finalgen_q7",
+      "group": "final"
+    },
+    {
+      "text": "A Kelvin thermometer and a Fahrenheit thermometer both give the same reading for a certain sample. The corresponding Celsius temperature is:",
+      "options": [
+        "301°C",
+        "574°C",
+        "232°C",
+        "614°C"
+      ],
+      "answer": 0,
+      "why": "عند تساوي K و F: T_K = 1.8(T_K − 273.15) + 32 ⇒ T_K = 574.6 K.\nبالتحويل إلى مئوي: T_C = T_K − 273.15 = 574.6 − 273.15 = 301.4 ≈ 301°C.",
+      "topic": "Heat · Temperature Scales",
+      "difficulty": "Medium",
+      "pages": "Final · Q8 (PDF p. 8)",
+      "srcLabel": "Final · Q8 (PDF p. 8)",
+      "loc": "ملف الحرارة · Ch 1 · Temperature Conversion (pp. 7–9)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A force F = (5î + 3ĵ) N is applied over a particle which displaces it from the origin to the point r = (2î − 1ĵ) m. The work (W) done on the particle is:",
+      "options": [
+        "+7 J",
+        "−13 J",
+        "−7 J",
+        "+13 J"
+      ],
+      "answer": 0,
+      "why": "القانون: W = F · r = F_x·x + F_y·y.\nالتعويض: W = (5)(2) + (3)(−1) = 10 − 3 = +7 J.",
+      "topic": "Work · Dot Product",
+      "difficulty": "Easy",
+      "pages": "Final · Q9 (PDF p. 9)",
+      "srcLabel": "Final · Q9 (PDF p. 9)",
+      "loc": "الكتاب العام · Ch 7 · Scalar Product & Work",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The time T required for a complete oscillation of a mass m on a spring of force constant k is T = 2π√(m/k). The SI units of k are:",
+      "options": [
+        "kg/s",
+        "kg/s²",
+        "s²/kg",
+        "kg·s"
+      ],
+      "answer": 1,
+      "why": "بتربيع الطرفين: T² = 4π² m/k ⇒ k = 4π² m/T².\nالوحدات: [k] = kg/s².",
+      "topic": "Dimensional Analysis · Units",
+      "difficulty": "Easy",
+      "pages": "Final · Q10 (PDF p. 10)",
+      "srcLabel": "Final · Q10 (PDF p. 10)",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–12)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A particle starts from the origin at t = 0 with a velocity of (6î + 0ĵ) m/s and moves in the xy-plane with constant acceleration (−2î + 4ĵ) m/s². At the instant the particle achieves its maximum positive x-coordinate, how far is it from the origin?",
+      "options": [
+        "36 m",
+        "20 m",
+        "45 m",
+        "27 m"
+      ],
+      "answer": 1,
+      "why": "أقصى x عند v_x = 0 ⇒ 6 − 2t = 0 ⇒ t = 3 s.\n• x(3) = 6(3) + ½(−2)(9) = 9 m.\n• y(3) = 0 + ½(4)(9) = 18 m.\nالبُعد عن الأصل: r = √(9² + 18²) = √405 ≈ 20.1 ≈ 20 m.",
+      "topic": "2D Motion · Constant Acceleration",
+      "difficulty": "Hard",
+      "pages": "Final · Q11 (PDF p. 11)",
+      "srcLabel": "Final · Q11 (PDF p. 11)",
+      "loc": "الكتاب العام · Ch 4 · 2D Constant Acceleration (Printed pp. 6–8 / PDF pp. 87–89)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A particle moves in a circle of radius 25 cm at two revolutions per second. The acceleration of the particle in m/s² is:",
+      "options": [
+        "π²",
+        "8π²",
+        "4π²",
+        "2π²"
+      ],
+      "answer": 2,
+      "why": "القانون: a_c = 4π² f² r.\nالتعويض (r = 0.25 m, f = 2 s⁻¹): a_c = 4π²(4)(0.25) = 4π² m/s².",
+      "topic": "Circular Motion · Frequency",
+      "difficulty": "Medium",
+      "pages": "Final · Q12 (PDF p. 12)",
+      "srcLabel": "Final · Q12 (PDF p. 12)",
+      "loc": "الكتاب العام · Ch 4 · Uniform Circular Motion (Printed pp. 22–24 / PDF pp. 103–105)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A particle starts from the origin at t = 0 with a velocity v = (16î − 12ĵ) m/s and moves in the xy-plane with a constant acceleration a = (3î − 6ĵ) m/s². What is the speed of the particle at t = 2.0 s?",
+      "options": [
+        "52 m/s",
+        "42 m/s",
+        "46 m/s",
+        "33 m/s"
+      ],
+      "answer": 3,
+      "why": "القانون: v(t) = v₀ + at.\nالتعويض عند t = 2.0 s: v = (16 + 6)î + (−12 − 12)ĵ = 22î − 24ĵ.\nالسرعة القياسية: |v| = √(22² + (−24)²) = √1060 = 32.6 ≈ 33 m/s.",
+      "topic": "2D Motion · Speed",
+      "difficulty": "Medium",
+      "pages": "Final · Q13 (PDF p. 13)",
+      "srcLabel": "Final · Q13 (PDF p. 13)",
+      "loc": "الكتاب العام · Ch 4 · Example 4.1 (Printed p. 8 / PDF p. 89)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The apparent weight of a fish in an elevator is greatest when the elevator:",
+      "options": [
+        "Moves downward at constant velocity",
+        "Moves upward at constant velocity",
+        "Accelerates downward",
+        "Accelerates upward"
+      ],
+      "answer": 3,
+      "why": "القانون: T = m(g + a_y).\nتكون قراءة الميزان أكبر ما يمكن عندما يتسارع المصعد لأعلى (a_y > 0).",
+      "topic": "Apparent Weight · Elevator",
+      "difficulty": "Easy",
+      "pages": "Final · Q14 (PDF p. 14)",
+      "srcLabel": "Final · Q14 (PDF p. 14)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.8 (Printed pp. 26–27 / PDF pp. 151–152)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Which of the following is a scalar quantity?",
+      "options": [
+        "Displacement",
+        "Acceleration",
+        "Work",
+        "Average velocity"
+      ],
+      "answer": 2,
+      "why": "الشغل (Work) حاصل ضرب قياسي لقوتين/متجهين فهو كمية قياسية، بينما الإزاحة والعجلة والسرعة المتجهة كميات متجهة.",
+      "topic": "Scalars & Vectors",
+      "difficulty": "Easy",
+      "pages": "Final · Q15 (PDF p. 15)",
+      "srcLabel": "Final · Q15 (PDF p. 15)",
+      "loc": "الكتاب العام · Ch 3 · Vectors & Scalars (Printed p. 4 / PDF p. 59)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Two masses m₁ and m₂ are attached to a string which passes over a frictionless smooth pulley. When m₁ = 10 kg and m₂ = 6 kg, the acceleration of the system is:",
+      "options": [
+        "20 m/s²",
+        "5 m/s²",
+        "2.5 m/s²",
+        "10 m/s²"
+      ],
+      "answer": 2,
+      "why": "القانون (g ≈ 10 m/s²): a = g(m₁ − m₂) / (m₁ + m₂).\nالتعويض: a = 10 × (10 − 6) / (10 + 6) = 40 / 16 = 2.5 m/s².",
+      "topic": "Atwood’s Machine",
+      "difficulty": "Easy",
+      "pages": "Final · Q16 (PDF p. 16)",
+      "srcLabel": "Final · Q16 (PDF p. 16)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.9 (Printed pp. 28–30 / PDF pp. 153–155)",
+      "figure": "finalgen_q16",
+      "group": "final"
+    },
+    {
+      "text": "A ball of mass 0.25 kg attached to the end of a string of length 2 m is moving in a horizontal circle. The string will break if the tension is more than 25 N. What is the maximum speed with which the ball can be moved?",
+      "options": [
+        "14.1 m/s",
+        "11.2 m/s",
+        "3.92 m/s",
+        "5 m/s"
+      ],
+      "answer": 0,
+      "why": "القانون: T_max = m v_max² / r ⇒ v_max = √(T_max · r / m).\nالتعويض: v_max = √(25 × 2 / 0.25) = √200 = 14.1 m/s.",
+      "topic": "Circular Motion · Max Tension",
+      "difficulty": "Medium",
+      "pages": "Final · Q17 (PDF p. 17)",
+      "srcLabel": "Final · Q17 (PDF p. 17)",
+      "loc": "الكتاب العام · Ch 6 · Uniform Circular Motion & Centripetal Force",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A vacuum cleaner is pulled with a force of 40 N making an angle of 60° with the horizontal. The vacuum cleaner is moved 5 m. What is the work (W) done by the force?",
+      "options": [
+        "100 J",
+        "173 J",
+        "200 J",
+        "300 J"
+      ],
+      "answer": 0,
+      "why": "القانون: W = F d cos θ.\nالتعويض: W = 40 × 5 × cos 60° = 200 × 0.5 = 100 J.",
+      "topic": "Work · Angled Force",
+      "difficulty": "Easy",
+      "pages": "Final · Q18 (PDF p. 18)",
+      "srcLabel": "Final · Q18 (PDF p. 18)",
+      "loc": "الكتاب العام · Ch 7 · Work Done by a Constant Force",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The coefficient of friction between the road and the tires is 0.2. A car moves on a circular track of radius 100 m on this road. Find the maximum speed the car can have at which it is on the verge of skidding outward.",
+      "options": [
+        "0.14 m/s",
+        "140 m/s",
+        "14 m/s",
+        "1.4 km/s"
+      ],
+      "answer": 2,
+      "why": "القانون: μ_s mg = m v² / r ⇒ v_max = √(μ_s g r).\nالتعويض (g = 9.8 m/s²): v_max = √(0.2 × 9.8 × 100) = √196 = 14 m/s.",
+      "topic": "Circular Motion · Friction",
+      "difficulty": "Medium",
+      "pages": "Final · Q19 (PDF p. 19)",
+      "srcLabel": "Final · Q19 (PDF p. 19)",
+      "loc": "الكتاب العام · Ch 6 · Circular Motion with Friction",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "An object accelerates from rest to a velocity of 27.5 m/s in a time of 10 s. Find the distance travelled by the object in the next 10 s (keeping the same constant acceleration).",
+      "options": [
+        "550 m",
+        "137.5 m",
+        "412.5 m",
+        "275 m"
+      ],
+      "answer": 2,
+      "why": "العجلة: a = 27.5 / 10 = 2.75 m/s².\nالمسافة خلال 10 s التالية (vᵢ = 27.5 m/s): Δx = vᵢt + ½at² = 27.5(10) + ½(2.75)(100) = 275 + 137.5 = 412.5 m.",
+      "topic": "1D Motion · Constant Acceleration",
+      "difficulty": "Medium",
+      "pages": "Final · Q20 (PDF p. 20)",
+      "srcLabel": "Final · Q20 (PDF p. 20)",
+      "loc": "الكتاب العام · Ch 2 · Constant Acceleration Equations (Printed pp. 17–20 / PDF pp. 37–40)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The position of a particle moving along the x-axis is given by x = 6t² − t³, where x is in meters and t in seconds. What is the position of the particle when it achieves its maximum speed in the positive x-direction?",
+      "options": [
+        "24 m",
+        "12 m",
+        "32 m",
+        "16 m"
+      ],
+      "answer": 3,
+      "why": "v = dx/dt = 12t − 3t².\nأقصى سرعة عند dv/dt = a = 0 ⇒ 12 − 6t = 0 ⇒ t = 2 s.\nبالتعويض: x(2) = 6(4) − 8 = 24 − 8 = 16 m.",
+      "topic": "1D Motion · Calculus Optimization",
+      "difficulty": "Hard",
+      "pages": "Final · Q21 (PDF p. 21)",
+      "srcLabel": "Final · Q21 (PDF p. 21)",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Velocity & Acceleration (Printed pp. 7–14 / PDF pp. 27–34)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The displacement of a particle moving in a straight line is given by d = 2t² + 2t + 4 where d is in meters and t is in seconds. The acceleration of the particle equals:",
+      "options": [
+        "2 m/s²",
+        "4 m/s²",
+        "6 m/s²",
+        "8 m/s²"
+      ],
+      "answer": 1,
+      "why": "v = dd/dt = 4t + 2 ⇒ a = dv/dt = 4 m/s².",
+      "topic": "1D Motion · Second Derivative",
+      "difficulty": "Easy",
+      "pages": "Final · Q22 (PDF p. 22)",
+      "srcLabel": "Final · Q22 (PDF p. 22)",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "In doubling both the mass and acceleration of an object, the force acting on the object with respect to its previous value:",
+      "options": [
+        "Decreases to half",
+        "Remains unchanged",
+        "Doubles",
+        "Increases four times"
+      ],
+      "answer": 3,
+      "why": "القانون: F = ma.\nالتعويض: F′ = (2m)(2a) = 4ma = 4F.",
+      "topic": "Newton’s 2nd Law · Scaling",
+      "difficulty": "Easy",
+      "pages": "Final · Q23 (PDF p. 23)",
+      "srcLabel": "Final · Q23 (PDF p. 23)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s Second Law (Printed pp. 7–9 / PDF pp. 132–134)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The dimensional formula ML²T⁻³ represents:",
+      "options": [
+        "Force",
+        "Power",
+        "Energy",
+        "Work"
+      ],
+      "answer": 1,
+      "why": "القدرة P = W / t = (ML²T⁻²) / T = ML²T⁻³.",
+      "topic": "Dimensional Analysis · Power",
+      "difficulty": "Easy",
+      "pages": "Final · Q25 (PDF p. 25)",
+      "srcLabel": "Final · Q25 (PDF p. 25)",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–11)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The dimensions of calories are:",
+      "options": [
+        "ML²T⁻²",
+        "MLT⁻²",
+        "ML²T⁻¹",
+        "ML²T⁻³"
+      ],
+      "answer": 0,
+      "why": "السعر الحراري (calorie) وحدة طاقة حرارية (1 cal ≈ 4.186 J)، لذا أبعاده هي أبعاد الطاقة: ML²T⁻².",
+      "topic": "Heat · Units & Dimensions",
+      "difficulty": "Easy",
+      "pages": "Final · Q26 (PDF p. 26)",
+      "srcLabel": "Final · Q26 (PDF p. 26)",
+      "loc": "ملف الحرارة · Ch 2 · Heat Energy Units (pp. 22–24)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Consider the acceleration, velocity, and displacement of a tennis ball as it falls to the ground and bounces back. The directions of which of the following quantities change in the process?",
+      "options": [
+        "Velocity only",
+        "Displacement and velocity",
+        "Acceleration, velocity, and displacement",
+        "Displacement and acceleration"
+      ],
+      "answer": 0,
+      "why": "الإزاحة تبقى لأسفل بالنسبة لنقطة الإلقاء، والعجلة g تبقى لأسفل دائمًا؛ فقط متجه السرعة (Velocity) ينعكس اتجاهه لأعلى بعد الارتداد.",
+      "topic": "Free Fall · Bouncing Ball",
+      "difficulty": "Medium",
+      "pages": "Final · Q27 (PDF p. 27)",
+      "srcLabel": "Final · Q27 (PDF p. 27)",
+      "loc": "الكتاب العام · Ch 2 · Conceptual Example 2.11 (Printed p. 21 / PDF p. 41)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The velocity of water waves (v) may depend upon their wavelength (λ), the density of water (ρ), and the acceleration due to gravity (g). Dimensional analysis gives:",
+      "options": [
+        "v² ∝ λ g⁻¹ ρ⁻¹",
+        "v² ∝ λ g ρ",
+        "v² ∝ λ g",
+        "v² ∝ λ⁻³ g⁻¹"
+      ],
+      "answer": 2,
+      "why": "L²T⁻² = [λ]^a [g]^b [ρ]^c = L^(a+b−3c) T^(−2b) M^c.\nمن M: c = 0؛ من T: b = 1؛ من L: a + 1 = 2 ⇒ a = 1.\nالنتيجة: v² ∝ λ g.",
+      "topic": "Dimensional Analysis · Waves",
+      "difficulty": "Medium",
+      "pages": "Final · Q28 (PDF p. 28)",
+      "srcLabel": "Final · Q28 (PDF p. 28)",
+      "loc": "الكتاب العام · Ch 1 · Example 1.3 (PDF p. 12)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "Knowing that the specific heat of water is 4200 J/kg·K and the latent heat of vaporization is 2.25 × 10⁶ J/kg, the heat required to convert 5 kg of water at 80°C to steam at 100°C is:",
+      "options": [
+        "1.167 × 10⁷ J",
+        "1.125 × 10⁷ J",
+        "4.2 × 10⁶ J",
+        "4.2 × 10⁷ J"
+      ],
+      "answer": 0,
+      "why": "Q = m c ΔT + m L_v = (5)(4200)(20) + (5)(2.25 × 10⁶) = 4.2 × 10⁵ + 1.125 × 10⁷ = 1.167 × 10⁷ J.",
+      "topic": "Heat · Heating & Vaporization",
+      "difficulty": "Medium",
+      "pages": "Final · Q29 (PDF p. 29)",
+      "srcLabel": "Final · Q29 (PDF p. 29)",
+      "loc": "ملف الحرارة · Ch 2 · Phase Changes (pp. 32–36)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A marble block of mass 2 kg lying on ice, when given an initial velocity of 6 m/s, is stopped by friction in 10 s. The coefficient of friction is:",
+      "options": [
+        "0.01",
+        "0.02",
+        "0.03",
+        "0.06"
+      ],
+      "answer": 3,
+      "why": "العجلة: a = (0 − 6) / 10 = −0.6 m/s².\nمن −μ_k mg = ma ⇒ μ_k = |a|/g ≈ 0.6 / 10 = 0.06.",
+      "topic": "Friction · Stopping Time",
+      "difficulty": "Easy",
+      "pages": "Final · Q30 (PDF p. 30)",
+      "srcLabel": "Final · Q30 (PDF p. 30)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.13 (Printed p. 42 / PDF p. 167)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "If A = 12î − 16ĵ and B = −24î + 10ĵ, what is the direction of the vector C = 2A − B with respect to the positive x-axis?",
+      "options": [
+        "311°",
+        "319°",
+        "131°",
+        "229°"
+      ],
+      "answer": 1,
+      "why": "C = 2(12î − 16ĵ) − (−24î + 10ĵ) = 48î − 42ĵ.\nفي الربع الرابع: θ = 360° + tan⁻¹(−42/48) = 360° − 41.2° = 318.8° ≈ 319°.",
+      "topic": "Vectors · Direction",
+      "difficulty": "Medium",
+      "pages": "Final · Q31 (PDF p. 31)",
+      "srcLabel": "Final · Q31 (PDF p. 31)",
+      "loc": "الكتاب العام · Ch 3 · HW-3 Problem 31 (Printed p. 22 / PDF p. 77)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The horizontal range (R) of a projectile is the same for which of the following pairs of launch angles (θᵢ)?",
+      "options": [
+        "30° & 60°",
+        "20° & 80°",
+        "0° & 45°",
+        "10° & 90°"
+      ],
+      "answer": 0,
+      "why": "يتساوى المدى الأفقي لزاويتين متتامتين (مجموعهما 90°): 30° + 60° = 90°.",
+      "topic": "Projectile Motion · Complementary Angles",
+      "difficulty": "Easy",
+      "pages": "Final · Q32 (PDF p. 32)",
+      "srcLabel": "Final · Q32 (PDF p. 32)",
+      "loc": "الكتاب العام · Ch 4 · Figure 4.11 (Printed p. 30 / PDF p. 111)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A ball is thrown horizontally from the top of a building 100 m high. The ball strikes the ground at a point 72 m horizontally away from the base. What is the speed of the ball just before it strikes the ground?",
+      "options": [
+        "44 m/s",
+        "47 m/s",
+        "39 m/s",
+        "36 m/s"
+      ],
+      "answer": 1,
+      "why": "t = √(2h/g) = √(200/9.8) = 4.52 s.\n• v_x = 72 / 4.52 = 15.94 m/s.\n• v_y = −g t = −44.27 m/s.\n• |v| = √(15.94² + 44.27²) = 47.05 ≈ 47 m/s.",
+      "topic": "Horizontal Projectile · Impact Speed",
+      "difficulty": "Medium",
+      "pages": "Final · Q33 (PDF p. 33)",
+      "srcLabel": "Final · Q33 (PDF p. 33)",
+      "loc": "الكتاب العام · Ch 4 · Example 4.6 (Printed p. 20 / PDF p. 101)",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "A 0.50 kg mass attached to the end of a string swings in a vertical circle of radius 2.0 m. At the lowest point, its speed is 12 m/s. What is the magnitude of the tension force of the string on the mass?",
+      "options": [
+        "31 N",
+        "36 N",
+        "41 N",
+        "46 N"
+      ],
+      "answer": 2,
+      "why": "عند أدنى نقطة: T − mg = m v² / r ⇒ T = m(g + v²/r).\nالتعويض: T = 0.50(9.8 + 144/2.0) = 0.50(9.8 + 72) = 40.9 ≈ 41 N.",
+      "topic": "Vertical Circular Motion",
+      "difficulty": "Medium",
+      "pages": "Final · Q34 (PDF p. 34)",
+      "srcLabel": "Final · Q34 (PDF p. 34)",
+      "loc": "الكتاب العام · Ch 6 · Vertical Circular Motion",
+      "figure": null,
+      "group": "final"
+    },
+    {
+      "text": "The magnitudes of vectors A, B, and C are 12, 5, and 13 units respectively, and A + B = C. The angle between A and B is:",
+      "options": [
+        "0°",
+        "180°",
+        "90°",
+        "45°"
+      ],
+      "answer": 2,
+      "why": "بما أن 12² + 5² = 144 + 25 = 169 = 13² (تحقق نظرية فيثاغورس)، إذن cos θ = 0 ⇒ θ = 90°.",
+      "topic": "Vectors · Pythagorean Relation",
+      "difficulty": "Easy",
+      "pages": "Final · Q35 (PDF p. 35)",
+      "srcLabel": "Final · Q35 (PDF p. 35)",
+      "loc": "الكتاب العام · Ch 3 · Vector Addition (Printed pp. 8–10 / PDF pp. 63–65)",
+      "figure": null,
+      "group": "final"
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "title": "FCI IT Final Exam · 2021–2022",
+  "minutes": 120,
+  "questions": [
+    {
+      "text": "A ________ is the smallest unit of data a computer can process, representing either 0 or 1.",
+      "options": [
+        "Kilobyte",
+        "Bit",
+        "Byte",
+        "Word"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q8 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "البت (Bit - Binary digit) هو أصغر وحدة بيانات يمكن للحاسب معالجتها، وتمثل حالتين فقط هما 0 (إيقاف) أو 1 (تشغيل).",
+      "topic": "Data Representation",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q8 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q8 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 85–86",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which coding scheme is capable of representing almost all of the world's current written languages?",
+      "options": [
+        "Unicode",
+        "ASCII (7-bit)",
+        "Binary-only 4-bit",
+        "EBCDIC"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q9 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "نظام الترميز Unicode هو نظام ترميز دولي قادر على تمثيل جميع لغات العالم المكتوبة تقريبًا، بخلاف ASCII و EBCDIC المحدودين.",
+      "topic": "Coding Systems",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q9 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q9 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 87",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which type of RAM must be re-energized (refreshed) constantly or it loses its contents?",
+      "options": [
+        "ROM",
+        "SRAM (Static RAM)",
+        "MRAM (Magnetoresistive RAM)",
+        "DRAM (Dynamic RAM)"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q10 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "ذاكرة DRAM (Dynamic RAM) يجب إعادة تنشيطها (Re-energized) باستمرار وإلا فقدت محتوياتها، بينما SRAM أسرع ولا تحتاج للتنشيط بنفس الكثرة.",
+      "topic": "Memory Types",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q10 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q10 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 93",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "In processor design, ________ allows the CPU to begin fetching a second instruction before it completes the machine cycle for the first instruction.",
+      "options": [
+        "Swapping",
+        "Clocking",
+        "Pipelining",
+        "Fragmentation"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q11 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "تقنية الـ Pipelining تسمح للمعالج ببدء جلب التعليمة التالية قبل أن يُنهي دورة الآلة (Machine Cycle) للتعليمة الأولى، مما يرفع سرعة التنفيذ.",
+      "topic": "Processor Architecture",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q11 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q11 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 46",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "How many bits can a USB (Universal Serial Bus) port connect up to by daisy-chaining devices together using a single connector type?",
+      "options": [
+        "Up to 8 peripherals",
+        "Exactly 16 peripherals",
+        "Only 2 peripherals",
+        "Up to 127 different peripherals"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q12 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "يستطيع منفذ USB (Universal Serial Bus) توصيل ما يصل إلى 127 جهازًا طرفيًا مختلفًا معًا باستخدام نوع واحد من الموصلات.",
+      "topic": "Ports & Connectors",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q12 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q12 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 108",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which Western Digital (WD) hard drive color is specifically designed for 24/7 video surveillance systems?",
+      "options": [
+        "WD Blue",
+        "WD Green",
+        "WD Purple",
+        "WD Black"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q13 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "قرص WD Purple مصمم خصيصًا لأنظمة كاميرات المراقبة (Surveillance) التي تعمل 24/7، بينما Blue للاستخدام اليومي و Black للأداء العالي/الألعاب و Red لأنظمة NAS.",
+      "topic": "Storage Devices (WD Colors)",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q13 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q13 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 34",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "________ means a computer automatically can configure adapter cards and other peripherals as you install them.",
+      "options": [
+        "Parallel processing",
+        "Plug and Play",
+        "Pipelining",
+        "Multitasking"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q14 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "ميزة التوصيل والتشغيل (Plug and Play) تعني أن الكمبيوتر يتعرف تلقائيًا على بطاقات التوسعة والأجهزة الطرفية ويقوم بتهيئتها بمجرد تركيبها.",
+      "topic": "Adapter Cards & Slots",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q14 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q14 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 103",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Generally, how many possible input combinations exist for a gate with n inputs?",
+      "options": [
+        "2^n",
+        "n + 2",
+        "2 * n",
+        "n^2"
+      ],
+      "answer": 0,
+      "why": "لأن كل مدخل ثنائي له قيمتان (0 أو 1)، فإن عدد التركيبات الممكنة لـ n مدخلات هو 2^n.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q15",
+      "srcLabel": "Final 2021-2022 · Q15",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which type of memory stores permanent data and instructions (firmware) that are NOT lost when power is turned off?",
+      "options": [
+        "DRAM",
+        "ROM (Read-Only Memory)",
+        "L1 Cache",
+        "SRAM"
+      ],
+      "answer": 1,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q16 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "ذاكرة القراءة فقط (ROM) هي ذاكرة غير متطايرة (Nonvolatile) تحتفظ بالبيانات والتعليمات الدائمة (مثل الـ Firmware) حتى عند انقطاع الكهرباء.",
+      "topic": "Memory Types",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q16 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q16 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 99",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "________ is the number of bits the processor can interpret and execute at a given time.",
+      "options": [
+        "Storage capacity",
+        "Access time",
+        "Clock speed",
+        "Word size"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q17 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "حجم الكلمة (Word size) هو عدد البتات التي يستطيع المعالج تفسيرها وتنفيذها في المرة الواحدة (مثل 32-bit أو 64-bit).",
+      "topic": "Buses & Word Size",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q17 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q17 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 110",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "For the following circuit and truth-table — For the first row (a = 0, b = 0, c = 0):",
+      "options": [
+        "x = 0 & y = 0",
+        "x = 0 & y = 1",
+        "x = 1 & y = 1",
+        "x = 1 & y = 0"
+      ],
+      "answer": 0,
+      "why": "عند a=0, b=0, c=0: b'=1، إذن NOR(0,1)=0، و y=AND(1,0)=0، وبالتالي x=OR(0,0)=0.",
+      "topic": "Circuit Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q18",
+      "srcLabel": "Final 2021-2022 · Q18",
+      "loc": "Lecture 1&2&3 · p. 134–141",
+      "figure": "it_circuit_abc",
+      "group": "exam"
+    },
+    {
+      "text": "For the following circuit and truth-table — For the second row (a = 1, b = 0, c = 1):",
+      "options": [
+        "x = 0 & y = 0",
+        "x = 0 & y = 1",
+        "x = 1 & y = 1",
+        "x = 1 & y = 0"
+      ],
+      "answer": 2,
+      "why": "عند a=1, b=0, c=1: b'=1، إذن NOR(1,1)=0، و y=AND(1,1)=1، وبالتالي x=OR(0,1)=1.",
+      "topic": "Circuit Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q19",
+      "srcLabel": "Final 2021-2022 · Q19",
+      "loc": "Lecture 1&2&3 · p. 134–141",
+      "figure": "it_circuit_abc",
+      "group": "exam"
+    },
+    {
+      "text": "Which wireless technology transmits data using radio waves over short distances without requiring line-of-sight?",
+      "options": [
+        "Bluetooth",
+        "IrDA (Infrared)",
+        "Serial port",
+        "Parallel port"
+      ],
+      "answer": 0,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q20 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "تقنية Bluetooth تستخدم موجات الراديو لنقل البيانات لاسلكيًا لمسافات قصيرة دون اشتراط خط رؤية مباشر (بخلاف IrDA التي تستخدم الأشعة تحت الحمراء وتتطلب خط رؤية مباشر).",
+      "topic": "Wireless Ports",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q20 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q20 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 109",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which of the following is the fastest level of cache memory built directly into the processor chip?",
+      "options": [
+        "L2 Cache",
+        "Virtual Memory",
+        "L1 Cache",
+        "L3 Cache"
+      ],
+      "answer": 2,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q21 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "ذاكرة الكاش من المستوى الأول (L1 Cache) مدمجة مباشرة داخل شريحة المعالج وهي الأسرع (وأصغر سعة) بين مستويات الكاش.",
+      "topic": "Cache Memory",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q21 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q21 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 98",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which of the following logic expressions represents the logic diagram shown?",
+      "options": [
+        "X = AB' + A'B",
+        "X = (AB)' + AB",
+        "X = AB + AB",
+        "X = A'B' + AB"
+      ],
+      "answer": 3,
+      "why": "الفرع العلوي يعطي A'B' والفرع السفلي يعطي AB وتجمعهما بوابة OR ليكون الخرج X = A'B' + AB.",
+      "topic": "Logic Diagrams",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q22",
+      "srcLabel": "Final 2021-2022 · Q22",
+      "loc": "Lecture 1&2&3 · p. 140–142",
+      "figure": "it_circuit_xnor",
+      "group": "exam"
+    },
+    {
+      "text": "According to Boolean law: A + 1 = ?",
+      "options": [
+        "A",
+        "1",
+        "A'",
+        "0"
+      ],
+      "answer": 1,
+      "why": "بحسب قوانين الجبر البوليني: A + 1 = 1 دائمًا.",
+      "topic": "Boolean Laws",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q23",
+      "srcLabel": "Final 2021-2022 · Q23",
+      "loc": "Lecture 1&2&3 · p. 133, 146",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "According to Boolean laws: A(A + B) = ?",
+      "options": [
+        "B",
+        "A + B",
+        "AB",
+        "A"
+      ],
+      "answer": 3,
+      "why": "بحسب قانون الامتصاص (Absorption Law): A(A + B) = A + AB = A(1 + B) = A.",
+      "topic": "Boolean Laws",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q24",
+      "srcLabel": "Final 2021-2022 · Q24",
+      "loc": "Lecture 1&2&3 · p. 139, 146",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "DeMorgan's theorem states that ________.",
+      "options": [
+        "(AB)' = A' + B'",
+        "(A + B)' = AB",
+        "(AB)' = A'B'",
+        "(A + B)' = A' + B'"
+      ],
+      "answer": 0,
+      "why": "تنص نظرية دي مورجان على أن (AB)' = A' + B'.",
+      "topic": "DeMorgan's Theorem",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q25",
+      "srcLabel": "Final 2021-2022 · Q25",
+      "loc": "Lecture 1&2&3 · p. 139",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "(A + B)(A' · B') = ?",
+      "options": [
+        "A'B'",
+        "1",
+        "0",
+        "AB"
+      ],
+      "answer": 2,
+      "why": "لأن A' · B' = (A + B)' بتطبيق دي مورجان، يكون (A + B)(A + B)' = 0.",
+      "topic": "Boolean Algebra",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q26",
+      "srcLabel": "Final 2021-2022 · Q26",
+      "loc": "Lecture 1&2&3 · p. 139",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Exclusive-OR (XOR) logic gates can be constructed from what other logic gates?",
+      "options": [
+        "OR gates only",
+        "AND gates, OR gates, and NOT gates",
+        "AND gates and NOT gates",
+        "OR gates and NOT gates"
+      ],
+      "answer": 1,
+      "why": "تُبنى بوابة XOR باستخدام بوابات AND و OR و NOT معًا وفق المعادلة A'B + AB'.",
+      "topic": "XOR Gate",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q27",
+      "srcLabel": "Final 2021-2022 · Q27",
+      "loc": "Lecture 1&2&3 · p. 145",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What does the acronym ANSI stand for in the standardization of the C programming language?",
+      "options": [
+        "Advanced Network Systems Interface",
+        "Automated Numeric Software Index",
+        "Applied National Syntax Institution",
+        "American National Standards Institute"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q28 عن أنظمة الأعداد) لأن محتواه خارج تحديد الفاينل.",
+      "why": "الاختصار ANSI يشير إلى American National Standards Institute، وهي الهيئة التي وضعت المعيار القياسي للغة C (ANSI C).",
+      "topic": "Introduction to C",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q28 (مستبدل من المنهج)",
+      "srcLabel": "Final 2021-2022 · Q28 (مستبدل من المنهج)",
+      "loc": "Lecture 8 (Intro) · p. 224",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The circuit of the given figure realizes the function ________.",
+      "options": [
+        "Y = AB + C + DE",
+        "Y = (A' + B')C + (DE)'",
+        "Y = AB + C(D + E)",
+        "Y = A' + B' + C' + D' + E'"
+      ],
+      "answer": 1,
+      "why": "بتتبع بوابات NAND الخمس وتطبيق دي مورجان على البوابة الأخيرة ينتج Y = (A' + B')C + (DE)'.",
+      "topic": "NAND Circuits",
+      "difficulty": "Hard",
+      "pages": "Final 2021-2022 · Q29",
+      "srcLabel": "Final 2021-2022 · Q29",
+      "loc": "Lecture 1&2&3 · p. 138–141",
+      "figure": "it_circuit_nand5",
+      "group": "exam"
+    },
+    {
+      "text": "For the truth table of the given figure, Y = ________.",
+      "options": [
+        "NOT(B)",
+        "NOT(C)",
+        "NOT(A)",
+        "A AND B"
+      ],
+      "answer": 0,
+      "why": "في كل الصفوف نجد أن Y هي عكس العمود B تمامًا، إذن Y = NOT(B) أو B'.",
+      "topic": "Truth Tables",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q30",
+      "srcLabel": "Final 2021-2022 · Q30",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": "it_table_notb",
+      "group": "exam"
+    },
+    {
+      "text": "Solve the network in the figure given below for X.",
+      "options": [
+        "X = A + B + C + D",
+        "X = (AB + C)D",
+        "X = ((A + B)C) + D",
+        "X = (A + B)(C + D)"
+      ],
+      "answer": 2,
+      "why": "بوابة OR تعطي (A+B)، ثم AND مع C تعطي (A+B)C، ثم OR مع D تعطي X = ((A+B)C) + D.",
+      "topic": "Logic Diagrams",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q31",
+      "srcLabel": "Final 2021-2022 · Q31",
+      "loc": "Lecture 1&2&3 · p. 141",
+      "figure": "it_circuit_abcd",
+      "group": "exam"
+    },
+    {
+      "text": "Algorithms can be represented in several ways. Which of the following is INCORRECT?",
+      "options": [
+        "As syntax",
+        "As flowcharts",
+        "As pseudo codes",
+        "As programs"
+      ],
+      "answer": 0,
+      "why": "الـ Syntax يصف قواعد كتابة اللغة وليس وسيلة لتمثيل الخوارزميات.",
+      "topic": "Algorithm Representation",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q32",
+      "srcLabel": "Final 2021-2022 · Q32",
+      "loc": "Lecture 4&5&6 · p. 163",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "When an algorithm is written in the form of a programming language, it becomes a ________.",
+      "options": [
+        "Pseudo code",
+        "Syntax",
+        "Flowchart",
+        "Program"
+      ],
+      "answer": 3,
+      "why": "كتابة الخوارزمية بلغة برمجة تُحوّلها إلى برنامج (Program).",
+      "topic": "Algorithms & Programs",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q33",
+      "srcLabel": "Final 2021-2022 · Q33",
+      "loc": "Lecture 4&5&6 · p. 157, 162",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "A ________ is a diagram that depicts the flow of a program.",
+      "options": [
+        "Graph",
+        "Algorithm",
+        "Flowchart",
+        "Hash Table"
+      ],
+      "answer": 2,
+      "why": "المخطط الانسيابي (Flowchart) هو الرسم التخطيطي الذي يوضح تدفق خطوات البرنامج.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q34",
+      "srcLabel": "Final 2021-2022 · Q34",
+      "loc": "Lecture 4&5&6 · p. 163, 166",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The parallelogram symbol is used to represent ________ in a flowchart.",
+      "options": [
+        "Process",
+        "Input/Output",
+        "Terminal",
+        "Decision"
+      ],
+      "answer": 1,
+      "why": "متوازي الأضلاع (Parallelogram) يُمثل عمليات الإدخال والإخراج (Input/Output).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q35",
+      "srcLabel": "Final 2021-2022 · Q35",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart represents a ________ structure.",
+      "options": [
+        "Repetition",
+        "Sequential",
+        "Decision",
+        "Case"
+      ],
+      "answer": 0,
+      "why": "المخطط يحتوي على مسار عائد إلى ما قبل صندوق الشرط، وهو هيكل تكرار (Repetition).",
+      "topic": "Flowchart Structures",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q36",
+      "srcLabel": "Final 2021-2022 · Q36",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_repetition",
+      "group": "exam"
+    },
+    {
+      "text": "What will be printed by the following algorithm?\nStep 1: Set a = 3, b = 4\nStep 2: Loop:\n    Print a, b\n    Add 1 to a\nStep 3: Repeat until a > b\nStep 4: Stop",
+      "options": [
+        "3 4",
+        "3 4\n4 4\n5 4",
+        "4 4",
+        "3 4\n4 4"
+      ],
+      "answer": 3,
+      "why": "يطبع 3 4 ثم تصبح a=4، ثم يطبع 4 4 وتصبح a=5، وعندها يتحقق الشرط a>b وتتوقف الحلقة.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q37",
+      "srcLabel": "Final 2021-2022 · Q37",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the following algorithm:\nStep 1: Set SUM = 0, COUNT = 1\nStep 2: Loop:\n    Read NUM\n    SUM = SUM + NUM\n    COUNT = COUNT + 1\nStep 3: Repeat until COUNT > 5\nStep 4: Print SUM\n\nWhat does this algorithm do?",
+      "options": [
+        "Prints the numbers from 1 to 5",
+        "Reads in 5 numbers and prints out their sum",
+        "Reads in 6 numbers and prints out their sum",
+        "Reads in 5 numbers and prints out their average"
+      ],
+      "answer": 1,
+      "why": "تقرأ الخوارزمية 5 أرقام وتجمعها في SUM ثم تطبع المجموع SUM.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q38",
+      "srcLabel": "Final 2021-2022 · Q38",
+      "loc": "Lecture 4&5&6 · p. 185, 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What is the function of the given flowchart?",
+      "options": [
+        "Sort two integer numbers",
+        "Find the sum of two integer numbers",
+        "Find the division and remainder of two integer numbers using only subtraction operation",
+        "Find the product of two integer numbers"
+      ],
+      "answer": 2,
+      "why": "الطرح المتكرر للعدد b من a مع عدّ مرات الطرح في m يُنتج خارج القسمة الصحيحة (m) والباقي (a).",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q39",
+      "srcLabel": "Final 2021-2022 · Q39",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_div_sub",
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart solves which problem?",
+      "options": [
+        "To find the largest value of A, B and C",
+        "To compute the product of A, B and C",
+        "To compute the average of A, B and C",
+        "To find the smallest value of A, B and C"
+      ],
+      "answer": 0,
+      "why": "يقارن المخطط A و B و C ليخزن أكبر قيمة في LARGEST ويطبعها.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q40",
+      "srcLabel": "Final 2021-2022 · Q40",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "exam"
+    },
+    {
+      "text": "What is the output of the flowchart shown?",
+      "options": [
+        "Average of three numbers",
+        "Smallest number",
+        "Sum of three numbers",
+        "Largest number"
+      ],
+      "answer": 3,
+      "why": "المخرج النهائي هو قيمة LARGEST أي أكبر عدد (Largest number).",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q41",
+      "srcLabel": "Final 2021-2022 · Q41",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "exam"
+    },
+    {
+      "text": "Given a list of numbers N1, N2, ..., Nk, what does the following statement inside a loop do?\n    If Ni > Ni+1 then Print Ni",
+      "options": [
+        "Prints out all elements in reverse order",
+        "Prints out an element if it is larger than the element following it in the list",
+        "Prints out an element if it is smaller than the element following it in the list",
+        "Prints out an element if it is equal to the element preceding it in the list"
+      ],
+      "answer": 1,
+      "why": "يطبع العنصر Ni كلما كان أكبر من العنصر التالي له Ni+1 في القائمة.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q42",
+      "srcLabel": "Final 2021-2022 · Q42",
+      "loc": "Lecture 4&5&6 · p. 178, 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 10 then:",
+      "options": [
+        "Fine = 5.2",
+        "Fine = 6",
+        "Fine = 4",
+        "Fine = 4.6"
+      ],
+      "answer": 2,
+      "why": "بما أن 10 <= 10، إذن Fine = 0.4 * 10 = 4.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q43",
+      "srcLabel": "Final 2021-2022 · Q43",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "exam"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 11 then:",
+      "options": [
+        "Fine = 6",
+        "Fine = 5.2",
+        "Fine = 4",
+        "Fine = 4.6"
+      ],
+      "answer": 3,
+      "why": "بما أن 11 <= 20، إذن Fine = 0.4 * 10 + (11 - 10) * 0.6 = 4 + 0.6 = 4.6.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q44",
+      "srcLabel": "Final 2021-2022 · Q44",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "exam"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 12 then:",
+      "options": [
+        "Fine = 4",
+        "Fine = 6",
+        "Fine = 5.2",
+        "Fine = 4.6"
+      ],
+      "answer": 2,
+      "why": "بما أن 12 <= 20، إذن Fine = 0.4 * 10 + (12 - 10) * 0.6 = 4 + 1.2 = 5.2.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q45",
+      "srcLabel": "Final 2021-2022 · Q45",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "exam"
+    },
+    {
+      "text": "The truth table shown describes the operation of a NOR gate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: هذا جدول الحقيقة الخاص ببوابة XOR (تعطي 1 عند اختلاف المدخلين) وليس NOR.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q46",
+      "srcLabel": "Final 2021-2022 · Q46",
+      "loc": "Lecture 1&2&3 · p. 140",
+      "figure": "it_table_xor",
+      "group": "exam"
+    },
+    {
+      "text": "An algorithm that reads student grades terminated by -1 (sentinel value) can calculate the average for an unknown number of students.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: القيمة -1 تعمل كقيمة توقف (Sentinel) لإنهاء قراءة الدرجات وحساب المتوسط.",
+      "topic": "Sentinel-Controlled Loops",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q47",
+      "srcLabel": "Final 2021-2022 · Q47",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the pseudocode:\nIf grade >= 90 -> Print 'A'\nIf grade >= 80 -> Print 'B'\nIf grade >= 70 -> Print 'C'\nIf grade >= 60 -> Print 'D'\nElse -> Print 'F'\n\nThe letter 'D' is printed if and only if grade is between 60 and 70.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: لأن جمل If مستقلة، فإن أي درجة >= 60 (حتى لو 95) ستحقق شرط >= 60 وتطبع 'D' أيضًا.",
+      "topic": "Selection Statements",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q48",
+      "srcLabel": "Final 2021-2022 · Q48",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the pseudocode:\nproduct = 2\nwhile product <= 1000\n    product = 2 * product\n\nWhen this loop finishes, product equals 1000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: القيمة النهائية هي 1024 (2^10) وليست 1000.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q49",
+      "srcLabel": "Final 2021-2022 · Q49",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the pseudocode:\nx = 20\nwhile x <= 100\n    x = x + 1\n    x = x + 99\n    x = x - 200\n\nWhen this loop finishes, x equals 1000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: تقل قيمة x بمقدار 100 في كل دورة، فتدخل في حلقة لا نهائية ولا تصل إلى 1000 أبدًا.",
+      "topic": "Infinite Loops",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q50",
+      "srcLabel": "Final 2021-2022 · Q50",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "An algorithm refers to a special method useable by a computer for the solution of a problem.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الخوارزمية هي خطوات منظمة ومحددة لحل مشكلة على الحاسب.",
+      "topic": "Algorithms",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q51",
+      "srcLabel": "Final 2021-2022 · Q51",
+      "loc": "Lecture 4&5&6 · p. 157–158",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Any algorithm is a program.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: الخوارزمية لا تصبح برنامجًا إلا بعد كتابتها بلغة برمجة.",
+      "topic": "Algorithms vs Programs",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q52",
+      "srcLabel": "Final 2021-2022 · Q52",
+      "loc": "Lecture 4&5&6 · p. 157, 162",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart accepts the lengths of two lines (l1, l2) and checks whether they are equal or not.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: يقرأ l1 و l2 ثم يختبر المساواة (Is l1 = l2?).",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q53",
+      "srcLabel": "Final 2021-2022 · Q53",
+      "loc": "Lecture 4&5&6 · p. 177–178",
+      "figure": "it_fc_lines",
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart accepts the age of a person and checks whether he/she is 18 years or more.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: المخطط يدخل عمر الشخص ثم يختبر (Is age >= 18 ?).",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q54",
+      "srcLabel": "Final 2021-2022 · Q54",
+      "loc": "Lecture 4&5&6 · p. 177–178",
+      "figure": "it_fc_age",
+      "group": "exam"
+    },
+    {
+      "text": "Using the divisibility flowchart shown: If A = 20, the output is 'Divisible by 2 and 5'.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: 20 يقبل القسمة على 2 و 5 معًا، فيحقق الشرط الأول ويطبع 'Divisible by 2 and 5'.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "Final 2021-2022 · Q55",
+      "srcLabel": "Final 2021-2022 · Q55",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_div25",
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following pre-test algorithm for n = 3:\nStep 1: Read n\nStep 2: Set x = 0\nStep 3: Repeat until n < 1:\n    Add n to x\n    Print n, x\n    Decrease n by 1\nStep 4: Print n, x\n\nThe output is:\n3 3\n2 5\n1 6\n0 6",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: عند n=3 يطبع (3 3) ويصبح n=2؛ عند n=2 يطبع (2 5) ويصبح n=1؛ عند n=1 يطبع (1 6) ويصبح n=0؛ يتحقق الشرط n<1 فتنتهي الحلقة وتطبع Step 4 القيم (0 6).",
+      "topic": "Pre-Test Loops",
+      "difficulty": "Medium",
+      "pages": "Final 2021-2022 · Q56",
+      "srcLabel": "Final 2021-2022 · Q56",
+      "loc": "Lecture 4&5&6 · p. 202–204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following pre-test algorithm for n = 0:\nStep 1: Read n\nStep 2: Set x = 0\nStep 3: Repeat until n < 1:\n    Add n to x\n    Print n, x\n    Decrease n by 1\nStep 4: Print n, x\n\nThe output is:\n0 0\n-1 0",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ (False): لاحظ أن الشرط (Repeat until n < 1) مكتوب في بداية الحلقة (Pre-test) في Step 3؛ وعند n=0 يكون الشرط 0 < 1 متحققًا فورًا قبل الدخول، فلا يُنفَّذ جسم الحلقة أصلًا، وتُطبع فقط Step 4 أي (0 0) وليس (-1 0).",
+      "topic": "Pre-Test vs Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "Final 2021-2022 · Q57",
+      "srcLabel": "Final 2021-2022 · Q57",
+      "loc": "Lecture 4&5&6 · p. 202–204",
+      "figure": null,
+      "group": "exam"
+    }
+  ]
+}

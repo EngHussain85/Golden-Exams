@@ -1,0 +1,200 @@
+{
+  "title": "Chapter 1 · Physics and Measurements",
+  "minutes": 25,
+  "questions": [
+    {
+      "text": "In a machine shop, two cams are produced, one of aluminum and one of iron. Both cams have the same mass. Which cam is larger?",
+      "options": [
+        "the aluminum cam",
+        "the iron cam",
+        "Both cams have the same size."
+      ],
+      "answer": 0,
+      "why": "العلاقة: V = m / ρ.\nبما أن الكتلتين متساويتان وكثافة الألومنيوم (2.7 g/cm³) أقل من كثافة الحديد (7.86 g/cm³)، فإن الألومنيوم يحتاج إلى حجم أكبر.\nالنتيجة: قطعة الألومنيوم أكبر حجمًا.",
+      "topic": "Quick Quiz 1.1 · Density",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 1 · Quick Quiz 1.1",
+      "srcLabel": "الكتاب العام · Ch 1 · Quick Quiz 1.1",
+      "loc": "PDF p. 14",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "True or False: Dimensional analysis can give you the numerical value of constants of proportionality that may appear in an algebraic expression.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "التحليل البعدي (Dimensional Analysis) يتحقق من تجانس الأبعاد والوحدات فقط، ولا يعطي القيم العددية لثوابت التناسب العديمة الأبعاد.\nلإيجاد الثابت العددي نحتاج إلى بيانات تجريبية أو تحليل هندسي.\nالنتيجة: False.",
+      "topic": "Quick Quiz 1.2 · Dimensional Analysis",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 1 · Quick Quiz 1.2",
+      "srcLabel": "الكتاب العام · Ch 1 · Quick Quiz 1.2",
+      "loc": "PDF p. 14",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "The distance between two cities is 100 mi. The number of kilometers between the two cities is",
+      "options": [
+        "smaller than 100",
+        "larger than 100",
+        "equal to 100"
+      ],
+      "answer": 1,
+      "why": "معامل التحويل: 1 mi ≈ 1.609 km.\nالتعويض: 100 mi ≈ 160.9 km.\nبما أن الكيلومتر أقصر من الميل، فإن عدد الكيلومترات يكون أكبر من 100.",
+      "topic": "Quick Quiz 1.3 · Unit Conversion",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 1 · Quick Quiz 1.3",
+      "srcLabel": "الكتاب العام · Ch 1 · Quick Quiz 1.3",
+      "loc": "PDF p. 14",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Example 1.1: A solid cube of Aluminum of 0.2 cm³. How many Aluminum atoms are contained in the cube? (ρAl = 2.7 g/cm³)",
+      "options": [
+        "1.2 × 10²² atoms",
+        "1.2 × 10²¹ atoms",
+        "1.2 × 10²³ atoms",
+        "4.5 × 10²³ atoms"
+      ],
+      "answer": 0,
+      "why": "القانون: m = ρV، وعدد الذرات N = (m / M) × N_A.\nالخطوات:\n1) m = 2.7 g/cm³ × 0.2 cm³ = 0.54 g.\n2) كتلة الذرة الواحدة = 27 / (6.02 × 10²³) ≈ 4.49 × 10⁻²³ g.\n3) N = 0.54 / (4.49 × 10⁻²³) ≈ 1.2 × 10²² atoms.",
+      "topic": "Worked Example 1.1 · Mole and Atomic Mass",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 1 · Example 1.1",
+      "srcLabel": "الكتاب العام · Ch 1 · Example 1.1",
+      "loc": "PDF p. 8",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 1.2: A car started from rest and moves with a constant acceleration a. What is the distance x travelled in a time t? Check the formula x = ½at² using dimensional analysis.",
+      "options": [
+        "The formula is dimensionally correct because both sides have dimension L.",
+        "The formula is incorrect because the right-hand side has dimension T.",
+        "The formula is incorrect because the left-hand side has dimension L².",
+        "Dimensional analysis cannot check this formula."
+      ],
+      "answer": 0,
+      "why": "القانون: نتحقق من تساوي أبعاد الطرفين [LHS] = [RHS].\nالتعويض:\n• [x] = L.\n• [½at²] = (L·T⁻²)(T²) = L (الثابت ½ عديم الأبعاد).\nالنتيجة: المعادلة صحيحة بعديًا لأن كلا الطرفين لهما البعد L.",
+      "topic": "Worked Example 1.2 · Dimensional Analysis",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 1 · Example 1.2",
+      "srcLabel": "الكتاب العام · Ch 1 · Example 1.2",
+      "loc": "PDF p. 10",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 1.3 · Analysis of a power law: The acceleration a of a particle moving at uniform speed v in a circular orbit of radius r is proportional to rⁿ and vᵐ. Determine n and m, and write the resulting relation.",
+      "options": [
+        "n = −1, m = 2; therefore a = k v²/r.",
+        "n = 1, m = 2; therefore a = k r v².",
+        "n = −2, m = 1; therefore a = k v/r².",
+        "n = 2, m = −1; therefore a = k r²/v."
+      ],
+      "answer": 0,
+      "why": "القانون: a = k·rⁿ·vᵐ.\nمقارنة الأبعاد: L·T⁻² = Lⁿ·(L·T⁻¹)ᵐ = Lⁿ⁺ᵐ·T⁻ᵐ.\n• من أسّ الزمن T: −m = −2 ⇒ m = 2.\n• من أسّ الطول L: n + m = 1 ⇒ n = −1.\nالنتيجة: a = k·v²/r.",
+      "topic": "Worked Example 1.3 · Dimensional Analysis",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 1 · Example 1.3",
+      "srcLabel": "الكتاب العام · Ch 1 · Example 1.3",
+      "loc": "PDF p. 12",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 1.4: The mass of a solid cube is 856 g, and each edge has a length of 5.35 cm. Determine the density ρ of the cube in basic SI units.",
+      "options": [
+        "5.59 × 10³ kg/m³",
+        "5.59 × 10² kg/m³",
+        "8.56 × 10³ kg/m³",
+        "1.53 × 10⁻⁴ kg/m³"
+      ],
+      "answer": 0,
+      "why": "القانون: ρ = m / V = m / L³ (بوحدات SI).\nالتحويل والتعويض:\n• m = 856 g = 0.856 kg.\n• L = 5.35 cm = 0.0535 m.\n• V = (0.0535)³ = 1.53 × 10⁻⁴ m³.\n• ρ = 0.856 / (1.53 × 10⁻⁴) = 5.59 × 10³ kg/m³.",
+      "topic": "Worked Example 1.4 · Conversion and Density",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 1 · Example 1.4",
+      "srcLabel": "الكتاب العام · Ch 1 · Example 1.4",
+      "loc": "PDF p. 13",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "HW-1 · Serway Version 6, Problem 5: What mass of a material with density ρ is required to make a hollow spherical shell having inner radius r₁ and outer radius r₂?",
+      "options": [
+        "m = (4πρ/3)(r₂³ − r₁³).",
+        "m = (4πρ/3)(r₂³ + r₁³).",
+        "m = ρπ(r₂² − r₁²).",
+        "m = ρ(r₂ − r₁)."
+      ],
+      "answer": 0,
+      "why": "القانون: حجم القشرة الكروية المجوفة V = (4/3)πr₂³ − (4/3)πr₁³، والكتلة m = ρV.\nالتعويض:\nm = ρ × (4π/3)(r₂³ − r₁³) = (4πρ/3)(r₂³ − r₁³).",
+      "topic": "HW-1 · Problem 5 · Hollow-Shell Mass",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-1 · Problem 5 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-1 · Problem 5 (Serway v6)",
+      "loc": "PDF p. 16 (Solution p. 17)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-1 · Serway Version 6, Problem 7: Calculate the mass of one atom of (a) helium, (b) iron, and (c) lead, in grams. Their atomic masses are 4.00 u, 55.9 u, and 207 u, respectively.",
+      "options": [
+        "He: 6.64×10⁻²⁴ g; Fe: 9.29×10⁻²³ g; Pb: 3.44×10⁻²² g.",
+        "He: 4.00×10²³ g; Fe: 55.9×10²³ g; Pb: 207×10²³ g.",
+        "He: 2.41×10⁻²² g; Fe: 3.37×10⁻²¹ g; Pb: 1.25×10⁻²⁰ g.",
+        "He: 6.64×10⁻²³ g; Fe: 9.29×10⁻²⁴ g; Pb: 3.44×10⁻²³ g."
+      ],
+      "answer": 0,
+      "why": "القانون: كتلة الذرة الواحدة m = M / N_A حيث N_A = 6.02 × 10²³ mol⁻¹.\nالتعويض:\n• He: 4.00 / (6.02 × 10²³) = 6.64 × 10⁻²⁴ g.\n• Fe: 55.9 / (6.02 × 10²³) = 9.29 × 10⁻²³ g.\n• Pb: 207 / (6.02 × 10²³) = 3.44 × 10⁻²² g.",
+      "topic": "HW-1 · Problem 7 · Atomic Mass",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-1 · Problem 7 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-1 · Problem 7 (Serway v6)",
+      "loc": "PDF p. 16 (Solution p. 18)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-1 · Serway Version 6, Problem 15: Which of these equations are dimensionally correct? (a) v_f = v_i + ax. (b) y = (2 m) cos(kx), where k = 2 m⁻¹.",
+      "options": [
+        "Only (a).",
+        "Only (b).",
+        "Both (a) and (b).",
+        "Neither (a) nor (b)."
+      ],
+      "answer": 1,
+      "why": "نختبر الأبعاد لكل معادلة:\n• (a) [v_f] = [v_i] = L·T⁻¹، بينما [ax] = (L·T⁻²)(L) = L²·T⁻² (غير متجانسة).\n• (b) [kx] = (m⁻¹)(m) = 1 (عديم الأبعاد داخل cos)، و[2 m] = L = [y] (صحيحة بعديًا).\nالنتيجة: Only (b).",
+      "topic": "HW-1 · Problem 15 · Dimensional Analysis",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-1 · Problem 15 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-1 · Problem 15 (Serway v6)",
+      "loc": "PDF p. 16",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-1 · Serway Version 6, Problem 17: Newton’s law of gravitation is F = GMm/r². If force has SI units kg·m/s², what are the SI units of G?",
+      "options": [
+        "m³/(kg·s²).",
+        "kg·m/s².",
+        "m²/(kg·s).",
+        "kg·s²/m³."
+      ],
+      "answer": 0,
+      "why": "القانون: من F = GMm/r² نستنتج G = F·r² / (M·m).\nوحدات SI:\n[G] = (kg·m/s²)(m²) / (kg·kg) = m³/(kg·s²).",
+      "topic": "HW-1 · Problem 17 · Gravitational Constant Units",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-1 · Problem 17 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-1 · Problem 17 (Serway v6)",
+      "loc": "PDF p. 16 (Solution p. 19)",
+      "figure": null,
+      "group": "hw"
+    }
+  ]
+}

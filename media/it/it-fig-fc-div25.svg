@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 510" width="480" height="510">
+  <rect width="480" height="510" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <g stroke="#1e293b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="95" y="12" width="100" height="28" rx="14" fill="#f8fafc"/>
+    <line x1="145" y1="40" x2="145" y2="56" marker-end="url(#arr)"/>
+    <polygon points="74,58 228,58 214,90 60,90" fill="#f8fafc"/>
+    <line x1="145" y1="90" x2="145" y2="108" marker-end="url(#arr)"/>
+    <polygon points="145,110 222,146 145,182 68,146" fill="#f8fafc"/>
+    <line x1="222" y1="146" x2="262" y2="146" marker-end="url(#arr)"/>
+    <polygon points="274,124 440,124 426,168 260,168" fill="#f8fafc"/>
+    <polyline points="433,146 462,146 462,462 147,462" marker-end="url(#arr)"/>
+    <line x1="145" y1="182" x2="145" y2="202" marker-end="url(#arr)"/>
+    <polygon points="145,204 222,240 145,276 68,240" fill="#f8fafc"/>
+    <line x1="222" y1="240" x2="262" y2="240" marker-end="url(#arr)"/>
+    <polygon points="274,218 440,218 426,262 260,262" fill="#f8fafc"/>
+    <line x1="433" y1="240" x2="462" y2="240"/>
+    <line x1="145" y1="276" x2="145" y2="296" marker-end="url(#arr)"/>
+    <polygon points="145,298 222,334 145,370 68,334" fill="#f8fafc"/>
+    <line x1="222" y1="334" x2="262" y2="334" marker-end="url(#arr)"/>
+    <polygon points="274,312 440,312 426,356 260,356" fill="#f8fafc"/>
+    <line x1="433" y1="334" x2="462" y2="334"/>
+    <line x1="145" y1="370" x2="145" y2="392" marker-end="url(#arr)"/>
+    <polygon points="44,394 260,394 244,442 28,442" fill="#f8fafc"/>
+    <line x1="145" y1="442" x2="145" y2="470" marker-end="url(#arr)"/>
+    <rect x="95" y="472" width="100" height="28" rx="14" fill="#f8fafc"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <text x="145" y="31">Start</text>
+    <text x="145" y="79">Enter a number: A</text>
+    <text x="145" y="142">Is A divisible</text><text x="145" y="158">by 2 and 5?</text>
+    <text x="350" y="142">Display "Number is</text><text x="350" y="158">divisible by 2 and 5"</text>
+    <text x="145" y="236">Is A divisible</text><text x="145" y="252">by 2?</text>
+    <text x="350" y="236">Display "Number is</text><text x="350" y="252">divisible by 2"</text>
+    <text x="145" y="330">Is A divisible</text><text x="145" y="346">by 5?</text>
+    <text x="350" y="330">Display "Number is</text><text x="350" y="346">divisible by 5"</text>
+    <text x="145" y="414">Display "Number is neither</text><text x="145" y="431">divisible by 2 nor divisible by 5"</text>
+    <text x="145" y="491">Stop</text>
+    <text x="242" y="139" font-size="11.5" fill="#15803d">Y</text>
+    <text x="158" y="195" font-size="11.5" fill="#b91c1c">N</text>
+    <text x="242" y="233" font-size="11.5" fill="#15803d">Y</text>
+    <text x="158" y="289" font-size="11.5" fill="#b91c1c">N</text>
+    <text x="242" y="327" font-size="11.5" fill="#15803d">Y</text>
+    <text x="158" y="384" font-size="11.5" fill="#b91c1c">N</text>
+  </g>
+</svg>

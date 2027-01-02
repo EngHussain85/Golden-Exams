@@ -1,0 +1,366 @@
+{
+  "title": "Midterm 2025–2026",
+  "minutes": 45,
+  "questions": [
+    {
+      "text": "Which is NOT a unit of length?",
+      "options": [
+        "yard",
+        "inch",
+        "foot",
+        "pound"
+      ],
+      "answer": 3,
+      "why": "الباوند (pound) وحدة وزن/كتلة وليس وحدة طول، بينما yard وinch وfoot جميعها وحدات طول.",
+      "topic": "Exam Question 1 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q1",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q1",
+      "loc": "الكتاب العام · Ch 1 · SI & British Units (PDF pp. 3–6)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An edge is 1.5 ft; 1 m=3.281 ft. Find cube volume.",
+      "options": [
+        "10.48 m³",
+        "0.0955 m³",
+        "0.1048 m³",
+        "9.6×10² m³"
+      ],
+      "answer": 1,
+      "why": "التحويل: طول الضلع L = 1.5 / 3.281 = 0.4572 m.\nالقانون: V = L³.\nالتعويض: V = (0.4572)³ = 0.0955 m³.",
+      "topic": "Exam Question 2 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q2",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q2",
+      "loc": "الكتاب العام · Ch 1 · Unit Conversion (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Find mass of one iron atom (55.9 g/mol; Nₐ=6.02×10²³/mol).",
+      "options": [
+        "4.5×10⁻²³ g",
+        "4.5×10²³ g",
+        "9.3×10²³ g",
+        "9.3×10⁻²³ g"
+      ],
+      "answer": 3,
+      "why": "القانون: كتلة الذرة الواحدة m = M / N_A.\nالتعويض: 55.9 / (6.02 × 10²³) = 9.29 × 10⁻²³ ≈ 9.3 × 10⁻²³ g.",
+      "topic": "Exam Question 3 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q3",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q3",
+      "loc": "الكتاب العام · Ch 1 · HW-1 Problem 7 (PDF p. 16 / Sol. p. 18)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "MLT⁻² is the dimension of:",
+      "options": [
+        "force",
+        "pressure",
+        "energy",
+        "power"
+      ],
+      "answer": 0,
+      "why": "القانون: F = m·a.\nالأبعاد: [F] = M · (L·T⁻²) = MLT⁻².",
+      "topic": "Exam Question 4 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q4",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q4",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–11)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which statement is correct?",
+      "options": [
+        "Force is a vector; mass is a scalar",
+        "Force is a vector; weight is a scalar",
+        "Mass is a vector; weight is a scalar",
+        "Mass is a vector; weight is a vector"
+      ],
+      "answer": 0,
+      "why": "القوة (Force) كمية متجهة لها مقدار واتجاه، بينما الكتلة (Mass) كمية قياسية لها مقدار فقط.",
+      "topic": "Exam Question 5 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q5",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q5",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.1 (Printed p. 19 / PDF p. 74)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "What is the magnitude of a unit vector?",
+      "options": [
+        "zero",
+        "one",
+        "depends on direction",
+        "none of these"
+      ],
+      "answer": 1,
+      "why": "يُعرَّف متجه الوحدة (Unit vector) بأنه متجه مقداره يساوي الواحد الصحيح (1).",
+      "topic": "Exam Question 6 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q6",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q6",
+      "loc": "الكتاب العام · Ch 3 · Unit Vectors (Printed pp. 13–15 / PDF pp. 68–70)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which is scalar?",
+      "options": [
+        "displacement",
+        "velocity",
+        "time interval",
+        "force"
+      ],
+      "answer": 2,
+      "why": "الفترة الزمنية (time interval) لها مقدار فقط دون اتجاه فهي كمية قياسية (Scalar).",
+      "topic": "Exam Question 7 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q7",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q7",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.1 (Printed p. 19 / PDF p. 74)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A=(5i−4j), B=(−2i+2j). Find |A+B|.",
+      "options": [
+        "√13",
+        "√5",
+        "13",
+        "5"
+      ],
+      "answer": 0,
+      "why": "نجمع المتجهين: A + B = (5 − 2)î + (−4 + 2)ĵ = 3î − 2ĵ.\nالقانون: |A + B| = √(3² + (−2)²) = √13.",
+      "topic": "Exam Question 8 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q8",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q8",
+      "loc": "الكتاب العام · Ch 3 · Vector Addition (Printed pp. 15–17 / PDF pp. 70–72)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For A and B above, find the direction of A+B relative to +x.",
+      "options": [
+        "146.3°",
+        "33.7°",
+        "326.3°",
+        "213.7°"
+      ],
+      "answer": 2,
+      "why": "بما أن A + B = 3î − 2ĵ يقع في الربع الرابع:\nθ = 360° + tan⁻¹(−2/3) = 360° − 33.7° = 326.3°.",
+      "topic": "Exam Question 9 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q9",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q9",
+      "loc": "الكتاب العام · Ch 3 · Vector Direction (Printed pp. 15–17 / PDF pp. 70–72)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Convert 36 km/h to m/s.",
+      "options": [
+        "1",
+        "3.6",
+        "10",
+        "36"
+      ],
+      "answer": 2,
+      "why": "التحويل: 36 km/h × (1000 m / 3600 s) = 36 / 3.6 = 10 m/s.",
+      "topic": "Exam Question 10 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q10",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q10",
+      "loc": "الكتاب العام · Ch 1 · Unit Conversion (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The SI second is based on radiation from which atom?",
+      "options": [
+        "platinum–iridium",
+        "hydrogen",
+        "aluminum",
+        "cesium-133"
+      ],
+      "answer": 3,
+      "why": "يُعرَّف الثانية في النظام الدولي (SI) اعتمادًا على تردد إشعاع ذرة السيزيوم-133 (cesium-133).",
+      "topic": "Exam Question 11 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q11",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q11",
+      "loc": "الكتاب العام · Ch 1 · Standards of Time (PDF p. 4)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For constant acceleration, which equation relates final and initial velocity to displacement?",
+      "options": [
+        "v_f=v_i+aΔx",
+        "v_f²=v_i²+2aΔx",
+        "v_f=v_i+½at²",
+        "all mentioned"
+      ],
+      "answer": 1,
+      "why": "المعادلة الحركية الخالية من الزمن لحركة بعجلة ثابتة هي: v_f² = v_i² + 2aΔx.",
+      "topic": "Exam Question 12 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q12",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q12",
+      "loc": "الكتاب العام · Ch 2 · Constant Acceleration Equations (Printed pp. 17–20 / PDF pp. 37–40)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A 10-unit vector makes 30° with +x. Find Ax and Ay.",
+      "options": [
+        "5, 8.66",
+        "8.66, 10",
+        "10, 5",
+        "8.66, 5"
+      ],
+      "answer": 3,
+      "why": "القوانين: A_x = A cos θ، A_y = A sin θ.\nالتعويض: A_x = 10 cos 30° = 8.66، A_y = 10 sin 30° = 5.",
+      "topic": "Exam Question 13 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q13",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q13",
+      "loc": "الكتاب العام · Ch 3 · Vector Components (Printed pp. 11–13 / PDF pp. 66–68)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A vector is multiplied by −2. The new vector has:",
+      "options": [
+        "same magnitude and direction",
+        "half magnitude and opposite direction",
+        "double magnitude and same direction",
+        "double magnitude and opposite direction"
+      ],
+      "answer": 3,
+      "why": "الضرب في العدد −2 يعكس الاتجاه بسبب الإشارة السالبة ويضاعف المقدار مرتين لأن |−2| = 2.",
+      "topic": "Exam Question 14 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q14",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q14",
+      "loc": "الكتاب العام · Ch 3 · Negative Vector (Printed pp. 6–7 / PDF pp. 61–62)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "On a position–time graph, average velocity is represented by:",
+      "options": [
+        "area under curve",
+        "slope of tangent at one point",
+        "slope of the line joining endpoints",
+        "instantaneous acceleration"
+      ],
+      "answer": 2,
+      "why": "السرعة المتوسطة v_avg = Δx/Δt تُمثَّل هندسيًا بميل القاطع (الخط المستقيم) الواصل بين نقطتي البداية والنهاية على منحنى (x–t).",
+      "topic": "Exam Question 15 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q15",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q15",
+      "loc": "الكتاب العام · Ch 2 · Average Velocity Graph (Printed pp. 4–6 / PDF pp. 24–26)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For x=21+22t−6t², find average velocity from 1 to 3 s.",
+      "options": [
+        "−4 m/s",
+        "−2 m/s",
+        "2 m/s",
+        "4 m/s"
+      ],
+      "answer": 1,
+      "why": "القانون: v_avg = [x(3) − x(1)] / (3 − 1).\nالتعويض: x(1) = 21 + 22 − 6 = 37 m، x(3) = 21 + 66 − 54 = 33 m ⇒ v_avg = (33 − 37)/2 = −2 m/s.",
+      "topic": "Exam Question 16 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q16",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q16",
+      "loc": "الكتاب العام · Ch 2 · Average Velocity (Printed pp. 4–5 / PDF pp. 24–25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "At 15 m/s with acceleration 2 m/s², how far in the next 4 s?",
+      "options": [
+        "30 m",
+        "60 m",
+        "76 m",
+        "92 m"
+      ],
+      "answer": 2,
+      "why": "القانون: Δx = v₀t + ½at².\nالتعويض: Δx = 15(4) + ½(2)(4²) = 60 + 16 = 76 m.",
+      "topic": "Exam Question 17 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q17",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q17",
+      "loc": "الكتاب العام · Ch 2 · Constant Acceleration Equations (Printed pp. 17–20 / PDF pp. 37–40)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A motorcycle speeds up from 10 to 30 m/s over 80 m. Find acceleration.",
+      "options": [
+        "2 m/s²",
+        "2.5 m/s²",
+        "5 m/s²",
+        "10 m/s²"
+      ],
+      "answer": 2,
+      "why": "القانون: v_f² = v_i² + 2aΔx ⇒ a = (v_f² − v_i²) / (2Δx).\nالتعويض: a = (30² − 10²) / (2 × 80) = 800 / 160 = 5 m/s².",
+      "topic": "Exam Question 18 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q18",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q18",
+      "loc": "الكتاب العام · Ch 2 · Constant Acceleration Equations (Printed pp. 17–20 / PDF pp. 37–40)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A dropped ball reaches 29.4 m/s after how long?",
+      "options": [
+        "3 s",
+        "4.2 s",
+        "13 s",
+        "15.2 s"
+      ],
+      "answer": 0,
+      "why": "القانون: v = gt ⇒ t = v / g.\nالتعويض: t = 29.4 / 9.8 = 3 s.",
+      "topic": "Exam Question 19 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q19",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q19",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A projectile is launched vertically at 19.6 m/s. Find maximum height.",
+      "options": [
+        "9.8 m",
+        "15 m",
+        "19.6 m",
+        "39.2 m"
+      ],
+      "answer": 2,
+      "why": "القانون: h_max = v₀² / (2g).\nالتعويض: h_max = (19.6)² / (2 × 9.8) = 19.6 m.",
+      "topic": "Exam Question 20 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2025–2026 · Q20",
+      "srcLabel": "Mid 1st Term 2025–2026 · Q20",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    }
+  ]
+}

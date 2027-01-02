@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 225" width="440" height="225">
+  <rect width="440" height="225" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <rect x="45" y="110" width="240" height="16" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+    <circle cx="293" cy="107" r="14" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <rect x="125" y="70" width="60" height="40" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="155" y="95" text-anchor="middle" class="lbl">m₁</text>
+    <line x1="185" y1="93" x2="293" y2="93" stroke="#1d4ed8" stroke-width="2.2"/>
+    <text x="235" y="85" class="lbl" fill="#1d4ed8">T</text>
+    <line x1="307" y1="107" x2="307" y2="152" stroke="#1d4ed8" stroke-width="2.2"/>
+    <rect x="285" y="152" width="44" height="40" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+    <text x="307" y="177" text-anchor="middle" class="lbl">m₂</text>
+    <text x="165" y="146" text-anchor="middle" class="sub">Frictionless horizontal table</text>
+    <text x="220" y="213" text-anchor="middle" class="ttl">Final 2026–2027 · Q2.10 Two-Block System</text>
+  
+</svg>

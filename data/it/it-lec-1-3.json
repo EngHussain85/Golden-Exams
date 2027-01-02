@@ -1,0 +1,1400 @@
+{
+  "title": "Lecture 1, 2 & 3 · Hardware, Software & Logic Gates",
+  "minutes": 85,
+  "questions": [
+    {
+      "text": "An electronic tool that allows information to be input, processed, and output.",
+      "options": [
+        "Computer",
+        "Operating system",
+        "Motherboard",
+        "CPU"
+      ],
+      "answer": 0,
+      "why": "الكمبيوتر (Computer) هو جهاز إلكتروني يعمل تحت تحكم تعليمات مخزنة في ذاكرته، ويستطيع استقبال البيانات (Input)، ومعالجتها (Process)، وإنتاج المعلومات (Output)، وتخزينها للاستخدام المستقبلي.",
+      "topic": "Computer Definition",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q1",
+      "srcLabel": "أسئلة على الجزء النظري · Q1",
+      "loc": "Lecture 1&2&3 · p. 12–13",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Devices like keyboard and mouse that are used to input data and instructions to the computer are called ________.",
+      "options": [
+        "Output Devices",
+        "System Unit",
+        "Input Devices",
+        "Storage Devices"
+      ],
+      "answer": 2,
+      "why": "وحدات الإدخال (Input Devices) مثل لوحة المفاتيح (Keyboard) والماوس (Mouse) هي أي مكون مادي يسمح للمستخدم بإدخال البيانات والتعليمات إلى الكمبيوتر.",
+      "topic": "Input Devices",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q2",
+      "srcLabel": "أسئلة على الجزء النظري · Q2",
+      "loc": "Lecture 1&2&3 · p. 14",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "All input data, instructions and data interim to the processes are stored in the ________.",
+      "options": [
+        "Monitor",
+        "Output Unit",
+        "Printer",
+        "Memory"
+      ],
+      "answer": 3,
+      "why": "الذاكرة (Memory) هي المكون الذي يخزن التعليمات المنتظرة للتنفيذ، والبيانات التي تحتاجها تلك التعليمات، والنتائج الوسيطة أثناء معالجة البيانات.",
+      "topic": "Memory",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q3",
+      "srcLabel": "أسئلة على الجزء النظري · Q3",
+      "loc": "Lecture 1&2&3 · p. 18, 26",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ computers are personal computers (PCs) designed for use by an individual at a fixed location.",
+      "options": [
+        "Laptop",
+        "Desktop",
+        "Supercomputer",
+        "Mainframe"
+      ],
+      "answer": 1,
+      "why": "الحواسيب المكتبية (Desktop computers) هي حواسيب شخصية (PCs) مصممة بحيث توضع وحدة النظام والشاشة وباقي الأجهزة بالكامل على أو تحت مكتب في موقع ثابت.",
+      "topic": "Categories of Computers",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q4",
+      "srcLabel": "أسئلة على الجزء النظري · Q4",
+      "loc": "Lecture 1&2&3 · p. 113, 115",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ are also called notebook computers or simply notebooks.",
+      "options": [
+        "Mainframes",
+        "Desktops",
+        "Laptops",
+        "Midrange servers"
+      ],
+      "answer": 2,
+      "why": "أجهزة اللابتوب (Laptops) تُعرف أيضًا بالحواسيب الدفترية (Notebook computers)، وهي حواسيب شخصية محمولة صغيرة الحجم وخفيفة الوزن.",
+      "topic": "Categories of Computers",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q5",
+      "srcLabel": "أسئلة على الجزء النظري · Q5",
+      "loc": "Lecture 1&2&3 · p. 116",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ are computers with high processing speeds that provide one or more services to other systems on the network.",
+      "options": [
+        "Servers",
+        "PDAs",
+        "Tablet PCs",
+        "Desktops"
+      ],
+      "answer": 0,
+      "why": "الخوادم (Servers) هي حواسيب ذات سرعة معالجة عالية تتحكم في الوصول إلى الموارد وتقدم خدمات متنوعة للحواسيب والأجهزة الأخرى المتصلة بالشبكة.",
+      "topic": "Servers & Networks",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q6",
+      "srcLabel": "أسئلة على الجزء النظري · Q6",
+      "loc": "Lecture 1&2&3 · p. 119, 127",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Mainframes are computers used by organizations like banks, airlines and railways to handle millions and trillions of online transactions per second.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الحواسيب الكبيرة (Mainframes) هي حواسيب ضخمة وقوية ومكلفة تستخدمها المؤسسات الكبرى كالبنوك وشركات الطيران لمعالجة ملايين المعاملات وتخزين كميات هائلة من البيانات.",
+      "topic": "Categories of Computers",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q7",
+      "srcLabel": "أسئلة على الجزء النظري · Q7",
+      "loc": "Lecture 1&2&3 · p. 119",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Minicomputers are the fastest computers on Earth.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: أسرع الحواسيب على وجه الأرض هي الحواسيب الفائقة (Supercomputers) وليس الـ Minicomputers.",
+      "topic": "Categories of Computers",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q8",
+      "srcLabel": "أسئلة على الجزء النظري · Q8",
+      "loc": "Lecture 1&2&3 · p. 119",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Software required to run the hardware parts of the computer and other application software are called Operating system software.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: نظام التشغيل (Operating System) هو مجموعة من البرامج التي تنسق جميع الأنشطة بين مكونات العتاد (Hardware) وتتيح للمستخدمين تشغيل البرامج التطبيقية (Application Software).",
+      "topic": "System Software",
+      "difficulty": "Easy",
+      "pages": "أسئلة على الجزء النظري · Q9",
+      "srcLabel": "أسئلة على الجزء النظري · Q9",
+      "loc": "Lecture 1&2&3 · p. 55",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which of the following is an operating system?",
+      "options": [
+        "Google Chrome",
+        "Linux",
+        "Microsoft PowerPoint",
+        "Mozilla Firefox"
+      ],
+      "answer": 1,
+      "why": "نظام Linux هو نظام تشغيل (Operating System)، بينما Mozilla Firefox و Google Chrome هما متصفحا ويب (تطبيقات) و Microsoft PowerPoint هو برنامج عروض تقديمية (تطبيق).",
+      "topic": "Operating Systems",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q1",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q1",
+      "loc": "Lecture 1&2&3 · p. 70, 114",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which of the following is NOT an input device?",
+      "options": [
+        "Scanner",
+        "Keyboard",
+        "Mouse",
+        "Printer"
+      ],
+      "answer": 3,
+      "why": "الطابعة (Printer) هي وحدة إخراج (Output Device) وليست وحدة إدخال، بينما الماوس (Mouse) ولوحة المفاتيح (Keyboard) والماسح الضوئي (Scanner) كلها وحدات إدخال (Input Devices).",
+      "topic": "Input Devices",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q2",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q2",
+      "loc": "Lecture 1&2&3 · p. 14",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "It is considered as the brain of the computer.",
+      "options": [
+        "CPU",
+        "Motherboard",
+        "RAM",
+        "Hard Disk"
+      ],
+      "answer": 0,
+      "why": "وحدة المعالجة المركزية (CPU / Processor) تُعتبر عقل الكمبيوتر لأنها تفسر وتنفذ التعليمات الأساسية التي تشغل الحاسب.",
+      "topic": "CPU",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q3",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q3",
+      "loc": "Lecture 1&2&3 · p. 19",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ is a tool used by programmers to write programs.",
+      "options": [
+        "Web browser",
+        "Spreadsheet",
+        "Programming language",
+        "Word processor"
+      ],
+      "answer": 2,
+      "why": "لغة البرمجة (Programming language) هي الأداة التي يستخدمها المبرمجون لكتابة التعليمات البرمجية وإنشاء البرامج.",
+      "topic": "Programming Languages",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q4",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q4",
+      "loc": "Lecture 1&2&3 · p. 67",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "What can programming languages do?",
+      "options": [
+        "Only display images on screen",
+        "Replace computer hardware",
+        "Only format text documents",
+        "Create, debug and run a program"
+      ],
+      "answer": 3,
+      "why": "تُستخدم لغات البرمجة لإنشاء البرامج (Create)، وتصحيح أخطائها (Debug)، وتشغيلها (Run) لتنفيذ المهام المطلوبة.",
+      "topic": "Programming Languages",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q5",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q5",
+      "loc": "Lecture 1&2&3 · p. 67, 162",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ is the term used in programming for the proper construction of codes like that of a grammar in a sentence.",
+      "options": [
+        "Firmware",
+        "Syntax",
+        "Storage",
+        "Hardware"
+      ],
+      "answer": 1,
+      "why": "الـ Syntax هو قواعد الصياغة الصحيحة لكتابة الكود في لغة البرمجة، تمامًا مثل قواعد النحو في الجمل اللغوية.",
+      "topic": "Programming Languages",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q6",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q6",
+      "loc": "Lecture 1&2&3 · p. 66–67",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which of the following is NOT an output device?",
+      "options": [
+        "Speaker",
+        "Printer",
+        "Keyboard",
+        "Monitor"
+      ],
+      "answer": 2,
+      "why": "لوحة المفاتيح (Keyboard) هي وحدة إدخال (Input Device) وليست وحدة إخراج، بينما الشاشة (Monitor) والطابعة (Printer) والسماعات (Speaker) كلها وحدات إخراج (Output Devices).",
+      "topic": "Output Devices",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q7",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q7",
+      "loc": "Lecture 1&2&3 · p. 15",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Linux is an open-source application software.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: Linux هو نظام تشغيل مفتوح المصدر (Open-source Operating System / System Software) وليس برنامجًا تطبيقيًا (Application Software).",
+      "topic": "Operating Systems",
+      "difficulty": "Easy",
+      "pages": "أسئلة (2) على الجزء النظري · Q8",
+      "srcLabel": "أسئلة (2) على الجزء النظري · Q8",
+      "loc": "Lecture 1&2&3 · p. 70",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ is the component of the processor that directs and coordinates most of the operations in the computer.",
+      "options": [
+        "Control unit",
+        "Register",
+        "System clock",
+        "Arithmetic logic unit"
+      ],
+      "answer": 0,
+      "why": "وحدة التحكم (Control Unit - CU) هي المكون داخل المعالج الذي يوجه وينسق معظم العمليات داخل الكمبيوتر، ويفسر كل تعليمة ثم يبدأ الإجراء المناسب لتنفيذها.",
+      "topic": "Processor Architecture",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q13",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q13",
+      "loc": "Lecture 1&2&3 · p. 44",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Instruction fetch cycle (Machine Cycle) is ________.",
+      "options": [
+        "Fetch -> execute -> decode -> store",
+        "Decode -> fetch -> store -> execute",
+        "Store -> execute -> decode -> fetch",
+        "Fetch -> decode -> execute -> store"
+      ],
+      "answer": 3,
+      "why": "دورة الآلة (Machine Cycle) للمعالج تتكون من أربع خطوات بالترتيب: جلب التعليمة (Fetch)، فك تشفيرها (Decode)، تنفيذها (Execute)، ثم تخزين النتيجة (Store).",
+      "topic": "Machine Cycle",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q14",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q14",
+      "loc": "Lecture 1&2&3 · p. 45",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ records (writes) and/or retrieves (reads) items to and from storage media.",
+      "options": [
+        "Input device",
+        "Storage device",
+        "Control unit",
+        "System clock"
+      ],
+      "answer": 1,
+      "why": "جهاز التخزين (Storage device) هو المكون المادي الذي يقوم بالكتابة (التسجيل) على وسائط التخزين (Storage media) والقراءة (الاسترجاع) منها.",
+      "topic": "Storage Devices",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q19",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q19",
+      "loc": "Lecture 1&2&3 · p. 28",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ interprets and carries out basic instructions that operate a computer.",
+      "options": [
+        "Processor",
+        "Hard disk",
+        "Power supply",
+        "RAM"
+      ],
+      "answer": 0,
+      "why": "المعالج (Processor / CPU) هو المكون الإلكتروني الذي يفسر وينفذ التعليمات الأساسية التي تشغل الحاسب.",
+      "topic": "Processor",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q21",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q21",
+      "loc": "Lecture 1&2&3 · p. 44",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which of these is NOT a program?",
+      "options": [
+        "Note application",
+        "RAM",
+        "Google Chrome",
+        "Microsoft Word"
+      ],
+      "answer": 1,
+      "why": "ذاكرة الوصول العشوائي (RAM) هي مكون مادي (Hardware)، بينما Microsoft Word و Google Chrome و Note application كلها برمجيات/برامج (Software).",
+      "topic": "Hardware vs Software",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q22",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q22",
+      "loc": "Lecture 1&2&3 · p. 11, 27",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "ASCII is an acronym of American Standard Code for Internet Interchange.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: الاختصار الصحيح لـ ASCII هو American Standard Code for Information Interchange (وليس Internet Interchange). (ملحوظة: في ملف الفورم الأصلي اختار الطالب True ولم يكن السؤال مصححًا، وهذه هي الإجابة الصحيحة وفق ص 87 في المنهج).",
+      "topic": "Data Representation",
+      "difficulty": "Medium",
+      "pages": "ميد د. إسلام تاج الدين · Q23",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q23",
+      "loc": "Lecture 1&2&3 · p. 87",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ are high-speed storage locations, inside the processor, that temporarily hold data and instructions.",
+      "options": [
+        "Adapter cards",
+        "Hard disks",
+        "Optical discs",
+        "Registers"
+      ],
+      "answer": 3,
+      "why": "السجلات (Registers) هي مواقع تخزين صغيرة وعالية السرعة جدًا موجودة داخل المعالج نفسه، وتحتفظ مؤقتًا بالبيانات والتعليمات أثناء التنفيذ.",
+      "topic": "Registers",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q24",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q24",
+      "loc": "Lecture 1&2&3 · p. 47",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ are programs designed to make users more productive and/or assist them with personal tasks.",
+      "options": [
+        "Firmware",
+        "Device drivers",
+        "Application software",
+        "Operating systems"
+      ],
+      "answer": 2,
+      "why": "البرامج التطبيقية (Application software) تتكون من برامج مصممة لزيادة إنتاجية المستخدمين ومساعدتهم في مهامهم الشخصية مثل معالجات النصوص وجداول البيانات.",
+      "topic": "Application Software",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q27",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q27",
+      "loc": "Lecture 1&2&3 · p. 56",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "An Operating system goal is to ________ user programs.",
+      "options": [
+        "Mask",
+        "Execute",
+        "Alter",
+        "None of the previous terms"
+      ],
+      "answer": 1,
+      "why": "من الأهداف الرئيسية لنظام التشغيل (Operating System) تنفيذ برامج المستخدمين (Execute user programs) وتسهيل حل مشكلاتهم وتشغيل الأجهزة بكفاءة.",
+      "topic": "Operating Systems",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q1",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q1",
+      "loc": "Lecture 1&2&3 · p. 55, 74",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Open-Source OS code is ________.",
+      "options": [
+        "Closed-source",
+        "Standard",
+        "Available",
+        "Digital-analog"
+      ],
+      "answer": 2,
+      "why": "في البرمجيات وأنظمة التشغيل مفتوحة المصدر (Open-Source)، يكون الكود المصدري متاحًا (Available) للجميع للاستخدام والتعديل وإعادة التوزيع.",
+      "topic": "Open-Source Software",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q6",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q6",
+      "loc": "Lecture 1&2&3 · p. 70–71",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "One byte is a group of ________ bits.",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "4"
+      ],
+      "answer": 0,
+      "why": "البايت الواحد (1 Byte) يتكون من مجموعة مكونة من 8 بتات (8 bits) تُجمّع معًا كوحدة واحدة لتمثيل حرف أو رمز.",
+      "topic": "Data Representation",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q20",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q20",
+      "loc": "Lecture 1&2&3 · p. 86",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "The ________ is connecting the main PC components.",
+      "options": [
+        "HDD",
+        "RAM",
+        "CPU",
+        "Common bus"
+      ],
+      "answer": 3,
+      "why": "الناقل (Bus / Common bus) هو القناة الكهربائية التي تربط المكونات الرئيسية داخل الكمبيوتر وتسمح بتبادل البيانات (البتات) بينها.",
+      "topic": "Buses",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q23",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q23",
+      "loc": "Lecture 1&2&3 · p. 110",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "The Operating System (OS) is a limited word processing application.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: نظام التشغيل (OS) هو برنامج نظام (System Software) يدير العتاد ويشغل التطبيقات، وليس برنامج معالجة نصوص (Word processing هو Application Software).",
+      "topic": "Operating Systems",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q36",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q36",
+      "loc": "Lecture 1&2&3 · p. 55–56",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "In Open-Source OS, you are free to use, modify, and distribute the OS code.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: البرمجيات مفتوحة المصدر (Open-Source) تمنح المستخدم حرية استخدام الكود المصدري وتعديله وإعادة توزيعه.",
+      "topic": "Open-Source Software",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q46",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q46",
+      "loc": "Lecture 1&2&3 · p. 70–71",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Windows OSs are free and open-source operating systems.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: أنظمة تشغيل Windows هي برمجيات تجارية مغلقة المصدر (Proprietary / Closed-source) وليست مجانية أو مفتوحة المصدر مثل Linux.",
+      "topic": "Open-Source Software",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q47",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q47",
+      "loc": "Lecture 1&2&3 · p. 69–71",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "To execute a program, all (or part) of the instructions must be in memory.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: لكي يقوم المعالج بتنفيذ أي برنامج، يجب تحميل تعليمات البرنامج (كلها أو الجزء الجاري تنفيذه منها) في الذاكرة الرئيسية (RAM).",
+      "topic": "Memory & Execution",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q50",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q50",
+      "loc": "Lecture 1&2&3 · p. 26, 76–77",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "The ________ is the main circuit board of the system unit that holds processor chips, memory chips, and adapter cards.",
+      "options": [
+        "Motherboard",
+        "Power supply",
+        "Hard disk",
+        "Drive bay"
+      ],
+      "answer": 0,
+      "why": "اللوحة الأم (Motherboard) هي لوحة الدوائر الرئيسية داخل وحدة النظام (System Unit) وتُركَّب عليها شرائح المعالج والذاكرة وبطاقات التوسعة.",
+      "topic": "System Unit & Motherboard",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 24",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which Western Digital (WD) hard drive color is specifically designed for 24/7 video surveillance systems?",
+      "options": [
+        "WD Blue",
+        "WD Green",
+        "WD Black",
+        "WD Purple"
+      ],
+      "answer": 3,
+      "why": "قرص WD Purple مصمم خصيصًا لأنظمة المراقبة المستمرة (Surveillance 24/7)، بينما Blue للاستخدام اليومي، و Black للأداء العالي/الألعاب، و Red لأنظمة التخزين الشبكي NAS.",
+      "topic": "Storage Devices (WD Colors)",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 34",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Flash memory (used in SSDs and USB drives) is ________ memory that can be erased electronically and rewritten.",
+      "options": [
+        "Volatile",
+        "Nonvolatile",
+        "Magnetic",
+        "Optical"
+      ],
+      "answer": 1,
+      "why": "ذاكرة الفلاش (Flash memory) هي ذاكرة غير متطايرة (Nonvolatile) تحتفظ بالبيانات عند انقطاع الكهرباء ويمكن مسحها وإعادة الكتابة عليها إلكترونيًا.",
+      "topic": "Storage Devices",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 37, 99",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which component of the processor performs arithmetic, comparison, and logical operations?",
+      "options": [
+        "System Clock",
+        "Control Unit (CU)",
+        "Arithmetic Logic Unit (ALU)",
+        "ROM"
+      ],
+      "answer": 2,
+      "why": "وحدة الحساب والمنطق (ALU) داخل المعالج هي المسؤولة عن تنفيذ العمليات الحسابية وعمليات المقارنة والعمليات المنطقية.",
+      "topic": "Processor Architecture",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 44",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ allows the CPU to begin fetching a second instruction before it completes the machine cycle for the first instruction.",
+      "options": [
+        "Clocking",
+        "Swapping",
+        "Hot plugging",
+        "Pipelining"
+      ],
+      "answer": 3,
+      "why": "تقنية الـ Pipelining تسمح للمعالج ببدء جلب التعليمة التالية قبل انتهاء دورة الآلة للتعليمة الأولى، مما يرفع كفاءة وسرعة المعالجة.",
+      "topic": "Processor Architecture",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 46",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "The ________ controls the timing of all computer operations by generating regular electronic pulses (ticks).",
+      "options": [
+        "Cache",
+        "System Clock",
+        "Control Unit",
+        "Expansion Bus"
+      ],
+      "answer": 1,
+      "why": "ساعة النظام (System Clock) هي شريحة كوارتز صغيرة تولد نبضات إلكترونية منتظمة لضبط توقيت جميع عمليات الحاسب وتُقاس سرعتها بالجيجاهرتز (GHz).",
+      "topic": "System Clock",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 48",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ uses multiple processors simultaneously to execute a single program or task faster.",
+      "options": [
+        "Parallel processing",
+        "Pipelining",
+        "Serial transmission",
+        "Interpretation"
+      ],
+      "answer": 0,
+      "why": "المعالجة المتوازية (Parallel processing) تستخدم عدة معالجات في وقت واحد لتقسيم وتنفيذ مهمة أو برنامج واحد بشكل أسرع.",
+      "topic": "Parallel Processing",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 51",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "In a ________ programming language, the entire program is translated once into machine code before execution and can then run many times without re-translating.",
+      "options": [
+        "Interpreted",
+        "Markup",
+        "Compiled",
+        "Natural"
+      ],
+      "answer": 2,
+      "why": "في اللغات المترجمة (Compiled) يقوم الـ Compiler بترجمة الكود بالكامل مرة واحدة إلى لغة الآلة قبل التشغيل، بخلاف اللغات المفسرة (Interpreted) التي تُترجم سطرًا بسطر.",
+      "topic": "Compiled vs Interpreted",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 68",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which type of RAM must be re-energized (refreshed) constantly or it loses its contents, unlike SRAM?",
+      "options": [
+        "ROM",
+        "DRAM (Dynamic RAM)",
+        "Flash memory",
+        "MRAM (Magnetoresistive RAM)"
+      ],
+      "answer": 1,
+      "why": "ذاكرة DRAM (Dynamic RAM) تحتاج إلى إعادة تنشيط كهربائي باستمرار وإلا فقدت محتوياتها، بينما SRAM أسرع ولا تحتاج للتنشيط بنفس التكرار، و MRAM تستخدم الشحنات المغناطيسية وتحتفظ بالبيانات بعد فصل الطاقة.",
+      "topic": "Memory Types",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 93–96",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ memory speeds up processing time by storing frequently used instructions and data, while ________ holds permanent startup firmware that is not lost when power is turned off.",
+      "options": [
+        "RAM / Cache",
+        "ROM / RAM",
+        "Hard disk / Register",
+        "Cache / ROM"
+      ],
+      "answer": 3,
+      "why": "ذاكرة الكاش (Cache — بمستوياتها L1/L2/L3) تسرّع المعالجة بحفظ البيانات الأكثر استخدامًا، أما ذاكرة القراءة فقط (ROM) فهي غير متطايرة وتحتفظ بالـ Firmware الدائم عند إيقاف الجهاز.",
+      "topic": "Cache & ROM",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 98–99",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ means the computer automatically configures adapter cards and peripherals when installed, while ________ allows inserting or removing a device while the computer is running.",
+      "options": [
+        "Plug and Play / Hot plugging",
+        "Access time / Word size",
+        "Hot plugging / Pipelining",
+        "Pipelining / Parallel processing"
+      ],
+      "answer": 0,
+      "why": "ميزة Plug and Play تتيح للكمبيوتر التعرف التلقائي على البطاقات والأجهزة الطرفية وتهيئتها عند التركيب، أما Hot plugging فتسمح بتوصيل أو فصل الجهاز أثناء تشغيل الكمبيوتر دون إغلاقه.",
+      "topic": "Adapter Cards & Expansion",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 103–104",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which port transfers only one bit at a time, whereas a ________ port transfers more than one bit at a time?",
+      "options": [
+        "USB port / MIDI port",
+        "Parallel port / Serial port",
+        "Serial port / Parallel port",
+        "Bluetooth / IrDA"
+      ],
+      "answer": 2,
+      "why": "المنفذ التسلسلي (Serial port) ينقل بتًا واحدًا في المرة الواحدة، بينما المنفذ المتوازي (Parallel port) ينقل أكثر من بت واحد في نفس الوقت. (ومن المنافذ الأخرى: USB يوصل حتى 127 جهازًا، و Bluetooth بموجات الراديو، و IrDA بالأشعة تحت الحمراء، و MIDI للآلات الموسيقية).",
+      "topic": "Ports & Connectors",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 107–109",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "What are the FIVE elements that work together in an Information System to generate useful information?",
+      "options": [
+        "CPU, RAM, ROM, cache, and registers",
+        "LAN, WAN, Internet, Web, and Browser",
+        "Input, output, storage, bus, and clock",
+        "Hardware, software, data, people, and procedures"
+      ],
+      "answer": 3,
+      "why": "عناصر نظام المعلومات الخمسة (Information System Elements) هي: العتاد (Hardware)، البرمجيات (Software)، البيانات (Data)، الأفراد (People)، والإجراءات (Procedures).",
+      "topic": "Information System Elements",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 122",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Which coding scheme is capable of representing almost all of the world's current written languages?",
+      "options": [
+        "7-bit ASCII",
+        "Unicode",
+        "Binary 4-bit",
+        "EBCDIC"
+      ],
+      "answer": 1,
+      "why": "نظام الترميز Unicode هو نظام ترميز دولي واسع النطاق قادر على تمثيل جميع لغات العالم المكتوبة تقريبًا (بما فيها العربية)، بخلاف ASCII و EBCDIC المحدودين.",
+      "topic": "Coding Systems",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 87",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ is the amount of time it takes the processor to read data, instructions, and information from memory (typically measured in nanoseconds).",
+      "options": [
+        "Access time",
+        "Bus width",
+        "Clock speed",
+        "Word size"
+      ],
+      "answer": 0,
+      "why": "زمن الوصول (Access time) هو الوقت الذي يستغرقه المعالج لقراءة البيانات أو التعليمات من الذاكرة، ويُقاس عادةً بالنانو ثانية (Nanoseconds)؛ وكلما قل زمن الوصول كانت الذاكرة أسرع.",
+      "topic": "Memory Performance",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 100",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "________ is the number of bits the processor can interpret and execute at a given time (for example, 32-bit or 64-bit).",
+      "options": [
+        "Access time",
+        "Clock rate",
+        "Word size",
+        "Cache size"
+      ],
+      "answer": 2,
+      "why": "حجم الكلمة (Word size) هو عدد البتات التي يستطيع المعالج تفسيرها وتنفيذها في المرة الواحدة (مثل معالجات 32-bit أو 64-bit).",
+      "topic": "Buses & Word Size",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 1–3)",
+      "loc": "Lecture 1&2&3 · p. 110",
+      "figure": null,
+      "group": "hw_sw"
+    },
+    {
+      "text": "Generally, how many possible input combinations exist for a gate with n inputs?",
+      "options": [
+        "n + 2",
+        "2^n",
+        "2 * n",
+        "n^2"
+      ],
+      "answer": 1,
+      "why": "كل مدخل ثنائي له حالتان (0 أو 1)، لذا لبوابة لها n مدخلات يوجد 2^n احتمالات مختلفة للمدخلات في جدول الحقيقة.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q12",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q12",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "Which of the following determines the output of a combinational circuit?",
+      "options": [
+        "Its previous output state only",
+        "Its storage capacity",
+        "Its input values only",
+        "Both input values and clock frequency"
+      ],
+      "answer": 2,
+      "why": "الدائرة التوافقية (Combinational Circuit) يعتمد خرجها في أي لحظة على قيم مدخلاتها الحالية فقط دون الاعتماد على حالات سابقة.",
+      "topic": "Combinational Circuits",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q13",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q13",
+      "loc": "Lecture 1&2&3 · p. 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "For the following circuit and truth-table — For the first row (a = 0, b = 0, c = 0):",
+      "options": [
+        "x = 0 & y = 0",
+        "x = 1 & y = 0",
+        "x = 1 & y = 1",
+        "x = 0 & y = 1"
+      ],
+      "answer": 0,
+      "why": "عند a=0, b=0, c=0: أولًا b' = NOT(0) = 1. خرج بوابة NOR(a, b') = NOR(0, 1) = 0. وخرج بوابة AND هو y = b' · c = 1 · 0 = 0. أخيرًا خرج بوابة OR هو x = NOR + y = 0 + 0 = 0. إذن x=0 و y=0.",
+      "topic": "Circuit Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q17",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q17",
+      "loc": "Lecture 1&2&3 · p. 134–141",
+      "figure": "it_circuit_abc",
+      "group": "logic"
+    },
+    {
+      "text": "For the following circuit and truth-table — For the second row (a = 1, b = 0, c = 1):",
+      "options": [
+        "x = 0 & y = 0",
+        "x = 0 & y = 1",
+        "x = 1 & y = 0",
+        "x = 1 & y = 1"
+      ],
+      "answer": 3,
+      "why": "عند a=1, b=0, c=1: أولًا b' = NOT(0) = 1. خرج NOR(1, 1) = 0. وخرج AND هو y = b' · c = 1 · 1 = 1. وأخيرًا خرج OR هو x = 0 + 1 = 1. إذن x=1 و y=1.",
+      "topic": "Circuit Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q18",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q18",
+      "loc": "Lecture 1&2&3 · p. 134–141",
+      "figure": "it_circuit_abc",
+      "group": "logic"
+    },
+    {
+      "text": "Which of the following logic expressions represents the logic diagram shown?",
+      "options": [
+        "X = (AB)' + AB",
+        "X = AB + AB",
+        "X = A'B' + AB",
+        "X = AB' + A'B"
+      ],
+      "answer": 2,
+      "why": "بوابة AND العلوية تستقبل A' و B' فتعطي A'B'، وبوابة AND السفلية تستقبل A و B مباشرة فتعطي AB، وتجمعهما بوابة OR في النهاية ليكون الناتج X = A'B' + AB (وهي دالة XNOR).",
+      "topic": "Logic Diagrams",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q24",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q24",
+      "loc": "Lecture 1&2&3 · p. 140–142",
+      "figure": "it_circuit_xnor",
+      "group": "logic"
+    },
+    {
+      "text": "According to Boolean law: A + 1 = ?",
+      "options": [
+        "1",
+        "0",
+        "A'",
+        "A"
+      ],
+      "answer": 0,
+      "why": "بحسب قانون الهيمنة (Annulment / Dominance Law) في الجبر البوليني: أي متغير OR مع 1 يعطي دائمًا 1 (A + 1 = 1).",
+      "topic": "Boolean Laws",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q26",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q26",
+      "loc": "Lecture 1&2&3 · p. 133, 146",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "According to Boolean laws: A(A + B) = ?",
+      "options": [
+        "B",
+        "A",
+        "AB",
+        "A + B"
+      ],
+      "answer": 1,
+      "why": "بحسب قانون الامتصاص (Absorption Law): A(A + B) = A·A + A·B = A + AB = A(1 + B) = A · 1 = A.",
+      "topic": "Boolean Laws",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q27",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q27",
+      "loc": "Lecture 1&2&3 · p. 139, 146",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "DeMorgan's theorem states that ________.",
+      "options": [
+        "(AB)' = A'B'",
+        "(A + B)' = AB",
+        "(A + B)' = A' + B'",
+        "(AB)' = A' + B'"
+      ],
+      "answer": 3,
+      "why": "تنص نظرية دي مورجان (DeMorgan's Theorem) على أن نفي حاصل الضرب يساوي مجموع النفيين: (AB)' = A' + B'، وكذلك (A + B)' = A'B'.",
+      "topic": "DeMorgan's Theorem",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q28",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q28",
+      "loc": "Lecture 1&2&3 · p. 139",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "(A + B)(A' · B') = ?",
+      "options": [
+        "1",
+        "AB",
+        "0",
+        "A'B'"
+      ],
+      "answer": 2,
+      "why": "بتطبيق دي مورجان نجد أن A' · B' = (A + B)'. إذن التعبير هو (A + B) · (A + B)'، وحاصل ضرب أي تعبير في نفيه يساوي دائمًا 0 (قانون المكمل X · X' = 0).",
+      "topic": "Boolean Algebra",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q29",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q29",
+      "loc": "Lecture 1&2&3 · p. 139",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "How many AND gates are required to realize Y = CD + EF + G?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "why": "يوجد حدان فقط فيهما عملية ضرب منطقي (AND): الحد CD يحتاج بوابة AND واحدة، والحد EF يحتاج بوابة AND ثانية، أما G فهو متغير مفرد. إذن نحتاج بوابتَي AND (2).",
+      "topic": "Gate Counting",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q30",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q30",
+      "loc": "Lecture 1&2&3 · p. 134, 138, 141",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "The NOR gate output will be high (1) if the two inputs are ________.",
+      "options": [
+        "01",
+        "10",
+        "11",
+        "00"
+      ],
+      "answer": 3,
+      "why": "بوابة NOR هي عكس OR؛ تعطي خرجًا عاليًا (1) في حالة واحدة فقط وهي عندما تكون جميع المدخلات 0 (أي 00).",
+      "topic": "NOR Gate",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q31",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q31",
+      "loc": "Lecture 1&2&3 · p. 138, 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "How many two-input AND and OR gates are required to realize Y = CD + EF + G?",
+      "options": [
+        "3, 3",
+        "2, 2",
+        "2, 3",
+        "None of these"
+      ],
+      "answer": 1,
+      "why": "نحتاج بوابتَي AND لعمل CD و EF، وبوابتَي OR ذات مدخلين لجمع الحدود الثلاثة (CD + EF ثم الناتج + G). إذن الإجابة: 2, 2.",
+      "topic": "Gate Counting",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q32",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q32",
+      "loc": "Lecture 1&2&3 · p. 138, 141",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "How many truth table entries are necessary for a four-input circuit?",
+      "options": [
+        "16",
+        "8",
+        "12",
+        "4"
+      ],
+      "answer": 0,
+      "why": "عدد صفوف جدول الحقيقة لدائرة بها n مدخلات يساوي 2^n؛ ومع 4 مدخلات يكون العدد 2^4 = 16 صفًا.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q33",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q33",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "Exclusive-OR (XOR) logic gates can be constructed from what other logic gates?",
+      "options": [
+        "OR gates and NOT gates",
+        "OR gates only",
+        "AND gates, OR gates, and NOT gates",
+        "AND gates and NOT gates"
+      ],
+      "answer": 2,
+      "why": "بوابة XOR تُعرَّف بالمعادلة A ⊕ B = A'B + AB'، وبالتالي يمكن بناؤها باستخدام بوابات AND و OR و NOT معًا.",
+      "topic": "XOR Gate",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q34",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q34",
+      "loc": "Lecture 1&2&3 · p. 145",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "The circuit of the given figure realizes the function ________.",
+      "options": [
+        "Y = AB + C(D + E)",
+        "Y = A' + B' + C' + D' + E'",
+        "Y = AB + C + DE",
+        "Y = (A' + B')C + (DE)'"
+      ],
+      "answer": 3,
+      "why": "الفرع العلوي: NAND(A,B) = (AB)' = A'+B'، يدخل مع C على NAND ثانية فيعطي ((A'+B')C)'. والفرع السفلي: NAND(D,E) = (DE)' ثم يُنفى بـ NAND عاكسة فيعطي DE. وأخيرًا NAND الأخيرة تجمع الفرعين وتعكس النتيجة بتطبيق دي مورجان: Y = (A'+B')C + (DE)'.",
+      "topic": "NAND Circuits",
+      "difficulty": "Hard",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q37",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q37",
+      "loc": "Lecture 1&2&3 · p. 138–141",
+      "figure": "it_circuit_nand5",
+      "group": "logic"
+    },
+    {
+      "text": "For the truth table of the given figure, Y = ________.",
+      "options": [
+        "B'",
+        "C'",
+        "A + B",
+        "A'"
+      ],
+      "answer": 0,
+      "why": "بملاحظة عمود الخرج Y مقابل المدخلات A, B, C في الجدول: في كل صف تكون فيه B = 0 نجد Y = 1، وفي كل صف تكون فيه B = 1 نجد Y = 0، بغض النظر عن A و C. إذن Y = B'.",
+      "topic": "Truth Tables",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q38",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q38",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": "it_table_notb",
+      "group": "logic"
+    },
+    {
+      "text": "Solve the network in the figure given below for X.",
+      "options": [
+        "X = (A + B)(C + D)",
+        "X = (AB + C)D",
+        "X = A + B + C + D",
+        "X = ((A + B)C) + D"
+      ],
+      "answer": 3,
+      "why": "البوابة الأولى OR تجمع A و B لتعطي (A + B)، ثم تدخل مع C إلى بوابة AND لتعطي (A + B)C، ثم يدخل الناتج مع D إلى بوابة OR الأخيرة فيكون X = ((A + B)C) + D.",
+      "topic": "Logic Diagrams",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q39",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q39",
+      "loc": "Lecture 1&2&3 · p. 141",
+      "figure": "it_circuit_abcd",
+      "group": "logic"
+    },
+    {
+      "text": "The truth table shown describes the operation of a NOR gate.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: الجدول يعطي 1 عندما يختلف المدخلان (01 و 10) و 0 عندما يتشابهان (00 و 11)، وهذا تعريف بوابة XOR وليس NOR.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q64",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q64",
+      "loc": "Lecture 1&2&3 · p. 140",
+      "figure": "it_table_xor",
+      "group": "logic"
+    },
+    {
+      "text": "A gate is a device that accepts a single input signal and produces one or more output signals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: البوابة المنطقية (Gate) تستقبل إشارة دخل واحدة أو أكثر (One or more input signals) وتنتج إشارة خرج واحدة فقط (A single output signal).",
+      "topic": "Logic Gates Basics",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q65",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q65",
+      "loc": "Lecture 1&2&3 · p. 132, 138",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A circuit is a combination of gates designed to accomplish a more complex logical function.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الدائرة المنطقية (Circuit) هي مجموعة مترابطة من البوابات المنطقية (Gates) تُصمَّم لأداء وظائف منطقية وحسابية أكثر تعقيدًا.",
+      "topic": "Logic Circuits",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q66",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q66",
+      "loc": "Lecture 1&2&3 · p. 132",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A logic diagram and a truth table are equally powerful techniques for describing the behavior of a circuit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: المخطط المنطقي (Logic diagram) والتعبير البوليني وجدول الحقيقة (Truth table) كلها طرق متكافئة وقوية لوصف سلوك أي دائرة منطقية.",
+      "topic": "Representing Circuits",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q67",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q67",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A NOT gate allows only one of its two input values to pass.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: بوابة NOT (العكس / Inverter) لها مدخل واحد فقط (وليس مدخلين) وتقوم بعكس قيمته من 0 إلى 1 أو من 1 إلى 0.",
+      "topic": "NOT Gate",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q68",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q68",
+      "loc": "Lecture 1&2&3 · p. 137",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "The inversion bubble of an AND gate causes its input to be reversed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: بوابة AND لا تحتوي على دائرة عكس (Inversion bubble)، وعندما تُضاف دائرة العكس تصبح بوابة NAND وتكون على المخرج فتعكس الخرج لا المدخل.",
+      "topic": "AND & NAND Gates",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q69",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q69",
+      "loc": "Lecture 1&2&3 · p. 134, 138",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "An AND gate and an OR gate produce opposite outputs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: عند (0,0) تعطي كلتاهما 0، وعند (1,1) تعطي كلتاهما 1؛ لذا فهما لا تعطيان خرجًا متعاكسًا (NAND هي التي تعطي عكس AND).",
+      "topic": "AND & OR Gates",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q70",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q70",
+      "loc": "Lecture 1&2&3 · p. 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "An OR gate produces a 0 output only if its two input values are 0.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: بوابة OR تعطي 1 إذا كان أي مدخل يساوي 1، ولا تعطي 0 إلا في حالة واحدة فقط وهي أن يكون كلا المدخلين 0.",
+      "topic": "OR Gate",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q71",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q71",
+      "loc": "Lecture 1&2&3 · p. 135, 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "The OR and XOR gates produce different outputs in only one case.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: تتطابق بوابتا OR و XOR في ثلاث حالات (00->0، 01->1، 10->1)، وتختلفان في حالة واحدة فقط وهي (11) حيث تعطي OR قيمة 1 وتعطي XOR قيمة 0.",
+      "topic": "OR vs XOR",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q72",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q72",
+      "loc": "Lecture 1&2&3 · p. 135–136, 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "An OR gate is sometimes referred to as an inclusive OR.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: بوابة OR العادية تُسمى أحيانًا Inclusive OR لأنها تشمل حالة أن يكون كلا المدخلين 1 (بخلاف Exclusive OR / XOR).",
+      "topic": "OR Gate",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q73",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q73",
+      "loc": "Lecture 1&2&3 · p. 135–136, 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A NAND gate and an AND gate produce opposite outputs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: بوابة NAND هي اختصار لـ NOT-AND، لذا فإن خرجها في كل صف من جدول الحقيقة هو عكس خرج بوابة AND تمامًا.",
+      "topic": "NAND Gate",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q74",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q74",
+      "loc": "Lecture 1&2&3 · p. 138, 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A NAND gate and a NOR gate produce opposite outputs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: عند (0,0) تعطي كل من NAND و NOR القيمة 1، وعند (1,1) تعطي كلتاهما القيمة 0؛ إذن خرجهما ليس متعاكسًا في كل الحالات.",
+      "topic": "NAND & NOR Gates",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q75",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q75",
+      "loc": "Lecture 1&2&3 · p. 140",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A gate with three inputs has 8 possible input combinations.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: عدد الاحتمالات لـ 3 مدخلات هو 2^3 = 8 حالات مختلفة.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q76",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q76",
+      "loc": "Lecture 1&2&3 · p. 146",
+      "figure": null,
+      "group": "logic"
+    },
+    {
+      "text": "A gate is constructed of one or more transistors.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: تُبنى البوابات المنطقية ماديًا باستخدام ترانزستور واحد أو أكثر (One or more transistors).",
+      "topic": "Logic Gates Basics",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q77",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q77",
+      "loc": "Lecture 1&2&3 · p. 132",
+      "figure": null,
+      "group": "logic"
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "title": "Chapter 4 · Motion in Two Dimensions",
+  "minutes": 55,
+  "questions": [
+    {
+      "text": "Which of the following cannot possibly be accelerating?",
+      "options": [
+        "An object moving with a constant speed",
+        "An object moving with a constant velocity",
+        "An object moving along a curve",
+        "None of the above"
+      ],
+      "answer": 1,
+      "why": "القانون: a = dv/dt.\nالسرعة المتجهة الثابتة تعني ثبات المقدار والاتجاه معًا، لذلك لا يمكن أن تتسارع. أما السرعة القياسية الثابتة فقد تتغير جهتها (مثل الحركة الدائرية).",
+      "topic": "Quick Quiz 4.1 · Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.1",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.1",
+      "loc": "Printed p. 28 / PDF p. 109 (Ans. p. 32 / 113)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Consider the following controls in an automobile: gas pedal, brake, steering wheel. The controls in this list that cause an acceleration of the car are:",
+      "options": [
+        "all three controls",
+        "the gas pedal and the brake",
+        "only the brake",
+        "only the gas pedal"
+      ],
+      "answer": 0,
+      "why": "العجلة هي معدل تغير متجه السرعة (مقدارًا أو اتجاهًا). دواسة الوقود تزيد المقدار، والفرامل تنقصه، وعجلة القيادة تغير الاتجاه، لذا جميعها تسبب عجلة.",
+      "topic": "Quick Quiz 4.2 · Acceleration Controls",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.2",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.2",
+      "loc": "Printed p. 28 / PDF p. 109 (Ans. p. 32 / 113)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Suppose you are running at constant velocity and you wish to throw a ball such that you will catch it as it comes back down. In what direction should you throw the ball relative to you?",
+      "options": [
+        "straight up",
+        "at an angle to the ground that depends on your running speed",
+        "in the forward direction"
+      ],
+      "answer": 0,
+      "why": "بما أنك تجري بسرعة أفقية ثابتة، فإن الكرة تحتفظ بنفس المركبة الأفقية لسرعتك طوال الطيران (مع إهمال مقاومة الهواء)، لذا يجب قذفها رأسيًا لأعلى بالنسبة لك (straight up) لتعود إلى يدك.",
+      "topic": "Quick Quiz 4.3 · Projectile Horizontal Motion",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.3",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.3",
+      "loc": "Printed p. 28 / PDF p. 109 (Ans. p. 32 / 113)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "As a projectile thrown at an upward angle moves in its parabolic path (Figure 4.8), at what point along its path are the velocity and acceleration vectors for the projectile perpendicular to each other?",
+      "options": [
+        "nowhere",
+        "the highest point",
+        "the launch point",
+        "the landing point"
+      ],
+      "answer": 1,
+      "why": "عند أقصى ارتفاع تنعدم المركبة الرأسية للسرعة (v_y = 0) وتبقى السرعة أفقية فقط (v = v_x)، بينما عجلة الجاذبية (g) رأسية لأسفل دائمًا، فيتعامد المتجهان (90°).",
+      "topic": "Quick Quiz 4.4 · Velocity & Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.4",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.4",
+      "loc": "Printed p. 29 / PDF p. 110 (Ans. p. 32 / 113)",
+      "figure": "ch4_fig48",
+      "group": "qq"
+    },
+    {
+      "text": "As the projectile moves in its parabolic path (Figure 4.8), at what point along its path are the velocity and acceleration vectors for the projectile parallel to each other?",
+      "options": [
+        "nowhere",
+        "the highest point",
+        "the launch point",
+        "the landing point"
+      ],
+      "answer": 0,
+      "why": "بما أن المقذوف أُطلق بزاوية لأعلى، فله مركبة سرعة أفقية ثابتة (v_x ≠ 0) طوال المسار، بينما العجلة (g) رأسية تمامًا، لذا لا يكونان متوازيين أبدًا (nowhere).",
+      "topic": "Quick Quiz 4.5 · Velocity & Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.5",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.5",
+      "loc": "Printed p. 29 / PDF p. 110 (Ans. p. 33 / 114)",
+      "figure": "ch4_fig48",
+      "group": "qq"
+    },
+    {
+      "text": "Rank the launch angles for the five paths in Figure 4.11 (15°, 30°, 45°, 60°, 75°, all with vᵢ = 50 m/s) with respect to time of flight, from the shortest time of flight to the longest.",
+      "options": [
+        "15°, 30°, 45°, 60°, 75°",
+        "75°, 60°, 45°, 30°, 15°",
+        "45°, 30° = 60°, 15° = 75°",
+        "All five paths have the same time of flight"
+      ],
+      "answer": 0,
+      "why": "القانون: زمن الطيران T = (2 vᵢ sin θ) / g.\nبما أن vᵢ ثابتة وsin θ دالة متزايدة من 0° إلى 90°، فإن الترتيب من أقصر زمن إلى أطول زمن هو: 15° < 30° < 45° < 60° < 75°.",
+      "topic": "Quick Quiz 4.6 · Time of Flight",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.6",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.6",
+      "loc": "Printed p. 30 / PDF p. 111 (Ans. p. 33 / 114)",
+      "figure": "ch4_fig411",
+      "group": "qq"
+    },
+    {
+      "text": "A particle moves in a circular path of radius r with speed v. It then increases its speed to 2v while traveling along the same circular path. The centripetal acceleration of the particle has changed by a factor of:",
+      "options": [
+        "0.25",
+        "0.5",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "why": "القانون: a_c = v² / r.\nالتعويض: عند مضاعفة السرعة إلى 2v تصبح العجلة الجديدة a_c′ = (2v)² / r = 4(v² / r) = 4 a_c.\nالنتيجة: تزداد بمقدار 4 أضعاف.",
+      "topic": "Quick Quiz 4.8 · Centripetal Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.8",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.8",
+      "loc": "Printed p. 30 / PDF p. 111 (Ans. p. 33 / 114)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "A particle moves along a path and its speed increases with time. In which of the following cases are its acceleration and velocity vectors parallel?",
+      "options": [
+        "the path is circular",
+        "the path is straight",
+        "the path is a parabola",
+        "never"
+      ],
+      "answer": 1,
+      "why": "تتوازى العجلة والسرعة عندما تنعدم العجلة المركزية (a_r = 0)، وهو ما يحدث فقط عندما يتحرك الجسم في مسار مستقيم (the path is straight) مع زيادة سرعته.",
+      "topic": "Quick Quiz 4.9 · Total Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.9",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.9",
+      "loc": "Printed p. 31 / PDF p. 112 (Ans. p. 34 / 115)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "A particle moves along a path and its speed increases with time. In which of the following cases are its acceleration and velocity vectors perpendicular everywhere along the path?",
+      "options": [
+        "the path is circular",
+        "the path is straight",
+        "the path is a parabola",
+        "never"
+      ],
+      "answer": 3,
+      "why": "لكي تكون العجلة عمودية على السرعة يجب أن تنعدم العجلة المماسية (a_t = 0)، أي ثبات السرعة القياسية. وبما أن السرعة تزداد مع الزمن، فإن a_t ≠ 0، لذا لا تتعامدان أبدًا (never).",
+      "topic": "Quick Quiz 4.10 · Total Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 4 · Quick Quiz 4.10",
+      "srcLabel": "الكتاب العام · Ch 4 · Quick Quiz 4.10",
+      "loc": "Printed p. 31 / PDF p. 112 (Ans. p. 34 / 115)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Example 4.1: A particle starts from the origin at t = 0 with an initial velocity having an x-component of 20 m/s and a y-component of −15 m/s. The particle moves in the xy plane with an x-component of acceleration only, given by aₓ = 4.0 m/s². Determine the speed and angle of the velocity vector at t = 5.0 s.",
+      "options": [
+        "v = 43 m/s at θ = −21° (339°)",
+        "v = 25 m/s at θ = −37°",
+        "v = 43 m/s at θ = +21°",
+        "v = 55 m/s at θ = −15°"
+      ],
+      "answer": 0,
+      "why": "القانون: v_f = v_i + a·t.\nالتعويض عند t = 5.0 s:\n• v_xf = 20 + (4.0)(5.0) = 40 m/s.\n• v_yf = −15 m/s (لأن a_y = 0).\n• |v| = √(40² + (−15)²) = √1825 = 42.7 ≈ 43 m/s.\n• θ = tan⁻¹(−15/40) = −20.6° ≈ −21° (أو 339°).",
+      "topic": "Worked Example 4.1 · 2D Constant Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 4 · Example 4.1",
+      "srcLabel": "الكتاب العام · Ch 4 · Example 4.1",
+      "loc": "Printed p. 8 / PDF p. 89",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 4.3 (A Long Jump): A long jumper leaves the ground at an angle of 20.0° above the horizontal and at a speed of 11.0 m/s. (a) How far does he jump in the horizontal direction? (b) What is the maximum height reached?",
+      "options": [
+        "R = 7.94 m, h_max = 0.722 m",
+        "R = 12.3 m, h_max = 1.44 m",
+        "R = 7.94 m, h_max = 1.44 m",
+        "R = 3.97 m, h_max = 0.722 m"
+      ],
+      "answer": 0,
+      "why": "القوانين: R = vᵢ² sin(2θ) / g، و h_max = (vᵢ sin θ)² / (2g).\nالتعويض:\n• R = (11.0)² sin(40.0°) / 9.80 = 121 × 0.6428 / 9.80 = 7.94 m.\n• h_max = (11.0 × sin 20.0°)² / (2 × 9.80) = (3.762)² / 19.6 = 0.722 m.",
+      "topic": "Worked Example 4.3 · Projectile Range & Height",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 4 · Example 4.3",
+      "srcLabel": "الكتاب العام · Ch 4 · Example 4.3",
+      "loc": "Printed pp. 16–17 / PDF pp. 97–98",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 4.5 (That’s Quite an Arm): A stone is thrown from the top of a building upward at an angle of 30.0° to the horizontal with an initial speed of 20.0 m/s. The height of the building is 45.0 m. Find (a) the time it takes the stone to reach the ground, and (b) the speed of the stone just before it strikes the ground.",
+      "options": [
+        "t = 4.22 s, v = 35.8 m/s",
+        "t = 2.04 s, v = 20.0 m/s",
+        "t = 4.22 s, v = 17.3 m/s",
+        "t = 3.06 s, v = 31.3 m/s"
+      ],
+      "answer": 0,
+      "why": "تحليل السرعة الابتدائية: v_xi = 20 cos 30° = 17.32 m/s، v_yi = 20 sin 30° = 10.0 m/s.\n• من y = v_yi·t − ½gt²: −45.0 = 10.0t − 4.90t² ⇒ 4.90t² − 10.0t − 45.0 = 0.\n• بالقانون العام: t = (10 + √(100 + 882)) / 9.80 = 4.22 s.\n• عند الاصطدام: v_yf = 10.0 − 9.80(4.218) = −31.34 m/s، v_xf = 17.32 m/s.\n• السرعة: v = √(17.32² + (−31.34)²) = 35.8 m/s.",
+      "topic": "Worked Example 4.5 · Elevated Projectile Launch",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · Ch 4 · Example 4.5",
+      "srcLabel": "الكتاب العام · Ch 4 · Example 4.5",
+      "loc": "Printed pp. 18–19 / PDF pp. 99–100",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 4.6 (The Stranded Explorers): A plane drops a package of emergency rations from a height of 100 m while flying horizontally at 40.0 m/s. How far horizontally does the package travel before striking the ground?",
+      "options": [
+        "181 m",
+        "90.4 m",
+        "400 m",
+        "250 m"
+      ],
+      "answer": 0,
+      "why": "في القذف الأفقي v_yi = 0:\n• الزمن من الحركة الرأسية: h = ½gt² ⇒ t = √(2 × 100 / 9.80) = 4.52 s.\n• المدى الأفقي: x = v_xi · t = 40.0 × 4.518 = 180.7 ≈ 181 m.",
+      "topic": "Worked Example 4.6 · Horizontal Projectile",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 4 · Example 4.6",
+      "srcLabel": "الكتاب العام · Ch 4 · Example 4.6",
+      "loc": "Printed p. 20 / PDF p. 101",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 4.8 (Centripetal Acceleration of the Earth): What is the centripetal acceleration of the Earth as it moves in its orbit around the Sun? (r = 1.496 × 10¹¹ m, T = 1 year = 3.154 × 10⁷ s)",
+      "options": [
+        "5.93 × 10⁻³ m/s²",
+        "9.80 m/s²",
+        "3.38 × 10⁻² m/s²",
+        "1.99 × 10⁻⁴ m/s²"
+      ],
+      "answer": 0,
+      "why": "القانون: a_c = v² / r = 4π²r / T².\nالتعويض:\na_c = 4π²(1.496 × 10¹¹) / (365 × 86400)² = 5.93 × 10⁻³ m/s².",
+      "topic": "Worked Example 4.8 · Centripetal Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 4 · Example 4.8",
+      "srcLabel": "الكتاب العام · Ch 4 · Example 4.8",
+      "loc": "Printed p. 24 / PDF p. 105",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 4.9 (Over the Rise): A car exhibits a constant acceleration of 0.300 m/s² parallel to the roadway. The car passes over a rise whose top is shaped like a circle of radius 500 m. At the moment the car is at the top of the rise, its velocity vector is horizontal and has a magnitude of 6.00 m/s. What is the magnitude of the total acceleration at this instant?",
+      "options": [
+        "0.309 m/s²",
+        "0.372 m/s²",
+        "0.0720 m/s²",
+        "0.228 m/s²"
+      ],
+      "answer": 0,
+      "why": "القوانين: a_t = 0.300 m/s²، a_r = −v² / r، و a = √(a_t² + a_r²).\nالتعويض:\n• a_r = −(6.00)² / 500 = −0.0720 m/s².\n• |a| = √((0.300)² + (−0.0720)²) = √(0.09518) = 0.309 m/s².",
+      "topic": "Worked Example 4.9 · Tangential & Radial Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 4 · Example 4.9",
+      "srcLabel": "الكتاب العام · Ch 4 · Example 4.9",
+      "loc": "Printed p. 27 / PDF p. 108",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "HW-4 · Problem 2: A golf ball is hit off a tee at the edge of a cliff. Its coordinates are x = (18.0 m/s)t and y = (4.00 m/s)t − (4.90 m/s²)t². Find its position r, velocity v, and acceleration a at t = 3.00 s in unit-vector notation.",
+      "options": [
+        "r = (54.0î − 32.1ĵ) m, v = (18.0î − 25.4ĵ) m/s, a = −9.80ĵ m/s²",
+        "r = (54.0î + 32.1ĵ) m, v = (18.0î + 25.4ĵ) m/s, a = −9.80ĵ m/s²",
+        "r = (18.0î − 32.1ĵ) m, v = (54.0î − 25.4ĵ) m/s, a = 0",
+        "r = (54.0î − 12.0ĵ) m, v = (18.0î − 29.4ĵ) m/s, a = −9.80ĵ m/s²"
+      ],
+      "answer": 0,
+      "why": "الاشتقاق:\n• r(t) = 18.0t î + (4.00t − 4.90t²)ĵ.\n• v(t) = dr/dt = 18.0î + (4.00 − 9.80t)ĵ.\n• a(t) = dv/dt = −9.80ĵ m/s².\nالتعويض عند t = 3.00 s:\n• r = (54.0î − 32.1ĵ) m.\n• v = (18.0î − 25.4ĵ) m/s.\n• a = −9.80ĵ m/s².",
+      "topic": "HW-4 · Problem 2 · Position, Velocity & Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-4 · Problem 2 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 2 (Serway v6)",
+      "loc": "Printed p. 35 / PDF p. 116 (Sol. p. 37–38 / 118–119)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-4 · Problem 7: A fish swimming in a horizontal plane has velocity vᵢ = (4î + 1ĵ) m/s at rᵢ = (10î − 4ĵ) m. After moving with constant acceleration for 20.0 s, its velocity is v_f = (20î − 5ĵ) m/s. Find (a) the acceleration components, (b) the direction of the acceleration counterclockwise from +x, and (c) its position at t = 25.0 s.",
+      "options": [
+        "a = (0.800î − 0.300ĵ) m/s², θ = 339.4° (−20.6°), r(25 s) = (360î − 72.8ĵ) m",
+        "a = (0.800î − 0.300ĵ) m/s², θ = 239.5°, r(25 s) = (360î − 72.8ĵ) m",
+        "a = (0.800î + 0.300ĵ) m/s², θ = 20.6°, r(25 s) = (360î + 72.8ĵ) m",
+        "a = (1.60î − 0.600ĵ) m/s², θ = 339.4°, r(25 s) = (260î − 50.0ĵ) m"
+      ],
+      "answer": 0,
+      "why": "القوانين: a = (v_f − v_i)/t، و r_f = r_i + v_i t + ½at².\nالتعويض:\n• (a) a_x = (20 − 4)/20 = 0.800 m/s²، a_y = (−5 − 1)/20 = −0.300 m/s².\n• (b) في الربع الرابع: θ = 360° + tan⁻¹(−0.300/0.800) = 360° − 20.56° = 339.4° (−20.6°).\n• (c) عند t = 25.0 s: x = 10 + 4(25) + ½(0.8)(625) = 360 m، y = −4 + 1(25) + ½(−0.3)(625) = −72.75 ≈ −72.8 m.",
+      "topic": "HW-4 · Problem 7 · 2D Constant Acceleration",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-4 · Problem 7 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 7 (Serway v6)",
+      "loc": "Printed p. 35 / PDF p. 116 (Sol. pp. 38–39 / 119–120)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-4 · Problem 14: An astronaut on a strange planet finds that she can jump a maximum horizontal distance of 15.0 m if her initial speed is 3.00 m/s. What is the free-fall acceleration on the planet?",
+      "options": [
+        "0.600 m/s²",
+        "1.20 m/s²",
+        "0.300 m/s²",
+        "9.80 m/s²"
+      ],
+      "answer": 0,
+      "why": "أقصى مدى أفقي يتحقق عند θ = 45° حيث sin(2θ) = 1:\nR_max = vᵢ² / g ⇒ g = vᵢ² / R_max.\nالتعويض: g = (3.00)² / 15.0 = 9.00 / 15.0 = 0.600 m/s².",
+      "topic": "HW-4 · Problem 14 · Maximum Range & Gravity",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · HW-4 · Problem 14 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 14 (Serway v6)",
+      "loc": "Printed p. 36 / PDF p. 117 (Sol. p. 40 / 121)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-4 · Problem 15: A projectile is fired in such a way that its horizontal range is equal to three times its maximum height (R = 3h). What is the angle of projection?",
+      "options": [
+        "53.1°",
+        "36.9°",
+        "45.0°",
+        "71.6°"
+      ],
+      "answer": 0,
+      "why": "القوانين: R = vᵢ² sin(2θ)/g = 2vᵢ² sin θ cos θ / g، و h = vᵢ² sin² θ / (2g).\nبمساواة R = 3h:\n2 sin θ cos θ = (3/2) sin² θ ⇒ tan θ = 4/3 ⇒ θ = tan⁻¹(4/3) = 53.1°.",
+      "topic": "HW-4 · Problem 15 · Range vs Max Height",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-4 · Problem 15 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 15 (Serway v6)",
+      "loc": "Printed p. 36 / PDF p. 117 (Sol. p. 41 / 122)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-4 · Problem 17: A ball is tossed from an upper-story window of a building with an initial velocity of 8.00 m/s at an angle of 20.0° below the horizontal. It strikes the ground 3.00 s later. (a) How far horizontally from the base of the building does it strike the ground? (b) Find the height from which it was thrown.",
+      "options": [
+        "x = 22.6 m, h = 52.3 m",
+        "x = 22.6 m, h = 35.9 m",
+        "x = 8.21 m, h = 52.3 m",
+        "x = 24.0 m, h = 44.1 m"
+      ],
+      "answer": 0,
+      "why": "المركبات الابتدائية: v_xi = 8.00 cos(−20°) = 7.518 m/s، v_yi = 8.00 sin(−20°) = −2.736 m/s.\n• (a) x = v_xi · t = 7.518 × 3.00 = 22.6 m.\n• (b) y_f = v_yi·t − ½gt² = (−2.736)(3.00) − 4.90(9.00) = −8.21 − 44.1 = −52.3 m ⇒ الارتفاع h = 52.3 m.",
+      "topic": "HW-4 · Problem 17 · Downward Angled Launch",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-4 · Problem 17 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 17 (Serway v6)",
+      "loc": "Printed p. 36 / PDF p. 117 (Sol. p. 42 / 123)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-4 · Problem 29: A tire 0.500 m in radius rotates at a constant rate of 200 rev/min. Find the speed and centripetal acceleration of a small stone lodged in the tread of the tire (on its outer edge).",
+      "options": [
+        "v = 10.5 m/s, a_c = 219 m/s²",
+        "v = 5.24 m/s, a_c = 54.8 m/s²",
+        "v = 10.5 m/s, a_c = 21.0 m/s²",
+        "v = 20.9 m/s, a_c = 877 m/s²"
+      ],
+      "answer": 0,
+      "why": "تحويل السرعة الزاوية: ω = 200 rev/min × (2π rad/rev) / (60 s/min) = 20.94 rad/s.\n• السرعة المماسية: v = rω = 0.500 × 20.94 = 10.47 ≈ 10.5 m/s.\n• العجلة المركزية: a_c = v² / r = (10.47)² / 0.500 = 219 m/s².",
+      "topic": "HW-4 · Problem 29 · Uniform Circular Motion",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-4 · Problem 29 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 29 (Serway v6)",
+      "loc": "Printed p. 36 / PDF p. 117 (Sol. p. 43 / 124)",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-4 · Problem 35: Figure P4.35 represents the total acceleration (a = 15.0 m/s² at 30.0° inward from the radius) of a particle moving clockwise in a circle of radius 2.50 m. Find (a) the radial acceleration, (b) the speed of the particle, and (c) its tangential acceleration.",
+      "options": [
+        "a_c = 13.0 m/s², v = 5.70 m/s, a_t = 7.50 m/s²",
+        "a_c = 7.50 m/s², v = 4.33 m/s, a_t = 13.0 m/s²",
+        "a_c = 13.0 m/s², v = 32.5 m/s, a_t = 7.50 m/s²",
+        "a_c = 15.0 m/s², v = 6.12 m/s, a_t = 0 m/s²"
+      ],
+      "answer": 0,
+      "why": "تحليل العجلة الكلية:\n• (a) المركبة المركزية: a_c = a cos 30.0° = 15.0 × 0.866 = 13.0 m/s².\n• (b) من a_c = v²/r: v = √(r·a_c) = √(2.50 × 12.99) = 5.70 m/s.\n• (c) المركبة المماسية: a_t = a sin 30.0° = 15.0 × 0.500 = 7.50 m/s².",
+      "topic": "HW-4 · Problem 35 · Radial & Tangential Components",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-4 · Problem 35 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-4 · Problem 35 (Serway v6)",
+      "loc": "Printed p. 36 / PDF p. 117 (Sol. p. 44 / 125)",
+      "figure": "ch4_p435",
+      "group": "hw"
+    }
+  ]
+}

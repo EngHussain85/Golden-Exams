@@ -1,0 +1,1216 @@
+{
+  "title": "Lecture 4, 5 & 6 + Intro to C (Lec 8)",
+  "minutes": 80,
+  "questions": [
+    {
+      "text": "Consider the following algorithm:\nStep 1: Start\nStep 2: Read N\nStep 3: Initialize SUM = 0, COUNT = 0\nStep 4: Read X\nStep 5: SUM = SUM + X\nStep 6: COUNT = COUNT + 1\nStep 7: If COUNT < N then go to Step 4\nStep 8: AVERAGE = SUM / COUNT\nStep 9: Print SUM, AVERAGE\nStep 10: Stop\n\nWhat is the purpose of this algorithm?",
+      "options": [
+        "Find the maximum of N numbers",
+        "Find average of N numbers",
+        "Find sum of N numbers",
+        "Both Find sum of N numbers and Find average of N numbers"
+      ],
+      "answer": 3,
+      "why": "تقرأ الخوارزمية N من الأرقام وتجمعها في SUM، ثم تحسب المتوسط AVERAGE = SUM / COUNT وتطبع كلا القيمتين SUM و AVERAGE، إذن هدفها إيجاد المجموع والمتوسط معًا. (ملحوظة: ملف إجابات البنك ظلّل Find average فقط بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q12 اعتمد Both وهي الإجابة الدقيقة).",
+      "topic": "Algorithms",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q40",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q40",
+      "loc": "Lecture 4&5&6 · p. 183–185",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Algorithms can be represented in several ways. Which of the following is INCORRECT?",
+      "options": [
+        "As syntax",
+        "As flowcharts",
+        "As pseudo codes",
+        "As programs"
+      ],
+      "answer": 0,
+      "why": "يمكن تمثيل الخوارزميات بواسطة المخطط الانسيابي (Flowchart) أو الكود الزائف (Pseudocode) أو برنامج (Program)، بينما الـ Syntax هو قواعد كتابة لغة برمجة وليس طريقة لتمثيل الخوارزمية.",
+      "topic": "Algorithm Representation",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q41",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q41",
+      "loc": "Lecture 4&5&6 · p. 163",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "When an algorithm is written in the form of a programming language, it becomes a ________.",
+      "options": [
+        "Syntax",
+        "Program",
+        "Flowchart",
+        "Pseudo code"
+      ],
+      "answer": 1,
+      "why": "عند تحويل الخوارزمية وكتابتها بلغة برمجة محددة (مرحلة Coding) فإنها تصبح برنامجًا (Program).",
+      "topic": "Algorithms & Programs",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q42",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q42",
+      "loc": "Lecture 4&5&6 · p. 157, 162",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "A ________ is a diagram that depicts the flow of a program.",
+      "options": [
+        "Hash Table",
+        "Graph",
+        "Flowchart",
+        "Algorithm"
+      ],
+      "answer": 2,
+      "why": "المخطط الانسيابي (Flowchart) هو رسم تخطيطي يوضح تسلسل وتدفق خطوات البرنامج باستخدام أشكال هندسية قياسية وأسهم.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q43",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q43",
+      "loc": "Lecture 4&5&6 · p. 163, 166",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The ________ symbol (parallelogram) is used to represent input and output operations in a flowchart.",
+      "options": [
+        "Process",
+        "Terminal",
+        "Decision",
+        "Input/Output"
+      ],
+      "answer": 3,
+      "why": "يُستخدم شكل متوازي الأضلاع (Parallelogram) في المخطط الانسيابي لتمثيل عمليات الإدخال والإخراج (Input/Output).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q44",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q44",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Which of the following is NOT a flowchart control structure?",
+      "options": [
+        "Process",
+        "Case",
+        "Sequence",
+        "Repetition"
+      ],
+      "answer": 0,
+      "why": "هياكل التحكم الأساسية في البرمجة والمخططات الانسيابية هي: التتابع (Sequence) والقرار/الاختيار (Selection / Case) والتكرار (Repetition/Looping)، أما Process فهي رمز عملية وليست هيكل تحكم.",
+      "topic": "Programming Constructs",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q45",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q45",
+      "loc": "Lecture 4&5&6 · p. 175",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The action, or actions, that occur within a loop until a condition causes the loop to terminate is performed by a ________ structure.",
+      "options": [
+        "Case",
+        "Decision",
+        "Repetition",
+        "Sequential"
+      ],
+      "answer": 2,
+      "why": "هيكل التكرار (Repetition / Looping structure) يكرر تنفيذ خطوة أو مجموعة خطوات حتى يتحقق شرط إنهاء الحلقة.",
+      "topic": "Looping",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q46",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q46",
+      "loc": "Lecture 4&5&6 · p. 175, 179",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The following flowchart represents a ________ structure.",
+      "options": [
+        "Decision",
+        "Repetition",
+        "Case",
+        "Sequential"
+      ],
+      "answer": 1,
+      "why": "وجود سهم يعود من مربع العملية إلى ما قبل رمز الشرط (المعين) يكوّن حلقة تكرارية، أي هيكل تكرار (Repetition).",
+      "topic": "Flowchart Structures",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q47",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q47",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_repetition",
+      "group": "ps"
+    },
+    {
+      "text": "An ________ is a connector showing the relationship between the representative shapes in a flowchart.",
+      "options": [
+        "Process",
+        "Line",
+        "Arrow",
+        "Box"
+      ],
+      "answer": 2,
+      "why": "السهم (Arrow / Flow line) هو الرابط الذي يوضح اتجاه تدفق التحكم والعلاقة بين الأشكال المختلفة في المخطط الانسيابي. (ملحوظة: ملف إجابات البنك ظلّل Line بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q47 وشرح ص 167 اعتمدا Arrow، وحتى لغويًا تسبقها الأداة An).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q49",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q49",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The following box denotes ________.",
+      "options": [
+        "Initiation",
+        "Initialization",
+        "I/O",
+        "Decision"
+      ],
+      "answer": 3,
+      "why": "شكل المعين (Diamond) في المخطط الانسيابي يُستخدم لتمثيل القرار والمقارنة (Decision).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q50",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q50",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": "it_fc_diamond",
+      "group": "ps"
+    },
+    {
+      "text": "What will be printed by the following algorithm?\nStep 1: Set a = 3, b = 4\nStep 2: Loop:\n    Print a, b\n    Add 1 to a\nStep 3: Repeat until a > b\nStep 4: Stop",
+      "options": [
+        "4 4",
+        "3 4\n4 4",
+        "3 4\n4 4\n5 4",
+        "3 4"
+      ],
+      "answer": 1,
+      "why": "تتبع التنفيذ: الدورة 1: يطبع 3 4 ثم a=4 (هل 4>4؟ لا). الدورة 2: يطبع 4 4 ثم a=5 (هل 5>4؟ نعم، تتوقف الحلقة). إذن المخرجات: 3 4 ثم 4 4.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q51",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q51",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "What will be printed by the following algorithm?\nStep 1: Set a = 3, b = 4\nStep 2: While a < b do:\n    Print a, b\n    Add 2 to a\nStep 3: Stop",
+      "options": [
+        "3 4",
+        "5 4",
+        "3 4\n5 4",
+        "Nothing is printed"
+      ],
+      "answer": 0,
+      "why": "تتبع التنفيذ: قبل الدورة 1 الشرط a < b (3 < 4) صحيح، فيطبع 3 4 ثم تصبح a = 5. عند فحص الشرط مجددًا (5 < 4) يكون خطأ فتنتهي الحلقة. إذن يُطبع 3 4 فقط.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q52",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q52",
+      "loc": "Lecture 4&5&6 · p. 202–203",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Consider the following algorithm:\nStep 1: Set SUM = 0, COUNT = 1\nStep 2: Loop:\n    Read NUM\n    SUM = SUM + NUM\n    COUNT = COUNT + 1\nStep 3: Repeat until COUNT > 5\nStep 4: Print SUM\n\nWhat does this algorithm do?",
+      "options": [
+        "Reads in 5 numbers and prints out their average",
+        "Reads in 5 numbers and prints out their sum",
+        "Reads in 6 numbers and prints out their sum",
+        "Prints the numbers from 1 to 5"
+      ],
+      "answer": 1,
+      "why": "يبدأ العداد COUNT من 1 وتتكرر الحلقة حتى يصبح أكبر من 5 (أي 5 مرات لقيم 1, 2, 3, 4, 5)، وفي كل مرة يقرأ رقمًا ويجمعه على SUM ثم يطبع SUM في النهاية.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q53",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q53",
+      "loc": "Lecture 4&5&6 · p. 185, 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Consider the following algorithm:\nStep 1: Set SUM = 0, COUNT = 1\nStep 2: Loop:\n    Read NUM\n    SUM = SUM + NUM\n    COUNT = COUNT + 1\nStep 3: Repeat until COUNT > 5\nStep 4: Print SUM / 5\n\nWhat does this algorithm do?",
+      "options": [
+        "Reads in 5 numbers and prints out their sum",
+        "Reads in 5 numbers and prints out the largest",
+        "Reads in 5 numbers and prints out their product",
+        "Reads in 5 numbers and prints out their average"
+      ],
+      "answer": 3,
+      "why": "تقرأ الخوارزمية 5 أرقام وتجمعها في SUM ثم تطبع SUM / 5، وهو المتوسط الحسابي (Average) لتلك الأرقام الخمسة.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q54",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q54",
+      "loc": "Lecture 4&5&6 · p. 185",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "What is the function of the given flowchart?",
+      "options": [
+        "Find the greatest common divisor of two numbers",
+        "Swap two integer numbers",
+        "Find the division and remainder of two integer numbers using only subtraction operation",
+        "Find the multiplication of two integer numbers"
+      ],
+      "answer": 2,
+      "why": "في كل دورة مادام a >= b يطرح b من a ويزيد العداد m بواحد؛ في النهاية يمثل m خارج القسمة الصحيحة (Quotient) وتمثل القيمة المتبقية من a باقي القسمة (Remainder) باستخدام الطرح فقط.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q55",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q55",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_div_sub",
+      "group": "ps"
+    },
+    {
+      "text": "The following flowchart solves which problem?",
+      "options": [
+        "To find the largest value of A, B and C",
+        "To find the smallest value of A, B and C",
+        "To sort A, B and C in ascending order",
+        "To find the average of A, B and C"
+      ],
+      "answer": 0,
+      "why": "يفترض المخطط أولًا أن LARGEST = A، ثم يقارن B مع LARGEST ويحدثه إن كان B أكبر، ثم يقارن C مع LARGEST ويحدثه إن كان C أكبر؛ إذن فهو يجد القيمة الكبرى بين A و B و C.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q56",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q56",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "ps"
+    },
+    {
+      "text": "What is the output of the flowchart shown?",
+      "options": [
+        "Average of three numbers",
+        "Sum of three numbers",
+        "Smallest number",
+        "Largest number"
+      ],
+      "answer": 3,
+      "why": "آخر خطوة قبل STOP تطبع 'LARGEST VALUE IS', LARGEST أي أنها تطبع أكبر رقم (Largest number) بين القيم الثلاث.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q57",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q57",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "ps"
+    },
+    {
+      "text": "Given a list of numbers N1, N2, ..., Nk, what does the following condition inside a loop do?\n    If Ni > Ni+1 then Print Ni",
+      "options": [
+        "Prints out an element if it is larger than the element following it in the list",
+        "Prints out an element if it is smaller than the element following it in the list",
+        "Prints out an element if it is larger than the element preceding it in the list",
+        "Prints out the largest element in the entire list only"
+      ],
+      "answer": 0,
+      "why": "الشرط Ni > Ni+1 يقارن العنصر الحالي Ni بالعنصر الذي يليه مباشرة Ni+1، فإذا كان أكبر منه يطبعه.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q58",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q58",
+      "loc": "Lecture 4&5&6 · p. 178, 202",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Given a list of numbers N1, N2, ..., Nk, what does the following condition inside a loop do?\n    If Ni = Ni-1 then Print Ni",
+      "options": [
+        "Prints out an element if it is equal to the element following it in the list",
+        "Prints out an element if it is equal to the element preceding it in the list",
+        "Prints out the first element in the list",
+        "Prints out all elements in the list"
+      ],
+      "answer": 1,
+      "why": "الشرط Ni = Ni-1 يقارن العنصر الحالي Ni بالعنصر الذي يسبقه مباشرة Ni-1، فإذا كانا متساويين يطبعه.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q59",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q59",
+      "loc": "Lecture 4&5&6 · p. 178, 202",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 10 then:",
+      "options": [
+        "Fine = 4.6",
+        "Fine = 5.2",
+        "Fine = 4",
+        "Fine = 6"
+      ],
+      "answer": 2,
+      "why": "بما أن D = 10 يحقق الشرط الأول (D <= 10)، ننفذ الفرع Yes: Fine = 0.4 * 10 = 4.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q60",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q60",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "ps"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 11 then:",
+      "options": [
+        "Fine = 4.6",
+        "Fine = 4",
+        "Fine = 6.6",
+        "Fine = 5.2"
+      ],
+      "answer": 0,
+      "why": "بما أن D = 11 أكبر من 10 وأقل من أو يساوي 20، ننفذ الفرع الثاني: Fine = (0.4 * 10) + (11 - 10) * 0.6 = 4 + 0.6 = 4.6.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q61",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q61",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "ps"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 12 then:",
+      "options": [
+        "Fine = 4.6",
+        "Fine = 4",
+        "Fine = 5.2",
+        "Fine = 5.8"
+      ],
+      "answer": 2,
+      "why": "بما أن D = 12 يقع في النطاق (10 < D <= 20)، ننفذ الفرع الثاني: Fine = (0.4 * 10) + (12 - 10) * 0.6 = 4 + 1.2 = 5.2.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q62",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q62",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "ps"
+    },
+    {
+      "text": "In a flowchart, terminals (Start/Stop) are represented by diagonals.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: رموز البداية والنهاية (Terminals: Start / Stop) تُمثَّل بشكل بيضاوي / مستطيل مستدير الزوايا (Oval / Rounded rectangle) وليس بـ diagonals.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q63",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q63",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The first symbol of any flowchart is START.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: يبدأ كل مخطط انسيابي برمز البداية (START) وينتهي برمز النهاية (STOP / END).",
+      "topic": "Flowchart Rules",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q78",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q78",
+      "loc": "Lecture 4&5&6 · p. 167, 187",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "A flowchart is a pictorial representation of an algorithm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: المخطط الانسيابي (Flowchart) هو التمثيل الرسومي/الصوري (Pictorial/Graphical representation) لخطوات الخوارزمية.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q79",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q79",
+      "loc": "Lecture 4&5&6 · p. 166",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Flow lines are used to connect different boxes in a flowchart.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: خطوط التدفق/الأسهم (Flow lines) تُستخدم لربط الأشكال المختلفة وتحديد اتجاه تنفيذ الخطوات.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q80",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q80",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "A Decision Box is used for decisions and comparisons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: يُستخدم صندوق القرار (Decision Box - شكل المعين) لاتخاذ القرارات وإجراء المقارنات المنطقية والتفرع بناءً على نتيجتها.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q81",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q81",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "All mathematical operations and assignments are placed in a Process box.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: جميع العمليات الحسابية وعمليات الإسناد وتعديل القيم توضع داخل صندوق العملية (Process Box - المستطيل).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q82",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q82",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "An algorithm that reads student grades one by one and stops when it encounters -1 (sentinel value) is a valid approach to compute the class average for an unknown number of students.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: استخدام قيمة توقف (Sentinel value مثل -1) يسمح بقراءة عدد غير معروف مسبقًا من الدرجات، وحساب مجموعها وعددها ثم إخراج المتوسط عند إدخال -1.",
+      "topic": "Sentinel-Controlled Loops",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q83",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q83",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Consider the pseudocode:\nIf grade >= 90 -> Print 'A'\nIf grade >= 80 -> Print 'B'\nIf grade >= 70 -> Print 'C'\nIf grade >= 60 -> Print 'D'\nElse -> Print 'F'\n\nThe letter 'D' is printed if and only if grade is between 60 and 70.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: لأن الشروط كُتبت كـ If منفصلة وليست Else-If، فأي درجة >= 60 (مثل 85 أو 95) ستطبع 'D' أيضًا إلى جانب الحروف الأعلى، وليس فقط الدرجات بين 60 و 70.",
+      "topic": "Selection Statements",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q84",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q84",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Consider the pseudocode:\nproduct = 2\nwhile product <= 1000\n    product = 2 * product\n\nWhen this loop finishes, the value of product equals 1000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: تتضاعف القيمة كقوى للعدد 2 (2, 4, 8, 16, 32, 64, 128, 256, 512)، وعند 512 الشرط <= 1000 لا يزال صحيحًا فتتضاعف إلى 1024 ثم تنتهي الحلقة. إذن القيمة النهائية هي 1024 وليست 1000.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q85",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q85",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "If x = 5, executing the assignment statement x = x + 1 sets x to 6.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: في جملة الإسناد يُحسب الطرف الأيمن أولًا (5 + 1 = 6) ثم تُخزن النتيجة في المتغير x فتصبح قيمته 6.",
+      "topic": "Assignment",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q86",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q86",
+      "loc": "Lecture 4&5&6 · p. 203",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Consider the pseudocode:\nx = 20\nwhile x <= 100\n    x = x + 1\n    x = x + 99\n    x = x - 200\n\nWhen this loop finishes, x equals 1000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: في كل دورة تتغير x بمقدار (+1 + 99 - 200 = -100)، أي أنها تتناقص باستمرار (20 -> -80 -> -180 ...) فتبقى دائمًا <= 100 وتدخل في حلقة لا نهائية (Infinite loop) ولن تساوي 1000 أبدًا.",
+      "topic": "Infinite Loops",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q87a",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q87a",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "An algorithm refers to a special method useable by a computer for the solution of a problem.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الخوارزمية (Algorithm) هي مجموعة محددة ومنظمة من الخطوات الواضحة القابلة للتنفيذ لحل مشكلة معينة باستخدام الحاسب.",
+      "topic": "Algorithms",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q87b",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q87b",
+      "loc": "Lecture 4&5&6 · p. 157–158",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Any algorithm is a program.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: العكس هو الصحيح (كل برنامج يعتمد على خوارزمية)، لكن الخوارزمية المكتوبة باللغة الطبيعية أو الكود الزائف أو المخطط الانسيابي لا تُعد برنامجًا إلا بعد ترجمتها وكتابتها بلغة برمجة.",
+      "topic": "Algorithms vs Programs",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q88",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q88",
+      "loc": "Lecture 4&5&6 · p. 157, 162",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The following flowchart accepts the lengths of two lines (l1, l2) and checks whether they are equal or not.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: المخطط يقرأ l1 و l2 ثم يختبر الشرط (Is l1 = l2?) ليعرض أنهما متساويان في فرع Yes وغير متساويين في فرع No.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q89",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q89",
+      "loc": "Lecture 4&5&6 · p. 177–178",
+      "figure": "it_fc_lines",
+      "group": "ps"
+    },
+    {
+      "text": "The following flowchart accepts the age of a person and checks whether he/she is 18 years or more.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة (True): المخطط يدخل عمر الشخص ثم يختبر في صندوق القرار (Is age >= 18 ?)، وهو ما يطابق نص السؤال حرفيًا. (ملحوظة: تم تصحيح الإجابة من False في ملف الإجابات الأصلي لأنها خطأ مطبعي واضح يخالف المخطط).",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q90",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q90",
+      "loc": "Lecture 4&5&6 · p. 177–178",
+      "figure": "it_fc_age",
+      "group": "ps"
+    },
+    {
+      "text": "Using the divisibility flowchart shown: If A = 20, the output is 'Divisible by 2 and 5'.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: العدد 20 يقبل القسمة على 2 (باقي 0) وعلى 5 (باقي 0)، فيحقق الشرط الأول مباشرة ويطبع 'Divisible by 2 and 5'.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q91",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q91",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_div25",
+      "group": "ps"
+    },
+    {
+      "text": "Using the divisibility flowchart shown: If A = 8, the output is 'Divisible by 2 only'.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: العدد 8 لا يقبل القسمة على 5 فيذهب لفرع No، ثم يختبر القسمة على 2 فيتحقق (Yes) ويطبع 'Divisible by 2 only'.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q92",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q92",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_div25",
+      "group": "ps"
+    },
+    {
+      "text": "Using the divisibility flowchart shown: If A = 15, the output is 'Divisible by 5 only'.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: العدد 15 لا يقبل القسمة على 2 (No في الأول والثاني)، ثم يختبر القسمة على 5 فيتحقق (Yes) ويطبع 'Divisible by 5 only'.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q93",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q93",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_div25",
+      "group": "ps"
+    },
+    {
+      "text": "Using the divisibility flowchart shown: If A = 17, the output is 'Not divisible by 2 or 5'.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: العدد 17 لا يقبل القسمة على 2 ولا على 5، فيمر بجميع فروع No ويطبع 'Not divisible by 2 or 5'.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q94",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q94",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_div25",
+      "group": "ps"
+    },
+    {
+      "text": "Trace the following algorithm for N = 4:\nStep 1: Read N\nStep 2: Result = 1\nStep 3: Loop:\n    Result = Result * N\n    N = N - 1\nStep 4: Repeat until N <= 0\nStep 5: Print Result, N\n\nThe output is: 24 0",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الدورة 1: Result=4, N=3؛ الدورة 2: Result=12, N=2؛ الدورة 3: Result=24, N=1؛ الدورة 4: Result=24, N=0 (يتحقق N<=0 فتنتهي الحلقة) ويُطبع 24 0.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q95",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q95",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Trace the following post-test algorithm for N = 0:\nStep 1: Read N\nStep 2: Result = 1\nStep 3: Loop:\n    Result = Result * N\n    N = N - 1\nStep 4: Repeat until N <= 0\nStep 5: Print Result, N\n\nThe output is: 0 -1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: لأن الشرط Repeat until في نهاية الحلقة (Post-test)، يدخل الجسم مرة واحدة عند N=0: يصبح Result = 1 * 0 = 0 و N = 0 - 1 = -1، ثم يتحقق الشرط (-1 <= 0) فيخرج ويطبع 0 -1. (ملحوظة: ملف إجابات البنك ظلّل F بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q11 والتتبع الرياضي يؤكدان True).",
+      "topic": "Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q96",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q96",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 3:\nStep 1: Read n\nStep 2: Set x = 0\nStep 3: Loop:\n    Add n to x\n    Print n, x\n    Decrease n by 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n3 3\n2 5\n1 6\n0 6",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: n=3: x=3 يطبع (3 3) ثم n=2؛ n=2: x=5 يطبع (2 5) ثم n=1؛ n=1: x=6 يطبع (1 6) ثم n=0؛ يتحقق n<1 فتنتهي الحلقة وتطبع Step 5 القيم (0 6). (ملحوظة: ملف إجابات البنك ظلّل F بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q37 والتتبع يؤكدان True).",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q97",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q97",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 0:\nStep 1: Read n\nStep 2: Set x = 0\nStep 3: Loop:\n    Add n to x\n    Print n, x\n    Decrease n by 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n0 0\n-1 0",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: لأن الفحص (Repeat until n < 1) في نهاية الحلقة، تُنفَّذ الخطوة 3 مرة واحدة: x=0+0=0، يطبع (0 0)، ثم n=-1. يتحقق الشرط (-1 < 1) فتنتهي الحلقة وتطبع الخطوة 5 القيم (-1 0). (ملحوظة: ملف إجابات البنك ظلّل F بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q51 والتتبع يؤكدان True).",
+      "topic": "Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q98",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q98",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 3:\nStep 1: Read n\nStep 2: Set x = 5\nStep 3: Loop:\n    If x > n then x = x - 2\n    Print n, x\n    n = n - 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n3 3\n2 1\n1 1\n0 1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: عند n=3,x=5: 5>3 -> x=3 ويطبع (3 3) ثم n=2؛ عند n=2,x=3: 3>2 -> x=1 ويطبع (2 1) ثم n=1؛ عند n=1,x=1: 1>1 خطأ فيبقى x=1 ويطبع (1 1) ثم n=0؛ تخرج الحلقة وتطبع Step 5 القيم (0 1). (ملحوظة: ملف إجابات البنك ظلّل F بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q44 والتتبع يؤكدان True).",
+      "topic": "Loop Tracing",
+      "difficulty": "Hard",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q99",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q99",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 0:\nStep 1: Read n\nStep 2: Set x = 5\nStep 3: Loop:\n    If x > n then x = x - 2\n    Print n, x\n    n = n - 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n0 3\n-1 3",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: في الحلقة Post-test ندخل مرة واحدة عند n=0, x=5: الشرط 5>0 صحيح فيصبح x=3 ويطبع (0 3) ثم n=-1. يتحقق شرط التوقف (-1 < 1) وتطبع الخطوة 5 القيم (-1 3). (ملحوظة: ملف إجابات البنك ظلّل F بالخطأ، بينما نموذج فاينل 2020-2021 الرسمي Q54 والتتبع يؤكدان True).",
+      "topic": "Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "بنك أسئلة الفاينل (2020-2021) · Q100",
+      "srcLabel": "بنك أسئلة الفاينل (2020-2021) · Q100",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "________ is a person who solves problems by writing programs on a computer.",
+      "options": [
+        "End user",
+        "Hardware technician",
+        "System operator",
+        "Programmer"
+      ],
+      "answer": 3,
+      "why": "المبرمج (Programmer) هو الشخص الذي يحل المشكلات عن طريق كتابة البرامج على الحاسب، بينما المستخدم (User) هو الشخص الذي يستخدم البرنامج.",
+      "topic": "Problem Solving Basics",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q8",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q8",
+      "loc": "Lecture 4&5&6 · p. 152",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 21 then:",
+      "options": [
+        "Fine = 10",
+        "Fine = 10.8",
+        "Fine = 10.6",
+        "Fine = 11.2"
+      ],
+      "answer": 1,
+      "why": "بما أن D = 21 أكبر من 20، ننفذ الفرع الثالث (No): Fine = (0.4 * 10) + (0.6 * 10) + (21 - 20) * 0.8 = 4 + 6 + 0.8 = 10.8.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "ميد د. إسلام تاج الدين · Q9",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q9",
+      "loc": "Lecture 4&5&6 · p. 198",
+      "figure": "it_fc_fine",
+      "group": "ps"
+    },
+    {
+      "text": "________ is used in problem solving to take a large problem and break it into smaller problems, solving the small ones first.",
+      "options": [
+        "Pipelining",
+        "Unconditional branching",
+        "Compilation",
+        "Divide and conquer"
+      ],
+      "answer": 3,
+      "why": "استراتيجية فرّق تسد (Divide and conquer) هي تقسيم المشكلة الكبيرة إلى مشكلات فرعية أصغر وأبسط وحلها أولًا، وهو أساس التصميم التنازلي (Top-down design).",
+      "topic": "Problem Solving Strategy",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q10",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q10",
+      "loc": "Lecture 4&5&6 · p. 174",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "If you know the repetition boundaries (exact number of iterations), you should use the ________ construct.",
+      "options": [
+        "If-Else",
+        "For",
+        "Goto",
+        "Switch"
+      ],
+      "answer": 1,
+      "why": "عندما تكون حدود التكرار (عدد مرات التكرار) معروفة مسبقًا، تكون حلقة التكرار For هي الأنسب (Counter-controlled loop).",
+      "topic": "Loops",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q11",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q11",
+      "loc": "Lecture 4&5&6 · p. 206",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "The final phase of the Program / Software Development Cycle is ________.",
+      "options": [
+        "Documentation",
+        "Design the solution",
+        "Analyze the problem",
+        "Code the program"
+      ],
+      "answer": 0,
+      "why": "مراحل دورة تطوير البرنامج بالترتيب: 1- تحليل المشكلة، 2- تصميم الحل، 3- كتابة الكود، 4- الاختبار والتصحيح، 5- التوثيق (Documentation) كمرحلة أخيرة.",
+      "topic": "Program Development Cycle",
+      "difficulty": "Easy",
+      "pages": "ميد د. إسلام تاج الدين · Q25",
+      "srcLabel": "ميد د. إسلام تاج الدين · Q25",
+      "loc": "Lecture 4&5&6 · p. 162",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "A ________ is a graphical representation of the sequence of operations of a program.",
+      "options": [
+        "Compiler",
+        "Register",
+        "Flowchart",
+        "Bus"
+      ],
+      "answer": 2,
+      "why": "المخطط الانسيابي (Flowchart) هو التمثيل الرسومي (Graphical representation) لتسلسل العمليات داخل البرنامج.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q15",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q15",
+      "loc": "Lecture 4&5&6 · p. 163, 166",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "In a flowchart, a rectangle is used to represent ________.",
+      "options": [
+        "Process",
+        "Input/Output",
+        "Start/Stop",
+        "Decision"
+      ],
+      "answer": 0,
+      "why": "يُستخدم المستطيل (Rectangle) في المخطط الانسيابي لتمثيل العمليات الحسابية والمعالجة والإسناد (Process).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "أسئلة للميد (أول 3 محاضرات) · Q18",
+      "srcLabel": "أسئلة للميد (أول 3 محاضرات) · Q18",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "What are the three components of the IPO model used in computer problem solving?",
+      "options": [
+        "Initialization, Parsing, and Ordering",
+        "Input, Processing, and Output",
+        "Install, Print, and Open",
+        "Internet, Protocol, and Operations"
+      ],
+      "answer": 1,
+      "why": "نموذج IPO يصف دورة عمل أي برنامج في 3 مراحل أساسية: المدخلات (Input)، المعالجة (Processing)، والمخرجات (Output).",
+      "topic": "Problem Solving (IPO)",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 154",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "What is the FIRST phase of the Program Development Cycle?",
+      "options": [
+        "Design the solution",
+        "Test and debug",
+        "Analyze the problem",
+        "Code the program"
+      ],
+      "answer": 2,
+      "why": "مراحل دورة تطوير البرنامج بالترتيب: 1- تحليل المشكلة (Analyze)، 2- تصميم الحل (Design)، 3- كتابة الكود (Code)، 4- الاختبار والتصحيح (Test & debug)، 5- التوثيق (Documentation).",
+      "topic": "Program Development Cycle",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 159–161",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Which program planning tool (also known as a structure chart, HIPO, or VTOC chart) graphically shows how program modules relate to each other in a top-down manner?",
+      "options": [
+        "Pseudocode",
+        "Flowchart",
+        "Truth table",
+        "Hierarchy chart"
+      ],
+      "answer": 3,
+      "why": "المخطط الهرمي (Hierarchy chart / Structure chart / HIPO / VTOC) يوضح هيكل البرنامج وعلاقة الوحدات الفرعية (Modules) ببعضها بطريقة تنازلية (Top-down) دون الدخول في تفاصيل الخطوات.",
+      "topic": "Hierarchy Charts",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 164–165",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "________ is an abbreviated, English-like version of an algorithm that focuses on program logic rather than strict programming language syntax.",
+      "options": [
+        "Flowchart",
+        "Pseudocode",
+        "Hierarchy chart",
+        "Machine code"
+      ],
+      "answer": 1,
+      "why": "الكود الزائف (Pseudocode) هو كتابة خطوات الحل بأسلوب مختصر يشبه اللغة الإنجليزية للتركيز على المنطق بعيدًا عن قواعد صياغة لغة برمجة محددة.",
+      "topic": "Pseudocode",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 169",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Which construct is FORBIDDEN in structured programming because it causes unstructured jumps in control flow?",
+      "options": [
+        "Decision (If-Else)",
+        "Sequence",
+        "Unconditional branch (Goto)",
+        "Looping (While)"
+      ],
+      "answer": 2,
+      "why": "البرمجة المهيكلة تعتمد على 3 هياكل فقط (Sequence, Decision, Looping)، وتمنع تمامًا التفرع غير المشروط (Unconditional branch / Goto) لأنه يعقد تتبع البرنامج وصيانته.",
+      "topic": "Structured Programming",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 175–176",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Which of the following groups consists ONLY of relational (comparison) operators?",
+      "options": [
+        "+, -, *, /, %",
+        "=, +=, -=, *=",
+        "AND, OR, NOT",
+        "==, !=, <, <=, >, >="
+      ],
+      "answer": 3,
+      "why": "المعاملات العلائقية (Relational operators) تُستخدم للمقارنة داخل الشروط وهي: == و != و < و <= و > و >=، بينما (+,-,*,/,%) معاملات حسابية، و (AND, OR, NOT) معاملات منطقية.",
+      "topic": "Operators",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 180–182",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "What is the main difference between a WHILE loop and a DO-WHILE loop?",
+      "options": [
+        "DO-WHILE checks the condition at the bottom, so its body executes at least once",
+        "WHILE cannot contain decision statements inside it",
+        "WHILE always executes at least once even if the condition is false",
+        "DO-WHILE can only be used with a fixed counter"
+      ],
+      "answer": 0,
+      "why": "حلقة DO-WHILE تفحص الشرط بعد تنفيذ الجسم (Post-test) لذا تتنفذ مرة واحدة على الأقل، بينما WHILE تفحص الشرط قبل الدخول (Pre-test) فقد لا تتنفذ ولا مرة إذا كان الشرط خطأ من البداية.",
+      "topic": "Loops (Pre-Test vs Post-Test)",
+      "difficulty": "Medium",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 202–205",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Which of the following are logical operators used to combine or negate conditions in decision statements?",
+      "options": [
+        "START, STOP, PRINT",
+        "+, -, *, /",
+        "AND, OR, NOT",
+        "==, !=, <, >"
+      ],
+      "answer": 2,
+      "why": "المعاملات المنطقية (Logical operators) هي AND و OR و NOT وتُستخدم لدمج أكثر من شرط معًا أو عكس نتيجة الشرط.",
+      "topic": "Operators",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 182",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "Which selection structure chooses among multiple alternative branches based on the value of a single expression?",
+      "options": [
+        "Multiple selection (SWITCH / CASE)",
+        "Sequential structure",
+        "Single selection (IF)",
+        "FOR loop"
+      ],
+      "answer": 0,
+      "why": "هيكل الاختيار المتعدد (Multiple selection — SWITCH / CASE) يُستخدم لاختيار مسار واحد من بين عدة فروع بديلة بناءً على قيمة تعبير واحد.",
+      "topic": "Selection Statements",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 4–6)",
+      "loc": "Lecture 4&5&6 · p. 199–200",
+      "figure": null,
+      "group": "ps"
+    },
+    {
+      "text": "C was originally developed at Bell Labs to write which operating system?",
+      "options": [
+        "Android",
+        "Windows",
+        "macOS",
+        "UNIX"
+      ],
+      "answer": 3,
+      "why": "طوّر دينيس ريتشي (Dennis Ritchie) لغة C في معامل بيل عام 1972 بغرض كتابة نظام التشغيل UNIX.",
+      "topic": "History of C",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة (2) للفاينل · Q1",
+      "srcLabel": "بنك أسئلة (2) للفاينل · Q1",
+      "loc": "Lecture 8 (Intro) · p. 220",
+      "figure": null,
+      "group": "c_intro"
+    },
+    {
+      "text": "C is described as a ________ programming language.",
+      "options": [
+        "Visual drag-and-drop",
+        "Structured, relatively low-level, portable",
+        "Purely object-oriented and interpreted",
+        "Non-portable machine-only"
+      ],
+      "answer": 1,
+      "why": "تتميز لغة C بأنها لغة برمجة مهيكلة (Structured)، وقريبة نسبيًا من مستوى الآلة (Relatively low-level)، وقابلة للنقل عبر الأنظمة (Portable)، وموجزة (Concise).",
+      "topic": "Features of C",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة (2) للفاينل · Q2",
+      "srcLabel": "بنك أسئلة (2) للفاينل · Q2",
+      "loc": "Lecture 8 (Intro) · p. 223",
+      "figure": null,
+      "group": "c_intro"
+    },
+    {
+      "text": "Is C an object-oriented programming language?",
+      "options": [
+        "No, C++ is the object-oriented version that adds classes and objects",
+        "Yes, ANSI C requires classes in every program",
+        "No, neither C nor C++ supports objects",
+        "Yes, C introduced classes and objects"
+      ],
+      "answer": 0,
+      "why": "لغة C ليست لغة كائنية التوجه (Not object-oriented)، وإنما C++ هي الامتداد الذي أضاف مفهوم الكلاسات والكائنات (Classes and objects) إلى لغة C.",
+      "topic": "C vs C++",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة (2) للفاينل · Q3",
+      "srcLabel": "بنك أسئلة (2) للفاينل · Q3",
+      "loc": "Lecture 8 (Intro) · p. 222, 224",
+      "figure": null,
+      "group": "c_intro"
+    },
+    {
+      "text": "C is very fast because it is:",
+      "options": [
+        "An interpreted scripting language",
+        "An HTML markup language",
+        "A compiled programming language",
+        "Executed without a processor"
+      ],
+      "answer": 2,
+      "why": "تتميز لغة C بالسرعة العالية جدًا في التنفيذ لأنها لغة مترجمة (Compiled programming language) تُحوَّل مباشرة إلى كود آلة قبل التشغيل.",
+      "topic": "Features of C",
+      "difficulty": "Easy",
+      "pages": "بنك أسئلة (2) للفاينل · Q4",
+      "srcLabel": "بنك أسئلة (2) للفاينل · Q4",
+      "loc": "Lecture 8 (Intro) · p. 221",
+      "figure": null,
+      "group": "c_intro"
+    },
+    {
+      "text": "Who developed the C programming language at Bell Labs in 1972?",
+      "options": [
+        "Bill Gates",
+        "Dennis M. Ritchie",
+        "Alan Turing",
+        "James Gosling"
+      ],
+      "answer": 1,
+      "why": "طوّر العالم دينيس ريتشي (Dennis M. Ritchie) لغة C في معامل بيل (Bell Labs) عام 1972.",
+      "topic": "History of C",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 8 · Intro)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 8 · Intro)",
+      "loc": "Lecture 8 (Intro) · p. 220",
+      "figure": null,
+      "group": "c_intro"
+    },
+    {
+      "text": "What does the acronym ANSI stand for in the context of standardizing the C language?",
+      "options": [
+        "Advanced Network Software Interface",
+        "Applied National Syntax Institution",
+        "Automated Numeric System Index",
+        "American National Standards Institute"
+      ],
+      "answer": 3,
+      "why": "الاختصار ANSI يعني American National Standards Institute، وهي المؤسسة التي وضعت المعيار القياسي العالمي للغة C (ANSI C).",
+      "topic": "ANSI C Standard",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 8 · Intro)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 8 · Intro)",
+      "loc": "Lecture 8 (Intro) · p. 224",
+      "figure": null,
+      "group": "c_intro"
+    },
+    {
+      "text": "The syntax of C is very similar to which group of widely used modern programming languages?",
+      "options": [
+        "HTML, CSS, and SQL",
+        "Assembly and Machine Code only",
+        "Java, C++, and C#",
+        "Spreadsheet formulas only"
+      ],
+      "answer": 2,
+      "why": "من أهم مميزات تعلم لغة C أن قواعد كتابتها (Syntax) قريبة جدًا من أشهر اللغات الحديثة مثل Java و C++ و C#، مما يسهل الانتقال إليها لاحقًا.",
+      "topic": "Features of C",
+      "difficulty": "Easy",
+      "pages": "أسئلة مراجعة من المحاضرات (Lecture 8 · Intro)",
+      "srcLabel": "أسئلة مراجعة من المحاضرات (Lecture 8 · Intro)",
+      "loc": "Lecture 8 (Intro) · p. 221",
+      "figure": null,
+      "group": "c_intro"
+    }
+  ]
+}

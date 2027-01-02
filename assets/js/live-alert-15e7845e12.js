@@ -71,6 +71,29 @@
         'width:min(540px,calc(100vw - 24px));pointer-events:none;' +
         'font-family:"Cairo","Tajawal","Segoe UI",Tahoma,Arial,sans-serif}' +
       '.gx-la-wrap.is-top{bottom:auto;top:14px}' +
+      '.gx-la-wrap.is-modal{inset:0;top:0;bottom:0;left:0;right:0;width:100vw;height:100vh;height:100dvh;transform:none;' +
+        'display:flex;align-items:center;justify-content:center;padding:18px;pointer-events:auto;' +
+        'background:rgba(2,6,23,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);' +
+        'animation:gxLaFade .22s ease-out both}' +
+      '.gx-la-wrap.is-modal .gx-la-card{width:min(640px,calc(100vw - 28px));border-radius:20px;padding:24px 28px 22px;' +
+        'background:radial-gradient(circle at 85% 0%,rgba(56,189,248,.16),transparent 48%),' +
+        'radial-gradient(circle at 15% 100%,rgba(251,191,36,.13),transparent 50%),' +
+        'linear-gradient(155deg,rgba(15,23,42,.98),rgba(8,15,30,.98));' +
+        'border:1px solid rgba(251,191,36,.48);' +
+        'box-shadow:0 32px 72px -16px rgba(0,0,0,.88),0 0 0 1px rgba(56,189,248,.18),0 0 42px -12px rgba(251,191,36,.28);' +
+        'animation:gxLaPop .28s cubic-bezier(.22,1,.36,1) both}' +
+      '.gx-la-wrap.is-modal .gx-la-title{font-size:17px;letter-spacing:-.01em;color:#fbbf24}' +
+      '.gx-la-wrap.is-modal .gx-la-dot{width:10px;height:10px;background:#fbbf24;' +
+        'box-shadow:0 0 0 4px rgba(251,191,36,.22),0 0 14px rgba(251,191,36,.6)}' +
+      '.gx-la-wrap.is-modal .gx-la-head{margin-bottom:14px;padding-bottom:12px;border-bottom-color:rgba(251,191,36,.22)}' +
+      '.gx-la-wrap.is-modal .gx-la-body{font-size:15.5px;line-height:1.95;color:#f1f5f9;text-align:center;padding:4px 4px 8px}' +
+      '.gx-la-wrap.is-modal .gx-la-foot{margin-top:14px;padding-top:12px;border-top-color:rgba(148,163,184,.22)}' +
+      '.gx-la-wrap.is-modal .gx-la-sig{font-size:18px;color:#fde68a;margin-inline-start:auto}' +
+      '.gx-la-wrap.is-modal.is-closing{animation:gxLaFadeOut .22s ease-in forwards}' +
+      '.gx-la-wrap.is-modal .gx-la-card.is-closing{transform:scale(.96) translateY(8px);opacity:0}' +
+      '@keyframes gxLaFade{from{opacity:0}to{opacity:1}}' +
+      '@keyframes gxLaFadeOut{from{opacity:1}to{opacity:0}}' +
+      '@keyframes gxLaPop{from{opacity:0;transform:scale(.93) translateY(14px)}to{opacity:1;transform:scale(1) translateY(0)}}' +
       '.gx-la-card{--la-accent:#38bdf8;--la-accent-2:#3b82f6;--la-border:rgba(56,189,248,.5);--la-title:#7dd3fc;' +
         'pointer-events:auto;position:relative;overflow:hidden;border-radius:16px;padding:14px 16px 15px;' +
         'background:linear-gradient(155deg,rgba(15,23,42,.97),rgba(10,18,34,.97));' +
@@ -125,14 +148,33 @@
       'html.light-mode .gx-la-foot{border-top-color:#e2e8f0}' +
       'html.light-mode .gx-la-sig{color:#b45309}' +
       'html.light-mode .gx-la-bar{background:#e2e8f0}' +
+      'html.light-mode .gx-la-wrap.is-modal{background:rgba(15,23,42,.52)}' +
+      'html.light-mode .gx-la-wrap.is-modal .gx-la-card{' +
+        'background:radial-gradient(circle at 85% 0%,rgba(14,165,233,.12),transparent 48%),' +
+        'radial-gradient(circle at 15% 100%,rgba(245,158,11,.10),transparent 50%),' +
+        'linear-gradient(155deg,#ffffff,#f8fbff);' +
+        'border-color:rgba(217,119,6,.45);' +
+        'box-shadow:0 28px 64px -16px rgba(15,23,42,.38),0 0 0 1px rgba(2,132,199,.12)}' +
+      'html.light-mode .gx-la-wrap.is-modal .gx-la-title{color:#b45309}' +
+      'html.light-mode .gx-la-wrap.is-modal .gx-la-dot{background:#d97706;box-shadow:0 0 0 4px rgba(217,119,6,.18)}' +
+      'html.light-mode .gx-la-wrap.is-modal .gx-la-body{color:#0f172a}' +
+      'html.light-mode .gx-la-wrap.is-modal .gx-la-sig{color:#b45309}' +
       '@media(max-width:600px){.gx-la-wrap{bottom:10px;width:calc(100vw - 20px)}.gx-la-wrap.is-top{top:10px}' +
         '.gx-la-card{border-radius:14px;padding:12px 13px 13px}.gx-la-body{font-size:13.5px}}' +
       '@media print{.gx-la-wrap{display:none!important}}';
     document.head.appendChild(st);
   }
 
+  var currentEsc = null;
+  var prevOverflow = null;
+
   function removeCurrent() {
     if (currentTimer) { clearInterval(currentTimer); currentTimer = null; }
+    if (currentEsc) { document.removeEventListener('keydown', currentEsc); currentEsc = null; }
+    if (prevOverflow !== null) {
+      document.documentElement.style.overflow = prevOverflow;
+      prevOverflow = null;
+    }
     if (currentCard) {
       var wrap = currentCard.parentNode;
       currentCard.remove();
@@ -157,16 +199,20 @@
     injectStyles();
 
     var dir = detectDir(data);
-    var isTop = String(data.position || '').toLowerCase() === 'top';
+    var pos = String(data.position || '').toLowerCase();
+    var isTop = pos === 'top';
+    var isModal = pos === 'modal' || !!data.backdrop;
     var wrap = document.getElementById('gxLiveAlertWrap');
     if (!wrap) {
       wrap = document.createElement('aside');
       wrap.id = 'gxLiveAlertWrap';
-      wrap.setAttribute('role', 'status');
-      wrap.setAttribute('aria-live', 'polite');
       document.body.appendChild(wrap);
     }
-    wrap.className = 'gx-la-wrap' + (isTop ? ' is-top' : '');
+    wrap.setAttribute('role', isModal ? 'dialog' : 'status');
+    wrap.setAttribute('aria-live', isModal ? 'assertive' : 'polite');
+    if (isModal) wrap.setAttribute('aria-modal', 'true');
+    else wrap.removeAttribute('aria-modal');
+    wrap.className = 'gx-la-wrap' + (isModal ? ' is-modal' : (isTop ? ' is-top' : ''));
 
     var type = String(data.type || 'info').toLowerCase();
     if (type !== 'warning' && type !== 'urgent' && type !== 'success') type = 'info';
@@ -192,10 +238,11 @@
       head.appendChild(t);
     }
 
+    var hideClose = !!data.hideClose;
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'gx-la-close';
-    head.appendChild(btn);
+    if (!hideClose) head.appendChild(btn);
 
     var body = document.createElement('div');
     body.className = 'gx-la-body';
@@ -204,7 +251,9 @@
     card.append(head, body);
 
     var sig = String(data.signature || '').trim();
-    var actUrl = safeUrl(data.actionUrl);
+    var actRaw = String(data.actionUrl || '').trim();
+    var isReloadAct = actRaw === '#refresh' || actRaw === '#reload';
+    var actUrl = isReloadAct ? '#refresh' : safeUrl(actRaw);
     var actText = String(data.actionText || '').trim();
     if (sig || (actUrl && actText)) {
       var foot = document.createElement('div');
@@ -214,13 +263,21 @@
         link.className = 'gx-la-btn';
         link.href = actUrl;
         link.textContent = actText;
-        if (/^https?:\/\//i.test(actUrl)) {
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
+        if (isReloadAct) {
+          link.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            if (!sticky) safeSet(DISMISS_PREFIX + id, '1');
+            window.location.reload();
+          });
+        } else {
+          if (/^https?:\/\//i.test(actUrl)) {
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+          }
+          link.addEventListener('click', function () {
+            if (!sticky) safeSet(DISMISS_PREFIX + id, '1');
+          });
         }
-        link.addEventListener('click', function () {
-          if (!sticky) safeSet(DISMISS_PREFIX + id, '1');
-        });
         foot.appendChild(link);
       }
       if (sig) {
@@ -236,7 +293,8 @@
       if (!sticky) safeSet(DISMISS_PREFIX + id, '1');
       if (currentTimer) { clearInterval(currentTimer); currentTimer = null; }
       card.classList.add('is-closing');
-      setTimeout(function () { removeCurrent(); }, 260);
+      if (isModal) wrap.classList.add('is-closing');
+      setTimeout(function () { removeCurrent(); }, 240);
     }
 
     var secs = parseInt(data.timerSeconds, 10) || 0;
@@ -286,6 +344,15 @@
     wrap.appendChild(card);
     currentKey = key;
     currentCard = card;
+    if (isModal) {
+      prevOverflow = document.documentElement.style.overflow;
+      document.documentElement.style.overflow = 'hidden';
+      currentEsc = function (e) {
+        if (e.key === 'Escape' && !hideClose && !btn.disabled) dismissCard();
+      };
+      document.addEventListener('keydown', currentEsc);
+      if (!hideClose && !btn.disabled) setTimeout(function () { try { btn.focus(); } catch (e) {} }, 60);
+    }
   }
 
   function scheduleNext() {

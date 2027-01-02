@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="500" height="220">
+  <rect width="500" height="220" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="42" y1="36" x2="82" y2="36"/>
+    <line x1="42" y1="60" x2="82" y2="60"/>
+    <path d="M82,26 L108,26 A22,22 0 0 1 108,70 L82,70 Z" fill="#ffffff"/>
+    <circle cx="135" cy="48" r="4.5" fill="#ffffff"/>
+    <polyline points="140,48 166,48 166,68 196,68"/>
+    <polyline points="42,106 166,106 166,92 196,92"/>
+    <path d="M196,58 L222,58 A22,22 0 0 1 222,102 L196,102 Z" fill="#ffffff"/>
+    <circle cx="249" cy="80" r="4.5" fill="#ffffff"/>
+    <line x1="42" y1="154" x2="82" y2="154"/>
+    <line x1="42" y1="178" x2="82" y2="178"/>
+    <path d="M82,144 L108,144 A22,22 0 0 1 108,188 L82,188 Z" fill="#ffffff"/>
+    <circle cx="135" cy="166" r="4.5" fill="#ffffff"/>
+    <line x1="140" y1="166" x2="196" y2="166"/>
+    <path d="M196,144 L222,144 A22,22 0 0 1 222,188 L196,188 Z" fill="#ffffff"/>
+    <circle cx="249" cy="166" r="4.5" fill="#ffffff"/>
+    <polyline points="254,80 304,80 304,112 336,112"/>
+    <polyline points="254,166 304,166 304,136 336,136"/>
+    <path d="M336,102 L362,102 A22,22 0 0 1 362,146 L336,146 Z" fill="#ffffff"/>
+    <circle cx="389" cy="124" r="4.5" fill="#ffffff"/>
+    <line x1="394" y1="124" x2="452" y2="124"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">
+    <text x="18" y="42">A</text>
+    <text x="18" y="66">B</text>
+    <text x="18" y="112">C</text>
+    <text x="18" y="160">D</text>
+    <text x="18" y="184">E</text>
+    <text x="462" y="130">Y</text>
+  </g>
+</svg>

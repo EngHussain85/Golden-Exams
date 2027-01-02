@@ -1,0 +1,96 @@
+{
+  "title": "Heat — Chapter 2 · Heat Transfer and Internal Energy",
+  "minutes": 20,
+  "questions": [
+    {
+      "text": "Lecture Example (p. 26): An 18.0-g piece of iron is cooled from 50.4°C to 25.0°C and releases 27.2 cal of energy. Determine the specific heat of the iron in cal/g·°C and in J/kg·°C.",
+      "options": [
+        "0.0595 cal/g·°C and 249 J/kg·°C",
+        "0.0610 cal/g·°C and 255 J/kg·°C",
+        "0.113 cal/g·°C and 473 J/kg·°C",
+        "0.0300 cal/g·°C and 126 J/kg·°C"
+      ],
+      "answer": 0,
+      "why": "القانون: Q = mcΔT ⇒ c = Q / (m·ΔT).\nالتعويض:\n• ΔT = 50.4 − 25.0 = 25.4°C.\n• c = 27.2 / (18.0 × 25.4) = 0.0595 cal/g·°C.\n• التحويل إلى SI (بالضرب في 4186): c = 0.0595 × 4186 = 249 J/kg·°C.",
+      "topic": "Specific Heat Capacity",
+      "difficulty": "Easy",
+      "pages": "ملف الحرارة · Ch 2 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 2 · Lecture Example",
+      "loc": "PDF / Printed p. 26",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (p. 27): A 0.0500-kg ingot of metal is heated to 200.0°C and then dropped into a calorimeter containing 0.400 kg of water initially at 20.0°C. The final equilibrium temperature of the mixed system is 22.4°C. Find the specific heat of the metal. (c_water = 4186 J/kg·°C)",
+      "options": [
+        "453 J/kg·°C",
+        "900 J/kg·°C",
+        "226 J/kg·°C",
+        "1130 J/kg·°C"
+      ],
+      "answer": 0,
+      "why": "القانون (حفظ الطاقة الحرارية): Q_cold = −Q_hot ⇒ m_w c_w (T_f − T_w) = m_m c_m (T_m − T_f).\nالتعويض:\n• (0.400)(4186)(22.4 − 20.0) = (0.0500) c_m (200.0 − 22.4).\n• 4018.6 = 8.88 c_m ⇒ c_m = 452.5 ≈ 453 J/kg·°C.",
+      "topic": "Calorimetry & Thermal Equilibrium",
+      "difficulty": "Medium",
+      "pages": "ملف الحرارة · Ch 2 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 2 · Lecture Example",
+      "loc": "PDF / Printed p. 27",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (pp. 35–36): How much energy is required to change a 1.00-g cube of ice at −30.0°C to steam at 120.0°C? (c_ice = 2090, c_water = 4186, c_steam = 2010 J/kg·°C; L_f = 3.33 × 10⁵ J/kg; L_v = 2.26 × 10⁶ J/kg)",
+      "options": [
+        "3115 J",
+        "2593 J",
+        "3340 J",
+        "751 J"
+      ],
+      "answer": 0,
+      "why": "نجمع طاقة المراحل الخمس (m = 0.001 kg):\n1) تسخين الثلج (−30°C → 0°C): Q₁ = mc_i(30) = 62.7 J.\n2) انصهار الثلج: Q₂ = mL_f = 333.0 J.\n3) تسخين الماء (0°C → 100°C): Q₃ = mc_w(100) = 418.6 J.\n4) تبخر الماء: Q₄ = mL_v = 2260.0 J.\n5) تسخين البخار (100°C → 120°C): Q₅ = mc_s(20) = 40.2 J.\nالمجموع: Q_total = 62.7 + 333 + 418.6 + 2260 + 40.2 = 3114.5 ≈ 3115 J.",
+      "topic": "Phase Changes & Latent Heat",
+      "difficulty": "Hard",
+      "pages": "ملف الحرارة · Ch 2 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 2 · Lecture Example",
+      "loc": "PDF / Printed pp. 35–36",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (pp. 40–41): A polystyrene ice box has a total wall area of 0.95 m² and wall thickness of 2.5 cm (k = 0.010 W/m·°C). Inside is ice at 0°C and outside is air at 35°C. How much heat enters the box in one day (24 hours), and how much ice melts? (L_f = 3.33 × 10⁵ J/kg)",
+      "options": [
+        "Q = 1.15 × 10⁶ J, m = 3.45 kg",
+        "Q = 5.75 × 10⁵ J, m = 1.73 kg",
+        "Q = 2.30 × 10⁶ J, m = 6.90 kg",
+        "Q = 1.33 × 10⁵ J, m = 0.40 kg"
+      ],
+      "answer": 0,
+      "why": "القانون: P = Q/t = kAΔT / d، ثم m = Q / L_f.\nالتعويض (t = 24 × 3600 = 86,400 s، d = 0.025 m):\n• P = (0.010 × 0.95 × 35) / 0.025 = 13.3 W.\n• Q = P·t = 13.3 × 86,400 = 1.149 × 10⁶ ≈ 1.15 × 10⁶ J.\n• m = Q / L_f = (1.149 × 10⁶) / (3.33 × 10⁵) = 3.45 kg.",
+      "topic": "Thermal Conduction",
+      "difficulty": "Medium",
+      "pages": "ملف الحرارة · Ch 2 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 2 · Lecture Example",
+      "loc": "PDF / Printed pp. 40–41",
+      "figure": null,
+      "group": "heat_ex"
+    },
+    {
+      "text": "Lecture Example (pp. 45–46): A blackbody radiator (e = 1) has a surface area of 1.80 m² and a surface temperature of 60.0°C. At what rate does it radiate thermal energy? (σ = 5.67 × 10⁻⁸ W/m²·K⁴)",
+      "options": [
+        "1255 W",
+        "1.32 W",
+        "628 W",
+        "2510 W"
+      ],
+      "answer": 0,
+      "why": "القانون (ستيفان–بولتزمان): P = σ·A·e·T⁴.\nالتحويل والتعويض:\n• T = 60.0 + 273.15 = 333.15 K.\n• P = (5.67 × 10⁻⁸)(1.80)(1)(333.15)⁴ = 1255 W.",
+      "topic": "Thermal Radiation (Stefan–Boltzmann)",
+      "difficulty": "Medium",
+      "pages": "ملف الحرارة · Ch 2 · Lecture Example",
+      "srcLabel": "ملف الحرارة · Ch 2 · Lecture Example",
+      "loc": "PDF / Printed pp. 45–46",
+      "figure": null,
+      "group": "heat_ex"
+    }
+  ]
+}

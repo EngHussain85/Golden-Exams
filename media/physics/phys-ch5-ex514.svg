@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245" width="480" height="245">
+  <rect width="480" height="245" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <rect x="40" y="125" width="290" height="16" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+    <circle cx="338" cy="122" r="15" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <rect x="160" y="83" width="60" height="42" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="190" y="109" text-anchor="middle" class="lbl">m₁</text>
+    <line x1="160" y1="95" x2="88" y2="55" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrR)"/>
+    <line x1="160" y1="95" x2="95" y2="95" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <text x="72" y="52" class="lbl" fill="#dc2626">F</text><text x="118" y="88" class="sub">θ</text>
+    <line x1="220" y1="107" x2="338" y2="107" stroke="#1d4ed8" stroke-width="2.2"/>
+    <line x1="353" y1="122" x2="353" y2="170" stroke="#1d4ed8" stroke-width="2.2"/>
+    <rect x="331" y="170" width="44" height="40" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+    <text x="353" y="195" text-anchor="middle" class="lbl">m₂</text>
+    <text x="180" y="160" text-anchor="middle" class="sub">μₖ (rough surface)</text>
+    <text x="240" y="232" text-anchor="middle" class="ttl">Example 5.14 · Two Connected Blocks with Friction</text>
+  
+</svg>

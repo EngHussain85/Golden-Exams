@@ -1,0 +1,868 @@
+{
+  "title": "FCI IT Final Exam · 2020–2021",
+  "minutes": 120,
+  "questions": [
+    {
+      "text": "Trace the following post-test algorithm for N = 4:\nStep 1: Read N\nStep 2: Result = 1\nStep 3: Loop:\n    Result = Result * N\n    N = N - 1\nStep 4: Repeat until N <= 0\nStep 5: Print Result, N\n\nThe output is: 24 0",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: 1*4=4 (N=3)، ثم 4*3=12 (N=2)، ثم 12*2=24 (N=1)، ثم 24*1=24 (N=0)، وعندها يتحقق الشرط N<=0 ويُطبع 24 0.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q9",
+      "srcLabel": "Final 2020-2021 · Q9",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The parallelogram symbol is used to represent ________ in a flowchart.",
+      "options": [
+        "Decision",
+        "Process",
+        "Terminal",
+        "Input/Output"
+      ],
+      "answer": 3,
+      "why": "يمثل شكل متوازي الأضلاع (Parallelogram) عمليات الإدخال والإخراج (Input/Output) في المخطط الانسيابي.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q10",
+      "srcLabel": "Final 2020-2021 · Q10",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following post-test algorithm for N = 0:\nStep 1: Read N\nStep 2: Result = 1\nStep 3: Loop:\n    Result = Result * N\n    N = N - 1\nStep 4: Repeat until N <= 0\nStep 5: Print Result, N\n\nThe output is: 0 -1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: لأن الشرط في نهاية الحلقة (Post-test)، تُنفَّذ الخطوة 3 مرة واحدة: Result = 1 * 0 = 0 و N = -1، ثم تنتهي الحلقة وتطبع 0 -1.",
+      "topic": "Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "Final 2020-2021 · Q11",
+      "srcLabel": "Final 2020-2021 · Q11",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the following algorithm:\nStep 1: Start\nStep 2: Read N\nStep 3: Initialize SUM = 0, COUNT = 0\nStep 4: Read X\nStep 5: SUM = SUM + X\nStep 6: COUNT = COUNT + 1\nStep 7: If COUNT < N then go to Step 4\nStep 8: AVERAGE = SUM / COUNT\nStep 9: Print SUM, AVERAGE\nStep 10: Stop\n\nWhat is the purpose of this algorithm?",
+      "options": [
+        "Find the largest of N numbers",
+        "Find sum of N numbers",
+        "Find average of N numbers",
+        "Both Find sum of N numbers and Find average of N numbers"
+      ],
+      "answer": 3,
+      "why": "الخوارزمية تجمع N من الأرقام في SUM ثم تحسب AVERAGE = SUM / COUNT وتطبع SUM و AVERAGE معًا.",
+      "topic": "Algorithms",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q12",
+      "srcLabel": "Final 2020-2021 · Q12",
+      "loc": "Lecture 4&5&6 · p. 183–185",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Given a list of numbers N1, N2, ..., Nk, what does the following statement inside a loop do?\n    If Ni > Ni+1 then Print Ni",
+      "options": [
+        "Prints out an element if it is equal to the element preceding it in the list",
+        "Prints out an element if it is larger than the element following it in the list",
+        "Prints out the sum of adjacent elements",
+        "Prints out an element if it is smaller than the element following it in the list"
+      ],
+      "answer": 1,
+      "why": "الشرط Ni > Ni+1 يقارن كل عنصر بالعنصر التالي له مباشرة، ويطبعه إذا كان أكبر منه.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q13",
+      "srcLabel": "Final 2020-2021 · Q13",
+      "loc": "Lecture 4&5&6 · p. 178, 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "An algorithm that reads student grades and terminates when a sentinel value of -1 is entered can compute the class average for an arbitrary number of students.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الحلقة المحكومة بقيمة توقف (Sentinel = -1) تتيح إدخال أي عدد غير محدد مسبقًا من الدرجات وحساب متوسطها.",
+      "topic": "Sentinel-Controlled Loops",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q14",
+      "srcLabel": "Final 2020-2021 · Q14",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What will be printed by the following algorithm?\nStep 1: Set a = 3, b = 4\nStep 2: Loop:\n    Print a, b\n    Add 1 to a\nStep 3: Repeat until a > b\nStep 4: Stop",
+      "options": [
+        "3 4\n4 4",
+        "3 4",
+        "4 4",
+        "3 4\n4 4\n5 4"
+      ],
+      "answer": 0,
+      "why": "يطبع 3 4 ثم يصبح a=4 (الشرط 4>4 خطأ)، ثم يطبع 4 4 ويصبح a=5 (الشرط 5>4 صحيح) فتنتهي الحلقة.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q15",
+      "srcLabel": "Final 2020-2021 · Q15",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the pseudocode:\nx = 20\nwhile x <= 100\n    x = x + 1\n    x = x + 99\n    x = x - 200\n\nWhen the loop terminates, x equals 1000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: محصلة التغير في كل دورة هي -100، فتتناقص x للأبد وتظل <= 100 (حلقة لا نهائية) ولن تصل إلى 1000 أبدًا.",
+      "topic": "Infinite Loops",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q16",
+      "srcLabel": "Final 2020-2021 · Q16",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart solves which problem?",
+      "options": [
+        "To swap the values of A, B and C",
+        "To find the smallest value of A, B and C",
+        "To find the largest value of A, B and C",
+        "To compute the sum of A, B and C"
+      ],
+      "answer": 2,
+      "why": "يُعيّن المخطط LARGEST = A ثم يقارنه مع B ثم مع C ليحتفظ بالقيمة الكبرى بين القيم الثلاث.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q17",
+      "srcLabel": "Final 2020-2021 · Q17",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart accepts the lengths of two lines (l1 and l2) and checks whether they are equal or not.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: يدخل المخطط l1 و l2 ثم يختبر (Is l1 = l2?) ليعرض هل هما متساويان أم لا.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q18",
+      "srcLabel": "Final 2020-2021 · Q18",
+      "loc": "Lecture 4&5&6 · p. 177–178",
+      "figure": "it_fc_lines",
+      "group": "exam"
+    },
+    {
+      "text": "A flowchart is a pictorial representation of an algorithm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: المخطط الانسيابي هو التمثيل الرسومي/الصوري للخوارزمية.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q19",
+      "srcLabel": "Final 2020-2021 · Q19",
+      "loc": "Lecture 4&5&6 · p. 166",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart represents a ________ structure.",
+      "options": [
+        "Repetition",
+        "Decision",
+        "Sequential",
+        "Case"
+      ],
+      "answer": 0,
+      "why": "العودة بسهم من صندوق العملية إلى ما قبل صندوق الشرط يمثل حلقة تكرار (Repetition).",
+      "topic": "Flowchart Structures",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q20",
+      "srcLabel": "Final 2020-2021 · Q20",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_repetition",
+      "group": "exam"
+    },
+    {
+      "text": "Algorithms can be represented in several ways. Which of the following is INCORRECT?",
+      "options": [
+        "As flowcharts",
+        "As pseudo codes",
+        "As syntax",
+        "As programs"
+      ],
+      "answer": 2,
+      "why": "الـ Syntax هو قواعد الصياغة اللغوية للغة البرمجة وليس طريقة لتمثيل الخوارزمية.",
+      "topic": "Algorithm Representation",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q21",
+      "srcLabel": "Final 2020-2021 · Q21",
+      "loc": "Lecture 4&5&6 · p. 163",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The action, or actions, that occur within a loop until a condition causes the loop to terminate is performed by a ________ structure.",
+      "options": [
+        "Sequential",
+        "Repetition",
+        "Decision",
+        "Case"
+      ],
+      "answer": 1,
+      "why": "هيكل التكرار (Repetition) يكرر تنفيذ الأوامر داخل الحلقة إلى أن يتوقف الشرط.",
+      "topic": "Looping",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q22",
+      "srcLabel": "Final 2020-2021 · Q22",
+      "loc": "Lecture 4&5&6 · p. 175, 179",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the pseudocode:\nproduct = 2\nwhile product <= 1000\n    product = 2 * product\n\nAfter the loop ends, product equals 1000.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: آخر مضاعفة هي 512 * 2 = 1024، فتنتهي الحلقة وقيمة product هي 1024 وليست 1000.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q23",
+      "srcLabel": "Final 2020-2021 · Q23",
+      "loc": "Lecture 4&5&6 · p. 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Any algorithm is a program.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: ليست كل خوارزمية برنامجًا؛ لا تصبح الخوارزمية برنامجًا إلا عندما تُكتب بلغة برمجة.",
+      "topic": "Algorithms vs Programs",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q24",
+      "srcLabel": "Final 2020-2021 · Q24",
+      "loc": "Lecture 4&5&6 · p. 157, 162",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following box denotes ________.",
+      "options": [
+        "Initialization",
+        "I/O",
+        "Initiation",
+        "Decision"
+      ],
+      "answer": 3,
+      "why": "يمثل شكل المعين (Diamond) صندوق القرار (Decision) في المخططات الانسيابية.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q25",
+      "srcLabel": "Final 2020-2021 · Q25",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": "it_fc_diamond",
+      "group": "exam"
+    },
+    {
+      "text": "Given a list of numbers N1, N2, ..., Nk, what does the following statement inside a loop do?\n    If Ni = Ni-1 then Print Ni",
+      "options": [
+        "Prints out the average of the list",
+        "Prints out an element if it is equal to the element following it in the list",
+        "Prints out an element if it is equal to the element preceding it in the list",
+        "Prints out an element if it is larger than the element preceding it in the list"
+      ],
+      "answer": 2,
+      "why": "الشرط Ni = Ni-1 يتحقق عندما يساوي العنصر الحالي العنصر السابق له مباشرة (Preceding element).",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q26",
+      "srcLabel": "Final 2020-2021 · Q26",
+      "loc": "Lecture 4&5&6 · p. 178, 202",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Solve the network in the figure given below for X.",
+      "options": [
+        "X = ((A + B)C) + D",
+        "X = (AB + C)D",
+        "X = (A + B)(C + D)",
+        "X = A + B + C + D"
+      ],
+      "answer": 0,
+      "why": "يدخل A و B إلى OR فينتج (A+B)، ثم مع C إلى AND فينتج (A+B)C، ثم مع D إلى OR فينتج X = ((A+B)C) + D.",
+      "topic": "Logic Diagrams",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q27",
+      "srcLabel": "Final 2020-2021 · Q27",
+      "loc": "Lecture 1&2&3 · p. 141",
+      "figure": "it_circuit_abcd",
+      "group": "exam"
+    },
+    {
+      "text": "Exclusive-OR (XOR) logic gates can be constructed from what other logic gates?",
+      "options": [
+        "OR gates only",
+        "AND gates, OR gates, and NOT gates",
+        "AND gates and NOT gates",
+        "OR gates and NOT gates"
+      ],
+      "answer": 1,
+      "why": "لأن A ⊕ B = A'B + AB'، يتطلب بناؤها بوابات AND و OR و NOT معًا.",
+      "topic": "XOR Gate",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q28",
+      "srcLabel": "Final 2020-2021 · Q28",
+      "loc": "Lecture 1&2&3 · p. 145",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 11 then:",
+      "options": [
+        "Fine = 5.2",
+        "Fine = 6",
+        "Fine = 4.6",
+        "Fine = 4"
+      ],
+      "answer": 2,
+      "why": "عند D = 11: Fine = 0.4 * 10 + (11 - 10) * 0.6 = 4 + 0.6 = 4.6.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q29",
+      "srcLabel": "Final 2020-2021 · Q29",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "exam"
+    },
+    {
+      "text": "Which of the following is NOT a flowchart control structure?",
+      "options": [
+        "Repetition",
+        "Sequence",
+        "Case",
+        "Process"
+      ],
+      "answer": 3,
+      "why": "Process هو رمز لخطوة حسابية/إسناد وليس أحد هياكل التحكم الأساسية (Sequence / Decision / Repetition).",
+      "topic": "Programming Constructs",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q30",
+      "srcLabel": "Final 2020-2021 · Q30",
+      "loc": "Lecture 4&5&6 · p. 175",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What is the function of the given flowchart?",
+      "options": [
+        "Find the division and remainder of two integer numbers using only subtraction operation",
+        "Compare two integer numbers",
+        "Find the sum of two integer numbers",
+        "Find the product of two integer numbers"
+      ],
+      "answer": 0,
+      "why": "يطرح b من a بشكل متكرر ويزيد العداد m حتى يصبح a < b، فيكون m هو ناتج القسمة الصحيحة و a هو الباقي.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q31",
+      "srcLabel": "Final 2020-2021 · Q31",
+      "loc": "Lecture 4&5&6 · p. 179, 202",
+      "figure": "it_fc_div_sub",
+      "group": "exam"
+    },
+    {
+      "text": "The circuit of the given figure realizes the function ________.",
+      "options": [
+        "Y = A' + B' + C' + D' + E'",
+        "Y = (A' + B')C + (DE)'",
+        "Y = AB + C(D + E)",
+        "Y = AB + C + DE"
+      ],
+      "answer": 1,
+      "why": "الفرع العلوي يعطي ((A'+B')C)' والفرع السفلي يعطي DE، وبوابة NAND الأخيرة تجمعهما وتعكسهما بتطبيق دي مورجان إلى Y = (A' + B')C + (DE)'.",
+      "topic": "NAND Circuits",
+      "difficulty": "Hard",
+      "pages": "Final 2020-2021 · Q32",
+      "srcLabel": "Final 2020-2021 · Q32",
+      "loc": "Lecture 1&2&3 · p. 138–141",
+      "figure": "it_circuit_nand5",
+      "group": "exam"
+    },
+    {
+      "text": "All mathematical operations are placed in a Process box.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: جميع العمليات الحسابية وعمليات الإسناد تُوضع داخل صندوق العملية (Process Box).",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q33",
+      "srcLabel": "Final 2020-2021 · Q33",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Which Boolean expression corresponds to the logic circuit shown?",
+      "options": [
+        "(x + y)'y",
+        "xy + y'",
+        "x'y + y",
+        "(x + y)y'"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q34 عن 2's complement) لأن محتواه خارج تحديد الفاينل.",
+      "why": "تدخل x و y إلى بوابة OR فتعطي (x + y)، وتدخل y إلى بوابة NOT فتعطي y'، ثم يدخل الاثنان إلى بوابة AND ليكون الخرج (x + y)y'.",
+      "topic": "Logic Diagrams",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q34 (مستبدل من المنهج)",
+      "srcLabel": "Final 2020-2021 · Q34 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 141",
+      "figure": "it_circuit_slide141",
+      "group": "exam"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 12 then:",
+      "options": [
+        "Fine = 4",
+        "Fine = 5.2",
+        "Fine = 6",
+        "Fine = 4.6"
+      ],
+      "answer": 1,
+      "why": "عند D = 12: Fine = 0.4 * 10 + (12 - 10) * 0.6 = 4 + 1.2 = 5.2.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q35",
+      "srcLabel": "Final 2020-2021 · Q35",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "exam"
+    },
+    {
+      "text": "A ________ is a diagram that depicts the flow of a program.",
+      "options": [
+        "Algorithm",
+        "Graph",
+        "Flowchart",
+        "Hash Table"
+      ],
+      "answer": 2,
+      "why": "المخطط الانسيابي (Flowchart) هو الرسم التخطيطي الذي يوضح تدفق خطوات البرنامج.",
+      "topic": "Flowcharts",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q36",
+      "srcLabel": "Final 2020-2021 · Q36",
+      "loc": "Lecture 4&5&6 · p. 163, 166",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 3:\nStep 1: Read n\nStep 2: Set x = 0\nStep 3: Loop:\n    Add n to x\n    Print n, x\n    Decrease n by 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n3 3\n2 5\n1 6\n0 6",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: تتبع القيم يعطي (3 3) ثم (2 5) ثم (1 6)، ثم يصبح n=0 فتنتهي الحلقة وتطبع الخطوة الأخيرة (0 6).",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q37",
+      "srcLabel": "Final 2020-2021 · Q37",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "If x = 5, executing the assignment statement x = x + 1 sets x to 6.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: تُجمع 1 على القيمة القديمة 5 فتصبح قيمة x الجديدة 6.",
+      "topic": "Assignment",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q38",
+      "srcLabel": "Final 2020-2021 · Q38",
+      "loc": "Lecture 4&5&6 · p. 203",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "How many truth table entries are necessary for a four-input circuit?",
+      "options": [
+        "16",
+        "4",
+        "12",
+        "8"
+      ],
+      "answer": 0,
+      "why": "عدد الصفوف في جدول الحقيقة لأربعة مدخلات هو 2^4 = 16.",
+      "topic": "Truth Tables",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q39",
+      "srcLabel": "Final 2020-2021 · Q39",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "According to DeMorgan's theorem, (A + B)' is equivalent to ________.",
+      "options": [
+        "A + B'",
+        "A · B",
+        "A' + B'",
+        "A' · B'"
+      ],
+      "answer": 3,
+      "note": "سؤال تم استبداله من الفاينل الأصلي (كان Q40 عن 2's complement) لأن محتواه خارج تحديد الفاينل.",
+      "why": "بحسب قانون دي مورجان الثاني: نفي مجموع متغيرين يساوي حاصل ضرب نفيهما، أي (A + B)' = A' · B'.",
+      "topic": "DeMorgan's Theorem",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q40 (مستبدل من المنهج)",
+      "srcLabel": "Final 2020-2021 · Q40 (مستبدل من المنهج)",
+      "loc": "Lecture 1&2&3 · p. 139",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "An algorithm refers to a special method useable by a computer for the solution of a problem.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: الخوارزمية هي الطريقة المنظمة المكونة من خطوات واضحة ومحددة لحل مشكلة على الحاسب.",
+      "topic": "Algorithms",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q41",
+      "srcLabel": "Final 2020-2021 · Q41",
+      "loc": "Lecture 4&5&6 · p. 157–158",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the following algorithm:\nStep 1: Set SUM = 0, COUNT = 1\nStep 2: Loop:\n    Read NUM\n    SUM = SUM + NUM\n    COUNT = COUNT + 1\nStep 3: Repeat until COUNT > 5\nStep 4: Print SUM\n\nWhat does this algorithm do?",
+      "options": [
+        "Prints the value 5",
+        "Reads in 5 numbers and prints out their average",
+        "Reads in 5 numbers and prints out their sum",
+        "Reads in 4 numbers and prints out their sum"
+      ],
+      "answer": 2,
+      "why": "تتكرر الحلقة 5 مرات (COUNT من 1 إلى 5) لقراءة 5 أرقام وإضافتها إلى SUM ثم طباعة المجموع.",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q42",
+      "srcLabel": "Final 2020-2021 · Q42",
+      "loc": "Lecture 4&5&6 · p. 185, 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The first symbol of any flowchart is START.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: أول رمز في أي مخطط انسيابي هو رمز البداية START.",
+      "topic": "Flowchart Rules",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q43",
+      "srcLabel": "Final 2020-2021 · Q43",
+      "loc": "Lecture 4&5&6 · p. 167, 187",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 3:\nStep 1: Read n\nStep 2: Set x = 5\nStep 3: Loop:\n    If x > n then x = x - 2\n    Print n, x\n    n = n - 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n3 3\n2 1\n1 1\n0 1",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: عند n=3 يصبح x=3 (يطبع 3 3)، عند n=2 يصبح x=1 (يطبع 2 1)، عند n=1 يبقى x=1 (يطبع 1 1)، ثم n=0 وتطبع الخطوة 5 القيم (0 1).",
+      "topic": "Loop Tracing",
+      "difficulty": "Hard",
+      "pages": "Final 2020-2021 · Q44",
+      "srcLabel": "Final 2020-2021 · Q44",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What will be printed by the following algorithm?\nStep 1: Set a = 3, b = 4\nStep 2: While a < b do:\n    Print a, b\n    Add 2 to a\nStep 3: Stop",
+      "options": [
+        "3 4\n5 4",
+        "3 4",
+        "4 4",
+        "5 4"
+      ],
+      "answer": 1,
+      "why": "يدخل الحلقة عند 3 < 4 فيطبع 3 4 ثم تصبح a = 5، فيفشل الشرط 5 < 4 وتتوقف الحلقة.",
+      "topic": "Loop Tracing",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q45",
+      "srcLabel": "Final 2020-2021 · Q45",
+      "loc": "Lecture 4&5&6 · p. 202–203",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "For the truth table of the given figure, Y = ________.",
+      "options": [
+        "B'",
+        "C'",
+        "A'",
+        "A + B"
+      ],
+      "answer": 0,
+      "why": "قيمة Y في الجدول دائمًا عكس قيمة B (تساوي 1 عندما B=0 و 0 عندما B=1)، إذن Y = B'.",
+      "topic": "Truth Tables",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q46",
+      "srcLabel": "Final 2020-2021 · Q46",
+      "loc": "Lecture 1&2&3 · p. 140, 146",
+      "figure": "it_table_notb",
+      "group": "exam"
+    },
+    {
+      "text": "An ________ is a connector showing the relationship between the representative shapes.",
+      "options": [
+        "Box",
+        "Line",
+        "Process",
+        "Arrow"
+      ],
+      "answer": 3,
+      "why": "السهم (Arrow) هو الرابط الذي يوضح العلاقة واتجاه التدفق بين الأشكال في المخطط الانسيابي.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q47",
+      "srcLabel": "Final 2020-2021 · Q47",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "When an algorithm is written in the form of a programming language, it becomes a ________.",
+      "options": [
+        "Program",
+        "Syntax",
+        "Pseudo code",
+        "Flowchart"
+      ],
+      "answer": 0,
+      "why": "كتابة الخوارزمية بلغة برمجة يُنتج برنامجًا (Program).",
+      "topic": "Algorithms & Programs",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q48",
+      "srcLabel": "Final 2020-2021 · Q48",
+      "loc": "Lecture 4&5&6 · p. 157, 162",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "The following flowchart accepts the age of a person and checks whether he/she is 18 years or more.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة (True): صندوق القرار في المخطط يختبر مباشرةً هل العمر >= 18 عامًا أم لا. (ملحوظة: تم تصحيح الإجابة من False في نموذج فاينل 2021 الأصلي لأنها خطأ مطبعي يخالف نص المخطط).",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q49",
+      "srcLabel": "Final 2020-2021 · Q49",
+      "loc": "Lecture 4&5&6 · p. 177–178",
+      "figure": "it_fc_age",
+      "group": "exam"
+    },
+    {
+      "text": "Consider the pseudocode:\nIf grade >= 90 -> Print 'A'\nIf grade >= 80 -> Print 'B'\nIf grade >= 70 -> Print 'C'\nIf grade >= 60 -> Print 'D'\nElse -> Print 'F'\n\nThe letter 'D' is printed if and only if grade is between 60 and 70.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "why": "العبارة خطأ: نظرًا لعدم استخدام Else-If، أي درجة >= 60 (بما في ذلك 80 و 95) ستُنفِّذ الشرط grade >= 60 وتطبع 'D' أيضًا.",
+      "topic": "Selection Statements",
+      "difficulty": "Medium",
+      "pages": "Final 2020-2021 · Q50",
+      "srcLabel": "Final 2020-2021 · Q50",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 0:\nStep 1: Read n\nStep 2: Set x = 0\nStep 3: Loop:\n    Add n to x\n    Print n, x\n    Decrease n by 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n0 0\n-1 0",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: لأن الحلقة Post-test، تُنفَّذ الخطوة 3 مرة واحدة فتطبع (0 0) ويصبح n=-1، ثم تخرج وتطبع Step 5 القيم (-1 0).",
+      "topic": "Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "Final 2020-2021 · Q51",
+      "srcLabel": "Final 2020-2021 · Q51",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "How many two-input AND and OR gates are required to realize Y = CD + EF + G?",
+      "options": [
+        "3, 3",
+        "2, 3",
+        "2, 2",
+        "None of these"
+      ],
+      "answer": 2,
+      "why": "نحتاج بوابتَي AND (لـ CD و EF) وبوابتَي OR ذات مدخلين لجمع الحدود الثلاثة، إذن 2, 2.",
+      "topic": "Gate Counting",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q52",
+      "srcLabel": "Final 2020-2021 · Q52",
+      "loc": "Lecture 1&2&3 · p. 138, 141",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "According to the library fine flowchart shown, if D = 10 then:",
+      "options": [
+        "Fine = 6",
+        "Fine = 4",
+        "Fine = 4.6",
+        "Fine = 5.2"
+      ],
+      "answer": 1,
+      "why": "عند D = 10 يتحقق الشرط الأول (D <= 10) فتكون الغرامة 0.4 * 10 = 4.",
+      "topic": "Flowchart Tracing",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q53",
+      "srcLabel": "Final 2020-2021 · Q53",
+      "loc": "Lecture 4&5&6 · p. 197–198",
+      "figure": "it_fc_fine",
+      "group": "exam"
+    },
+    {
+      "text": "Trace the following post-test algorithm for n = 0:\nStep 1: Read n\nStep 2: Set x = 5\nStep 3: Loop:\n    If x > n then x = x - 2\n    Print n, x\n    n = n - 1\nStep 4: Repeat until n < 1\nStep 5: Print n, x\n\nThe output is:\n0 3\n-1 3",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: تُنفَّذ الحلقة Post-test مرة عند n=0,x=5: يصبح x=3 وتطبع (0 3) ثم n=-1 وتخرج لتطبع Step 5 القيم (-1 3).",
+      "topic": "Post-Test Loops",
+      "difficulty": "Hard",
+      "pages": "Final 2020-2021 · Q54",
+      "srcLabel": "Final 2020-2021 · Q54",
+      "loc": "Lecture 4&5&6 · p. 204",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Consider the following algorithm:\nStep 1: Set SUM = 0, COUNT = 1\nStep 2: Loop:\n    Read NUM\n    SUM = SUM + NUM\n    COUNT = COUNT + 1\nStep 3: Repeat until COUNT > 5\nStep 4: Print SUM / 5\n\nWhat does this algorithm do?",
+      "options": [
+        "Prints the numbers from 1 to 5",
+        "Reads in 5 numbers and prints out their product",
+        "Reads in 5 numbers and prints out their sum",
+        "Reads in 5 numbers and prints out their average"
+      ],
+      "answer": 3,
+      "why": "تقرأ 5 أرقام وتجمعها في SUM ثم تقسم على 5 وتطبع المتوسط الحسابي (Average).",
+      "topic": "Algorithm Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q55",
+      "srcLabel": "Final 2020-2021 · Q55",
+      "loc": "Lecture 4&5&6 · p. 185",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "Flow lines are used to connect different boxes in a flowchart.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: خطوط التدفق (Flow lines) تربط الأشكال وتحدد مسار تنفيذ الخوارزمية.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q56",
+      "srcLabel": "Final 2020-2021 · Q56",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "exam"
+    },
+    {
+      "text": "What is the output of the flowchart shown?",
+      "options": [
+        "Sum of three numbers",
+        "Smallest number",
+        "Largest number",
+        "Average of three numbers"
+      ],
+      "answer": 2,
+      "why": "صندوق الإخراج الأخير يطبع قيمة المتغير LARGEST، وهو أكبر رقم بين A و B و C.",
+      "topic": "Flowchart Analysis",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q57",
+      "srcLabel": "Final 2020-2021 · Q57",
+      "loc": "Lecture 4&5&6 · p. 195, 211",
+      "figure": "it_fc_largest3",
+      "group": "exam"
+    },
+    {
+      "text": "A Decision Box is used for decisions and comparisons.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "why": "العبارة صحيحة: يُستخدم صندوق القرار (المعين) لاتخاذ القرارات وإجراء المقارنات.",
+      "topic": "Flowchart Symbols",
+      "difficulty": "Easy",
+      "pages": "Final 2020-2021 · Q58",
+      "srcLabel": "Final 2020-2021 · Q58",
+      "loc": "Lecture 4&5&6 · p. 167",
+      "figure": null,
+      "group": "exam"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <g stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="16" x2="100" y2="74" marker-end="url(#arr)"/>
+    <polygon points="100,76 138,108 100,140 62,108" fill="#f8fafc"/>
+    <line x1="138" y1="108" x2="188" y2="108" marker-end="url(#arr)"/>
+    <rect x="190" y="90" width="84" height="36" fill="#f8fafc"/>
+    <polyline points="232,90 232,42 104,42" marker-end="url(#arr)"/>
+    <line x1="100" y1="140" x2="100" y2="184" marker-end="url(#arr)"/>
+  </g>
+</svg>

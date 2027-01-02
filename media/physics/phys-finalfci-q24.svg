@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 175" width="440" height="175">
+  <rect width="440" height="175" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="40" y1="125" x2="400" y2="125" stroke="#334155" stroke-width="2.5"/>
+    <rect x="165" y="65" width="110" height="60" rx="5" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <text x="220" y="100" text-anchor="middle" class="sub">v = constant</text>
+    <line x1="165" y1="95" x2="90" y2="95" stroke="#dc2626" stroke-width="2.8" marker-end="url(#arrR)"/>
+    <text x="122" y="84" text-anchor="middle" class="lbl" fill="#dc2626">3 N</text>
+    <line x1="275" y1="95" x2="365" y2="95" stroke="#1d4ed8" stroke-width="2.8" marker-end="url(#arrB)"/>
+    <text x="325" y="84" text-anchor="middle" class="lbl" fill="#1d4ed8">5 N</text>
+    <text x="220" y="156" text-anchor="middle" class="ttl">Final FCI · Q24 Horizontal Forces (Constant Velocity)</text>
+  
+</svg>

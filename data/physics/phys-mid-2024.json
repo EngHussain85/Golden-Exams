@@ -1,0 +1,834 @@
+{
+  "title": "Midterm 2024–2025",
+  "minutes": 90,
+  "questions": [
+    {
+      "text": "A school speed zone is 30 km/h. Cars A, B, and C travel at 8, 9, and 10 m/s. Which exceed the limit?",
+      "options": [
+        "A, B, and C",
+        "C only",
+        "B and A",
+        "B and C"
+      ],
+      "answer": 3,
+      "why": "التحويل: 30 km/h ÷ 3.6 = 8.33 m/s.\nبمقارنة السرعات: A (8 m/s) أقل من الحد، بينما B (9 m/s) وC (10 m/s) تتجاوزان الحد.\nالنتيجة: B and C.",
+      "topic": "Exam Question 1 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q1",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q1",
+      "loc": "الكتاب العام · Ch 1 · Unit Conversion (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "At 80 heartbeats per minute for 70 years, approximately how many heartbeats occur?",
+      "options": [
+        "3×10⁷",
+        "3×10⁹",
+        "0.3×10⁹",
+        "3×10⁶"
+      ],
+      "answer": 1,
+      "why": "التعويض: 80 × 60 × 24 × 365 × 70 = 2.94 × 10⁹ ≈ 3 × 10⁹ نبضة.",
+      "topic": "Exam Question 2 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q2",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q2",
+      "loc": "الكتاب العام · Ch 1 · Estimates & Order of Magnitude (PDF pp. 14–15)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For one-dimensional motion, the angle between velocity and acceleration is:",
+      "options": [
+        "always 0°",
+        "always 90°",
+        "0° or 180°",
+        "always 180°"
+      ],
+      "answer": 2,
+      "why": "في الحركة في بُعد واحد يقع متجها السرعة والعجلة على نفس الخط، لذا تكون الزاوية بينهما 0° (تسارع) أو 180° (تباطؤ).",
+      "topic": "Exam Question 3 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q3",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q3",
+      "loc": "الكتاب العام · Ch 2 · 1D Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An object is thrown upward at 100 m/s and another at 10 m/s. The first reaches a maximum height how many times that of the second?",
+      "options": [
+        "10,000",
+        "10",
+        "100",
+        "1,000"
+      ],
+      "answer": 2,
+      "why": "القانون: h_max = v₀² / (2g) ⇒ h_max ∝ v₀².\nالنسبة: (100 / 10)² = 10² = 100 مرة.",
+      "topic": "Exam Question 4 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q4",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q4",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For x=15e^(−2t) m, find acceleration at t=1.0 s.",
+      "options": [
+        "8.1 m/s²",
+        "1.8 m/s²",
+        "0.18 m/s²",
+        "18 m/s²"
+      ],
+      "answer": 0,
+      "why": "نشتق الموقع مرتين: v(t) = −30e^(−2t)، وa(t) = 60e^(−2t).\nعند t = 1.0 s: a(1) = 60 / e² = 60 / 7.389 ≈ 8.12 ≈ 8.1 m/s².",
+      "topic": "Exam Question 5 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q5",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q5",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The velocity–time graph shows the car’s motion. How far does it travel from t=2 s to t=5 s?",
+      "options": [
+        "60 m",
+        "36 m",
+        "12 m",
+        "4 m"
+      ],
+      "answer": 1,
+      "why": "المسافة هي المساحة تحت منحنى السرعة–الزمن.\nمن t = 2 s إلى t = 5 s السرعة ثابتة 12 m/s ⇒ d = 12 × (5 − 2) = 36 m.",
+      "topic": "Exam Question 6 · Diagram",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q6",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q6",
+      "loc": "الكتاب العام · Ch 2 · Velocity–Time Graph (Printed pp. 12–16 / PDF pp. 32–36)",
+      "figure": "exam2425_graph",
+      "group": "mid"
+    },
+    {
+      "text": "A point has rectangular coordinates (2,y) and polar angle 30°. Find r.",
+      "options": [
+        "2.3",
+        "2.5",
+        "3.2",
+        "2"
+      ],
+      "answer": 0,
+      "why": "القانون: x = r cos θ ⇒ r = x / cos θ.\nالتعويض: r = 2 / cos 30° = 2 / 0.866 ≈ 2.31 ≈ 2.3.",
+      "topic": "Exam Question 7 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q7",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q7",
+      "loc": "الكتاب العام · Ch 3 · HW-3 Problem 5 (Printed p. 22 / PDF p. 77)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An object is thrown upward at 35 m/s. With g=10 m/s², find velocity after 5 s.",
+      "options": [
+        "9.8 m/s downward",
+        "15 m/s upward",
+        "15 m/s downward",
+        "85 m/s downward"
+      ],
+      "answer": 2,
+      "why": "القانون (الموجب لأعلى): v = v₀ − gt.\nالتعويض: v = 35 − 10(5) = −15 m/s، أي 15 m/s لأسفل.",
+      "topic": "Exam Question 8 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q8",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q8",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A cube has edge 1.5 ft. Given 1 m=3.281 ft, what is its volume in m³?",
+      "options": [
+        "10.5 m³",
+        "9.55×10⁻² m³",
+        "1.028×10⁻¹ m³",
+        "9.6×10² m³"
+      ],
+      "answer": 1,
+      "why": "التحويل: L = 1.5 / 3.281 = 0.4572 m.\nالحجم: V = L³ = (0.4572)³ = 0.0955 m³ = 9.55 × 10⁻² m³.",
+      "topic": "Exam Question 9 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q9",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q9",
+      "loc": "الكتاب العام · Ch 1 · Unit Conversion (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "If [A]=LT, [B]=L²T⁻¹, and [C]=LT², and A=BⁿCᵐ, find n and m.",
+      "options": [
+        "2/3; 1/3",
+        "1/2; 1/2",
+        "2; 3",
+        "1/5; 3/5"
+      ],
+      "answer": 3,
+      "why": "الأبعاد: L·T = (L²·T⁻¹)ⁿ(L·T²)ᵐ = L²ⁿ⁺ᵐ · T⁻ⁿ⁺²ᵐ.\nنحل النظام: 2n + m = 1 و −n + 2m = 1 ⇒ n = 1/5، m = 3/5.",
+      "topic": "Exam Question 10 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q10",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q10",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–12)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "1 Mm (one megameter) equals:",
+      "options": [
+        "1000 km",
+        "1000 m",
+        "100,000 m"
+      ],
+      "answer": 0,
+      "why": "البادئة Mega تعني 10⁶، إذن 1 Mm = 10⁶ m = 1000 km.",
+      "topic": "Exam Question 11 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q11",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q11",
+      "loc": "الكتاب العام · Ch 1 · SI Prefixes (PDF pp. 4–6)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Convert 0.65 cm³ to mm³.",
+      "options": [
+        "650 mm³",
+        "6.5 mm³"
+      ],
+      "answer": 0,
+      "why": "التحويل: 1 cm = 10 mm ⇒ 1 cm³ = 10³ mm³ = 1000 mm³.\nإذن 0.65 cm³ = 650 mm³.",
+      "topic": "Exam Question 12 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q12",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q12",
+      "loc": "الكتاب العام · Ch 1 · Unit Conversion (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which is an SI derived unit rather than an SI base unit?",
+      "options": [
+        "kelvin",
+        "kilogram",
+        "volt"
+      ],
+      "answer": 2,
+      "why": "الفولت (volt) وحدة مشتقة (SI derived unit)، بينما kelvin وkilogram وحدتان أساسيتان.",
+      "topic": "Exam Question 13 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q13",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q13",
+      "loc": "الكتاب العام · Ch 1 · SI Units (PDF pp. 3–6)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which has the same dimensions as kinetic energy ½mv²?",
+      "options": [
+        "mgh",
+        "ma",
+        "mvx"
+      ],
+      "answer": 0,
+      "why": "أبعاد طاقة الحركة [½mv²] = M·L²·T⁻²، وأبعاد طاقة الوضع [mgh] = M·(L·T⁻²)·L = M·L²·T⁻² (نفس الأبعاد).",
+      "topic": "Exam Question 14 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q14",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q14",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–11)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A scalar quantity does not require:",
+      "options": [
+        "direction",
+        "magnitude",
+        "unit"
+      ],
+      "answer": 0,
+      "why": "الكمية القياسية (Scalar) لها مقدار ووحدة ولكن لا تتطلب اتجاهًا (direction).",
+      "topic": "Exam Question 15 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q15",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q15",
+      "loc": "الكتاب العام · Ch 3 · Vectors & Scalars (Printed p. 4 / PDF p. 59)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which statement is correct?",
+      "options": [
+        "Force is a vector; mass is a scalar",
+        "Force is a vector; weight is a scalar",
+        "Mass is a vector; weight is a scalar"
+      ],
+      "answer": 0,
+      "why": "القوة كمية متجهة لها مقدار واتجاه، بينما الكتلة كمية قياسية لها مقدار فقط.",
+      "topic": "Exam Question 16 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q16",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q16",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.1 (Printed p. 19 / PDF p. 74)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For one-dimensional motion, the angle between velocity and acceleration vectors is:",
+      "options": [
+        "always 0°",
+        "always 90°",
+        "0° or 180°"
+      ],
+      "answer": 2,
+      "why": "في الحركة في بُعد واحد يكون متجها السرعة والعجلة على خط واحد، فالزاوية بينهما 0° أو 180°.",
+      "topic": "Exam Question 17 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q17",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q17",
+      "loc": "الكتاب العام · Ch 2 · 1D Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The magnitude of the sum of perpendicular vectors A and B is:",
+      "options": [
+        "A²+B²",
+        "√(A²+B²)",
+        "1/√(A²+B²)"
+      ],
+      "answer": 1,
+      "why": "حسب نظرية فيثاغورس للمتجهين المتعامدين: R = √(A² + B²).",
+      "topic": "Exam Question 18 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q18",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q18",
+      "loc": "الكتاب العام · Ch 3 · Vector Components (Printed pp. 11–13 / PDF pp. 66–68)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The speed at a specific moment is called:",
+      "options": [
+        "instantaneous speed",
+        "average speed",
+        "final speed"
+      ],
+      "answer": 0,
+      "why": "السرعة عند لحظة زمنية محددة تُسمى السرعة اللحظية (instantaneous speed).",
+      "topic": "Exam Question 19 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q19",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q19",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Velocity (Printed pp. 7–9 / PDF pp. 27–29)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "To calculate average speed, we need to know:",
+      "options": [
+        "velocity and distance",
+        "distance and time",
+        "velocity and time"
+      ],
+      "answer": 1,
+      "why": "القانون: Average speed = total distance / total time، لذلك نحتاج المسافة والزمن.",
+      "topic": "Exam Question 20 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q20",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q20",
+      "loc": "الكتاب العام · Ch 2 · Average Speed (Printed pp. 4–5 / PDF pp. 24–25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A horse travels 10 km in 30 minutes. Its average speed is:",
+      "options": [
+        "20 km/h",
+        "30 km/h",
+        "15 km/h"
+      ],
+      "answer": 0,
+      "why": "التحويل: 30 min = 0.5 h.\nالقانون: v_avg = 10 km / 0.5 h = 20 km/h.",
+      "topic": "Exam Question 21 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q21",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q21",
+      "loc": "الكتاب العام · Ch 2 · Average Speed (Printed pp. 4–5 / PDF pp. 24–25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Velocity changes from 10 m/s to 20 m/s in 10 s. Find acceleration.",
+      "options": [
+        "1 m/s²",
+        "5 m/s²",
+        "10 m/s²"
+      ],
+      "answer": 0,
+      "why": "القانون: a = Δv / Δt.\nالتعويض: a = (20 − 10) / 10 = 1 m/s².",
+      "topic": "Exam Question 22 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q22",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q22",
+      "loc": "الكتاب العام · Ch 2 · Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A stone falls freely for 5 s. Approximately what is its speed?",
+      "options": [
+        "50 m/s",
+        "40 m/s",
+        "100 m/s"
+      ],
+      "answer": 0,
+      "why": "القانون (من السكون، بتقريب g ≈ 10 m/s²): v = gt = 10 × 5 = 50 m/s (وباستخدام 9.8 يكون 49 m/s ≈ 50 m/s).",
+      "topic": "Exam Question 23 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q23",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q23",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A ball is thrown straight up at 30 m/s. With g≈10 m/s², when does it reach maximum height?",
+      "options": [
+        "3 s",
+        "4 s",
+        "6 s"
+      ],
+      "answer": 0,
+      "why": "عند أقصى ارتفاع v = 0.\nالقانون: t = v₀ / g.\nالتعويض: t = 30 / 10 = 3 s.",
+      "topic": "Exam Question 24 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q24",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q24",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The vector −A points:",
+      "options": [
+        "opposite to A",
+        "in the same direction as A",
+        "perpendicular to A"
+      ],
+      "answer": 0,
+      "why": "المتجه −A له نفس مقدار A ولكنه يشير في الاتجاه المعاكس تمامًا (opposite to A).",
+      "topic": "Exam Question 25 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q25",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q25",
+      "loc": "الكتاب العام · Ch 3 · Negative Vector (Printed pp. 6–7 / PDF pp. 61–62)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For x=21+22t−6t², find average velocity from 1 s to 3 s.",
+      "options": [
+        "−4.0 m/s",
+        "−2.0 m/s",
+        "−8.0 m/s"
+      ],
+      "answer": 1,
+      "why": "القانون: v_avg = [x(3) − x(1)] / (3 − 1).\nالتعويض: x(1) = 37 m، x(3) = 33 m ⇒ v_avg = (33 − 37) / 2 = −2.0 m/s.",
+      "topic": "Exam Question 26 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q26",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q26",
+      "loc": "الكتاب العام · Ch 2 · Average Velocity (Printed pp. 4–5 / PDF pp. 24–25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An object moves at constant speed 6 m/s. This means it:",
+      "options": [
+        "decreases speed by 6 m/s each second",
+        "increases speed by 6 m/s each second",
+        "moves 6 m each second"
+      ],
+      "answer": 2,
+      "why": "السرعة الثابتة 6 m/s تعني أن الجسم يقطع مسافة 6 أمتار في كل ثانية.",
+      "topic": "Exam Question 27 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q27",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q27",
+      "loc": "الكتاب العام · Ch 2 · Constant Speed (Printed pp. 4–6 / PDF pp. 24–26)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which listed unit is an SI derived unit?",
+      "options": [
+        "kelvin",
+        "candela",
+        "newton",
+        "second"
+      ],
+      "answer": 2,
+      "why": "النيوتن (N = kg·m/s²) وحدة مشتقة، أما kelvin وcandela وsecond فهي وحدات أساسية.",
+      "topic": "Exam Question 28 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q28",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q28",
+      "loc": "الكتاب العام · Ch 1 · SI Derived Units (PDF pp. 3–6)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A 0.2 cm³ aluminum cube has density 2.7 g/cm³. Approximately how many atoms does it contain? (M=27 g/mol, Nₐ=6.02×10²³/mol)",
+      "options": [
+        "1.2×10⁻²²",
+        "1.2×10²²",
+        "4.5×10⁻²³",
+        "4.5×10²³"
+      ],
+      "answer": 1,
+      "why": "القانون: m = ρV = 2.7 × 0.2 = 0.54 g؛ عدد المولات n = 0.54 / 27 = 0.020 mol.\nعدد الذرات N = 0.020 × 6.02 × 10²³ = 1.2 × 10²².",
+      "topic": "Exam Question 29 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q29",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q29",
+      "loc": "الكتاب العام · Ch 1 · Example 1.1 (PDF p. 8)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "What are the dimensions of pressure (force/area)?",
+      "options": [
+        "M²LT⁻¹",
+        "ML³T⁻¹",
+        "ML⁻¹T⁻²",
+        "M²L⁻¹T"
+      ],
+      "answer": 2,
+      "why": "القانون: الضغط P = F / A.\nالأبعاد: [P] = (M·L·T⁻²) / L² = ML⁻¹T⁻².",
+      "topic": "Exam Question 30 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q30",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q30",
+      "loc": "الكتاب العام · Ch 1 · Dimensional Analysis (PDF pp. 9–11)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which relation is dimensionally correct for length x, acceleration a, and time t?",
+      "options": [
+        "x=½at²",
+        "x=½at",
+        "x²=½at²",
+        "None of these"
+      ],
+      "answer": 0,
+      "why": "أبعاد x هي L، وأبعاد ½at² هي (L·T⁻²)(T²) = L. إذن x = ½at² صحيحة بعديًا.",
+      "topic": "Exam Question 31 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q31",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q31",
+      "loc": "الكتاب العام · Ch 1 · Example 1.2 (PDF p. 10)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For circular motion a=rⁿvᵐ. Find n and m.",
+      "options": [
+        "n=1,m=2",
+        "n=2,m=1",
+        "n=−1,m=2",
+        "n=−2,m=1"
+      ],
+      "answer": 2,
+      "why": "القانون المعروف للعجلة المركزية هو a = v² / r = r⁻¹·v²، إذن n = −1 و m = 2.",
+      "topic": "Exam Question 32 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q32",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q32",
+      "loc": "الكتاب العام · Ch 1 · Example 1.3 (PDF p. 12)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A cube has mass 856 g and edge 5.35 cm. Find density in SI units.",
+      "options": [
+        "5590 kg/m³",
+        "5.59 g/cm³",
+        "1.79×10⁻⁴ m³/kg",
+        "0.17889 m³/kg"
+      ],
+      "answer": 0,
+      "why": "التحويل: m = 0.856 kg، L = 0.0535 m ⇒ V = (0.0535)³ = 1.531 × 10⁻⁴ m³.\nρ = 0.856 / (1.531 × 10⁻⁴) = 5590 kg/m³.",
+      "topic": "Exam Question 33 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q33",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q33",
+      "loc": "الكتاب العام · Ch 1 · Example 1.4 (PDF p. 13)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Find the mass of one iron atom if molar mass is 55.9 g/mol.",
+      "options": [
+        "4.5×10⁻²³ g",
+        "4.5×10²³ g",
+        "9.3×10²³ g",
+        "9.3×10⁻²³ g"
+      ],
+      "answer": 3,
+      "why": "القانون: m = M / N_A.\nالتعويض: 55.9 / (6.02 × 10²³) ≈ 9.3 × 10⁻²³ g.",
+      "topic": "Exam Question 34 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q34",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q34",
+      "loc": "الكتاب العام · Ch 1 · HW-1 Problem 7 (PDF p. 16 / Sol. p. 18)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For x=10t² m, find average velocity from t=1 s to 3 s.",
+      "options": [
+        "50 m/s",
+        "40 m/s",
+        "12.8 m/s",
+        "25.3 m/s"
+      ],
+      "answer": 1,
+      "why": "القانون: v_avg = [x(3) − x(1)] / 2.\nالتعويض: x(3) = 90 m، x(1) = 10 m ⇒ v_avg = (90 − 10)/2 = 40 m/s.",
+      "topic": "Exam Question 35 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q35",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q35",
+      "loc": "الكتاب العام · Ch 2 · HW-2 Problem 4 (Printed p. 28 / PDF p. 48)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For x=10t² m, find instantaneous velocity at t=2.5 s.",
+      "options": [
+        "50 m/s",
+        "40 m/s",
+        "12.8 m/s",
+        "25.3 m/s"
+      ],
+      "answer": 0,
+      "why": "نشتق الموقع: v(t) = dx/dt = 20t.\nعند t = 2.5 s: v(2.5) = 20 × 2.5 = 50 m/s.",
+      "topic": "Exam Question 36 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q36",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q36",
+      "loc": "الكتاب العام · Ch 2 · Instantaneous Velocity (Printed pp. 7–9 / PDF pp. 27–29)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "If an object moves with constant velocity, its acceleration is:",
+      "options": [
+        "increasing",
+        "decreasing",
+        "constant",
+        "zero"
+      ],
+      "answer": 3,
+      "why": "السرعة الثابتة تعني عدم وجود تغير في السرعة، إذن العجلة = 0 (zero).",
+      "topic": "Exam Question 37 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q37",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q37",
+      "loc": "الكتاب العام · Ch 2 · Acceleration (Printed pp. 11–14 / PDF pp. 31–34)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A car travels 160 km at 80 km/h and 160 km at 100 km/h. Find average speed.",
+      "options": [
+        "91 km/h",
+        "90 km/h",
+        "89 km/h",
+        "84.9 km/h"
+      ],
+      "answer": 2,
+      "why": "القانون: v_avg = المسافة الكلية / الزمن الكلي.\nالزمن = 160/80 + 160/100 = 2.0 + 1.6 = 3.6 h.\nv_avg = 320 / 3.6 = 88.9 ≈ 89 km/h.",
+      "topic": "Exam Question 38 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q38",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q38",
+      "loc": "الكتاب العام · Ch 2 · Average Speed (Printed pp. 4–5 / PDF pp. 24–25)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "An airplane accelerates at 15 m/s² from 100 m/s to 160 m/s. How long?",
+      "options": [
+        "25 s",
+        "17 s",
+        "4 s",
+        "0.25 s"
+      ],
+      "answer": 2,
+      "why": "القانون: t = Δv / a.\nالتعويض: t = (160 − 100) / 15 = 60 / 15 = 4 s.",
+      "topic": "Exam Question 39 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q39",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q39",
+      "loc": "الكتاب العام · Ch 2 · Constant Acceleration Equations (Printed pp. 17–20 / PDF pp. 37–40)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A jet starts from rest and reaches 42 m/s in 2.0 s at constant acceleration. How far does it travel?",
+      "options": [
+        "84 m",
+        "42 m",
+        "24 m",
+        "16 m"
+      ],
+      "answer": 1,
+      "why": "القانون: Δx = ½(v_i + v_f)·t.\nالتعويض: Δx = ½(0 + 42)(2.0) = 42 m.",
+      "topic": "Exam Question 40 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q40",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q40",
+      "loc": "الكتاب العام · Ch 2 · Example 2.7 (Printed p. 19 / PDF p. 39)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "A stone is thrown upward at 7.0 m/s. How far above its starting point is it after 0.50 s? (g=9.8 m/s²)",
+      "options": [
+        "2.275 m",
+        "4.9 m",
+        "2.75 m",
+        "4.49 m"
+      ],
+      "answer": 0,
+      "why": "القانون: y = v₀t − ½gt².\nالتعويض: y = 7.0(0.50) − ½(9.8)(0.50)² = 3.5 − 1.225 = 2.275 m.",
+      "topic": "Exam Question 41 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q41",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q41",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For the same stone, find its velocity after 0.50 s.",
+      "options": [
+        "−4.9 m/s",
+        "−2.1 m/s",
+        "4.9 m/s",
+        "2.1 m/s"
+      ],
+      "answer": 3,
+      "why": "القانون: v = v₀ − gt.\nالتعويض: v = 7.0 − 9.8(0.50) = 2.1 m/s (لأعلى).",
+      "topic": "Exam Question 42 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q42",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q42",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Which is a vector quantity?",
+      "options": [
+        "Speed",
+        "Mass",
+        "Temperature",
+        "Force"
+      ],
+      "answer": 3,
+      "why": "القوة (Force) كمية متجهة لأنها تحتاج مقدارًا واتجاهًا، أما السرعة القياسية والكتلة ودرجة الحرارة فكميات قياسية.",
+      "topic": "Exam Question 43 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q43",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q43",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.1 (Printed p. 19 / PDF p. 74)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "The point (−3.50,2.50) m lies in which quadrant?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "answer": 1,
+      "why": "الإحداثي x سالب (−3.50) والإحداثي y موجب (+2.50)، إذن النقطة في الربع الثاني (Second).",
+      "topic": "Exam Question 44 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q44",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q44",
+      "loc": "الكتاب العام · Ch 3 · Coordinate Systems (Printed pp. 2–3 / PDF pp. 57–58)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "For rectangular coordinates (2,y) and polar angle 30°, determine r.",
+      "options": [
+        "0.8667",
+        "1.7",
+        "2.3",
+        "4.4"
+      ],
+      "answer": 2,
+      "why": "القانون: x = r cos θ ⇒ r = 2 / cos 30° = 2.31 ≈ 2.3.",
+      "topic": "Exam Question 45 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q45",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q45",
+      "loc": "الكتاب العام · Ch 3 · HW-3 Problem 5 (Printed p. 22 / PDF p. 77)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "Find polar coordinates of (2,−2) m.",
+      "options": [
+        "(2.83 m,135°)",
+        "(2.83 m,315°)",
+        "(0,135°)",
+        "(0,315°)"
+      ],
+      "answer": 1,
+      "why": "r = √(2² + (−2)²) = √8 = 2.83 m.\nالنقطة في الربع الرابع (x > 0, y < 0)، إذن θ = 360° − 45° = 315°.",
+      "topic": "Exam Question 46 · Multiple Choice",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q46",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q46",
+      "loc": "الكتاب العام · Ch 3 · Example 3.1 (Printed p. 3 / PDF p. 58)",
+      "figure": null,
+      "group": "mid"
+    },
+    {
+      "text": "From the vector graph, which relation is correct?",
+      "options": [
+        "A=B",
+        "C=−D",
+        "A≠C",
+        "All of these statements"
+      ],
+      "answer": 3,
+      "why": "من الشكل: A وB لهما نفس الطول والاتجاه (A = B)، وC يعاكس D بنفس الطول (C = −D)، وA يعاكس C إذن A ≠ C.\nالنتيجة: All of these statements.",
+      "topic": "Exam Question 47 · Diagram",
+      "difficulty": "Medium",
+      "pages": "Mid 1st Term 2024–2025 · Q47",
+      "srcLabel": "Mid 1st Term 2024–2025 · Q47",
+      "loc": "الكتاب العام · Ch 3 · Equality of Vectors (Printed pp. 5–7 / PDF pp. 60–62)",
+      "figure": "exam2425_q47",
+      "group": "mid"
+    }
+  ]
+}

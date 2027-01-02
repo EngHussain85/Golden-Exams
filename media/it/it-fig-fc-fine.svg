@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 455" width="500" height="455">
+  <rect width="500" height="455" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <g stroke="#1e293b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="95" y="14" width="110" height="30" rx="15" fill="#f8fafc"/>
+    <line x1="150" y1="44" x2="150" y2="62" marker-end="url(#arr)"/>
+    <polygon points="74,64 242,64 226,98 58,98" fill="#f8fafc"/>
+    <line x1="150" y1="98" x2="150" y2="118" marker-end="url(#arr)"/>
+    <polygon points="150,120 226,154 150,188 74,154" fill="#f8fafc"/>
+    <line x1="226" y1="154" x2="274" y2="154" marker-end="url(#arr)"/>
+    <rect x="276" y="136" width="166" height="36" fill="#f8fafc"/>
+    <polyline points="442,154 472,154 472,368 152,368" marker-end="url(#arr)"/>
+    <line x1="150" y1="188" x2="150" y2="210" marker-end="url(#arr)"/>
+    <polygon points="150,212 226,246 150,280 74,246" fill="#f8fafc"/>
+    <line x1="226" y1="246" x2="274" y2="246" marker-end="url(#arr)"/>
+    <rect x="276" y="222" width="166" height="48" fill="#f8fafc"/>
+    <line x1="442" y1="246" x2="472" y2="246"/>
+    <line x1="150" y1="280" x2="150" y2="300" marker-end="url(#arr)"/>
+    <rect x="34" y="302" width="232" height="48" fill="#f8fafc"/>
+    <line x1="150" y1="350" x2="150" y2="378" marker-end="url(#arr)"/>
+    <polygon points="84,380 230,380 216,410 70,410" fill="#f8fafc"/>
+    <line x1="150" y1="410" x2="150" y2="420" marker-end="url(#arr)"/>
+    <rect x="95" y="422" width="110" height="26" rx="13" fill="#f8fafc"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <text x="150" y="34">Start</text>
+    <text x="150" y="86">Enter number of days: D</text>
+    <text x="150" y="159">Is D &lt;= 10?</text>
+    <text x="359" y="159">Fine = 0.4 * D</text>
+    <text x="150" y="251">Is D &lt;= 20?</text>
+    <text x="359" y="242" font-size="12.5">Fine = 0.4 * 10</text>
+    <text x="359" y="260" font-size="12.5">+ ((D - 10) * 0.6)</text>
+    <text x="150" y="322" font-size="12.5">Fine = 0.4 * 10 + 0.6 * 10</text>
+    <text x="150" y="340" font-size="12.5">+ ((D - 20) * 0.8)</text>
+    <text x="150" y="400">Display Fine</text>
+    <text x="150" y="440">Stop</text>
+    <text x="249" y="146" font-size="12" fill="#15803d">Y</text>
+    <text x="164" y="201" font-size="12" fill="#b91c1c">N</text>
+    <text x="249" y="238" font-size="12" fill="#15803d">Y</text>
+    <text x="164" y="292" font-size="12" fill="#b91c1c">N</text>
+  </g>
+</svg>

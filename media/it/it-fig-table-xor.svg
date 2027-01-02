@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#0f172a">
+    <rect x="20" y="14" width="240" height="44" fill="#e2e8f0"/>
+    <rect x="20" y="14" width="240" height="172" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="20" y1="58" x2="260" y2="58" stroke="#1e293b" stroke-width="1.8"/>
+    <line x1="150" y1="14" x2="150" y2="186" stroke="#1e293b" stroke-width="1.8"/>
+    <text x="85" y="32" text-anchor="middle" font-weight="700" font-size="13">INPUTS</text>
+    <text x="205" y="32" text-anchor="middle" font-weight="700" font-size="13">OUTPUT</text>
+    <text x="55" y="51" text-anchor="middle" font-weight="700">A</text>
+    <text x="115" y="51" text-anchor="middle" font-weight="700">B</text>
+    <text x="205" y="51" text-anchor="middle" font-weight="700">X</text>
+    <text x="55" y="84" text-anchor="middle">0</text><text x="115" y="84" text-anchor="middle">0</text><text x="205" y="84" text-anchor="middle" font-weight="700">0</text>
+    <text x="55" y="114" text-anchor="middle">0</text><text x="115" y="114" text-anchor="middle">1</text><text x="205" y="114" text-anchor="middle" font-weight="700">1</text>
+    <text x="55" y="144" text-anchor="middle">1</text><text x="115" y="144" text-anchor="middle">0</text><text x="205" y="144" text-anchor="middle" font-weight="700">1</text>
+    <text x="55" y="174" text-anchor="middle">1</text><text x="115" y="174" text-anchor="middle">1</text><text x="205" y="174" text-anchor="middle" font-weight="700">0</text>
+  </g>
+</svg>

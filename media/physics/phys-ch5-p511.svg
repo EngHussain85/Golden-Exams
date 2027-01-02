@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220">
+  <rect width="480" height="220" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <circle cx="95" cy="145" r="14" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+    <text x="95" y="149" text-anchor="middle" class="sub">m</text>
+    <line x1="109" y1="145" x2="195" y2="145" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+    <text x="200" y="149" class="lbl">F₁</text>
+    <line x1="95" y1="131" x2="95" y2="48" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+    <text x="88" y="38" class="lbl">F₂</text>
+    <text x="108" y="122" class="sub">90.0°</text>
+    <text x="130" y="185" class="lbl">(a)</text>
+
+    <circle cx="315" cy="145" r="14" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+    <text x="315" y="149" text-anchor="middle" class="sub">m</text>
+    <line x1="329" y1="145" x2="415" y2="145" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+    <text x="420" y="149" class="lbl">F₁</text>
+    <line x1="322" y1="133" x2="365" y2="58" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+    <text x="370" y="54" class="lbl">F₂</text>
+    <text x="348" y="130" class="sub">60.0°</text>
+    <text x="350" y="185" class="lbl">(b)</text>
+    <text x="240" y="208" text-anchor="middle" class="ttl">Figure P5.11 · F₁ = 20.0 N, F₂ = 15.0 N</text>
+  
+</svg>

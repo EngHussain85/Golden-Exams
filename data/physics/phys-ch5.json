@@ -1,0 +1,492 @@
+{
+  "title": "Chapter 5 · The Laws of Motion",
+  "minutes": 60,
+  "questions": [
+    {
+      "text": "Which of the following statements is most correct? (a) It is possible for an object to have motion in the absence of forces on the object. (b) It is possible to have forces on an object in the absence of motion of the object. (c) Neither (a) nor (b) is correct. (d) Both (a) and (b) are correct.",
+      "options": [
+        "(a) only",
+        "(b) only",
+        "Neither (a) nor (b) is correct.",
+        "Both (a) and (b) are correct."
+      ],
+      "answer": 3,
+      "why": "حسب قانون نيوتن الأول:\n• (a) صحيحة: يمكن لجسم أن يستمر في الحركة بسرعة ثابتة دون قوة محصلة.\n• (b) صحيحة: يمكن أن تؤثر قوى متزنة على جسم ساكن (محصلتها صفر).",
+      "topic": "Quick Quiz 5.1 · Newton’s First Law",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.1",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.1",
+      "loc": "Printed p. 47 / PDF p. 172 (Ans. p. 51 / 176)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "An object experiences no acceleration. Which of the following cannot be true for the object?",
+      "options": [
+        "A single force acts on the object.",
+        "No forces act on the object.",
+        "Forces act on the object, but the forces cancel.",
+        "The object moves at constant velocity."
+      ],
+      "answer": 0,
+      "why": "القانون: ΣF = ma.\nعندما تنعدم العجلة (a = 0) يجب أن تكون المحصلة ΣF = 0. لا يمكن لقوة منفردة غير صفرية أن تساوي الصفر بمفردها.",
+      "topic": "Quick Quiz 5.2 · Equilibrium",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.2",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.2",
+      "loc": "Printed p. 47 / PDF p. 172 (Ans. p. 51 / 176)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "An object experiences a net force and exhibits an acceleration in response. Which of the following statements is always true?",
+      "options": [
+        "The object moves in the direction of the force.",
+        "The acceleration is in the same direction as the velocity.",
+        "The acceleration is in the same direction as the force.",
+        "The velocity of the object increases."
+      ],
+      "answer": 2,
+      "why": "حسب قانون نيوتن الثاني ΣF = ma، متجه العجلة a يكون دائمًا في نفس اتجاه القوة المحصلة ΣF، وليس بالضرورة في نفس اتجاه السرعة.",
+      "topic": "Quick Quiz 5.3 · Newton’s Second Law",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.3",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.3",
+      "loc": "Printed p. 47 / PDF p. 172 (Ans. p. 51 / 176)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "You push an object, initially at rest, across a frictionless floor with a constant force for a time interval Δt, resulting in a final speed of v for the object. You repeat the experiment, but with a force that is twice as large. What time interval is now required to reach the same final speed v?",
+      "options": [
+        "4Δt",
+        "2Δt",
+        "Δt",
+        "Δt/2",
+        "Δt/4"
+      ],
+      "answer": 3,
+      "why": "بمضاعفة القوة تتضاعف العجلة (a′ = 2a). ومن v = a·t، للوصول إلى نفس السرعة v يكون الزمن اللازم t′ = v / (2a) = Δt / 2.",
+      "topic": "Quick Quiz 5.4 · Force, Acceleration & Time",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.4",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.4",
+      "loc": "Printed p. 48 / PDF p. 173 (Ans. p. 51 / 176)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "A baseball of mass m is thrown upward with some initial speed. A gravitational force is exerted on the ball:",
+      "options": [
+        "at all points in its motion",
+        "at all points in its motion except at the highest point",
+        "at no points in its motion"
+      ],
+      "answer": 0,
+      "why": "قوة الجاذبية الأرضية F_g = mg تؤثر على الكرة دائمًا عند جميع نقاط مسارها، بما في ذلك أقصى ارتفاع (at all points in its motion).",
+      "topic": "Quick Quiz 5.5 · Weight in Free Fall",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.5",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.5",
+      "loc": "Printed p. 48 / PDF p. 173 (Ans. p. 51 / 176)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Suppose you are talking by interplanetary telephone to your friend, who lives on the Moon. He tells you that he has just won a newton of gold in a contest. You entered the Earth version of the same contest and also won a newton of gold. Who is richer?",
+      "options": [
+        "You",
+        "Your friend",
+        "Both are equally rich",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "why": "النيوتن وحدة وزن (F_g = mg). بما أن جاذبية القمر نحو سُدس جاذبية الأرض، فإن كتلة الذهب التي تزن 1 N على القمر أكبر بنحو 6 أضعاف من كتلتها على الأرض، إذن صديقك (Your friend) أغنى.",
+      "topic": "Quick Quiz 5.6 · Mass vs Weight",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.6",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.6",
+      "loc": "Printed p. 48 / PDF p. 173 (Ans. p. 51 / 176)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "If a fly collides with the windshield of a fast-moving bus, which object experiences an impact force with a larger magnitude?",
+      "options": [
+        "the fly",
+        "the bus",
+        "the same force is experienced by both.",
+        "cannot be determined"
+      ],
+      "answer": 2,
+      "why": "حسب قانون نيوتن الثالث (الفعل ورد الفعل)، القوتان المتبادلتان بين الذبابة وزجاج الحافلة متساويتان في المقدار ومتعاكستان في الاتجاه.",
+      "topic": "Quick Quiz 5.7 · Newton’s Third Law",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.7",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.7",
+      "loc": "Printed p. 48 / PDF p. 173 (Ans. p. 52 / 177)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "If a fly collides with the windshield of a fast-moving bus, which object experiences the greater acceleration?",
+      "options": [
+        "the fly",
+        "the bus",
+        "the same acceleration is experienced by both.",
+        "zero acceleration"
+      ],
+      "answer": 0,
+      "why": "القوتان متساويتان في المقدار، لكن حسب a = F / m فإن الذبابة ذات الكتلة الضئيلة جدًا تتعرض لعجلة أكبر بكثير من الحافلة.",
+      "topic": "Quick Quiz 5.8 · Third Law & Acceleration",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.8",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.8",
+      "loc": "Printed p. 49 / PDF p. 174 (Ans. p. 52 / 177)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Which of the following is the reaction force to the gravitational force acting on your body as you sit in your desk chair?",
+      "options": [
+        "The normal force exerted by the chair",
+        "The force you exert downward on the seat of the chair",
+        "Neither of these forces.",
+        "The friction force from the floor"
+      ],
+      "answer": 2,
+      "why": "زوج الفعل ورد الفعل لقوة جذب الأرض لجسمك هو قوة جذب جسمك للأرض (أعلى)، وليس القوة العمودية من الكرسي أو ضغطك على الكرسي.",
+      "topic": "Quick Quiz 5.9 · Action–Reaction Pair",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.9",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.9",
+      "loc": "Printed p. 49 / PDF p. 174 (Ans. p. 52 / 177)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "In a free-body diagram for a single object, you draw:",
+      "options": [
+        "the forces acting on the object and the forces the object exerts on other objects.",
+        "only the forces acting on the object.",
+        "only the net force vector.",
+        "only gravity and normal force."
+      ],
+      "answer": 1,
+      "why": "مخطط الجسم الحر (Free-Body Diagram) يُرسم فيه فقط القوى المؤثرة على الجسم نفسه، لتطبيق قانون نيوتن الثاني ΣF = ma عليه.",
+      "topic": "Quick Quiz 5.10 · Free-Body Diagram",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.10",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.10",
+      "loc": "Printed p. 49 / PDF p. 174 (Ans. p. 52 / 177)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "You press your physics textbook flat against a vertical wall with your hand. What is the direction of the friction force exerted by the wall on the book?",
+      "options": [
+        "downward",
+        "upward",
+        "out from the wall",
+        "into the wall"
+      ],
+      "answer": 1,
+      "why": "قوة الجاذبية تجذب الكتاب لأسفل، لذا تؤثر قوة الاحتكاك السكوني من الحائط على الكتاب لأعلى (upward) لموازنة الوزن ومنعه من الانزلاق.",
+      "topic": "Quick Quiz 5.11 · Static Friction Direction",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.11",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.11",
+      "loc": "Printed p. 49 / PDF p. 174 (Ans. p. 52 / 177)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "You place your physics book on a wooden board. You raise one end of the board so that the angle of the incline increases. Eventually, the book starts sliding on the board. If you maintain the angle of the board at this value, the book:",
+      "options": [
+        "moves at constant speed",
+        "speeds up",
+        "slows down",
+        "none of these"
+      ],
+      "answer": 1,
+      "why": "يبدأ الكتاب بالانزلاق عندما تتساوى مركبة الوزن مع أقصى احتكاك سكوني (μ_s). وبمجرد بدء الحركة يتحول الاحتكاك إلى حركي (μ_k < μ_s)، فتصبح محصلة القوى لأسفل أكبر من الصفر ويزداد تسارع الكتاب (speeds up).",
+      "topic": "Quick Quiz 5.13 · Kinetic Friction",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Quick Quiz 5.13",
+      "srcLabel": "الكتاب العام · Ch 5 · Quick Quiz 5.13",
+      "loc": "Printed p. 50 / PDF p. 175 (Ans. p. 53 / 178)",
+      "figure": null,
+      "group": "qq"
+    },
+    {
+      "text": "Example 5.2 (An Accelerating Hockey Puck): A 0.30-kg hockey puck slides on a frictionless surface. Two forces act on it: F₁ = 5.0 N at −20° below +x, and F₂ = 8.0 N at +60° above +x. Determine the magnitude and direction of the puck’s acceleration.",
+      "options": [
+        "a = 33.8 m/s² at θ = 31.0°",
+        "a = 10.1 m/s² at θ = 31.0°",
+        "a = 33.8 m/s² at θ = 59.0°",
+        "a = 29.0 m/s² at θ = 20.0°"
+      ],
+      "answer": 0,
+      "why": "نحلل القوتين:\n• F_x = 5.0 cos 20° + 8.0 cos 60° = 4.698 + 4.00 = 8.698 N.\n• F_y = −5.0 sin 20° + 8.0 sin 60° = −1.710 + 6.928 = 5.218 N.\n• a_x = F_x / m = 8.698 / 0.30 = 29.0 m/s².\n• a_y = F_y / m = 5.218 / 0.30 = 17.4 m/s².\n• |a| = √(29.0² + 17.4²) = 33.8 m/s²، و θ = tan⁻¹(17.4/29.0) = 31.0°.",
+      "topic": "Worked Example 5.2 · 2D Net Force & Acceleration",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Example 5.2",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.2",
+      "loc": "Printed p. 11 / PDF p. 136",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.4 (A Traffic Light at Rest): A traffic light weighing 122 N hangs from a cable tied to two other cables making angles of 37.0° and 53.0° with the horizontal. Find the tension forces T₁, T₂, and T₃.",
+      "options": [
+        "T₁ = 73.4 N, T₂ = 97.4 N, T₃ = 122 N",
+        "T₁ = 97.4 N, T₂ = 73.4 N, T₃ = 122 N",
+        "T₁ = 61.0 N, T₂ = 61.0 N, T₃ = 122 N",
+        "T₁ = 86.3 N, T₂ = 86.3 N, T₃ = 122 N"
+      ],
+      "answer": 0,
+      "why": "شروط الاتزان:\n• من إشارة المرور: T₃ = F_g = 122 N.\n• ΣF_x = 0 ⇒ T₂ cos 53° = T₁ cos 37° ⇒ T₂ = T₁ (cos 37°/cos 53°) = 1.327 T₁.\n• ΣF_y = 0 ⇒ T₁ sin 37° + T₂ sin 53° = 122 ⇒ T₁(0.6018 + 1.327×0.7986) = 122 ⇒ T₁ = 73.4 N.\n• T₂ = 1.327 × 73.4 = 97.4 N.",
+      "topic": "Worked Example 5.4 · Static Equilibrium",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · Ch 5 · Example 5.4",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.4",
+      "loc": "Printed pp. 18–20 / PDF pp. 143–145",
+      "figure": "ch5_ex54",
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.6 (The Runaway Car): A car of mass m is on an icy (frictionless) driveway inclined at an angle θ. Find its acceleration down the incline, and its value when θ = 15.0°.",
+      "options": [
+        "a_x = g sin θ = 2.54 m/s²",
+        "a_x = g cos θ = 9.47 m/s²",
+        "a_x = g tan θ = 2.63 m/s²",
+        "a_x = g = 9.80 m/s²"
+      ],
+      "answer": 0,
+      "why": "بتطبيق قانون نيوتن الثاني على محور x الموازي للسطح المائل:\nΣF_x = mg sin θ = m a_x ⇒ a_x = g sin θ.\nعند θ = 15.0°: a_x = 9.80 × sin 15.0° = 2.54 m/s².",
+      "topic": "Worked Example 5.6 · Frictionless Incline",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Example 5.6",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.6",
+      "loc": "Printed pp. 21–23 / PDF pp. 146–148",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.7 (One Block Pushes Another): Two blocks of masses m₁ and m₂ (m₁ > m₂) are placed in contact on a frictionless horizontal surface. A horizontal force F is applied to m₁. Find the acceleration of the system and the contact force P between the blocks.",
+      "options": [
+        "a_x = F/(m₁ + m₂), P = m₂F/(m₁ + m₂)",
+        "a_x = F/(m₁ + m₂), P = m₁F/(m₁ + m₂)",
+        "a_x = F/m₁, P = F/2",
+        "a_x = F/m₂, P = m₂F/m₁"
+      ],
+      "answer": 0,
+      "why": "للنظام كاملًا: F = (m₁ + m₂)a_x ⇒ a_x = F / (m₁ + m₂).\nللكتلة m₂ وحدها (القوة الوحيدة الأفقية المؤثرة عليها هي قوة التلامس P): P = m₂ a_x = m₂ F / (m₁ + m₂).",
+      "topic": "Worked Example 5.7 · Blocks in Contact",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Example 5.7",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.7",
+      "loc": "Printed pp. 24–25 / PDF pp. 149–150",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.8 (Weighing a Fish in an Elevator): A person weighs a fish of mass m = 40.0 N on a spring scale attached to the ceiling of an elevator. What does the scale read when the elevator accelerates upward at a_y = +2.00 m/s² and downward at a_y = −2.00 m/s²?",
+      "options": [
+        "48.2 N upward; 31.8 N downward",
+        "40.0 N upward; 40.0 N downward",
+        "31.8 N upward; 48.2 N downward",
+        "42.0 N upward; 38.0 N downward"
+      ],
+      "answer": 0,
+      "why": "القانون: T = mg(1 + a_y / g).\nالتعويض (mg = 40.0 N، g = 9.80 m/s²):\n• صعودًا (a_y = +2.00): T = 40.0(1 + 2.00/9.80) = 48.2 N.\n• هبوطًا (a_y = −2.00): T = 40.0(1 − 2.00/9.80) = 31.8 N.",
+      "topic": "Worked Example 5.8 · Apparent Weight in Elevator",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Example 5.8",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.8",
+      "loc": "Printed pp. 26–27 / PDF pp. 151–152",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.9 (Atwood’s Machine): When two objects of unequal mass (m₁ = 2.00 kg, m₂ = 4.00 kg) are hung vertically over a frictionless pulley of negligible mass, determine the acceleration a_y and the tension T in the string.",
+      "options": [
+        "a_y = 3.27 m/s², T = 26.1 N",
+        "a_y = 4.90 m/s², T = 19.6 N",
+        "a_y = 3.27 m/s², T = 39.2 N",
+        "a_y = 6.53 m/s², T = 13.1 N"
+      ],
+      "answer": 0,
+      "why": "القوانين: a_y = g(m₂ − m₁)/(m₁ + m₂)، و T = 2m₁m₂g / (m₁ + m₂).\nالتعويض:\n• a_y = 9.80(4.00 − 2.00) / (2.00 + 4.00) = 19.6 / 6.00 = 3.27 m/s².\n• T = 2(2.00)(4.00)(9.80) / 6.00 = 26.1 N.",
+      "topic": "Worked Example 5.9 · Atwood’s Machine",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Example 5.9",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.9",
+      "loc": "Printed pp. 28–30 / PDF pp. 153–155",
+      "figure": "ch5_ex59",
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.10 Exercise (Connected Objects on Incline): A ball of mass m₁ = 10.0 kg hangs vertically from a light string over a frictionless pulley to a block of mass m₂ = 5.00 kg on a frictionless plane inclined at θ = 45.0°. Find the acceleration (taking m₂ up the incline as positive) and tension T.",
+      "options": [
+        "a = −4.22 m/s², T = 55.8 N",
+        "a = +4.22 m/s², T = 55.8 N",
+        "a = −2.11 m/s², T = 49.0 N",
+        "a = −4.22 m/s², T = 98.0 N"
+      ],
+      "answer": 0,
+      "why": "القوانين: a = g(m₂ sin θ − m₁) / (m₁ + m₂)، و T = m₁(g + a).\nالتعويض:\n• a = 9.80(5.00 sin 45.0° − 10.0) / 15.0 = 9.80(3.536 − 10.0)/15.0 = −4.22 m/s² (أي m₁ ينزل لأسفل وm₂ يصعد لأعلى السطح).\n• T = 10.0(9.80 − 4.224) = 55.8 N.",
+      "topic": "Worked Example 5.10 · Pulley on Incline",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · Ch 5 · Example 5.10 (Exercise)",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.10 (Exercise)",
+      "loc": "Printed pp. 31–34 / PDF pp. 156–159",
+      "figure": "ch5_ex510",
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.12 (Coefficient of Static Friction): A block rests on a rough inclined plane. The angle θ is slowly increased until the block is on the verge of slipping at the critical angle θ_c. The coefficient of static friction μ_s equals:",
+      "options": [
+        "tan θ_c",
+        "sin θ_c",
+        "cos θ_c",
+        "cot θ_c"
+      ],
+      "answer": 0,
+      "why": "عند وشك الانزلاق (الاتزان الحرج):\n• ΣF_x = mg sin θ_c − f_s,max = 0 ⇒ μ_s n = mg sin θ_c.\n• ΣF_y = n − mg cos θ_c = 0 ⇒ n = mg cos θ_c.\nبالقسمة: μ_s = tan θ_c.",
+      "topic": "Worked Example 5.12 · Critical Friction Angle",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · Ch 5 · Example 5.12",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.12",
+      "loc": "Printed p. 41 / PDF p. 166",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.13 (Sliding Hockey Puck): A hockey puck on a frozen pond is given an initial speed of 20.0 m/s and slides 115 m before coming to rest. Determine the coefficient of kinetic friction μ_k between the puck and the ice.",
+      "options": [
+        "0.177",
+        "0.354",
+        "0.0887",
+        "0.500"
+      ],
+      "answer": 0,
+      "why": "1) نجد العجلة من v_f² = v_i² + 2aΔx: 0 = (20.0)² + 2a(115) ⇒ a = −400 / 230 = −1.739 m/s².\n2) من قانون نيوتن الثاني: −f_k = −μ_k mg = ma ⇒ μ_k = −a / g = 1.739 / 9.80 = 0.177.",
+      "topic": "Worked Example 5.13 · Kinetic Friction",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · Ch 5 · Example 5.13",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.13",
+      "loc": "Printed p. 42 / PDF p. 167",
+      "figure": null,
+      "group": "ex"
+    },
+    {
+      "text": "Example 5.14 Exercise (Two Connected Objects with Friction): A block m₁ = 5.00 kg on a rough horizontal surface (μ_k = 0.200) is connected over a frictionless pulley to a hanging block m₂ = 3.00 kg. A force F = 60.0 N pulls m₁ to the left at θ = 30.0° above the horizontal. Find the acceleration a of the system and tension T in the string.",
+      "options": [
+        "a = 2.35 m/s², T = 36.4 N",
+        "a = 1.80 m/s², T = 34.8 N",
+        "a = 2.35 m/s², T = 29.4 N",
+        "a = 3.12 m/s², T = 38.8 N"
+      ],
+      "answer": 0,
+      "why": "تحليل القوى على m₁:\n• n = m₁g − F sin 30° = 49.0 − 30.0 = 19.0 N.\n• f_k = μ_k n = 0.200 × 19.0 = 3.80 N.\n• F_x = F cos 30° = 51.96 N.\nللنظام كاملًا: a = (F_x − f_k − m₂g) / (m₁ + m₂) = (51.96 − 3.80 − 29.4) / 8.00 = 2.35 m/s².\nللكتلة m₂: T = m₂(g + a) = 3.00(9.80 + 2.345) = 36.4 N.",
+      "topic": "Worked Example 5.14 · Friction & Angled Force",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · Ch 5 · Example 5.14 (Exercise)",
+      "srcLabel": "الكتاب العام · Ch 5 · Example 5.14 (Exercise)",
+      "loc": "Printed pp. 43–46 / PDF pp. 168–171",
+      "figure": "ch5_ex514",
+      "group": "ex"
+    },
+    {
+      "text": "HW-5 · Problem 3: A 3.00-kg object undergoes an acceleration given by a = (2.00î + 5.00ĵ) m/s². Find the resultant force acting on it and its magnitude.",
+      "options": [
+        "ΣF = (6.00î + 15.0ĵ) N, |ΣF| = 16.2 N",
+        "ΣF = (6.00î + 15.0ĵ) N, |ΣF| = 21.0 N",
+        "ΣF = (2.00î + 5.00ĵ) N, |ΣF| = 5.39 N",
+        "ΣF = (3.00î + 15.0ĵ) N, |ΣF| = 15.3 N"
+      ],
+      "answer": 0,
+      "why": "القانون: ΣF = ma.\nالتعويض:\n• ΣF = 3.00(2.00î + 5.00ĵ) = (6.00î + 15.0ĵ) N.\n• |ΣF| = √(6.00² + 15.0²) = √261 = 16.2 N.",
+      "topic": "HW-5 · Problem 3 · Newton’s Second Law (Vector)",
+      "difficulty": "Easy",
+      "pages": "الكتاب العام · HW-5 · Problem 3 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-5 · Problem 3 (Serway v6)",
+      "loc": "Printed p. 54 / PDF p. 179",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-5 · Problem 11: Two forces F₁ = 20.0 N and F₂ = 15.0 N act on a 5.00-kg object as shown in Figure P5.11. Find the magnitude and direction of the acceleration in case (a) (90.0°) and case (b) (60.0°).",
+      "options": [
+        "(a) 5.00 m/s² at 36.9°; (b) 6.08 m/s² at 25.3°",
+        "(a) 7.00 m/s² at 45.0°; (b) 6.08 m/s² at 30.0°",
+        "(a) 5.00 m/s² at 53.1°; (b) 3.04 m/s² at 25.3°",
+        "(a) 25.0 m/s² at 36.9°; (b) 30.4 m/s² at 25.3°"
+      ],
+      "answer": 0,
+      "why": "• (a) ΣF = (20.0î + 15.0ĵ) N ⇒ a = (4.00î + 3.00ĵ) m/s² ⇒ |a| = 5.00 m/s² عند θ = tan⁻¹(3/4) = 36.9°.\n• (b) F₂ = (15 cos 60°, 15 sin 60°) = (7.50, 13.0) N ⇒ ΣF = (27.5î + 13.0ĵ) N ⇒ a = (5.50î + 2.60ĵ) m/s² ⇒ |a| = 6.08 m/s² عند θ = tan⁻¹(2.60/5.50) = 25.3°.",
+      "topic": "HW-5 · Problem 11 · Superposition of Forces",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-5 · Problem 11 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-5 · Problem 11 (Serway v6)",
+      "loc": "Printed p. 55 / PDF p. 180",
+      "figure": "ch5_p511",
+      "group": "hw"
+    },
+    {
+      "text": "HW-5 · Problem 18: Find the tension in the cords supporting a 5.00-kg traffic light (or object) hanging from cords in equilibrium with θ₁ = 40.0° and θ₂ = 50.0°.",
+      "options": [
+        "T₁ = 31.5 N, T₂ = 37.5 N, T₃ = 49.0 N",
+        "T₁ = 37.5 N, T₂ = 31.5 N, T₃ = 49.0 N",
+        "T₁ = 24.5 N, T₂ = 24.5 N, T₃ = 49.0 N",
+        "T₁ = 49.0 N, T₂ = 49.0 N, T₃ = 49.0 N"
+      ],
+      "answer": 0,
+      "why": "الوزن T₃ = mg = 5.00 × 9.80 = 49.0 N.\nمن اتزان العقدة:\n• T₁ cos 40° = T₂ cos 50° ⇒ T₂ = T₁ (cos 40°/cos 50°) = 1.192 T₁.\n• T₁ sin 40° + T₂ sin 50° = 49.0 ⇒ T₁(0.6428 + 1.192×0.7660) = 49.0 ⇒ T₁ = 31.5 N.\n• T₂ = 1.192 × 31.5 = 37.5 N.",
+      "topic": "HW-5 · Problem 18 · Static Equilibrium",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-5 · Problem 18 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-5 · Problem 18 (Serway v6)",
+      "loc": "Printed p. 56 / PDF p. 181",
+      "figure": null,
+      "group": "hw"
+    },
+    {
+      "text": "HW-5 · Problem 24: A 3.70-kg block on a frictionless plane inclined at 35.0° is connected over a pulley to a hanging 2.30-kg block (Figure P5.24). Find the magnitude of the acceleration of each block and the tension in the string.",
+      "options": [
+        "a = 0.291 m/s², T = 21.9 N",
+        "a = 2.91 m/s², T = 29.2 N",
+        "a = 0.291 m/s², T = 23.2 N",
+        "a = 1.75 m/s², T = 18.5 N"
+      ],
+      "answer": 0,
+      "why": "القوى المؤثرة على طول الحركة:\n• مركبة وزن الكتلة على المائل: m₂g sin 35° = 3.70 × 9.80 × 0.5736 = 20.80 N.\n• وزن الكتلة المعلقة: m₁g = 2.30 × 9.80 = 22.54 N.\n• العجلة: a = (22.54 − 20.80) / (2.30 + 3.70) = 1.74 / 6.00 = 0.291 m/s².\n• الشد: T = m₁(g − a) = 2.30(9.80 − 0.291) = 21.9 N.",
+      "topic": "HW-5 · Problem 24 · Inclined Plane & Pulley",
+      "difficulty": "Medium",
+      "pages": "الكتاب العام · HW-5 · Problem 24 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-5 · Problem 24 (Serway v6)",
+      "loc": "Printed p. 58 / PDF p. 183",
+      "figure": "ch5_p524",
+      "group": "hw"
+    },
+    {
+      "text": "HW-5 · Problem 44: Three objects are connected on a rough horizontal table (μ_k = 0.350) as shown in Figure P5.44: m₁ = 4.00 kg hangs on the left, m₂ = 1.00 kg sits on the table, and m₃ = 2.00 kg hangs on the right. Find (a) the acceleration of each object and (b) the tensions T₁₂ and T₂₃ in the two cords.",
+      "options": [
+        "a = 2.31 m/s², T₁₂ = 30.0 N, T₂₃ = 24.2 N",
+        "a = 2.80 m/s², T₁₂ = 28.0 N, T₂₃ = 25.2 N",
+        "a = 2.31 m/s², T₁₂ = 24.2 N, T₂₃ = 30.0 N",
+        "a = 1.65 m/s², T₁₂ = 32.6 N, T₂₃ = 22.9 N"
+      ],
+      "answer": 0,
+      "why": "الاحتكاك على الكتلة الوسطى: f_k = μ_k m₂ g = 0.350 × 1.00 × 9.80 = 3.43 N.\n• العجلة: a = (m₁g − f_k − m₃g) / (m₁ + m₂ + m₃) = (39.2 − 3.43 − 19.6) / 7.00 = 2.31 m/s².\n• T₁₂ = m₁(g − a) = 4.00(9.80 − 2.31) = 30.0 N.\n• T₂₃ = m₃(g + a) = 2.00(9.80 + 2.31) = 24.2 N.",
+      "topic": "HW-5 · Problem 44 · Three Connected Masses",
+      "difficulty": "Hard",
+      "pages": "الكتاب العام · HW-5 · Problem 44 (Serway v6)",
+      "srcLabel": "الكتاب العام · HW-5 · Problem 44 (Serway v6)",
+      "loc": "Printed p. 61 / PDF p. 186",
+      "figure": "ch5_p544",
+      "group": "hw"
+    }
+  ]
+}

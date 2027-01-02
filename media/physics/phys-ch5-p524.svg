@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 240" width="460" height="240">
+  <rect width="460" height="240" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <polygon points="65,200 315,200 315,65" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="120" y="190" class="sub">35.0°</text>
+    <circle cx="323" cy="57" r="15" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <g transform="translate(185,123) rotate(-28.4)">
+      <rect x="-28" y="-28" width="56" height="28" rx="4" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="0" y="-9" text-anchor="middle" class="sub">3.70 kg</text>
+    </g>
+    <line x1="208" y1="110" x2="311" y2="50" stroke="#1d4ed8" stroke-width="2.2"/>
+    <line x1="338" y1="57" x2="338" y2="132" stroke="#1d4ed8" stroke-width="2.2"/>
+    <rect x="310" y="132" width="56" height="40" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+    <text x="338" y="157" text-anchor="middle" class="sub">2.30 kg</text>
+    <text x="230" y="228" text-anchor="middle" class="ttl">Figure P5.24 · Frictionless 35.0° Incline &amp; Pulley</text>
+  
+</svg>

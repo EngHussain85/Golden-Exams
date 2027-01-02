@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" width="520" height="230">
+  <rect width="520" height="230" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="40" y1="190" x2="480" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#arrK)"/>
+    <line x1="60" y1="205" x2="60" y2="25" stroke="#475569" stroke-width="2" marker-end="url(#arrK)"/>
+    <text x="485" y="195" class="lbl">x</text><text x="52" y="20" class="lbl">y</text>
+    <path d="M 60 190 Q 260 -20 460 190" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <circle cx="60" cy="190" r="5" fill="#1d4ed8"/><text x="68" y="182" class="sub">Launch</text>
+    <circle cx="260" cy="85" r="6" fill="#dc2626"/>
+    <line x1="260" y1="85" x2="325" y2="85" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+    <text x="330" y="89" class="lbl" fill="#059669">v (horizontal)</text>
+    <line x1="260" y1="85" x2="260" y2="140" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+    <text x="270" y="135" class="lbl" fill="#dc2626">g (down)</text>
+    <text x="195" y="65" class="lbl">Highest Point (v ⊥ g)</text>
+    <circle cx="460" cy="190" r="5" fill="#1d4ed8"/>
+    <text x="260" y="216" text-anchor="middle" class="ttl">Figure 4.8 · Projectile Trajectory</text>
+  
+</svg>

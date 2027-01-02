@@ -23,7 +23,7 @@
     try {
       if (!localStorage.getItem('gx-first-rel')) {
         var hadPrior = false;
-        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-)/;
+        var re = /^(gx-|el-dc-v1-|ob-chapters-v1-|math1-bank-v1-|eng-bank-v1-|dr-bank-v1-|it-bank-v1-|phys-bank-v1-)/;
         for (var i = 0; i < localStorage.length; i++) {
           var k = localStorage.key(i);
           if (k && k !== 'gx-first-rel' && k !== 'gx-first-visit' && re.test(k)) { hadPrior = true; break; }
@@ -35,7 +35,7 @@
   })();
 
   /* 2) Unified Light/Dark Theme (gx-theme, synced across all pages) */
-  var LEGACY_DARK_KEYS = ['el-dc-v1-dark', 'ob-chapters-v1-dark', 'math1-bank-v1-dark', 'eng-bank-v1-dark', 'dr-bank-v1-dark'];
+  var LEGACY_DARK_KEYS = ['el-dc-v1-dark', 'ob-chapters-v1-dark', 'math1-bank-v1-dark', 'eng-bank-v1-dark', 'dr-bank-v1-dark', 'it-bank-v1-dark', 'phys-bank-v1-dark'];
   function detectInitialTheme() {
     var saved = safeGet('gx-theme');
     if (saved === 'light' || saved === 'dark') return saved;
@@ -90,11 +90,19 @@
     },
     {
       route: 'math', href: '/math1', progKey: 'math1', name: 'Math 1', keyPrefix: 'math1-bank-v1-',
-      kids: ['math-ch3', 'math-ch4', 'math-ch5', 'math-ch7', 'math-ch8', 'math-ch9', 'math-final-2022']
+      kids: ['math-ch3', 'math-ch4', 'math-ch5', 'math-ch7', 'math-ch8', 'math-ch9', 'math-final-2022', 'math-final-2021', 'math-final-2022-ahliya', 'math-final-2026-ahliya']
     },
     {
       route: 'drawing', href: '/drawing', name: 'الرسم باليد', keyPrefix: 'dr-bank-v1-',
-      kids: ['drawing-part-1', 'drawing-part-2', 'drawing-part-3', 'drawing-part-4', 'drawing-part-5', 'drawing-part-6', 'drawing-part-7', 'drawing-part-8']
+      kids: ['drawing-tf-2026', 'drawing-mcq-2026']
+    },
+    {
+      route: 'it', href: '/it', name: 'IT', keyPrefix: 'it-bank-v1-',
+      kids: ['it-lec-1-3', 'it-lec-4-6-8', 'it-final-2021', 'it-final-2022', 'it-final-2023']
+    },
+    {
+      route: 'physics', href: '/physics', name: 'Physics 1', keyPrefix: 'phys-bank-v1-',
+      kids: ['phys-ch1', 'phys-ch2', 'phys-ch3', 'phys-mid-2026-cs', 'phys-mid-2025', 'phys-mid-2024', 'phys-ch4', 'phys-ch5', 'phys-heat-ch1', 'phys-heat-ch2', 'phys-final-2026-eng', 'phys-final-2021-fci', 'phys-final-fci', 'phys-final-general']
     }
   ];
 

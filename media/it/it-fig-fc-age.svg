@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360">
+  <rect width="460" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <g stroke="#1e293b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="95" y="14" width="110" height="30" rx="15" fill="#f8fafc"/>
+    <line x1="150" y1="44" x2="150" y2="66" marker-end="url(#arr)"/>
+    <polygon points="64,68 250,68 236,108 50,108" fill="#f8fafc"/>
+    <line x1="150" y1="108" x2="150" y2="134" marker-end="url(#arr)"/>
+    <polygon points="150,136 226,174 150,212 74,174" fill="#f8fafc"/>
+    <line x1="226" y1="174" x2="262" y2="174" marker-end="url(#arr)"/>
+    <polygon points="274,150 434,150 418,198 258,198" fill="#f8fafc"/>
+    <polyline points="426,174 446,174 446,304 152,304" marker-end="url(#arr)"/>
+    <line x1="150" y1="212" x2="150" y2="236" marker-end="url(#arr)"/>
+    <polygon points="60,238 254,238 238,284 44,284" fill="#f8fafc"/>
+    <line x1="150" y1="284" x2="150" y2="314" marker-end="url(#arr)"/>
+    <rect x="95" y="316" width="110" height="30" rx="15" fill="#f8fafc"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <text x="150" y="34">Start</text>
+    <text x="150" y="93">Enter the person's age</text>
+    <text x="150" y="179">Is age &gt;= 18 ?</text>
+    <text x="346" y="170">Display "You are</text>
+    <text x="346" y="188">eligible to vote"</text>
+    <text x="150" y="257">Display "You are not</text>
+    <text x="150" y="275">eligible to vote"</text>
+    <text x="150" y="336">Stop</text>
+    <text x="243" y="166" font-size="12" fill="#15803d">Y</text>
+    <text x="164" y="226" font-size="12" fill="#b91c1c">N</text>
+  </g>
+</svg>

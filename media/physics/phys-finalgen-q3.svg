@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 195" width="440" height="195">
+  <rect width="440" height="195" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#059669"/></marker>
+    <marker id="arrK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/></marker>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #334155; font-weight: 600; }
+    .ttl { font-size: 13px; fill: #475569; font-weight: 700; }
+  </style>
+  
+    <line x1="35" y1="145" x2="405" y2="145" stroke="#334155" stroke-width="2.5"/>
+    <rect x="160" y="92" width="66" height="53" rx="5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="193" y="124" text-anchor="middle" class="lbl">2M</text>
+    <rect x="226" y="64" width="88" height="81" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+    <text x="270" y="110" text-anchor="middle" class="lbl">4M</text>
+    <line x1="86" y1="118" x2="156" y2="118" stroke="#059669" stroke-width="3" marker-end="url(#arrG)"/>
+    <text x="115" y="106" text-anchor="middle" class="lbl" fill="#059669">F</text>
+    <text x="220" y="164" text-anchor="middle" class="sub">Frictionless horizontal surface (M = 1.0 kg)</text>
+    <text x="220" y="185" text-anchor="middle" class="ttl">Final General · Q3 Two Blocks in Contact</text>
+  
+</svg>

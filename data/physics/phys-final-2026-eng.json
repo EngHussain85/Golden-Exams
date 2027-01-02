@@ -1,0 +1,585 @@
+{
+  "title": "Final 2026–2027 · هندسة أهلية",
+  "minutes": 120,
+  "questions": [
+    {
+      "text": "Q1.1: The unit of pressure in the SI system is:",
+      "options": [
+        "kg/m·s² (Pa)",
+        "kg·m/s² (N)",
+        "kg·m²/s² (J)"
+      ],
+      "answer": 0,
+      "why": "القانون: P = F / A.\nوحدات SI: N/m² = (kg·m/s²) / m² = kg/(m·s²) = Pa (باسكال).",
+      "topic": "Final 2026–2027 · Q1.1 · SI Units",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.1 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.1 (p. 1)",
+      "loc": "الكتاب العام · Ch 1 · SI Units & Pressure (PDF pp. 3–6, 10)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.2: Which of the following is a vector quantity?",
+      "options": [
+        "Speed",
+        "Velocity",
+        "Distance"
+      ],
+      "answer": 1,
+      "why": "السرعة المتجهة (Velocity) لها مقدار واتجاه فهي كمية متجهة، بينما السرعة القياسية (Speed) والمسافة (Distance) كميتان قياسيتان.",
+      "topic": "Final 2026–2027 · Q1.2 · Vectors & Scalars",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.2 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.2 (p. 1)",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.1 (Printed p. 19 / PDF p. 74)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.3: The slope of a velocity–time graph represents:",
+      "options": [
+        "Displacement",
+        "Acceleration",
+        "Speed"
+      ],
+      "answer": 1,
+      "why": "القانون: a = dv/dt.\nميل منحنى السرعة–الزمن يمثل العجلة (Acceleration)، بينما المساحة تحته تمثل الإزاحة.",
+      "topic": "Final 2026–2027 · Q1.3 · Motion Graphs",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.3 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.3 (p. 1)",
+      "loc": "الكتاب العام · Ch 2 · Velocity–Time Graph (Printed pp. 12–15 / PDF pp. 32–35)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.4: An object is thrown vertically downward with an initial speed of 10 m/s. Taking g ≈ 10 m/s², what is its speed after 10 s?",
+      "options": [
+        "100 m/s",
+        "110 m/s",
+        "90 m/s"
+      ],
+      "answer": 1,
+      "why": "القانون: v = v₀ + gt (الحركة لأسفل في نفس اتجاه g).\nالتعويض: v = 10 + (10)(10) = 110 m/s.",
+      "topic": "Final 2026–2027 · Q1.4 · Free Fall",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.4 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.4 (p. 1)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.5: A ball is thrown upward. At the highest point, its velocity and acceleration are:",
+      "options": [
+        "v = 0, a = 0",
+        "v = 0, a = g downward",
+        "v = g, a = 0"
+      ],
+      "answer": 1,
+      "why": "عند أقصى ارتفاع يتوقف الجسم لحظيًا فتكون v = 0، لكن الجاذبية الأرضية مستمرة في التأثير لأسفل، لذا تبقى العجلة a = g downward.",
+      "topic": "Final 2026–2027 · Q1.5 · Free Fall Peak",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.5 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.5 (p. 1)",
+      "loc": "الكتاب العام · Ch 2 · Quick Quiz 2.8 (Printed p. 6 / PDF p. 26)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.6: The path of a projectile moving under gravity alone (neglecting air resistance) is a:",
+      "options": [
+        "Parabola",
+        "Straight line",
+        "Circle"
+      ],
+      "answer": 0,
+      "why": "بسبب ثبات السرعة الأفقية وثبات العجلة الرأسية لأسفل، تتبع حركة المقذوف مسارًا على شكل قطع مكافئ (Parabola).",
+      "topic": "Final 2026–2027 · Q1.6 · Projectile Path",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.6 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.6 (p. 1)",
+      "loc": "الكتاب العام · Ch 4 · Projectile Motion (Printed pp. 11–14 / PDF pp. 92–95)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.7: For a given initial speed, the maximum horizontal range of a projectile is obtained at a launch angle of:",
+      "options": [
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "answer": 0,
+      "why": "القانون: R = v₀² sin(2θ) / g.\nيبلغ sin(2θ) قيمته العظمى (1) عندما 2θ = 90°، أي عند θ = 45°.",
+      "topic": "Final 2026–2027 · Q1.7 · Maximum Range",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.7 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.7 (p. 1)",
+      "loc": "الكتاب العام · Ch 4 · Horizontal Range (Printed pp. 14–16 / PDF pp. 95–97)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.8: In uniform circular motion, the direction of the centripetal acceleration is:",
+      "options": [
+        "Tangent to the circle",
+        "Outward from the center",
+        "Toward the center of the circle"
+      ],
+      "answer": 2,
+      "why": "في الحركة الدائرية المنتظمة تتجه العجلة المركزية (a_c) دائمًا عموديًا على السرعة ونحو مركز الدائرة.",
+      "topic": "Final 2026–2027 · Q1.8 · Circular Motion",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.8 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.8 (p. 1)",
+      "loc": "الكتاب العام · Ch 4 · Uniform Circular Motion (Printed pp. 22–24 / PDF pp. 103–105)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.9: Newton’s First Law of Motion is also known as the law of:",
+      "options": [
+        "Acceleration",
+        "Action and Reaction",
+        "Inertia"
+      ],
+      "answer": 2,
+      "why": "ينص قانون نيوتن الأول على أن الجسم يظل ساكنًا أو متحركًا بسرعة ثابتة ما لم تؤثر عليه قوة محصلة، ويُعرف بقانون القصور الذاتي (Inertia).",
+      "topic": "Final 2026–2027 · Q1.9 · Newton’s 1st Law",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.9 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.9 (p. 1)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s First Law (Printed pp. 3–5 / PDF pp. 128–130)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.10: The SI unit of force is the newton (N), which is equivalent to:",
+      "options": [
+        "kg·m/s²",
+        "kg·m/s",
+        "kg·m²/s²"
+      ],
+      "answer": 0,
+      "why": "القانون: F = m·a.\nإذن 1 N = 1 kg × 1 m/s² = kg·m/s².",
+      "topic": "Final 2026–2027 · Q1.10 · Force Units",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.10 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.10 (p. 1)",
+      "loc": "الكتاب العام · Ch 5 · Force Units (Printed pp. 9–10 / PDF pp. 134–135)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.11: Action and reaction forces in Newton’s Third Law:",
+      "options": [
+        "Act on two different objects",
+        "Act on the same object",
+        "Cancel each other out"
+      ],
+      "answer": 0,
+      "why": "قوتا الفعل ورد الفعل متساويتان في المقدار ومتعاكستان في الاتجاه، ولكنهما تؤثران دائمًا على جسمين مختلفين، لذا لا تُلغي إحداهما الأخرى.",
+      "topic": "Final 2026–2027 · Q1.11 · Newton’s 3rd Law",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.11 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.11 (p. 1)",
+      "loc": "الكتاب العام · Ch 5 · Newton’s Third Law (Printed pp. 14–16 / PDF pp. 139–141)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.12: Static friction f_s compared to kinetic friction f_k for the same two surfaces is generally:",
+      "options": [
+        "Smaller than f_k",
+        "Greater than f_k",
+        "Always equal to zero"
+      ],
+      "answer": 1,
+      "why": "عادةً ما تكون أقصى قوة احتكاك سكوني أكبر من قوة الاحتكاك الحركي (μ_s > μ_k)، لذا فإن بدء الحركة أصعب من استمرارها.",
+      "topic": "Final 2026–2027 · Q1.12 · Friction",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.12 (p. 1)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.12 (p. 1)",
+      "loc": "الكتاب العام · Ch 5 · Forces of Friction (Printed pp. 35–38 / PDF pp. 160–163)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.13: Two objects are in thermal equilibrium if and only if they have the same:",
+      "options": [
+        "Temperature",
+        "Heat content",
+        "Internal energy"
+      ],
+      "answer": 0,
+      "why": "يحدث الاتزان الحراري (Thermal equilibrium) عندما تتساوى درجة الحرارة (Temperature) بين الجسمين فيتوقف انتقال الحرارة الصافي.",
+      "topic": "Final 2026–2027 · Q1.13 · Thermal Equilibrium",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.13 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.13 (p. 2)",
+      "loc": "ملف الحرارة · Ch 1 · Thermal Equilibrium (pp. 3–5)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.14: Absolute zero (0 K) corresponds to:",
+      "options": [
+        "−273.15°C",
+        "0°C",
+        "−100°C"
+      ],
+      "answer": 0,
+      "why": "العلاقة: T_C = T_K − 273.15.\nعند T_K = 0 K: T_C = −273.15°C.",
+      "topic": "Final 2026–2027 · Q1.14 · Kelvin Scale",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.14 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.14 (p. 2)",
+      "loc": "ملف الحرارة · Ch 1 · Kelvin Scale (pp. 7–9)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.15: The coefficient of volume expansion β for an isotropic solid is approximately related to the coefficient of linear expansion α by:",
+      "options": [
+        "β = 2α",
+        "β = 3α",
+        "β = α/3"
+      ],
+      "answer": 1,
+      "why": "بما أن التمدد يحدث بالتساوي في الأبعاد الثلاثة (الطول والعرض والارتفاع)، فإن β ≈ 3α.",
+      "topic": "Final 2026–2027 · Q1.15 · Thermal Expansion",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.15 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.15 (p. 2)",
+      "loc": "ملف الحرارة · Ch 1 · Thermal Expansion (pp. 14–17)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.16: The SI unit of specific heat capacity c is:",
+      "options": [
+        "J/kg",
+        "J/(kg·K)",
+        "J·kg·K"
+      ],
+      "answer": 1,
+      "why": "القانون: Q = mcΔT ⇒ c = Q / (m·ΔT).\nوحدات SI: J/(kg·K) أو J/(kg·°C).",
+      "topic": "Final 2026–2027 · Q1.16 · Specific Heat Units",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.16 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.16 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Specific Heat Capacity (pp. 23–25)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.17: Heat transfer through a vacuum occurs by:",
+      "options": [
+        "Conduction",
+        "Convection",
+        "Radiation"
+      ],
+      "answer": 2,
+      "why": "التوصيل والحمل يتطلبان وسطًا ماديًا، بينما الإشعاع (Radiation) ينتقل عبر الموجات الكهرومغناطيسية حتى في الفراغ.",
+      "topic": "Final 2026–2027 · Q1.17 · Heat Transfer",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.17 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.17 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Heat Transfer Mechanisms (pp. 38–46)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.18: During a phase change (such as melting or boiling), the temperature of a pure substance:",
+      "options": [
+        "Remains constant",
+        "Increases linearly",
+        "Decreases linearly"
+      ],
+      "answer": 0,
+      "why": "أثناء تغير الحالة الفيزيائية تُستهلك الطاقة الحرارية (الحرارة الكامنة) في كسر الروابط الجزيئية وليس في رفع درجة الحرارة، فتبقى ثابتة.",
+      "topic": "Final 2026–2027 · Q1.18 · Phase Change",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.18 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.18 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Phase Changes & Latent Heat (pp. 31–36)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.19: The hidden energy which is supplied or extracted to change the phase of 1 g of a substance without changing its temperature or pressure is expressed as:",
+      "options": [
+        "±mL",
+        "±mcΔT",
+        "None of them"
+      ],
+      "answer": 2,
+      "why": "بما أن التعريف يخص وحدة الكتلة (1 g أي m = 1)، فإن الحرارة الكامنة النوعية تُعبَّر بـ ±L فقط، وليس ±mL (التي تمثل كمية الحرارة Q لكتلة m). إذن الاختيار الصحيح هو None of them.",
+      "topic": "Final 2026–2027 · Q1.19 · Latent Heat Definition",
+      "difficulty": "Medium",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.19 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.19 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Latent Heat Definition (pp. 31–33)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q1.20: According to Stefan–Boltzmann law, the radiated power P of a body is proportional to:",
+      "options": [
+        "T⁴",
+        "T²",
+        "T"
+      ],
+      "answer": 0,
+      "why": "القانون: P = σ·A·e·T⁴.\nالقدرة الإشعاعية تتناسب طرديًا مع الأس الرابع لدرجة الحرارة المطلقة بالكلفن (T⁴).",
+      "topic": "Final 2026–2027 · Q1.20 · Stefan–Boltzmann Law",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q1.20 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q1.20 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Stefan–Boltzmann Law (pp. 44–46)",
+      "figure": null,
+      "group": "q1"
+    },
+    {
+      "text": "Q2.1: An object is thrown vertically upward with speed 100 m/s, and another with speed 10 m/s. The maximum height reached by the first object is how many times that of the second?",
+      "options": [
+        "100 times",
+        "10 times",
+        "1000 times"
+      ],
+      "answer": 0,
+      "why": "القانون: h_max = v₀² / (2g) ⇒ h_max ∝ v₀².\nالنسبة: (100 / 10)² = 10² = 100 times.",
+      "topic": "Final 2026–2027 · Q2.1 · Vertical Motion Ratio",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.1 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.1 (p. 2)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.2: How much heat is required to raise the temperature of 100 kg of copper (c = 0.092 kcal/kg·°C) by 100°C?",
+      "options": [
+        "920 kcal",
+        "92 kcal",
+        "9200 kcal"
+      ],
+      "answer": 0,
+      "why": "القانون: Q = m·c·ΔT.\nالتعويض: Q = 100 × 0.092 × 100 = 920 kcal.",
+      "topic": "Final 2026–2027 · Q2.2 · Heat Capacity",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.2 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.2 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Heat Capacity Q = mcΔT (pp. 23–25)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.3: Which of the three diagrams showing a 3 N force and a 5 N force acting on a block produces the smallest magnitude of resultant force?",
+      "options": [
+        "Diagram (A) — opposite directions (180°)",
+        "Diagram (B) — perpendicular (90°)",
+        "Diagram (C) — acute angle"
+      ],
+      "answer": 0,
+      "why": "أصغر محصلة لمتجهين تحدث عندما يكونان متعاكسين تمامًا (زاوية 180°)، وتكون R_min = 5 − 3 = 2 N. وهذا يتحقق في Diagram (A).",
+      "topic": "Final 2026–2027 · Q2.3 · Minimum Resultant Force",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.3 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.3 (p. 2)",
+      "loc": "الكتاب العام · Ch 3 · Quick Quiz 3.2 (Printed p. 19 / PDF p. 74)",
+      "figure": "final26_q2_3",
+      "group": "q2"
+    },
+    {
+      "text": "Q2.4: If the coefficient of linear expansion of steel is α = 0.000012 °C⁻¹, its coefficient of volume expansion β is:",
+      "options": [
+        "0.000012 °C⁻¹",
+        "3 × 0.000012 °C⁻¹",
+        "2 × 0.000012 °C⁻¹"
+      ],
+      "answer": 1,
+      "why": "القانون: β ≈ 3α.\nالتعويض: β = 3 × 0.000012 °C⁻¹.",
+      "topic": "Final 2026–2027 · Q2.4 · Volume Expansion",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.4 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.4 (p. 2)",
+      "loc": "ملف الحرارة · Ch 1 · Volume Thermal Expansion (pp. 14–17)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.5: A 0.030-kg piece of metal (c = 300 J/kg·°C) at 100°C is placed in 1.0 kg of liquid (c = 100 J/kg·°C) at 70°C. What is the final equilibrium temperature?",
+      "options": [
+        "85.0°C",
+        "79.2°C",
+        "72.5°C"
+      ],
+      "answer": 2,
+      "why": "القانون: m_m c_m (T_m − T_f) = m_l c_l (T_f − T_l).\nالتعويض:\n0.030 × 300 × (100 − T_f) = 1.0 × 100 × (T_f − 70)\n9(100 − T_f) = 100(T_f − 70) ⇒ 900 − 9T_f = 100T_f − 7000 ⇒ 109T_f = 7900 ⇒ T_f = 72.48 ≈ 72.5°C.",
+      "topic": "Final 2026–2027 · Q2.5 · Thermal Mixing",
+      "difficulty": "Medium",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.5 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.5 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Calorimetry Example (pp. 27–28)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.6: A 20.0-kg suitcase is pulled across a floor at constant speed by a force of 35.0 N directed at angle θ above the horizontal. If the friction force is 20.0 N, what is the angle θ?",
+      "options": [
+        "34.8°",
+        "55.2°",
+        "60.0°"
+      ],
+      "answer": 1,
+      "why": "بما أن السرعة ثابتة فإن ΣF_x = 0:\nF cos θ = f ⇒ 35.0 cos θ = 20.0 ⇒ cos θ = 0.5714 ⇒ θ = cos⁻¹(0.5714) = 55.2°.",
+      "topic": "Final 2026–2027 · Q2.6 · Equilibrium with Friction",
+      "difficulty": "Medium",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.6 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.6 (p. 2)",
+      "loc": "الكتاب العام · Ch 5 · Friction & Equilibrium (Printed pp. 35–40 / PDF pp. 160–165)",
+      "figure": "final26_q2_6",
+      "group": "q2"
+    },
+    {
+      "text": "Q2.7: In an Atwood’s machine, two masses m₁ = 90 g and m₂ = 110 g hang over a light frictionless pulley. What is the magnitude of their acceleration? (g = 9.8 m/s²)",
+      "options": [
+        "1.96 m/s²",
+        "4.90 m/s²",
+        "0.98 m/s²"
+      ],
+      "answer": 2,
+      "why": "القانون: a = g (m₂ − m₁) / (m₁ + m₂).\nالتعويض: a = 9.8 × (110 − 90) / (90 + 110) = 9.8 × (20 / 200) = 0.98 m/s².",
+      "topic": "Final 2026–2027 · Q2.7 · Atwood’s Machine",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.7 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.7 (p. 2)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.9 (Printed pp. 28–30 / PDF pp. 153–155)",
+      "figure": "final26_q2_7",
+      "group": "q2"
+    },
+    {
+      "text": "Q2.8: A radiator has a square area with an edge length of 20 cm and a surface temperature, when hot, of 90°C. Determine the rate at which heat is radiated if its emissivity is 0.85. (σ = 5.67 × 10⁻⁸ W/m²·K⁴)",
+      "options": [
+        "33.5 W",
+        "335 W",
+        "3.35 W"
+      ],
+      "answer": 0,
+      "why": "القانون: P = e·σ·A·T⁴.\nالتحويل والتعويض:\n• A = (0.20 m)² = 0.040 m².\n• T = 90 + 273.15 = 363.15 K.\n• P = 0.85 × (5.67 × 10⁻⁸) × 0.040 × (363.15)⁴ = 33.5 W.",
+      "topic": "Final 2026–2027 · Q2.8 · Thermal Radiation",
+      "difficulty": "Medium",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.8 (p. 2)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.8 (p. 2)",
+      "loc": "ملف الحرارة · Ch 2 · Radiation Example (pp. 45–46)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.9: A stone is thrown vertically upward at 19.6 m/s. How long does it take to reach maximum height? (g = 9.8 m/s²)",
+      "options": [
+        "1 s",
+        "2 s",
+        "4 s"
+      ],
+      "answer": 1,
+      "why": "عند أقصى ارتفاع v = 0.\nالقانون: t = v₀ / g.\nالتعويض: t = 19.6 / 9.8 = 2 s.",
+      "topic": "Final 2026–2027 · Q2.9 · Vertical Launch Time",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.9 (p. 3)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.9 (p. 3)",
+      "loc": "الكتاب العام · Ch 2 · Free Fall (Printed pp. 21–26 / PDF pp. 41–46)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.10: A block of mass m₁ on a frictionless horizontal table is connected by a light string over a pulley to a hanging block of mass m₂. In terms of m₁, g, and the tension T in the string, the mass m₂ equals:",
+      "options": [
+        "T / g",
+        "m₁T / (T − gm₁)",
+        "m₁T / (gm₁ − T)"
+      ],
+      "answer": 2,
+      "why": "معادلتا نيوتن:\n• للكتلة m₁: T = m₁ a ⇒ a = T / m₁.\n• للكتلة m₂: m₂ g − T = m₂ a = m₂(T / m₁).\n• نجمع حدود m₂: m₂(g − T/m₁) = T ⇒ m₂ = m₁T / (gm₁ − T).",
+      "topic": "Final 2026–2027 · Q2.10 · Connected Masses",
+      "difficulty": "Hard",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.10 (p. 3)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.10 (p. 3)",
+      "loc": "الكتاب العام · Ch 5 · Connected Objects (Printed pp. 28–34 / PDF pp. 153–159)",
+      "figure": "final26_q2_10",
+      "group": "q2"
+    },
+    {
+      "text": "Q2.11: At what temperature do the Fahrenheit and Kelvin scales agree numerically?",
+      "options": [
+        "−40",
+        "273",
+        "574"
+      ],
+      "answer": 2,
+      "why": "نضع T_F = T_K = x في المعادلة: T_F = (9/5)(T_K − 273.15) + 32.\nالتعويض:\nx = 1.8x − 491.67 + 32 ⇒ −0.8x = −459.67 ⇒ x = 574.6 ≈ 574.",
+      "topic": "Final 2026–2027 · Q2.11 · Fahrenheit–Kelvin Agreement",
+      "difficulty": "Medium",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.11 (p. 3)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.11 (p. 3)",
+      "loc": "ملف الحرارة · Ch 1 · Temperature Scale Conversion (pp. 7–9)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.12: A fly flies from one corner of a room of dimensions 10 m × 10 m × 5 m to the diagonally opposite corner. The magnitude of its displacement is:",
+      "options": [
+        "25 m",
+        "15 m",
+        "10 m"
+      ],
+      "answer": 1,
+      "why": "القانون: |d| = √(x² + y² + z²).\nالتعويض: |d| = √(10² + 10² + 5²) = √(100 + 100 + 25) = √225 = 15 m.",
+      "topic": "Final 2026–2027 · Q2.12 · 3D Displacement",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.12 (p. 3)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.12 (p. 3)",
+      "loc": "الكتاب العام · Ch 3 · Example 3.4 (Printed p. 17 / PDF p. 72)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q2.13: Cooling of a hot cup of coffee or a room using a fan is an example of:",
+      "options": [
+        "Natural convection",
+        "Forced convection",
+        "Conduction"
+      ],
+      "answer": 1,
+      "why": "عندما تُدفع حركة المائع (الهواء) خارجيًا باستخدام مروحة أو مضخة لتسريع انتقال الحرارة، يُسمى ذلك حملًا حراريًا قسريًا (Forced convection).",
+      "topic": "Final 2026–2027 · Q2.13 · Convection Types",
+      "difficulty": "Easy",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q2.13 (p. 3)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q2.13 (p. 3)",
+      "loc": "ملف الحرارة · Ch 2 · Convection (pp. 42–43)",
+      "figure": null,
+      "group": "q2"
+    },
+    {
+      "text": "Q3 (Written Problem): Two blocks of masses m₁ = 4 kg and m₂ = 3 kg are in contact on a frictionless horizontal surface. A constant horizontal force F = 9 N is applied to m₁ as shown. Find (a) the magnitude of the acceleration of the system, and (b) the magnitude of the contact force P₁₂ between the two blocks.",
+      "options": [
+        "a = 1.29 m/s², P₁₂ = 3.86 N",
+        "a = 2.25 m/s², P₁₂ = 6.75 N",
+        "a = 1.29 m/s², P₁₂ = 5.14 N",
+        "a = 3.00 m/s², P₁₂ = 9.00 N"
+      ],
+      "answer": 0,
+      "why": "الخطوة 1 (مخطط الجسم الحر للنظام كاملًا):\nΣF_x = (m₁ + m₂) a_x ⇒ a_x = F / (m₁ + m₂) = 9 / (4 + 3) = 9/7 = 1.29 m/s².\n\nالخطوة 2 (مخطط الجسم الحر للكتلة m₂ وحدها):\nالقوة الأفقية الوحيدة المؤثرة على m₂ هي قوة التلامس P₁₂:\nP₁₂ = m₂ · a_x = 3 × (9/7) = 27/7 = 3.86 N.\n\nالتحقق من الكتلة m₁: F − P₂₁ = 9 − 3.86 = 5.14 N = 4 × (9/7) = 5.14 N.",
+      "topic": "Final 2026–2027 · Q3 · Contact Force (Written)",
+      "difficulty": "Medium",
+      "pages": "Final 2026–2027 (هندسة أهلية) · Q3 (p. 3)",
+      "srcLabel": "Final 2026–2027 (هندسة أهلية) · Q3 (p. 3)",
+      "loc": "الكتاب العام · Ch 5 · Example 5.7 (Printed pp. 24–25 / PDF pp. 149–150)",
+      "figure": "final26_q3",
+      "group": "q3"
+    }
+  ]
+}
