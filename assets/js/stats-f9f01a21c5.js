@@ -120,8 +120,6 @@
       bar.className = 'gx-home-stats';
       bar.setAttribute('aria-label', 'إحصائيات المنصة');
       bar.innerHTML =
-        '<span class="gx-hstat-seg is-live"><i class="gx-live-dot" aria-hidden="true"></i><b id="gxOnlineTotal">--</b><span>يذاكرون الآن في المنصة</span></span>' +
-        '<span class="gx-hstat-div" aria-hidden="true"></span>' +
         '<span class="gx-hstat-seg is-visits"><b id="gxTotalVisits">--</b><span>إجمالي مرات زيارة المنصة</span></span>';
       hero.parentNode.insertBefore(bar, hero.nextSibling);
     } else {
@@ -134,7 +132,6 @@
       box.className = 'gx-subj-corner';
       box.setAttribute('aria-label', 'إحصائيات المادة');
       box.innerHTML =
-        '<span class="gx-sc-row is-live"><i class="gx-live-dot" aria-hidden="true"></i><span><b id="gxSubjOnline">--</b> يذاكرون ' + subjLabel(SUBJECT) + ' الآن</span></span>' +
         '<span class="gx-sc-row is-sessions"><span><b id="gxSubjSessions">--</b> جلسة مذاكرة</span></span>';
       if (foot) {
         foot.insertBefore(box, foot.firstChild);
@@ -148,18 +145,13 @@
     if (!data || typeof data !== 'object') return;
     ensureUI();
     if (IS_HOME) {
-      var elOn = document.getElementById('gxOnlineTotal');
       var elVis = document.getElementById('gxTotalVisits');
-      var bySubj = data.onlineBySubject || {};
       var visSubj = data.subjectVisits || {};
       var cards = document.querySelectorAll('.card.is-open[data-route]');
-      var totalSubjOnline = 0;
       for (var i = 0; i < cards.length; i++) {
         var c = cards[i];
         var rt = String(c.getAttribute('data-route') || '').toLowerCase();
         var key = rt === 'math' ? 'math1' : rt;
-        var cnt = Number(bySubj[key] || 0);
-        totalSubjOnline += cnt;
         var ses = Number(visSubj[key] || 0);
         var row = c.querySelector('.gx-card-stats');
         if (!row) {
@@ -170,17 +162,12 @@
           else c.appendChild(row);
         }
         row.innerHTML =
-          '<span class="gx-cs-item gx-cs-live"><i class="gx-live-dot" aria-hidden="true"></i><b>' + fmtNum(cnt) + '</b> يذاكرون ' + subjLabel(key) + ' الآن</span>' +
-          '<span class="gx-cs-item"><b>' + fmtNum(ses) + '</b> جلسات مذاكرة</span>';
+          '<span class="gx-cs-item"><b>' + fmtNum(ses) + '</b> جلسة مذاكرة</span>';
       }
-      if (elOn) elOn.textContent = fmtNum(cards.length ? totalSubjOnline : data.onlineTotal);
       if (elVis) elVis.textContent = fmtNum(data.totalVisits);
     } else {
-      var sOn = document.getElementById('gxSubjOnline');
       var sSes = document.getElementById('gxSubjSessions');
-      var cntNow = (data.onlineBySubject && data.onlineBySubject[SUBJECT] != null) ? data.onlineBySubject[SUBJECT] : 1;
       var sesNow = (data.subjectVisits && data.subjectVisits[SUBJECT] != null) ? data.subjectVisits[SUBJECT] : 0;
-      if (sOn) sOn.textContent = fmtNum(cntNow);
       if (sSes) sSes.textContent = fmtNum(sesNow);
     }
   }
