@@ -855,7 +855,7 @@
         var durSec = Math.max(1, Math.round((Date.now() - testOpenedAt) / 1000));
         window.GX_STATS.trackSubmit({
           kid: kidOf(active),
-          title: (TESTS[active] && TESTS[active].title) || kidOf(active),
+          title: (tests[active] && tests[active].title) || kidOf(active),
           correct: points,
           total: items.length,
           durationSec: durSec,
@@ -1220,8 +1220,8 @@
     if (!customSession) {
       active = Number(select.value) || 0;
       testOpenedAt = Date.now();
-      if (window.GX_STATS && window.GX_STATS.trackStart && TESTS[active]) {
-        window.GX_STATS.trackStart(kidOf(active), TESTS[active].title);
+      if (window.GX_STATS && window.GX_STATS.trackStart && tests[active]) {
+        window.GX_STATS.trackStart(kidOf(active), tests[active].title);
       }
     }
     done = isDone();
