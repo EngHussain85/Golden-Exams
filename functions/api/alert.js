@@ -144,6 +144,11 @@ export async function onRequestPost({ request, env }) {
   let raw = {};
   try { raw = await request.json(); } catch (e) { return json({ error: 'Invalid JSON' }, 400); }
 
+  if (raw.action === 'delete_history' && raw.historyId) {
+    await env.STATS_DB.prepare('DELETE FROM live_alert_history WHERE id = ?').bind(String(raw.historyId).slice(0, 120)).run();
+    return json({ ok: true });
+  }
+
   if (raw.image && String(raw.image).length > MAX_IMAGE_CHARS) {
     return json({ error: 'Image too large (max ~380KB compressed)' }, 413);
   }
