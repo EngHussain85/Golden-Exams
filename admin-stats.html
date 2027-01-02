@@ -141,18 +141,36 @@ html.light-mode .custom-range input,html.light-mode .custom-range select{backgro
 .grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
 .panel{background:linear-gradient(160deg,rgba(15,24,45,.94),rgba(10,17,33,.92));border:1px solid var(--card-b);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);margin-bottom:18px;transition:border-color .2s;animation:fadeUp .42s cubic-bezier(.16,1,.3,1) both;content-visibility:auto;contain-intrinsic-size:260px}
 
-/* Live Alert Studio */
-.la-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:start}
+/* Live Alert Studio — Enhanced & Crystal Clear */
+.la-active-card{border-radius:16px;padding:15px 17px;margin-bottom:16px;border:1px solid rgba(52,211,153,.35);background:linear-gradient(135deg,rgba(52,211,153,.09),rgba(56,189,248,.06));display:flex;flex-direction:column;gap:10px}
+.la-active-card.is-off{border-color:rgba(148,163,184,.25);background:rgba(148,163,184,.06)}
+.la-active-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.la-active-title{font-size:.98rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.la-active-body{font-size:.85rem;color:var(--muted);white-space:pre-line;line-height:1.65;max-height:76px;overflow:hidden}
+.la-cond-chips{display:flex;flex-wrap:wrap;gap:6px}
+.la-chip{font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:999px;background:rgba(15,23,42,.5);border:1px solid var(--card-b);color:var(--txt)}
+html.light-mode .la-chip{background:#f8fafc}
+.la-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
 .la-presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.la-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.la-groups{display:flex;flex-direction:column;gap:12px}
+.la-group{border:1px solid var(--card-b);border-radius:14px;padding:13px 14px;background:rgba(148,163,184,.04)}
+.la-group-h{font-size:.86rem;font-weight:800;color:var(--gold);margin:0 0 10px;display:flex;align-items:center;gap:6px}
+.la-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
 .la-form .full{grid-column:1 / -1}
-.la-form label.flbl{display:block;font-size:.8rem;font-weight:800;color:var(--muted);margin-bottom:5px}
-.la-form input[type=text],.la-form input[type=url],.la-form input[type=number],.la-form input[type=datetime-local],.la-form select,.la-form textarea{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--card-b);background:rgba(15,23,42,.58);font-size:.86rem;font-weight:600;outline:none;transition:border-color .18s}
+.la-form label.flbl{display:block;font-size:.8rem;font-weight:800;color:var(--txt);margin-bottom:4px}
+.la-hint{display:block;font-size:.72rem;color:var(--muted);margin-top:3px;line-height:1.45}
+.la-form input[type=text],.la-form input[type=url],.la-form input[type=number],.la-form input[type=datetime-local],.la-form select,.la-form textarea{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--card-b);background:rgba(15,23,42,.58);font-size:.85rem;font-weight:600;outline:none;transition:border-color .18s}
 html.light-mode .la-form input[type=text],html.light-mode .la-form input[type=url],html.light-mode .la-form input[type=number],html.light-mode .la-form input[type=datetime-local],html.light-mode .la-form select,html.light-mode .la-form textarea{background:#f8fafc}
-.la-form textarea{min-height:84px;resize:vertical;line-height:1.7}
+.la-form textarea{min-height:82px;resize:vertical;line-height:1.7}
 .la-form input:focus,.la-form select:focus,.la-form textarea:focus{border-color:var(--gold)}
-.la-checks{display:flex;flex-wrap:wrap;gap:10px 16px;padding:10px 12px;border-radius:12px;background:rgba(148,163,184,.07);border:1px solid var(--card-b)}
-.la-checks label{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;cursor:pointer;user-select:none}
+.la-toggles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.la-titem{display:flex;align-items:flex-start;gap:8px;padding:9px 11px;border-radius:11px;background:rgba(148,163,184,.06);border:1px solid var(--card-b);cursor:pointer;user-select:none;transition:border-color .16s}
+.la-titem:hover{border-color:var(--card-hb)}
+.la-titem input{width:16px;height:16px;margin-top:3px;accent-color:var(--gold);flex:0 0 auto;cursor:pointer}
+.la-titem b{display:block;font-size:.81rem;color:var(--txt)}
+.la-titem small{display:block;font-size:.71rem;color:var(--muted);line-height:1.35}
+.la-checks{display:flex;flex-wrap:wrap;gap:8px 14px;padding:10px 12px;border-radius:12px;background:rgba(148,163,184,.06);border:1px solid var(--card-b)}
+.la-checks label{display:inline-flex;align-items:center;gap:6px;font-size:.81rem;font-weight:700;cursor:pointer;user-select:none}
 .la-checks input{width:15px;height:15px;accent-color:var(--gold);cursor:pointer}
 .la-img-drop{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 12px;border-radius:12px;border:1px dashed rgba(240,204,114,.45);background:rgba(240,204,114,.05)}
 .la-img-thumb{max-height:84px;border-radius:10px;border:1px solid var(--card-b)}
@@ -168,10 +186,10 @@ html.light-mode .la-form input[type=text],html.light-mode .la-form input[type=ur
 .la-prev-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(148,163,184,.22)}
 .la-prev-btn{padding:6px 14px;border-radius:999px;background:#38bdf8;color:#050914;font-size:.8rem;font-weight:800}
 .la-prev-sig{font-size:.98rem;font-style:italic;color:#fde68a;font-weight:700;margin-inline-start:auto}
-.la-hist{display:flex;flex-direction:column;gap:8px;margin-top:14px;max-height:230px;overflow-y:auto}
+.la-hist{display:flex;flex-direction:column;gap:8px;margin-top:14px;max-height:240px;overflow-y:auto}
 .la-hist-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:11px;background:rgba(148,163,184,.07);border:1px solid var(--card-b);font-size:.81rem}
 .la-status-msg{min-height:22px;font-size:.85rem;font-weight:800;margin-top:10px}
-@media(max-width:980px){.la-grid{grid-template-columns:1fr}.la-form{grid-template-columns:1fr}}
+@media(max-width:980px){.la-grid{grid-template-columns:1fr}.la-form,.la-toggles{grid-template-columns:1fr}}
 .panel:hover{border-color:rgba(240,204,114,.28)}
 .grid-2 .panel,.grid-3 .panel,.grid-4 .panel{margin-bottom:0}
 .p-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
@@ -357,8 +375,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   </section>
 
   <nav class="view-tabs" id="viewTabs" aria-label="أقسام لوحة التحكم">
-    <button class="vtab active" data-tab="all" type="button">✨ عرض الكل</button>
     <button class="vtab" data-tab="alerts" type="button">🔔 إدارة التنبيهات (Live Alert)</button>
+    <button class="vtab active" data-tab="all" type="button">✨ عرض الكل</button>
     <button class="vtab" data-tab="overview" type="button">📈 الرسوم والذروة</button>
     <button class="vtab" data-tab="subjects" type="button">📚 المواد والاختبارات</button>
     <button class="vtab" data-tab="questions" type="button">🔥 أصعب الأسئلة</button>
@@ -368,144 +386,166 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   <section class="panel" data-sec="alerts" id="liveAlertStudio">
     <div class="p-head">
       <div>
-        <h2>🔔 استوديو إدارة التنبيهات الحية (Live Alert Studio)</h2>
-        <div id="laCurrentBadge" class="p-sub">جاري فحص حالة التنبيه الحالي...</div>
-      </div>
-      <div class="tb-actions">
-        <button id="laLoadCurBtn" class="btn" type="button">📥 تحميل التنبيه الحالي</button>
-        <button id="laStopBtn" class="btn danger" type="button">⛔ إيقاف التنبيه الحالي فورًا</button>
+        <h2>🔔 مركز إدارة التنبيهات الحية (Live Alert)</h2>
+        <div class="p-sub">تحكم فوري في التنبيه الظاهر لجميع طلاب المنصة (نص · صورة · شروط · جدولة) بدون الحاجة لرفع كود</div>
       </div>
     </div>
 
+    <div id="laActiveCard" class="la-active-card">
+      <div class="la-active-top">
+        <div class="la-active-title" id="laCurrentBadge">جاري فحص التنبيه النشط حاليًا...</div>
+        <div class="tb-actions">
+          <button id="laLoadCurBtn" class="btn" type="button">✏️ تعديل هذا التنبيه</button>
+          <button id="laResendCurBtn" class="btn" type="button">🔄 إعادة إرساله بـ ID جديد</button>
+          <button id="laStopBtn" class="btn danger" type="button">⛔ إيقاف التنبيه فورًا</button>
+        </div>
+      </div>
+      <div id="laActiveBody" class="la-active-body"></div>
+      <div id="laActiveChips" class="la-cond-chips"></div>
+    </div>
+
     <div class="la-presets" id="laPresets">
-      <button class="pill" data-preset="big" type="button">🎉 إسطمبة: تحديث كبير (Modal + تحديث)</button>
-      <button class="pill" data-preset="top" type="button">📢 إسطمبة: إشعار علوي سريع</button>
-      <button class="pill" data-preset="urgent" type="button">⚠️ إسطمبة: تنبيه عاجل / امتحان</button>
+      <button class="pill" data-preset="big" type="button">🎉 إسطمبة: تحديث كبير (نافذة في النص + تحديث)</button>
+      <button class="pill" data-preset="top" type="button">📢 إسطمبة: شريط علوي سريع</button>
+      <button class="pill" data-preset="urgent" type="button">⚠️ إسطمبة: تنبيه عاجل قبل الامتحان</button>
       <button class="pill" data-preset="image" type="button">🖼️ إسطمبة: إعلان بصورة</button>
     </div>
 
     <div class="la-grid">
-      <div class="la-form">
-        <div class="full">
-          <label class="flbl" for="laTitle">العنوان (Head / Title)</label>
-          <input id="laTitle" type="text" placeholder="مثال: تحديث كبير جديد للمنصة!!">
-        </div>
-        <div class="full">
-          <label class="flbl" for="laBody">نص التنبيه (Body — يدعم عدة أسطر)</label>
-          <textarea id="laBody" placeholder="اكتب نص التنبيه هنا... (أو اتركه فارغًا إذا كنت سترسل صورة فقط)"></textarea>
-        </div>
-        <div>
-          <label class="flbl" for="laSig">التوقيع (Signature)</label>
-          <input id="laSig" type="text" placeholder="م/حسين محمد" value="م/حسين محمد">
-        </div>
-        <div>
-          <label class="flbl" for="laId">معرّف التنبيه (ID — غيّره ليظهر للجميع من جديد)</label>
-          <div style="display:flex;gap:6px">
-            <input id="laId" type="text" dir="ltr" placeholder="alert-2027-...">
-            <button id="laGenIdBtn" class="btn" type="button" style="padding:6px 10px" title="توليد ID جديد">🎲</button>
-          </div>
-        </div>
-
-        <div class="full">
-          <label class="flbl">صورة التنبيه (اختياري — تُضغط تلقائيًا لتكون سريعة جدًا)</label>
-          <div class="la-img-drop">
-            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-              <input id="laImgFile" type="file" accept="image/*" style="max-width:220px;font-size:.8rem">
-              <span id="laImgInfo" class="p-sub">يدعم PNG / JPG / WebP</span>
+      <div class="la-groups">
+        <div class="la-group">
+          <h3 class="la-group-h">1️⃣ المحتوى والصورة</h3>
+          <div class="la-form">
+            <div class="full">
+              <label class="flbl" for="laTitle">عنوان التنبيه (الرأس / Head)</label>
+              <input id="laTitle" type="text" placeholder="مثال: تحديث كبير جديد للمنصة!!">
             </div>
-            <div style="display:flex;align-items:center;gap:8px">
-              <img id="laImgThumb" class="la-img-thumb" hidden alt="معاينة الصورة">
-              <button id="laImgClear" class="btn danger" type="button" hidden style="padding:5px 10px;font-size:.78rem">حذف الصورة</button>
+            <div class="full">
+              <label class="flbl" for="laBody">رسالة التنبيه (النص الرئيسي)</label>
+              <textarea id="laBody" placeholder="اكتب رسالتك هنا... يمكنك تقسيمها لعدة أسطر (أو اتركها فارغة إذا سترسل صورة فقط)"></textarea>
+            </div>
+            <div>
+              <label class="flbl" for="laSig">التوقيع (أسفل اليسار)</label>
+              <input id="laSig" type="text" placeholder="م/حسين محمد" value="م/حسين محمد">
+            </div>
+            <div>
+              <label class="flbl" for="laDir">اتجاه الكتابة</label>
+              <select id="laDir">
+                <option value="rtl">عربي (من اليمين لليسار)</option>
+                <option value="ltr">إنجليزي (من اليسار لليمين)</option>
+                <option value="auto">تلقائي حسب النص</option>
+              </select>
+            </div>
+            <div class="full">
+              <label class="flbl">صورة مرفقة داخل التنبيه (اختياري)</label>
+              <div class="la-img-drop">
+                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+                  <input id="laImgFile" type="file" accept="image/*" style="max-width:220px;font-size:.8rem">
+                  <span id="laImgInfo" class="p-sub">تُضغط الصورة تلقائيًا لتظهر بسرعة فائقة للطلاب</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px">
+                  <img id="laImgThumb" class="la-img-thumb" hidden alt="معاينة الصورة">
+                  <button id="laImgClear" class="btn danger" type="button" hidden style="padding:5px 10px;font-size:.78rem">حذف الصورة</button>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-        <div>
-          <label class="flbl" for="laPos">طريقة الظهور (Position)</label>
-          <select id="laPos">
-            <option value="modal">نافذة منبثقة/منبسطة في النص (Modal)</option>
-            <option value="top">إشعار علوي (Top Banner)</option>
-            <option value="bottom">إشعار سفلي (Bottom Toast)</option>
-          </select>
-        </div>
-        <div>
-          <label class="flbl" for="laType">لون / نوع التنبيه (Type)</label>
-          <select id="laType">
-            <option value="info">أزرق / ذهبي (Info)</option>
-            <option value="success">أخضر (Success)</option>
-            <option value="warning">برتقالي (Warning)</option>
-            <option value="urgent">أحمر عاجل (Urgent)</option>
-          </select>
-        </div>
-
-        <div>
-          <label class="flbl" for="laActionMode">الزر الإجرائي (Action Button)</label>
-          <select id="laActionMode">
-            <option value="refresh">🔄 زر تحديث الصفحة الآن (#refresh)</option>
-            <option value="none">بدون زر إجرائي</option>
-            <option value="custom">🔗 زر برابط مخصص</option>
-          </select>
-        </div>
-        <div>
-          <label class="flbl" for="laActionText">نص الزر (Action Text)</label>
-          <input id="laActionText" type="text" value="تحديث الصفحة الآن" placeholder="تحديث الصفحة الآن">
-        </div>
-        <div class="full" id="laCustomUrlWrap" hidden>
-          <label class="flbl" for="laActionUrl">الرابط المخصص (Action URL — يبدأ بـ / أو https://)</label>
-          <input id="laActionUrl" type="url" dir="ltr" placeholder="https://... أو /physics">
-        </div>
-
-        <div class="full">
-          <label class="flbl">خيارات التحكم والشروط</label>
-          <div class="la-checks">
-            <label><input id="laBackdrop" type="checkbox" checked> تعتيم الشاشة الخلفية (Backdrop)</label>
-            <label><input id="laHideClose" type="checkbox"> إخفاء زر الإغلاق (إجباري)</label>
-            <label><input id="laSticky" type="checkbox"> تثبيت في كل زيارة (Sticky)</label>
-            <label><input id="laAutoClose" type="checkbox"> إغلاق تلقائي بعد المؤقت</label>
+        <div class="la-group">
+          <h3 class="la-group-h">2️⃣ شكل الظهور والزر الإجرائي</h3>
+          <div class="la-form">
+            <div>
+              <label class="flbl" for="laPos">مكان وشكل التنبيه</label>
+              <select id="laPos">
+                <option value="modal">نافذة منبثقة/منبسطة في منتصف الشاشة</option>
+                <option value="top">شريط إشعار علوي (أعلى الصفحة)</option>
+                <option value="bottom">إشعار سفلي (أسفل الصفحة)</option>
+              </select>
+            </div>
+            <div>
+              <label class="flbl" for="laType">لون وأهمية التنبيه</label>
+              <select id="laType">
+                <option value="info">أزرق / ذهبي (تحديث أو معلومة)</option>
+                <option value="success">أخضر (إضافة جديدة / نجاح)</option>
+                <option value="warning">برتقالي (تنبيه مهم)</option>
+                <option value="urgent">أحمر (عاجل جدًا)</option>
+              </select>
+            </div>
+            <div>
+              <label class="flbl" for="laActionMode">الزر داخل التنبيه</label>
+              <select id="laActionMode">
+                <option value="refresh">🔄 زر تحديث الصفحة الآن (Refresh)</option>
+                <option value="none">بدون زر إجرائي</option>
+                <option value="custom">🔗 زر يفتح رابطًا مخصصًا</option>
+              </select>
+            </div>
+            <div>
+              <label class="flbl" for="laActionText">النص المكتوب على الزر</label>
+              <input id="laActionText" type="text" value="تحديث الصفحة الآن" placeholder="تحديث الصفحة الآن">
+            </div>
+            <div class="full" id="laCustomUrlWrap" hidden>
+              <label class="flbl" for="laActionUrl">الرابط الذي يفتحه الزر</label>
+              <input id="laActionUrl" type="url" dir="ltr" placeholder="مثال: /physics أو https://...">
+            </div>
+            <div class="full">
+              <div class="la-toggles">
+                <label class="la-titem"><input id="laBackdrop" type="checkbox" checked><span><b>تعتيم الخلفية</b><small>يظلّل شاشة المنصة خلف التنبيه لتركيز انتباه الطالب</small></span></label>
+                <label class="la-titem"><input id="laHideClose" type="checkbox"><span><b>إجباري (إخفاء زر ✕)</b><small>يمنع إغلاق التنبيه إلا بالضغط على الزر الإجرائي</small></span></label>
+                <label class="la-titem"><input id="laSticky" type="checkbox"><span><b>إعادة الظهور كل زيارة</b><small>يظهر للطالب في كل مرة يفتح الموقع حتى لو أغلقه</small></span></label>
+                <label class="la-titem"><input id="laAutoClose" type="checkbox"><span><b>إغلاق تلقائي بعد المؤقت</b><small>يختفي التنبيه تلقائيًا فور انتهاء الثواني المحددة</small></span></label>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div>
-          <label class="flbl" for="laTimer">مؤقت بالثواني (0 = بدون مؤقت)</label>
-          <input id="laTimer" type="number" min="0" max="300" value="0">
-        </div>
-        <div>
-          <label class="flbl" for="laDir">اتجاه النص</label>
-          <select id="laDir">
-            <option value="rtl">عربي (RTL)</option>
-            <option value="ltr">إنجليزي (LTR)</option>
-            <option value="auto">تلقائي (Auto)</option>
-          </select>
-        </div>
-
-        <div>
-          <label class="flbl" for="laStarts">يبدأ في (اختياري)</label>
-          <input id="laStarts" type="datetime-local">
-        </div>
-        <div>
-          <label class="flbl" for="laExpires">ينتهي في (اختياري)</label>
-          <input id="laExpires" type="datetime-local">
-        </div>
-
-        <div class="full">
-          <label class="flbl">الصفحات المستهدفة (أين يظهر التنبيه؟)</label>
-          <div class="la-checks" id="laPagesChecks">
-            <label><input type="checkbox" value="*" checked> 🌟 كل المنصة (*)</label>
-            <label><input type="checkbox" value="/"> الرئيسية</label>
-            <label><input type="checkbox" value="/physics"> Physics 1</label>
-            <label><input type="checkbox" value="/it"> IT</label>
-            <label><input type="checkbox" value="/math1"> Math 1</label>
-            <label><input type="checkbox" value="/english"> English 1</label>
-            <label><input type="checkbox" value="/electronics"> Electronics</label>
-            <label><input type="checkbox" value="/behaviors"> OB</label>
-            <label><input type="checkbox" value="/drawing"> الرسم باليد</label>
+        <div class="la-group">
+          <h3 class="la-group-h">3️⃣ شروط الاستهداف والجدولة</h3>
+          <div class="la-form">
+            <div class="full">
+              <label class="flbl">أين يظهر التنبيه؟ (الصفحات المستهدفة)</label>
+              <div class="la-checks" id="laPagesChecks">
+                <label><input type="checkbox" value="*" checked> 🌟 كل صفحات المنصة</label>
+                <label><input type="checkbox" value="/"> الرئيسية</label>
+                <label><input type="checkbox" value="/physics"> Physics 1</label>
+                <label><input type="checkbox" value="/it"> IT</label>
+                <label><input type="checkbox" value="/math1"> Math 1</label>
+                <label><input type="checkbox" value="/english"> English 1</label>
+                <label><input type="checkbox" value="/electronics"> Electronics</label>
+                <label><input type="checkbox" value="/behaviors"> OB</label>
+                <label><input type="checkbox" value="/drawing"> الرسم باليد</label>
+              </div>
+            </div>
+            <div>
+              <label class="flbl" for="laTimer">مؤقت الانتظار بالثواني</label>
+              <input id="laTimer" type="number" min="0" max="300" value="0">
+              <span class="la-hint">0 = إغلاق فوري · مثلًا 5 = ينتظر 5 ثوانٍ قبل السماح بالإغلاق</span>
+            </div>
+            <div>
+              <label class="flbl" for="laId">رقم التنبيه (ID)</label>
+              <div style="display:flex;gap:6px">
+                <input id="laId" type="text" dir="ltr" placeholder="alert-2027-...">
+                <button id="laGenIdBtn" class="btn" type="button" style="padding:6px 10px" title="توليد رقم جديد">🎲 جديد</button>
+              </div>
+              <span class="la-hint">اضغط «🎲 جديد» ليظهر التنبيه لكل الطلاب حتى من أغلقوا التنبيه السابق</span>
+            </div>
+            <div>
+              <label class="flbl" for="laStarts">وقت بدء الظهور (اختياري)</label>
+              <input id="laStarts" type="datetime-local">
+              <span class="la-hint">اتركه فارغًا للظهور فورًا لحظة النشر</span>
+            </div>
+            <div>
+              <label class="flbl" for="laExpires">وقت انتهاء الظهور (اختياري)</label>
+              <input id="laExpires" type="datetime-local">
+              <span class="la-hint">اتركه فارغًا ليستمر حتى توقفه بنفسك</span>
+            </div>
           </div>
         </div>
 
-        <div class="full" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px">
-          <button id="laPublishBtn" class="btn primary" type="button" style="flex:1;min-width:210px">🚀 إرسال ونشر التنبيه الآن للجميع</button>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button id="laPublishBtn" class="btn primary" type="button" style="flex:1;min-width:220px;padding:12px 18px;font-size:.95rem">🚀 إرسال ونشر التنبيه الآن للجميع</button>
         </div>
-        <div id="laStatusMsg" class="full la-status-msg" role="status"></div>
+        <div id="laStatusMsg" class="la-status-msg" role="status"></div>
       </div>
 
       <div>
@@ -915,19 +955,27 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     });
   }
 
-  /* Smooth Count-Up Animation */
+  /* Smooth Incremental Count-Up Animation (0 -> target on first load, prev -> target on every live update!) */
+  var prevKpiNums = {};
   function animateNumbers(container) {
     var nodes = container.querySelectorAll('[data-count]');
     var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    nodes.forEach(function (el) {
+    nodes.forEach(function (el, idx) {
+      var key = el.getAttribute('data-k') || ('k' + idx);
       var target = Number(el.getAttribute('data-count'));
       var suffix = el.getAttribute('data-suffix') || '';
-      if (!Number.isFinite(target) || reduced) { el.textContent = fmt(target) + suffix; return; }
-      var t0 = performance.now(), dur = 760;
+      var hasPrev = Object.prototype.hasOwnProperty.call(prevKpiNums, key);
+      var start = hasPrev ? prevKpiNums[key] : 0;
+      prevKpiNums[key] = target;
+      if (!Number.isFinite(target) || reduced || (hasPrev && start === target)) {
+        el.textContent = (suffix === '%' ? target : fmt(target)) + suffix;
+        return;
+      }
+      var t0 = performance.now(), dur = hasPrev ? 480 : 680;
       function frame(now) {
         var p = Math.min(1, (now - t0) / dur);
         var eased = 1 - Math.pow(1 - p, 3);
-        var cur = suffix === '%' ? Number((target * eased).toFixed(1)) : Math.round(target * eased);
+        var cur = suffix === '%' ? Number((start + (target - start) * eased).toFixed(1)) : Math.round(start + (target - start) * eased);
         el.textContent = (suffix === '%' ? cur : fmt(cur)) + suffix;
         if (p < 1) requestAnimationFrame(frame);
       }
@@ -1577,6 +1625,37 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       '</div>';
   }
 
+  function renderActiveAlertCard(cfg, sourceLabel, updatedAt) {
+    var card = $('laActiveCard');
+    var chips = [];
+    if (!cfg || !cfg.active) {
+      card.classList.add('is-off');
+      $('laCurrentBadge').innerHTML = '<span class="badge b-mid">⚪ لا يوجد تنبيه نشط حاليًا</span>';
+      $('laActiveBody').textContent = 'التنبيه متوقف حاليًا — لن يظهر أي إشعار للطلاب حتى تقوم بنشر تنبيه جديد.';
+      $('laActiveChips').innerHTML = '';
+      return;
+    }
+    card.classList.remove('is-off');
+    var posMap = { modal: 'نافذة بالمنتصف', top: 'شريط علوي', bottom: 'إشعار سفلي' };
+    var typeMap = { info: 'معلومة/تحديث', success: 'نجاح', warning: 'تنبيه مهم', urgent: 'عاجل' };
+    $('laCurrentBadge').innerHTML = '<span class="badge b-good">🟢 تنبيه نشط الآن</span> <span>' + esc(cfg.title || cfg.id) + '</span> <span class="badge b-info">' + esc(sourceLabel) + '</span>';
+    $('laActiveBody').textContent = cfg.body || (cfg.image ? '🖼️ تنبيه بصورة مرفقة' : '');
+    chips.push('📍 ' + (posMap[cfg.position] || cfg.position));
+    chips.push('🎨 ' + (typeMap[cfg.type] || cfg.type));
+    chips.push('📄 الصفحات: ' + (Array.isArray(cfg.pages) && cfg.pages.indexOf('*') === -1 ? cfg.pages.join(' ، ') : 'كل المنصة'));
+    if (cfg.hideClose) chips.push('🔒 إجباري (بدون زر ✕)');
+    if (cfg.backdrop) chips.push('🌑 تعتيم الخلفية');
+    if (cfg.sticky) chips.push('📌 يظهر كل زيارة');
+    if (cfg.timerSeconds > 0) chips.push('⏱ مؤقت ' + cfg.timerSeconds + 'ث' + (cfg.autoClose ? ' (إغلاق تلقائي)' : ''));
+    if (cfg.actionUrl && cfg.actionText) chips.push('🔘 زر: ' + cfg.actionText);
+    if (cfg.image) chips.push('🖼️ يحتوي صورة');
+    if (cfg.startsAt) chips.push('▶️ يبدأ: ' + new Date(cfg.startsAt).toLocaleString('ar-EG'));
+    if (cfg.expiresAt) chips.push('⏹️ ينتهي: ' + new Date(cfg.expiresAt).toLocaleString('ar-EG'));
+    else chips.push('♾️ مستمر حتى الإيقاف');
+    if (updatedAt) chips.push('🕒 آخر حفظ: ' + new Date(updatedAt).toLocaleTimeString('ar-EG'));
+    $('laActiveChips').innerHTML = chips.map(function (c) { return '<span class="la-chip">' + esc(c) + '</span>'; }).join('');
+  }
+
   async function loadLiveAlertAdmin() {
     try {
       var res = await fetch('/api/alert?mode=admin', {
@@ -1586,14 +1665,19 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       if (!res.ok) return;
       var data = await res.json();
       laCurrentServer = data.current;
-      if (data.current && data.current.active) {
-        $('laCurrentBadge').innerHTML = '<span class="badge b-good">نشط الآن في D1</span> · ' + esc(data.current.title || data.current.id);
-      } else if (data.current && !data.current.active) {
-        $('laCurrentBadge').innerHTML = '<span class="badge b-mid">متوقف حاليًا</span> (لا يظهر أي تنبيه للطلاب)';
+      if (data.current) {
+        renderActiveAlertCard(data.current, 'مُدار من D1', data.updatedAt);
       } else {
-        $('laCurrentBadge').innerHTML = '<span class="badge b-info">يستخدم live-alert.json الثابت</span> — أول إرسال من هنا سيتحكم فورًا!';
+        try {
+          var stRes = await fetch('/live-alert.json?t=' + Date.now(), { cache: 'no-store' });
+          var stCfg = stRes.ok ? await stRes.json() : null;
+          laCurrentServer = stCfg;
+          renderActiveAlertCard(stCfg, 'ملف live-alert.json الثابت', null);
+        } catch (e) {
+          renderActiveAlertCard(null, '', null);
+        }
       }
-      if (data.current && !$('laTitle').value && !$('laBody').value) fillAlertForm(data.current);
+      if (laCurrentServer && !$('laTitle').value && !$('laBody').value) fillAlertForm(laCurrentServer);
       else if (!$('laId').value) { $('laId').value = genAlertId(); renderAlertPreview(); }
 
       var hist = data.history || [];
@@ -1723,6 +1807,12 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   $('laLoadCurBtn').addEventListener('click', function () {
     if (laCurrentServer) fillAlertForm(laCurrentServer);
     else fetch('/live-alert.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(fillAlertForm).catch(function () {});
+  });
+  $('laResendCurBtn').addEventListener('click', function () {
+    if (!laCurrentServer) return;
+    fillAlertForm(Object.assign({}, laCurrentServer, { id: genAlertId(), active: true }));
+    $('laStatusMsg').textContent = '🔄 تم تحميل التنبيه الحالي برقم ID جديد — اضغط «إرسال ونشر» ليظهر للجميع مرة أخرى.';
+    $('laStatusMsg').style.color = 'var(--cyan)';
   });
   $('laPublishBtn').addEventListener('click', function (ev) { publishAlert(true, ev); });
   $('laStopBtn').addEventListener('click', function (ev) { publishAlert(false, ev); });

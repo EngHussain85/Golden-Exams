@@ -67,6 +67,31 @@
     try { return v.toLocaleString('en-US'); } catch (e) { return String(v); }
   }
 
+  var reducedMotion = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function animateVal(el, target) {
+    if (!el) return;
+    var to = Math.max(0, Math.round(Number(target) || 0));
+    var prevAttr = el.getAttribute('data-gx-val');
+    var from = prevAttr !== null ? Number(prevAttr) : 0;
+    el.setAttribute('data-gx-val', String(to));
+    if (reducedMotion || typeof requestAnimationFrame !== 'function' || (prevAttr !== null && from === to)) {
+      el.textContent = fmtNum(to);
+      return;
+    }
+    if (el._gxRaf) cancelAnimationFrame(el._gxRaf);
+    var dur = prevAttr === null ? 620 : 420;
+    var t0 = performance.now();
+    function step(now) {
+      var p = Math.min(1, (now - t0) / dur);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var cur = Math.round(from + (to - from) * eased);
+      el.textContent = fmtNum(cur);
+      if (p < 1) el._gxRaf = requestAnimationFrame(step);
+      else { el._gxRaf = 0; el.textContent = fmtNum(to); }
+    }
+    el._gxRaf = requestAnimationFrame(step);
+  }
+
   function injectCss() {
     if (document.getElementById('gxStatsCss')) return;
     var st = document.createElement('style');
@@ -157,18 +182,18 @@
         if (!row) {
           row = document.createElement('span');
           row.className = 'gx-card-stats';
+          row.innerHTML = '<span class="gx-cs-item"><b>0</b> جلسة مذاكرة</span>';
           var nameEl = c.querySelector('.card-name');
           if (nameEl && nameEl.nextSibling) c.insertBefore(row, nameEl.nextSibling);
           else c.appendChild(row);
         }
-        row.innerHTML =
-          '<span class="gx-cs-item"><b>' + fmtNum(ses) + '</b> جلسة مذاكرة</span>';
+        animateVal(row.querySelector('b'), ses);
       }
-      if (elVis) elVis.textContent = fmtNum(data.totalVisits);
+      animateVal(elVis, data.totalVisits);
     } else {
       var sSes = document.getElementById('gxSubjSessions');
       var sesNow = (data.subjectVisits && data.subjectVisits[SUBJECT] != null) ? data.subjectVisits[SUBJECT] : 0;
-      if (sSes) sSes.textContent = fmtNum(sesNow);
+      animateVal(sSes, sesNow);
     }
   }
 
