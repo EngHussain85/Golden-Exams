@@ -655,7 +655,7 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
           <option value="behaviors">Organizational Behavior</option>
           <option value="drawing">الرسم باليد</option>
         </select>
-        <button id="autoBtn" class="btn sm" type="button" aria-pressed="true">⏱ 30s</button>
+        <button id="autoBtn" class="btn sm" type="button" aria-pressed="true">⏱ 120s</button>
         <button id="refreshBtn" class="btn primary sm" type="button">↻ تحديث</button>
       </div>
       <div class="auto-bar"><i id="autoBarFill"></i></div>
@@ -1540,7 +1540,7 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
     testSearch: '',
     minAttempts: 1,
     autoRefresh: true,
-    countdown: 30,
+    countdown: 120,
     tickId: null,
     data: null,
     prevOv: null,
@@ -1648,17 +1648,17 @@ tbody tr:hover{background:rgba(148,163,184,.05)}
 
   function updateAutoVisual() {
     if ($('autoBtn')) $('autoBtn').textContent = state.autoRefresh ? ('⏱ ' + state.countdown + 's') : '⏱ متوقف';
-    if ($('autoBarFill')) $('autoBarFill').style.transform = state.autoRefresh ? ('scaleX(' + (state.countdown / 30) + ')') : 'scaleX(0)';
+    if ($('autoBarFill')) $('autoBarFill').style.transform = state.autoRefresh ? ('scaleX(' + (state.countdown / 120) + ')') : 'scaleX(0)';
   }
   function startAutoTicker() {
     if (state.tickId) clearInterval(state.tickId);
-    state.countdown = 30;
+    state.countdown = 120;
     updateAutoVisual();
     if (!state.autoRefresh || $('dash').hidden) return;
     state.tickId = setInterval(function () {
       if (document.visibilityState !== 'visible') return;
       state.countdown--;
-      if (state.countdown <= 0) { state.countdown = 30; loadDashboard(true); }
+      if (state.countdown <= 0) { state.countdown = 120; loadDashboard(true); }
       updateAutoVisual();
     }, 1000);
   }

@@ -6,7 +6,7 @@
 
 const SUBJECT_LIST = ['behaviors', 'electronics', 'english', 'math1', 'drawing', 'it', 'physics'];
 const VALID_SUBJECTS = new Set(['home', ...SUBJECT_LIST]);
-const ACTIVE_WINDOW_MS = 75000; // 75s (2.5x 30s heartbeat)
+const ACTIVE_WINDOW_MS = 540000; // 9 min (2.25x 4-min heartbeat for ultra-low Function usage)
 const MAX_ADMIN_FAILS = 5;
 const ADMIN_LOCK_MS = 15 * 60 * 1000; // 15 minutes
 
@@ -144,14 +144,18 @@ function shiftDay(dayStr, deltaDays) {
   return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, '0')}-${String(dt.getUTCDate()).padStart(2, '0')}`;
 }
 
-async function readPublicStats(db, now) {
+async function readPublicStats(db, now, includeAlerts = false) {
   const cutoff = now - ACTIVE_WINDOW_MS;
   await db.prepare('DELETE FROM active_sessions WHERE last_seen < ?').bind(cutoff).run();
 
-  const [onlineRows, counterRows] = await Promise.all([
+  const queries = [
     db.prepare('SELECT subject, COUNT(DISTINCT uid) AS cnt FROM active_sessions WHERE last_seen >= ? GROUP BY subject').bind(cutoff).all(),
     db.prepare('SELECT key, value FROM counters').all()
-  ]);
+  ];
+  if (includeAlerts) {
+    queries.push(db.prepare('SELECT id, config, updated_at FROM live_alerts ORDER BY updated_at DESC').all().catch(() => ({ results: [] })));
+  }
+  const [onlineRows, counterRows, alertRows] = await Promise.all(queries);
 
   const onlineBySubject = {};
   for (const s of SUBJECT_LIST) onlineBySubject[s] = 0;
@@ -196,7 +200,28 @@ async function readPublicStats(db, now) {
     subjectVisits[subj] = base + (cMap['subj_visits_' + subj] || 0);
   }
 
-  return { onlineTotal, onlineBySubject, totalVisits, subjectVisits, _cMap: cMap, _onlineHome: onlineHome };
+  let activeAlerts = undefined;
+  if (includeAlerts) {
+    const parsed = [];
+    for (const r of ((alertRows && alertRows.results) || [])) {
+      try {
+        const cfg = JSON.parse(r.config);
+        if (cfg && cfg.active && (cfg.body || cfg.image)) {
+          cfg._updatedAt = Number(r.updated_at || 0);
+          parsed.push(cfg);
+        }
+      } catch (e) {}
+    }
+    parsed.sort((a, b) => (Number(b.priority || 5) - Number(a.priority || 5)) || (Number(b._updatedAt || 0) - Number(a._updatedAt || 0)));
+    activeAlerts = parsed.map((a) => {
+      const c = { ...a };
+      delete c._rowKey;
+      delete c._updatedAt;
+      return c;
+    });
+  }
+
+  return { onlineTotal, onlineBySubject, totalVisits, subjectVisits, alerts: activeAlerts, serverNow: now, _cMap: cMap, _onlineHome: onlineHome };
 }
 
 async function readAdminStats(db, now, days, subjectFilter) {
@@ -1071,13 +1096,31 @@ export async function onRequestPost({ request, env }) {
     return json({ ok: true });
   }
 
-  // 3) Feature / Button Click event
+  // 3) Feature / Button Click event (supports single click OR batched clicks map!)
   if (event === 'click') {
     const feature = cleanId(body.feature, 48).toLowerCase();
     if (!feature) return json({ error: 'Missing feature' }, 400);
     await env.STATS_DB.prepare(
       'INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, ?, 1) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + 1'
     ).bind(day, subject, feature).run();
+    return json({ ok: true });
+  }
+
+  if (event === 'click_batch') {
+    const clicks = body.clicks && typeof body.clicks === 'object' ? body.clicks : null;
+    if (!clicks) return json({ ok: true });
+    const cStmts = [];
+    for (const [featRaw, cntRaw] of Object.entries(clicks).slice(0, 30)) {
+      const feat = cleanId(featRaw, 48).toLowerCase();
+      const cnt = Math.max(1, Math.min(50, Math.floor(Number(cntRaw) || 0)));
+      if (!feat || !cnt) continue;
+      cStmts.push(
+        env.STATS_DB.prepare(
+          'INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, ?, ?) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + excluded.clicks'
+        ).bind(day, subject, feat, cnt)
+      );
+    }
+    if (cStmts.length) await env.STATS_DB.batch(cStmts);
     return json({ ok: true });
   }
 
@@ -1164,12 +1207,28 @@ export async function onRequestPost({ request, env }) {
     );
   }
 
+  // Also flush any bundled clicks inside ping (zero extra requests!)
+  if (body.clicks && typeof body.clicks === 'object') {
+    for (const [featRaw, cntRaw] of Object.entries(body.clicks).slice(0, 25)) {
+      const feat = cleanId(featRaw, 48).toLowerCase();
+      const cnt = Math.max(1, Math.min(50, Math.floor(Number(cntRaw) || 0)));
+      if (!feat || !cnt) continue;
+      stmts.push(
+        env.STATS_DB.prepare(
+          'INSERT INTO feature_clicks (day, subject, feature, clicks) VALUES (?, ?, ?, ?) ON CONFLICT(day, subject, feature) DO UPDATE SET clicks = clicks + excluded.clicks'
+        ).bind(day, subject, feat, cnt)
+      );
+    }
+  }
+
   await env.STATS_DB.batch(stmts);
-  const pub = await readPublicStats(env.STATS_DB, now);
+  const pub = await readPublicStats(env.STATS_DB, now, true);
   return json({
     onlineTotal: pub.onlineTotal,
     onlineBySubject: pub.onlineBySubject,
     totalVisits: pub.totalVisits,
-    subjectVisits: pub.subjectVisits
+    subjectVisits: pub.subjectVisits,
+    alerts: pub.alerts,
+    serverNow: pub.serverNow
   });
 }

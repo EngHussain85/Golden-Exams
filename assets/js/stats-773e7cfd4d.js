@@ -3,10 +3,16 @@
   'use strict';
 
   var ENDPOINT = '/api/stats';
-  var HEARTBEAT_MS = 30000;
+  var HEARTBEAT_MS = 240000;      // 4m when active (~98% fewer Function requests — handles 200+ concurrent students!)
+  var IDLE_HEARTBEAT_MS = 600000; // 10m when idle > 5m
+  var IDLE_AFTER_MS = 300000;     // 5m without interaction
+  var MIN_WAKE_GAP_MS = 180000;   // 3m cooldown on tab switch wake-up
   var TIMEOUT_MS = 6000;
   var inFlight = false;
   var timerId = null;
+  var lastPingAt = 0;
+  var lastInteractionAt = Date.now();
+  var pendingClicks = {};
 
   var SUBJ_AR = {
     behaviors: 'الـ <bdi>OB</bdi>',
@@ -354,10 +360,10 @@
       var bKey = SUBJECT + '::' + kid;
       if (!instantQueue[bKey]) instantQueue[bKey] = { subject: SUBJECT, kid: String(kid), title: String(title || ''), items: [] };
       instantQueue[bKey].items.push({ i: Number(qi), ok: !!ok });
-      if (instantQueue[bKey].items.length >= 10) {
+      if (instantQueue[bKey].items.length >= 30) {
         flushInstantQueue();
       } else if (!instantTimer) {
-        instantTimer = setTimeout(flushInstantQueue, 15000);
+        instantTimer = setTimeout(flushInstantQueue, 180000);
       }
     },
     trackFlag: function (kid, qi) {
@@ -366,9 +372,18 @@
     },
     trackClick: function (feature) {
       if (!feature) return;
-      sendEvent({ event: 'click', subject: SUBJECT, feature: String(feature) });
+      var f = String(feature);
+      pendingClicks[f] = (pendingClicks[f] || 0) + 1;
     }
   };
+
+  function flushPendingClicksBeacon() {
+    var keys = Object.keys(pendingClicks);
+    if (!keys.length) return;
+    var batch = pendingClicks;
+    pendingClicks = {};
+    sendEvent({ event: 'click_batch', subject: SUBJECT, clicks: batch });
+  }
 
   function bindClickTracking() {
     document.addEventListener('click', function (ev) {
@@ -709,15 +724,23 @@
       .catch(function () {});
   }
 
-  function ping() {
+  function ping(force) {
     if (document.visibilityState === 'hidden') { schedule(); return; }
     if (typeof navigator !== 'undefined' && navigator.onLine === false) { schedule(); return; }
     if (inFlight) return;
+    if (!force && lastPingAt && (Date.now() - lastPingAt) < MIN_WAKE_GAP_MS) { schedule(); return; }
     inFlight = true;
+    lastPingAt = Date.now();
 
     var isNewSiteVisit = safeGet(sessionStorage, 'gx-site-visited') !== '1';
     var subjKey = 'gx-subj-visited-' + SUBJECT;
     var isNewSubjectVisit = !IS_HOME && safeGet(sessionStorage, subjKey) !== '1';
+
+    var clicksToSend = null;
+    if (Object.keys(pendingClicks).length) {
+      clicksToSend = pendingClicks;
+      pendingClicks = {};
+    }
 
     var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
     var tid = ctrl ? setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, TIMEOUT_MS) : null;
@@ -744,7 +767,8 @@
         isPwa: detectPwa(),
         offlineReady: detectOfflineReady(),
         lastSubject: last.lastSubject || (IS_HOME ? '' : SUBJECT),
-        lastTest: last.lastTest
+        lastTest: last.lastTest,
+        clicks: clicksToSend
       })
     })
       .then(function (r) { return r && r.ok ? r.json() : null; })
@@ -753,6 +777,10 @@
         if (isNewSiteVisit) safeSet(sessionStorage, 'gx-site-visited', '1');
         if (isNewSubjectVisit) safeSet(sessionStorage, subjKey, '1');
         applyStats(data);
+        if (Array.isArray(data.alerts)) {
+          window.__GX_LAST_ALERTS = { alerts: data.alerts, serverNow: data.serverNow || Date.now() };
+          try { window.dispatchEvent(new CustomEvent('gx:alerts', { detail: window.__GX_LAST_ALERTS })); } catch (e) {}
+        }
       })
       .catch(function () {})
       .finally(function () {
@@ -764,26 +792,32 @@
 
   function schedule() {
     if (timerId) clearTimeout(timerId);
-    timerId = setTimeout(ping, HEARTBEAT_MS);
+    var isIdle = (Date.now() - lastInteractionAt) > IDLE_AFTER_MS;
+    timerId = setTimeout(function () { ping(false); }, isIdle ? IDLE_HEARTBEAT_MS : HEARTBEAT_MS);
   }
+
+  function markActive() { lastInteractionAt = Date.now(); }
 
   function init() {
     ensureUI();
     bindClickTracking();
     initErrorRadar();
     initPerfTelemetry();
-    ping();
+    window.addEventListener('pointerdown', markActive, { passive: true });
+    window.addEventListener('keydown', markActive, { passive: true });
+    window.addEventListener('scroll', markActive, { passive: true });
+    ping(true);
     setTimeout(runBackfillOnce, 450);
     setTimeout(runBackfillV2Once, 950);
     document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'hidden') flushInstantQueue();
-      else if (document.visibilityState === 'visible') ping();
+      if (document.visibilityState === 'hidden') { flushInstantQueue(); flushPendingClicksBeacon(); }
+      else if (document.visibilityState === 'visible') { markActive(); ping(false); }
     });
-    window.addEventListener('pagehide', flushInstantQueue);
+    window.addEventListener('pagehide', function () { flushInstantQueue(); flushPendingClicksBeacon(); });
     window.addEventListener('pageshow', function (ev) {
-      if (ev && ev.persisted) ping();
+      if (ev && ev.persisted) ping(false);
     });
-    window.addEventListener('online', function () { ping(); runBackfillOnce(); runBackfillV2Once(); });
+    window.addEventListener('online', function () { ping(false); runBackfillOnce(); runBackfillV2Once(); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

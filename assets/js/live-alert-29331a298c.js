@@ -10,8 +10,9 @@
 
   var API_ENDPOINT = '/api/alert';
   var FALLBACK_ENDPOINT = '/live-alert.json';
-  var BASE_POLL_MS = 5000;
-  var MAX_POLL_MS = 60000;
+  var BASE_POLL_MS = 240000;        // 4m fallback polling (when stats ping doesn't deliver alerts)
+  var MERGED_FALLBACK_MS = 420000;  // 7m safety fallback (never fires while stats.js pings every 4m!)
+  var MAX_POLL_MS = 600000;
   var FETCH_TIMEOUT_MS = 5000;
   var DISMISS_PREFIX = 'gx-live-alert-closed-';
   var SESSION_START_KEY = 'gx-la-sess-start-srv';
@@ -569,9 +570,38 @@
     }
   }
 
-  function scheduleNext() {
+  function handlePayload(payload) {
+    var serverNow = (payload && typeof payload.serverNow === 'number') ? payload.serverNow : Date.now();
+    getSessionStartSrv(serverNow);
+    var list = [];
+    if (payload && Array.isArray(payload.alerts)) list = payload.alerts;
+    else if (payload && typeof payload === 'object') list = [payload];
+
+    var chosen = null;
+    for (var i = 0; i < list.length; i++) {
+      var item = list[i];
+      if (!item || !item.active || !item.id || (!item.body && !item.image)) continue;
+      if (isNotStarted(item.startsAt) || isExpired(item.expiresAt) || !pageMatches(item.pages)) continue;
+      if (!item.sticky && safeGet(DISMISS_PREFIX + String(item.id).trim()) === '1') continue;
+      if (!conditionsMatch(item, serverNow)) continue;
+      chosen = item;
+      break;
+    }
+    if (!chosen) {
+      removeCurrent();
+      return;
+    }
+    var dSec = parseInt(chosen.delaySeconds, 10) || 0;
+    if (dSec > 0 && currentKey === null) {
+      setTimeout(function () { showAlert(chosen); }, dSec * 1000);
+    } else {
+      showAlert(chosen);
+    }
+  }
+
+  function scheduleNext(customMs) {
     if (pollHandle) clearTimeout(pollHandle);
-    pollHandle = setTimeout(poll, pollDelay);
+    pollHandle = setTimeout(poll, customMs || pollDelay);
   }
 
   function poll() {
@@ -593,32 +623,7 @@
       })
       .then(function (payload) {
         pollDelay = BASE_POLL_MS;
-        var serverNow = (payload && typeof payload.serverNow === 'number') ? payload.serverNow : Date.now();
-        getSessionStartSrv(serverNow);
-        var list = [];
-        if (payload && Array.isArray(payload.alerts)) list = payload.alerts;
-        else if (payload && typeof payload === 'object') list = [payload];
-
-        var chosen = null;
-        for (var i = 0; i < list.length; i++) {
-          var item = list[i];
-          if (!item || !item.active || !item.id || (!item.body && !item.image)) continue;
-          if (isNotStarted(item.startsAt) || isExpired(item.expiresAt) || !pageMatches(item.pages)) continue;
-          if (!item.sticky && safeGet(DISMISS_PREFIX + String(item.id).trim()) === '1') continue;
-          if (!conditionsMatch(item, serverNow)) continue;
-          chosen = item;
-          break;
-        }
-        if (!chosen) {
-          removeCurrent();
-          return;
-        }
-        var dSec = parseInt(chosen.delaySeconds, 10) || 0;
-        if (dSec > 0 && currentKey === null) {
-          setTimeout(function () { showAlert(chosen); }, dSec * 1000);
-        } else {
-          showAlert(chosen);
-        }
+        handlePayload(payload);
       })
       .catch(function () {
         pollDelay = Math.min(MAX_POLL_MS, pollDelay * 2);
@@ -630,23 +635,23 @@
       });
   }
 
-  function wakePoll() {
-    if (document.visibilityState === 'visible' && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
-      pollDelay = BASE_POLL_MS;
-      poll();
-    }
+  function onMergedAlerts(ev) {
+    var detail = ev && ev.detail;
+    if (!detail) return;
+    pollDelay = MERGED_FALLBACK_MS;
+    handlePayload(detail);
+    scheduleNext(MERGED_FALLBACK_MS);
   }
 
   function init() {
-    var start = function () { poll(); };
-    if (typeof window.requestIdleCallback === 'function') {
-      window.requestIdleCallback(start, { timeout: 1500 });
+    window.addEventListener('gx:alerts', onMergedAlerts);
+    if (window.__GX_LAST_ALERTS) {
+      onMergedAlerts({ detail: window.__GX_LAST_ALERTS });
     } else {
-      setTimeout(start, 600);
+      // Wait 6s for stats.js initial ping to deliver alerts for free before falling back to /api/alert
+      scheduleNext(6000);
     }
-    document.addEventListener('visibilitychange', wakePoll);
-    window.addEventListener('focus', wakePoll);
-    window.addEventListener('online', wakePoll);
+    window.addEventListener('online', function () { scheduleNext(5000); });
   }
 
   if (document.readyState === 'loading') {
