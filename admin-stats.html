@@ -163,6 +163,8 @@ html.light-mode .la-active-card.is-off{background:#f8fafc;border-color:rgba(15,2
 html.light-mode .la-active-body{background:#f1f5f9;color:#0f172a}
 html.light-mode .la-chip{background:#f8fafc;border-color:rgba(15,23,42,.14);color:#0f172a}
 .la-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
+#liveAlertStudio{content-visibility:visible;contain:none;overflow:visible}
+.la-preview-col{position:sticky;top:16px;align-self:start}
 .la-presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .la-groups{display:flex;flex-direction:column;gap:12px}
 .la-group{border:1px solid var(--card-b);border-radius:14px;padding:14px 15px;background:rgba(148,163,184,.05)}
@@ -805,8 +807,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
           <div id="laStatusMsg" class="la-status-msg" role="status"></div>
         </div>
 
-        <div>
-          <div class="p-sub" style="margin-bottom:8px;font-weight:800">👁️ معاينة حية فورية كما سيراه الطالب:</div>
+        <div class="la-preview-col">
+          <div class="p-sub" style="margin-bottom:8px;font-weight:800">👁️ معاينة حية فورية كما سيراه الطالب (تتابعك أثناء التمرير):</div>
           <div class="la-preview-stage" id="laPreviewStage"></div>
         </div>
       </div>
