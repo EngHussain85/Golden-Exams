@@ -526,6 +526,10 @@ tbody tr:hover{background:rgba(240,204,114,.06)}
       cache: 'no-store',
       headers: { 'X-Admin-User': state.user, 'X-Admin-Pass': state.pass }
     });
+    if (res.status === 429) {
+      var j429 = await res.json().catch(function () { return {}; });
+      throw new Error('LOCKED:' + (j429.retryAfterSec || 900));
+    }
     if (res.status === 401) throw new Error('AUTH_FAILED');
     if (!res.ok) throw new Error('HTTP_' + res.status);
     return res.json();
@@ -567,7 +571,12 @@ tbody tr:hover{background:rgba(240,204,114,.06)}
       renderAll();
       startAutoTicker();
     } catch (err) {
-      if (err && err.message === 'AUTH_FAILED') {
+      if (err && err.message && err.message.indexOf('LOCKED:') === 0) {
+        var mins = Math.max(1, Math.ceil(Number(err.message.split(':')[1] || 900) / 60));
+        $('dash').hidden = true;
+        $('lockScreen').hidden = false;
+        $('lockErr').textContent = 'تم حظر الدخول مؤقتًا بعد 5 محاولات خاطئة — حاول بعد ' + mins + ' دقيقة.';
+      } else if (err && err.message === 'AUTH_FAILED') {
         sessionStorage.removeItem('gx-adm-u');
         sessionStorage.removeItem('gx-adm-p');
         state.user = '';

@@ -7,6 +7,54 @@
 const SUBJECT_LIST = ['behaviors', 'electronics', 'english', 'math1', 'drawing', 'it', 'physics'];
 const VALID_SUBJECTS = new Set(['home', ...SUBJECT_LIST]);
 const ACTIVE_WINDOW_MS = 75000; // 75s (2.5x 30s heartbeat)
+const MAX_ADMIN_FAILS = 5;
+const ADMIN_LOCK_MS = 15 * 60 * 1000; // 15 minutes
+
+function isAllowedPostOrigin(request) {
+  const secSite = (request.headers.get('Sec-Fetch-Site') || '').toLowerCase();
+  if (secSite === 'cross-site') return false;
+  const origin = request.headers.get('Origin') || '';
+  if (!origin) {
+    // Allow same-origin keepalive/beacon without Origin only if Referer matches
+    const ref = request.headers.get('Referer') || '';
+    if (!ref) return false;
+    try {
+      const h = new URL(ref).hostname.toLowerCase();
+      return h === 'hussain-spider-golden-exams.pages.dev' || h.endsWith('.hussain-spider-golden-exams.pages.dev') || h === 'localhost' || h === '127.0.0.1';
+    } catch (e) { return false; }
+  }
+  try {
+    const u = new URL(origin);
+    const h = u.hostname.toLowerCase();
+    return h === 'hussain-spider-golden-exams.pages.dev' || h.endsWith('.hussain-spider-golden-exams.pages.dev') || h === 'localhost' || h === '127.0.0.1';
+  } catch (e) {
+    return false;
+  }
+}
+
+async function checkAdminRateLimit(db, ip, now) {
+  const row = await db.prepare('SELECT fails, locked_until FROM admin_login_attempts WHERE ip = ?').bind(ip).first();
+  if (row && Number(row.locked_until || 0) > now) {
+    const retryAfterSec = Math.ceil((Number(row.locked_until) - now) / 1000);
+    return { locked: true, retryAfterSec };
+  }
+  return { locked: false, fails: Number(row?.fails || 0) };
+}
+
+async function recordAdminFail(db, ip, now) {
+  const row = await db.prepare('SELECT fails, last_attempt FROM admin_login_attempts WHERE ip = ?').bind(ip).first();
+  const prevFails = (row && (now - Number(row.last_attempt || 0)) < ADMIN_LOCK_MS) ? Number(row.fails || 0) : 0;
+  const nextFails = prevFails + 1;
+  const lockedUntil = nextFails >= MAX_ADMIN_FAILS ? (now + ADMIN_LOCK_MS) : 0;
+  await db.prepare(
+    'INSERT INTO admin_login_attempts (ip, fails, locked_until, last_attempt) VALUES (?, ?, ?, ?) ON CONFLICT(ip) DO UPDATE SET fails = excluded.fails, locked_until = excluded.locked_until, last_attempt = excluded.last_attempt'
+  ).bind(ip, nextFails, lockedUntil, now).run();
+  return { nextFails, lockedUntil };
+}
+
+async function clearAdminFail(db, ip) {
+  await db.prepare('DELETE FROM admin_login_attempts WHERE ip = ?').bind(ip).run();
+}
 
 // Historical Cloudflare Web Analytics baselines (from Dec 21, 2026 to Jan 1, 2027)
 const BASE_SITE_VISITS = 8430;
@@ -351,9 +399,34 @@ export async function onRequestGet({ request, env }) {
   const now = Date.now();
 
   if (mode === 'admin') {
-    if (!isAdminAuthorized(request, env)) {
-      return json({ error: 'Unauthorized' }, 401);
+    const ip = cleanText(request.headers.get('CF-Connecting-IP') || 'unknown', 64);
+    const rl = await checkAdminRateLimit(env.STATS_DB, ip, now);
+    if (rl.locked) {
+      return new Response(JSON.stringify({ error: 'Too many failed attempts', retryAfterSec: rl.retryAfterSec }), {
+        status: 429,
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Cache-Control': 'no-store',
+          'Retry-After': String(rl.retryAfterSec)
+        }
+      });
     }
+    if (!isAdminAuthorized(request, env)) {
+      const failInfo = await recordAdminFail(env.STATS_DB, ip, now);
+      if (failInfo.lockedUntil > now) {
+        const retrySec = Math.ceil((failInfo.lockedUntil - now) / 1000);
+        return new Response(JSON.stringify({ error: 'Too many failed attempts', retryAfterSec: retrySec }), {
+          status: 429,
+          headers: {
+            'Content-Type': 'application/json; charset=utf-8',
+            'Cache-Control': 'no-store',
+            'Retry-After': String(retrySec)
+          }
+        });
+      }
+      return json({ error: 'Unauthorized', remainingAttempts: Math.max(0, MAX_ADMIN_FAILS - failInfo.nextFails) }, 401);
+    }
+    await clearAdminFail(env.STATS_DB, ip);
     const daysParam = url.searchParams.get('days');
     const days = daysParam === null || daysParam === '' ? 14 : Number(daysParam);
     const subj = (url.searchParams.get('subject') || 'all').toLowerCase().trim();
@@ -372,6 +445,7 @@ export async function onRequestGet({ request, env }) {
 
 export async function onRequestPost({ request, env }) {
   if (!env.STATS_DB) return json({ error: 'STATS_DB not bound' }, 503);
+  if (!isAllowedPostOrigin(request)) return json({ error: 'Forbidden origin' }, 403);
   let body = {};
   try { body = await request.json(); } catch (e) { return json({ error: 'Invalid JSON' }, 400); }
 

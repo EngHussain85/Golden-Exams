@@ -75,6 +75,13 @@ CREATE TABLE IF NOT EXISTS feature_clicks (
   PRIMARY KEY (day, subject, feature)
 );
 
+CREATE TABLE IF NOT EXISTS admin_login_attempts (
+  ip TEXT PRIMARY KEY,
+  fails INTEGER NOT NULL DEFAULT 0,
+  locked_until INTEGER NOT NULL DEFAULT 0,
+  last_attempt INTEGER NOT NULL
+);
+
 CREATE INDEX IF NOT EXISTS idx_active_last_seen ON active_sessions(last_seen);
 CREATE INDEX IF NOT EXISTS idx_active_subject ON active_sessions(subject);
 CREATE INDEX IF NOT EXISTS idx_daily_day ON daily_stats(day);
