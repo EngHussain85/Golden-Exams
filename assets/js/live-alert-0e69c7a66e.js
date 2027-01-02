@@ -14,6 +14,19 @@
   var MAX_POLL_MS = 60000;
   var FETCH_TIMEOUT_MS = 5000;
   var DISMISS_PREFIX = 'gx-live-alert-closed-';
+  var SESSION_START_KEY = 'gx-la-sess-start-srv';
+
+  function getSessionStartSrv(serverNow) {
+    var nowVal = (typeof serverNow === 'number' && serverNow > 0) ? serverNow : Date.now();
+    try {
+      var prev = Number(sessionStorage.getItem(SESSION_START_KEY) || 0);
+      if (prev > 0) return prev;
+      sessionStorage.setItem(SESSION_START_KEY, String(nowVal));
+      return nowVal;
+    } catch (e) {
+      return nowVal;
+    }
+  }
 
   var currentKey = null;
   var currentCard = null;
@@ -79,7 +92,12 @@
     return hasSolvedPrefix('');
   }
 
-  function conditionsMatch(item) {
+  function conditionsMatch(item, serverNow) {
+    if (item.onlineOnly === true || String(item.audience || '').toLowerCase() === 'online_now') {
+      var cutoff = Number(item.onlineCutoff || 0);
+      var sessStart = getSessionStartSrv(serverNow);
+      if (cutoff > 0 && sessStart > cutoff + 5000) return false;
+    }
     var aud = String(item.audience || 'all').toLowerCase();
     if (aud === 'returning' && !hasPriorActivity()) return false;
     if (aud === 'new' && hasPriorActivity()) return false;
@@ -575,6 +593,8 @@
       })
       .then(function (payload) {
         pollDelay = BASE_POLL_MS;
+        var serverNow = (payload && typeof payload.serverNow === 'number') ? payload.serverNow : Date.now();
+        getSessionStartSrv(serverNow);
         var list = [];
         if (payload && Array.isArray(payload.alerts)) list = payload.alerts;
         else if (payload && typeof payload === 'object') list = [payload];
@@ -585,7 +605,7 @@
           if (!item || !item.active || !item.id || (!item.body && !item.image)) continue;
           if (isNotStarted(item.startsAt) || isExpired(item.expiresAt) || !pageMatches(item.pages)) continue;
           if (!item.sticky && safeGet(DISMISS_PREFIX + String(item.id).trim()) === '1') continue;
-          if (!conditionsMatch(item)) continue;
+          if (!conditionsMatch(item, serverNow)) continue;
           chosen = item;
           break;
         }

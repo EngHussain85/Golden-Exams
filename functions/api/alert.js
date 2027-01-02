@@ -99,7 +99,9 @@ function sanitizeAlert(raw) {
   const actionUrl = (actRaw === '#refresh' || actRaw === '#reload' || actRaw === '#close' || actRaw.startsWith('/') || /^https?:\/\//i.test(actRaw)) ? actRaw : '';
   const priority = Math.max(1, Math.min(10, Math.floor(Number(raw.priority) || 5)));
   const audRaw = String(raw.audience || 'all').toLowerCase();
-  const audience = ['all', 'returning', 'new', 'solved_any', 'solved_subject', 'not_solved'].includes(audRaw) ? audRaw : 'all';
+  const audience = ['all', 'returning', 'new', 'solved_any', 'solved_subject', 'not_solved', 'online_now'].includes(audRaw) ? audRaw : 'all';
+  const onlineOnly = Boolean(raw.onlineOnly) || audience === 'online_now';
+  const onlineCutoff = Math.max(0, Math.floor(Number(raw.onlineCutoff) || 0));
   const devRaw = String(raw.device || 'all').toLowerCase();
   const device = ['all', 'mobile', 'desktop'].includes(devRaw) ? devRaw : 'all';
   const appRaw = String(raw.appMode || 'all').toLowerCase();
@@ -112,6 +114,8 @@ function sanitizeAlert(raw) {
     active: Boolean(raw.active),
     priority,
     audience,
+    onlineOnly,
+    onlineCutoff,
     device,
     appMode,
     maxShows,
@@ -185,7 +189,7 @@ export async function onRequestGet({ request, env }) {
     delete clean._updatedAt;
     return clean;
   });
-  return json({ alerts: active });
+  return json({ alerts: active, serverNow: Date.now() });
 }
 
 export async function onRequestPost({ request, env }) {
@@ -212,7 +216,11 @@ export async function onRequestPost({ request, env }) {
     const row = await env.STATS_DB.prepare('SELECT config FROM live_alerts WHERE id = ?').bind(rowKey).first();
     if (!row || !row.config) return json({ error: 'Alert not found' }, 404);
     const cfg = JSON.parse(row.config);
-    cfg.active = raw.active !== undefined ? Boolean(raw.active) : !cfg.active;
+    const nextActive = raw.active !== undefined ? Boolean(raw.active) : !cfg.active;
+    if (nextActive && !cfg.active && (cfg.onlineOnly || cfg.audience === 'online_now')) {
+      cfg.onlineCutoff = now;
+    }
+    cfg.active = nextActive;
     await env.STATS_DB.prepare('UPDATE live_alerts SET config = ?, updated_at = ? WHERE id = ?')
       .bind(JSON.stringify(cfg), now, rowKey).run();
     return json({ ok: true, alert: cfg, alerts: await listAllAlerts(env.STATS_DB) });
@@ -237,6 +245,9 @@ export async function onRequestPost({ request, env }) {
     return json({ error: 'Image too large (max ~380KB compressed)' }, 413);
   }
   const cfg = sanitizeAlert(raw);
+  if (cfg.onlineOnly && cfg.active) {
+    cfg.onlineCutoff = now;
+  }
   const oldRowKey = String(raw.oldRowKey || '').slice(0, 120);
   const stmts = [];
   if (oldRowKey && oldRowKey !== cfg.id) {

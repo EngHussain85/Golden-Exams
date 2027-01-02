@@ -809,6 +809,12 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                 <span class="la-hint">0 = افتراضي (حتى يغلقه) · مثلًا 2 = يظهر مرتين فقط ثم يتوقف تلقائيًا</span>
               </div>
               <div class="full">
+                <label class="la-chk" style="width:100%;justify-content:flex-start;padding:10px 14px;border-color:rgba(52,211,153,.42);background:rgba(16,185,129,.1)">
+                  <input id="laOnlineOnly" type="checkbox">
+                  <span>🟢 <strong>للأونلاين حاليًا فقط</strong> — يظهر فورًا لمن فاتح المنصة لحظة التفعيل فقط، ولا يظهر لأي طالب يدخل بعدها</span>
+                </label>
+              </div>
+              <div class="full">
                 <label class="flbl" for="laDelay">تأخير الظهور بعد فتح الصفحة (بالثواني)</label>
                 <input id="laDelay" type="number" min="0" max="120" value="0">
                 <span class="la-hint">0 = يظهر فورًا · مثلًا 5 = يظهر بهدوء بعد 5 ثوانٍ من فتح الطالب للصفحة</span>
@@ -2094,7 +2100,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     $('laEditModeTxt').textContent = '✨ وضع إنشاء تنبيه جديد';
     $('laEditorTabBtn').textContent = '➕ إنشاء تنبيه جديد';
     fillAlertForm({
-      id: genAlertId(), active: true, priority: 5, audience: 'all', device: 'all', appMode: 'all', maxShows: 0, delaySeconds: 0,
+      id: genAlertId(), active: true, priority: 5, audience: 'all', onlineOnly: false, device: 'all', appMode: 'all', maxShows: 0, delaySeconds: 0,
       type: 'info', position: 'modal',
       backdrop: true, hideClose: false, sticky: false, autoClose: false, timerSeconds: 0,
       dir: 'rtl', title: '', body: '', signature: 'م/حسين محمد', sigSub: '', sigIcon: '',
@@ -2149,6 +2155,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       active: activeFlag,
       priority: Math.max(1, Math.min(10, Number($('laPriority').value) || 5)),
       audience: $('laAudience').value,
+      onlineOnly: $('laOnlineOnly').checked,
       device: $('laDevice').value,
       appMode: $('laAppMode').value,
       maxShows: Math.max(0, Math.min(20, Number($('laMaxShows').value) || 0)),
@@ -2187,6 +2194,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     $('laId').value = cfg.id || genAlertId();
     $('laPriority').value = Number(cfg.priority) || 5;
     $('laAudience').value = cfg.audience || 'all';
+    $('laOnlineOnly').checked = !!(cfg.onlineOnly || cfg.audience === 'online_now');
     $('laDevice').value = cfg.device || 'all';
     $('laAppMode').value = cfg.appMode || 'all';
     $('laMaxShows').value = Number(cfg.maxShows) || 0;
@@ -2316,6 +2324,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       var audMap = { returning: '🔁 القدامى فقط', new: '🆕 الجدد فقط', solved_any: '✅ من حلّوا سابقًا', solved_subject: '📚 من حلّوا بهذه المادة', not_solved: '🌱 لم يحلّوا بعد' };
       var devMap = { mobile: '📱 موبايل فقط', desktop: '💻 كمبيوتر فقط' };
       var appMap = { browser: '🌍 متصفح فقط', pwa: '📲 PWA فقط' };
+      if (a.onlineOnly || a.audience === 'online_now') chips.push('🟢 الأونلاين حاليًا فقط');
       if (a.audience && a.audience !== 'all' && audMap[a.audience]) chips.push(audMap[a.audience]);
       if (a.device && a.device !== 'all' && devMap[a.device]) chips.push(devMap[a.device]);
       if (a.appMode && a.appMode !== 'all' && appMap[a.appMode]) chips.push(appMap[a.appMode]);
