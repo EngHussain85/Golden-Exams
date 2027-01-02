@@ -3,129 +3,208 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>لوحة الإحصائيات السرية — Golden Exams</title>
+<title>مركز قيادة الإحصائيات — Golden Exams</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="theme-color" content="#0b1120">
+<meta name="theme-color" content="#070c18">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/icons/icon-gold-64.png">
 <link rel="stylesheet" href="/assets/css/fonts-29ddd1df17.css">
 <style>
 :root{
-  --bg:#0b1120;--bg2:#111a2e;--card:rgba(17,26,46,.88);--card-b:rgba(148,163,184,.16);
-  --txt:#e2e8f0;--muted:#94a3b8;--gold:#e8c46a;--cyan:#38bdf8;--green:#34d399;--red:#f87171;--amber:#fbbf24;
-  --shadow:0 16px 40px -24px rgba(2,6,23,.9);--r:16px
+  --bg:#070c18;--bg2:#0e172a;--card:rgba(15,23,42,.78);--card-solid:#111c33;--card-b:rgba(148,163,184,.16);
+  --card-hb:rgba(232,196,106,.42);--txt:#e2e8f0;--muted:#94a3b8;
+  --gold:#f0cc72;--gold2:#c9963b;--cyan:#38bdf8;--violet:#a78bfa;--green:#34d399;--red:#fb7185;--amber:#fbbf24;
+  --shadow:0 20px 50px -28px rgba(2,6,23,.95);--r:18px
 }
 html.light-mode{
-  --bg:#f1f5f9;--bg2:#e2e8f0;--card:rgba(255,255,255,.94);--card-b:rgba(15,23,42,.1);
-  --txt:#0f172a;--muted:#475569;--gold:#b45309;--cyan:#0284c7;--green:#059669;--red:#dc2626;--amber:#d97706;
-  --shadow:0 14px 32px -22px rgba(15,23,42,.24)
+  --bg:#eef3f9;--bg2:#e2e8f0;--card:rgba(255,255,255,.88);--card-solid:#ffffff;--card-b:rgba(15,23,42,.1);
+  --card-hb:rgba(180,83,9,.36);--txt:#0f172a;--muted:#475569;
+  --gold:#b45309;--gold2:#d97706;--cyan:#0284c7;--violet:#7c3aed;--green:#059669;--red:#e11d48;--amber:#d97706;
+  --shadow:0 16px 36px -24px rgba(15,23,42,.22)
 }
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 0%,rgba(56,189,248,.12),transparent 42%),radial-gradient(circle at 80% 0%,rgba(232,196,106,.1),transparent 38%),var(--bg);color:var(--txt);font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.55}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--txt);font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.55;overflow-x:hidden;position:relative}
 button,input,select{font:inherit;color:inherit}
 
-/* Lock Screen */
-.lock-wrap{min-height:100vh;display:grid;place-items:center;padding:24px}
-.lock-card{width:100%;max-width:410px;background:var(--card);border:1px solid var(--card-b);border-radius:20px;padding:30px 26px;box-shadow:var(--shadow);backdrop-filter:blur(16px)}
-.lock-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:8px}
-.lock-brand img{width:38px;height:38px;border-radius:10px}
-.lock-brand h1{margin:0;font-size:1.35rem;font-weight:800}
-.lock-sub{margin:0 0 22px;text-align:center;color:var(--muted);font-size:.9rem}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:.86rem;font-weight:700;margin-bottom:6px;color:var(--muted)}
-.field input{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--card-b);background:rgba(15,23,42,.45);outline:none;transition:border-color .18s}
-html.light-mode .field input{background:#f8fafc}
-.field input:focus{border-color:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 16px;border-radius:12px;border:1px solid var(--card-b);background:rgba(148,163,184,.1);cursor:pointer;font-weight:700;font-size:.9rem;transition:all .16s}
-.btn:hover{border-color:var(--gold);transform:translateY(-1px)}
-.btn.primary{background:linear-gradient(135deg,#e8c46a,#c9963b);color:#0b1120;border:0}
-.btn.primary:hover{filter:brightness(1.06)}
-.btn.danger{border-color:rgba(248,113,113,.35);color:var(--red)}
-.lock-err{min-height:22px;margin:10px 0 0;text-align:center;color:var(--red);font-size:.88rem;font-weight:700}
+/* Animated Ambient Background */
+.bg-fx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(148,163,184,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 35%,transparent 100%)}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.26;animation:floatOrb 18s ease-in-out infinite alternate}
+.orb.o1{width:460px;height:460px;background:radial-gradient(circle,var(--cyan),transparent 70%);top:-160px;right:-100px}
+.orb.o2{width:420px;height:420px;background:radial-gradient(circle,var(--gold),transparent 70%);top:-120px;left:-120px;animation-delay:-6s}
+.orb.o3{width:380px;height:380px;background:radial-gradient(circle,var(--violet),transparent 70%);bottom:-140px;left:35%;opacity:.18;animation-delay:-11s}
+html.light-mode .orb{opacity:.14}
+@keyframes floatOrb{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(32px,26px,0) scale(1.12)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulseRing{0%{transform:scale(.9);opacity:.9}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes popDelta{0%{opacity:0;transform:translateY(6px) scale(.8)}25%{opacity:1;transform:translateY(0) scale(1.06)}100%{opacity:1;transform:translateY(0) scale(1)}}
 
-/* Dashboard Layout */
-.dash{max-width:1320px;margin:0 auto;padding:20px 18px 54px}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:14px 18px;box-shadow:var(--shadow);margin-bottom:16px}
+/* Lock Screen */
+.lock-wrap{position:relative;z-index:2;min-height:100vh;display:grid;place-items:center;padding:24px}
+.lock-card{width:100%;max-width:420px;background:var(--card);border:1px solid var(--card-b);border-radius:24px;padding:34px 28px;box-shadow:var(--shadow);backdrop-filter:blur(22px);animation:fadeUp .5s cubic-bezier(.16,1,.3,1) both;position:relative;overflow:hidden}
+.lock-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--gold),var(--violet));background-size:200% 100%;animation:shimmer 5s linear infinite}
+.lock-brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:8px}
+.lock-brand img{width:44px;height:44px;border-radius:12px;box-shadow:0 8px 20px -6px rgba(240,204,114,.5)}
+.lock-brand h1{margin:0;font-size:1.4rem;font-weight:800;background:linear-gradient(135deg,var(--txt),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.lock-sub{margin:0 0 24px;text-align:center;color:var(--muted);font-size:.9rem}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:6px;color:var(--muted)}
+.field input{width:100%;padding:12px 14px;border-radius:13px;border:1px solid var(--card-b);background:rgba(15,23,42,.5);outline:none;transition:border-color .2s,box-shadow .2s}
+html.light-mode .field input{background:#f8fafc}
+.field input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(240,204,114,.16)}
+.lock-err{min-height:22px;margin:12px 0 0;text-align:center;color:var(--red);font-size:.88rem;font-weight:700}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 15px;border-radius:12px;border:1px solid var(--card-b);background:rgba(148,163,184,.08);cursor:pointer;font-weight:700;font-size:.86rem;transition:transform .16s,border-color .16s,background .16s,box-shadow .16s;white-space:nowrap}
+.btn:hover{border-color:var(--card-hb);background:rgba(148,163,184,.14);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn.primary{background:linear-gradient(135deg,#f0cc72,#c9963b);color:#070c18;border:0;box-shadow:0 8px 22px -10px rgba(240,204,114,.65)}
+.btn.primary:hover{filter:brightness(1.06);box-shadow:0 12px 26px -10px rgba(240,204,114,.85)}
+.btn.danger{border-color:rgba(251,113,133,.35);color:var(--red)}
+.btn.danger:hover{background:rgba(251,113,133,.12);border-color:var(--red)}
+
+/* Dashboard Shell */
+.dash{position:relative;z-index:2;max-width:1360px;margin:0 auto;padding:20px 18px 64px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:14px 18px;box-shadow:var(--shadow);backdrop-filter:blur(18px);margin-bottom:14px;position:relative;overflow:hidden}
+.topbar::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--gold),var(--violet));background-size:200% 100%;animation:shimmer 7s linear infinite}
+.auto-bar{position:absolute;inset:auto 0 0 0;height:2px;background:rgba(148,163,184,.12)}
+.auto-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--green),var(--cyan));transform-origin:right center;transition:transform 1s linear}
 .tb-left{display:flex;align-items:center;gap:12px}
-.tb-left img{width:36px;height:36px;border-radius:10px}
-.tb-title{margin:0;font-size:1.18rem;font-weight:800}
-.tb-meta{font-size:.8rem;color:var(--muted)}
+.tb-left img{width:40px;height:40px;border-radius:11px;box-shadow:0 6px 18px -6px rgba(240,204,114,.45)}
+.tb-title{margin:0;font-size:1.22rem;font-weight:800;letter-spacing:-.2px}
+.tb-meta{font-size:.79rem;color:var(--muted)}
 .tb-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 
-/* Filters Bar */
-.filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:12px 16px;box-shadow:var(--shadow);margin-bottom:18px}
+/* Controls & Tabs Bar */
+.filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:12px 16px;box-shadow:var(--shadow);backdrop-filter:blur(18px);margin-bottom:14px}
 .pills{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.pill{padding:6px 12px;border-radius:999px;border:1px solid var(--card-b);background:transparent;cursor:pointer;font-size:.83rem;font-weight:700;color:var(--muted);transition:all .15s}
-.pill:hover{border-color:var(--gold);color:var(--txt)}
-.pill.active{background:var(--gold);color:#0b1120;border-color:var(--gold)}
-.custom-range{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.custom-range input,.custom-range select{padding:6px 10px;border-radius:10px;border:1px solid var(--card-b);background:rgba(15,23,42,.45);font-size:.84rem;font-weight:700}
+.pill{padding:6px 13px;border-radius:999px;border:1px solid var(--card-b);background:transparent;cursor:pointer;font-size:.82rem;font-weight:700;color:var(--muted);transition:all .16s}
+.pill:hover{border-color:var(--card-hb);color:var(--txt);transform:translateY(-1px)}
+.pill.active{background:linear-gradient(135deg,#f0cc72,#d4a442);color:#070c18;border-color:transparent;box-shadow:0 6px 16px -8px rgba(240,204,114,.7)}
+.custom-range{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.custom-range input,.custom-range select{padding:6px 11px;border-radius:10px;border:1px solid var(--card-b);background:rgba(15,23,42,.5);font-size:.83rem;font-weight:700;outline:none;transition:border-color .18s}
 html.light-mode .custom-range input,html.light-mode .custom-range select{background:#f8fafc}
-.custom-range input[type=number]{width:78px;text-align:center}
+.custom-range input:focus,.custom-range select:focus{border-color:var(--gold)}
+.custom-range input[type=number]{width:76px;text-align:center}
+
+/* View Tabs */
+.view-tabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.vtab{padding:8px 16px;border-radius:12px;border:1px solid var(--card-b);background:var(--card);cursor:pointer;font-size:.85rem;font-weight:800;color:var(--muted);transition:all .18s;backdrop-filter:blur(12px)}
+.vtab:hover{border-color:var(--card-hb);color:var(--txt)}
+.vtab.active{background:linear-gradient(135deg,rgba(56,189,248,.18),rgba(240,204,114,.18));border-color:var(--gold);color:var(--txt);box-shadow:0 10px 24px -16px rgba(240,204,114,.6)}
+
+/* Smart Highlights Ticker */
+.highlights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.hl-item{background:linear-gradient(135deg,rgba(56,189,248,.08),rgba(240,204,114,.07));border:1px solid var(--card-b);border-radius:14px;padding:11px 14px;display:flex;align-items:center;gap:10px;font-size:.82rem;backdrop-filter:blur(12px);animation:fadeUp .45s ease both}
+.hl-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(240,204,114,.14);font-size:1.05rem;flex:0 0 auto}
+.hl-txt strong{display:block;font-size:.84rem;color:var(--txt)}
+.hl-txt span{color:var(--muted);font-size:.76rem}
 
 /* KPI Grid */
 .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:18px}
-.kpi{background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:15px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;gap:6px}
-.kpi-lbl{font-size:.8rem;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:6px}
-.kpi-val{font-size:1.58rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.15}
-.kpi-sub{font-size:.76rem;color:var(--muted)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;box-shadow:0 0 0 3px rgba(52,211,153,.22)}
-.c-gold{color:var(--gold)}.c-green{color:var(--green)}.c-cyan{color:var(--cyan)}.c-red{color:var(--red)}
+.kpi{background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:16px 15px;box-shadow:var(--shadow);backdrop-filter:blur(18px);display:flex;flex-direction:column;justify-content:space-between;gap:6px;position:relative;overflow:hidden;transition:transform .22s cubic-bezier(.16,1,.3,1),border-color .22s,box-shadow .22s;animation:fadeUp .5s cubic-bezier(.16,1,.3,1) both}
+.kpi:hover{transform:translateY(-4px);border-color:var(--card-hb);box-shadow:0 24px 48px -24px rgba(2,6,23,.95)}
+.kpi::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0%,rgba(240,204,114,.11),transparent 58%);pointer-events:none}
+.kpi-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.kpi-lbl{font-size:.79rem;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:7px}
+.kpi-val-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.kpi-val{font-size:1.72rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi-delta{font-size:.74rem;font-weight:800;padding:1px 7px;border-radius:999px;background:rgba(52,211,153,.18);color:var(--green);animation:popDelta .45s ease both}
+.kpi-sub{font-size:.75rem;color:var(--muted)}
+.radar{position:relative;width:10px;height:10px;display:inline-flex;align-items:center;justify-content:center}
+.radar i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.radar.live::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--green);animation:pulseRing 1.9s cubic-bezier(.215,.61,.355,1) infinite}
+.c-gold{color:var(--gold)}.c-green{color:var(--green)}.c-cyan{color:var(--cyan)}.c-violet{color:var(--violet)}.c-red{color:var(--red)}
+.online-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.online-chip{font-size:.72rem;padding:2px 8px;border-radius:999px;background:rgba(52,211,153,.15);color:var(--green);font-weight:800}
 
-/* Panels Grid */
+/* Panels */
 .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}
 .grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
-.panel{background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);margin-bottom:18px}
-.grid-2 .panel,.grid-4 .panel{margin-bottom:0}
+.panel{background:var(--card);border:1px solid var(--card-b);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);backdrop-filter:blur(18px);margin-bottom:18px;transition:border-color .2s;animation:fadeUp .5s cubic-bezier(.16,1,.3,1) both}
+.panel:hover{border-color:rgba(148,163,184,.28)}
+.grid-2 .panel,.grid-3 .panel,.grid-4 .panel{margin-bottom:0}
 .p-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-.p-head h2{margin:0;font-size:1.02rem;font-weight:800}
+.p-head h2{margin:0;font-size:1.02rem;font-weight:800;display:flex;align-items:center;gap:8px}
 .p-sub{font-size:.78rem;color:var(--muted)}
 
-/* Charts */
-.chart-wrap{width:100%;overflow-x:auto}
-.bars{display:flex;align-items:flex-end;gap:4px;height:180px;padding:12px 4px 24px;position:relative;min-width:300px}
-.bar-col{flex:1;min-width:12px;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
-.bar-fill{width:100%;max-width:28px;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--cyan),rgba(56,189,248,.35));transition:height .25s;min-height:2px}
-.bar-fill.gold{background:linear-gradient(180deg,var(--gold),rgba(232,196,106,.35))}
-.bar-fill.peak{background:linear-gradient(180deg,var(--green),rgba(52,211,153,.4))}
-.bar-val{font-size:.68rem;font-weight:800;color:var(--txt);margin-bottom:3px;font-variant-numeric:tabular-nums}
-.bar-lbl{position:absolute;bottom:-20px;font-size:.68rem;color:var(--muted);white-space:nowrap;direction:ltr}
+/* SVG Area & Bar Charts */
+.chart-box{position:relative;width:100%;overflow-x:auto}
+.svg-chart{width:100%;min-width:320px;height:210px;display:block;overflow:visible}
+.svg-grid line{stroke:rgba(148,163,184,.14);stroke-dasharray:3 4}
+.svg-axis text{fill:var(--muted);font-size:10px;font-family:'Cairo',sans-serif;font-weight:700}
+.svg-bar{transition:opacity .18s,filter .18s;cursor:pointer}
+.svg-bar:hover{filter:brightness(1.25)}
+.svg-dot{transition:r .16s,filter .16s;cursor:pointer}
+.svg-dot:hover{filter:drop-shadow(0 0 8px var(--gold))}
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--card-solid);border:1px solid var(--gold);color:var(--txt);padding:7px 12px;border-radius:11px;font-size:.8rem;font-weight:700;box-shadow:0 12px 28px -8px rgba(0,0,0,.6);opacity:0;transform:translate(-50%,-115%);transition:opacity .12s}
+.tip.show{opacity:1}
+
+/* Podium */
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.pod{background:rgba(148,163,184,.06);border:1px solid var(--card-b);border-radius:14px;padding:14px;text-align:center;position:relative;transition:transform .2s,border-color .2s}
+.pod:hover{transform:translateY(-3px);border-color:var(--card-hb)}
+.pod.rank-1{background:linear-gradient(180deg,rgba(240,204,114,.14),rgba(148,163,184,.04));border-color:rgba(240,204,114,.38)}
+.pod-medal{font-size:1.5rem;line-height:1;margin-bottom:4px}
+.pod-name{font-weight:800;font-size:.95rem}
+.pod-val{font-size:1.35rem;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;margin-top:2px}
+.pod-sub{font-size:.75rem;color:var(--muted)}
+
+/* Donut Cards */
+.donut-wrap{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.donut-svg{width:116px;height:116px;transform:rotate(-90deg);flex:0 0 auto}
+.donut-track{fill:none;stroke:rgba(148,163,184,.16);stroke-width:11}
+.donut-seg{fill:none;stroke-width:11;stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.16,1,.3,1)}
+.donut-legend{display:flex;flex-direction:column;gap:8px;min-width:120px}
+.leg-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;font-weight:700}
+.leg-dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-left:6px}
 
 /* Horizontal Progress Bars */
-.hbars{display:flex;flex-direction:column;gap:10px}
+.hbars{display:flex;flex-direction:column;gap:11px}
 .hbar-row{display:flex;flex-direction:column;gap:4px}
 .hbar-top{display:flex;justify-content:space-between;font-size:.84rem;font-weight:700}
-.hbar-track{height:8px;border-radius:999px;background:rgba(148,163,184,.16);overflow:hidden}
-.hbar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--cyan))}
+.hbar-track{height:9px;border-radius:999px;background:rgba(148,163,184,.14);overflow:hidden}
+.hbar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--cyan));transition:width .75s cubic-bezier(.16,1,.3,1)}
 
 /* Tables */
 .tbl-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:.85rem}
 th,td{padding:10px 10px;text-align:right;border-bottom:1px solid var(--card-b);white-space:nowrap}
-th{font-size:.78rem;color:var(--muted);font-weight:800;position:sticky;top:0;background:var(--bg2)}
-tbody tr:hover{background:rgba(148,163,184,.07)}
+th{font-size:.77rem;color:var(--muted);font-weight:800;position:sticky;top:0;background:var(--bg2);z-index:1}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:rgba(240,204,114,.06)}
 .num{font-variant-numeric:tabular-nums;font-weight:700;direction:ltr;text-align:center}
-.badge{display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;font-size:.75rem;font-weight:800}
+.badge{display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;font-size:.74rem;font-weight:800}
 .b-good{background:rgba(52,211,153,.16);color:var(--green)}
 .b-mid{background:rgba(251,191,36,.16);color:var(--amber)}
-.b-bad{background:rgba(248,113,113,.16);color:var(--red)}
+.b-bad{background:rgba(251,113,133,.16);color:var(--red)}
 .b-info{background:rgba(56,189,248,.16);color:var(--cyan)}
 .empty{text-align:center;color:var(--muted);padding:26px 12px;font-size:.88rem}
-.online-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.online-chip{font-size:.74rem;padding:2px 8px;border-radius:999px;background:rgba(52,211,153,.14);color:var(--green);font-weight:800}
+.is-hidden{display:none!important}
 
-@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-2,.grid-4{grid-template-columns:1fr}.dash{padding:12px 10px 40px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:1180px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.highlights,.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-2,.grid-3,.grid-4,.highlights,.podium{grid-template-columns:1fr}.dash{padding:12px 10px 44px}}
 </style>
 </head>
 <body>
+
+<div class="bg-fx" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="orb o1"></div>
+  <div class="orb o2"></div>
+  <div class="orb o3"></div>
+</div>
+<div id="tip" class="tip" role="tooltip"></div>
 
 <section id="lockScreen" class="lock-wrap">
   <form id="loginForm" class="lock-card" autocomplete="on">
     <div class="lock-brand">
       <img src="/assets/icons/icon-gold-64.png" alt="Golden Exams">
-      <h1>لوحة الإحصائيات السرية</h1>
+      <h1>مركز قيادة Golden Exams</h1>
     </div>
-    <p class="lock-sub">Golden Exams · دخول خاص بالإدارة (تحقق عبر الخادم)</p>
+    <p class="lock-sub">لوحة الإحصائيات السرية · تحقق مشفّر عبر خادم Cloudflare</p>
     <div class="field">
       <label for="uInput">اسم المستخدم</label>
       <input id="uInput" type="text" dir="ltr" required autocomplete="username" placeholder="Username">
@@ -134,7 +213,7 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
       <label for="pInput">كلمة السر</label>
       <input id="pInput" type="password" dir="ltr" required autocomplete="current-password" placeholder="••••••••">
     </div>
-    <button id="loginBtn" class="btn primary" type="submit" style="width:100%">دخول إلى لوحة التحكم</button>
+    <button id="loginBtn" class="btn primary" type="submit" style="width:100%">فتح لوحة التحكم</button>
     <div id="lockErr" class="lock-err" role="alert"></div>
   </form>
 </section>
@@ -144,16 +223,19 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     <div class="tb-left">
       <img src="/assets/icons/icon-gold-64.png" alt="Golden Exams">
       <div>
-        <h1 class="tb-title">لوحة تحكم إحصائيات Golden Exams</h1>
+        <h1 class="tb-title">مركز قيادة إحصائيات Golden Exams</h1>
         <div id="metaLine" class="tb-meta">جاري تحميل البيانات...</div>
       </div>
     </div>
     <div class="tb-actions">
-      <button id="autoBtn" class="btn" type="button" aria-pressed="true">⏱ تحديث تلقائي: يعمل</button>
-      <button id="refreshBtn" class="btn primary" type="button">↻ تحديث الآن</button>
+      <button id="autoBtn" class="btn" type="button" aria-pressed="true">⏱ تلقائي: 30s</button>
+      <button id="refreshBtn" class="btn primary" type="button">↻ تحديث</button>
+      <button id="exportJsonBtn" class="btn" type="button">⬇ JSON</button>
+      <button id="exportCsvBtn" class="btn" type="button">📊 CSV</button>
       <button id="themeBtn" class="btn" type="button">☀ الوضع</button>
       <button id="logoutBtn" class="btn danger" type="button">خروج</button>
     </div>
+    <div class="auto-bar"><i id="autoBarFill"></i></div>
   </header>
 
   <section class="filters" aria-label="فلاتر الإحصائيات">
@@ -166,7 +248,7 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
       <button class="pill" data-days="0" type="button">الكل</button>
     </div>
     <div class="custom-range">
-      <label for="customDays" style="font-size:.82rem;color:var(--muted);font-weight:700">عدد أيام مخصص:</label>
+      <label for="customDays" style="font-size:.82rem;color:var(--muted);font-weight:700">أيام مخصصة:</label>
       <input id="customDays" type="number" min="1" max="365" value="14" aria-label="عدد أيام مخصص">
       <button id="applyDaysBtn" class="btn" type="button" style="padding:6px 12px">تطبيق</button>
       <select id="subjFilter" aria-label="تصفية حسب المادة">
@@ -182,40 +264,53 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     </div>
   </section>
 
+  <nav class="view-tabs" id="viewTabs" aria-label="أقسام لوحة التحكم">
+    <button class="vtab active" data-tab="all" type="button">✨ عرض الكل</button>
+    <button class="vtab" data-tab="overview" type="button">📈 الرسوم والذروة</button>
+    <button class="vtab" data-tab="subjects" type="button">📚 المواد والاختبارات</button>
+    <button class="vtab" data-tab="questions" type="button">🔥 أصعب الأسئلة</button>
+    <button class="vtab" data-tab="audience" type="button">🎯 الجمهور والأزرار</button>
+  </nav>
+
+  <section class="highlights" id="highlightsBar"></section>
   <section class="kpis" id="kpiGrid"></section>
 
-  <section class="grid-2">
+  <section class="grid-2" data-sec="overview">
     <div class="panel">
       <div class="p-head">
         <div>
-          <h2>التوزيع اليومي للاستخدام</h2>
+          <h2>📈 النشاط اليومي التفاعلي</h2>
           <div id="dailySub" class="p-sub"></div>
         </div>
-        <div class="pills" id="dailyMetricPills">
-          <button class="pill active" data-m="visits" type="button">الجلسات</button>
-          <button class="pill" data-m="submissions" type="button">التسليمات</button>
-          <button class="pill" data-m="answers" type="button">الأسئلة</button>
+        <div class="pills">
+          <span class="pills" id="dailyMetricPills">
+            <button class="pill active" data-m="visits" type="button">الجلسات</button>
+            <button class="pill" data-m="submissions" type="button">التسليمات</button>
+            <button class="pill" data-m="answers" type="button">الأسئلة</button>
+          </span>
+          <button id="chartStyleBtn" class="pill" type="button" title="تبديل شكل الرسم">📊 أعمدة / منحنى</button>
         </div>
       </div>
-      <div class="chart-wrap"><div id="dailyChart" class="bars"></div></div>
+      <div class="chart-box" id="dailyChartBox"></div>
     </div>
 
     <div class="panel">
       <div class="p-head">
         <div>
-          <h2>توزيع ساعات الذروة (توقيت القاهرة 24 ساعة)</h2>
+          <h2>🕒 خريطة ساعات الذروة (توقيت القاهرة 24 ساعة)</h2>
           <div id="hourlySub" class="p-sub"></div>
         </div>
       </div>
-      <div class="chart-wrap"><div id="hourlyChart" class="bars"></div></div>
+      <div class="chart-box" id="hourlyChartBox"></div>
     </div>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-sec="subjects">
     <div class="p-head">
-      <h2>ملخص المواد (الأونلاين · الجلسات · التسليمات · الدرجات)</h2>
-      <span class="p-sub">كل المواد السبع المفتوحة في المنصة</span>
+      <h2>🏆 أكثر المواد نشاطًا وملخص كل المواد</h2>
+      <span class="p-sub">ترتيب حي حسب إجمالي الجلسات والتفاعل</span>
     </div>
+    <div id="podiumBox" class="podium"></div>
     <div class="tbl-wrap">
       <table>
         <thead>
@@ -237,20 +332,21 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     </div>
   </section>
 
-  <section class="panel">
+  <section class="panel" data-sec="subjects">
     <div class="p-head">
       <div>
-        <h2>أداء الاختبارات (متوسط الدرجات ومعدل الإكمال والمدة)</h2>
-        <div class="p-sub">يتأثر بفلتر المادة المختار بالأعلى</div>
+        <h2>🧪 أداء الاختبارات التفصيلي</h2>
+        <div class="p-sub">متوسط الدرجات، معدل الإكمال، ومتوسط مدة الحل</div>
       </div>
       <div class="custom-range">
-        <input id="testSearch" type="search" placeholder="بحث باسم الاختبار..." style="width:185px">
+        <input id="testSearch" type="search" placeholder="بحث باسم الاختبار..." style="width:190px">
         <select id="testSort" aria-label="ترتيب الاختبارات">
           <option value="submissions">الأكثر تسليمًا</option>
           <option value="starts">الأكثر فتحًا</option>
           <option value="avgScoreAsc">الأقل متوسط درجة</option>
           <option value="avgScoreDesc">الأعلى متوسط درجة</option>
           <option value="completionDesc">الأعلى إكمالًا</option>
+          <option value="durDesc">الأطول مدة</option>
         </select>
       </div>
     </div>
@@ -272,21 +368,21 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     </div>
   </section>
 
-  <section class="grid-2">
+  <section class="grid-2" data-sec="questions">
     <div class="panel">
       <div class="p-head">
         <div>
-          <h2>أصعب الأسئلة (أعلى نسبة خطأ)</h2>
-          <div class="p-sub">تكشف الأسئلة التي تحتاج شرحًا أو مراجعة</div>
+          <h2>🔥 أصعب الأسئلة (أعلى نسبة خطأ)</h2>
+          <div class="p-sub">تكشف الأسئلة التي تحتاج شرحًا أعمق أو مراجعة</div>
         </div>
-        <select id="minAttempts" aria-label="الحد الأدنى للمحاولات" style="padding:5px 9px;border-radius:10px;border:1px solid var(--card-b);background:transparent;font-size:.82rem;font-weight:700">
+        <select id="minAttempts" aria-label="الحد الأدنى للمحاولات" style="padding:5px 10px;border-radius:10px;border:1px solid var(--card-b);background:transparent;font-size:.82rem;font-weight:700">
           <option value="1">1+ محاولة</option>
           <option value="3">3+ محاولات</option>
           <option value="5">5+ محاولات</option>
           <option value="10">10+ محاولات</option>
         </select>
       </div>
-      <div class="tbl-wrap" style="max-height:360px;overflow-y:auto">
+      <div class="tbl-wrap" style="max-height:380px;overflow-y:auto">
         <table>
           <thead>
             <tr>
@@ -303,18 +399,18 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
       </div>
     </div>
 
-    <div class="panel">
+    <div class="panel" data-sec="audience">
       <div class="p-head">
         <div>
-          <h2>ضغطات الأزرار والمزايا (Feature Clicks)</h2>
-          <div class="p-sub">أكثر الأزرار استخدامًا خلال الفترة المحددة</div>
+          <h2>🖱️ ضغطات الأزرار والمزايا (Feature Clicks)</h2>
+          <div class="p-sub">أكثر المزايا استخدامًا خلال النطاق المحدد</div>
         </div>
       </div>
       <div id="featuresBox" class="hbars"></div>
     </div>
   </section>
 
-  <section class="grid-4" id="insightsGrid"></section>
+  <section class="grid-4" id="insightsGrid" data-sec="audience"></section>
 </main>
 
 <script>
@@ -351,13 +447,17 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     pass: sessionStorage.getItem('gx-adm-p') || '',
     days: 14,
     subject: 'all',
+    tab: 'all',
     dailyMetric: 'visits',
+    dailyChartStyle: 'area',
     testSort: 'submissions',
     testSearch: '',
     minAttempts: 1,
     autoRefresh: true,
-    timer: null,
-    data: null
+    countdown: 30,
+    tickId: null,
+    data: null,
+    prevOv: null
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -380,6 +480,38 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     return '<span class="badge ' + cls + '">' + v + '%</span>';
   }
 
+  /* Smooth Count-Up Animation */
+  function animateNumbers(container) {
+    var nodes = container.querySelectorAll('[data-count]');
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    nodes.forEach(function (el) {
+      var target = Number(el.getAttribute('data-count'));
+      var suffix = el.getAttribute('data-suffix') || '';
+      if (!Number.isFinite(target) || reduced) { el.textContent = fmt(target) + suffix; return; }
+      var start = 0;
+      var t0 = performance.now();
+      var dur = 680;
+      function frame(now) {
+        var p = Math.min(1, (now - t0) / dur);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var cur = suffix === '%' ? Number((start + (target - start) * eased).toFixed(1)) : Math.round(start + (target - start) * eased);
+        el.textContent = (suffix === '%' ? cur : fmt(cur)) + suffix;
+        if (p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    });
+  }
+
+  /* Floating Tooltip */
+  var tipEl = $('tip');
+  function showTip(ev, text) {
+    tipEl.textContent = text;
+    tipEl.style.left = ev.clientX + 'px';
+    tipEl.style.top = ev.clientY + 'px';
+    tipEl.classList.add('show');
+  }
+  function hideTip() { tipEl.classList.remove('show'); }
+
   function applyTheme(light) {
     document.documentElement.classList.toggle('light-mode', light);
     try { localStorage.setItem('gx-theme', light ? 'light' : 'dark'); } catch (e) {}
@@ -399,30 +531,48 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     return res.json();
   }
 
-  function scheduleAuto() {
-    if (state.timer) clearInterval(state.timer);
-    if (state.autoRefresh && !$('dash').hidden) {
-      state.timer = setInterval(function () {
-        if (document.visibilityState === 'visible') loadDashboard(true);
-      }, 30000);
+  function startAutoTicker() {
+    if (state.tickId) clearInterval(state.tickId);
+    state.countdown = 30;
+    updateAutoVisual();
+    if (!state.autoRefresh || $('dash').hidden) return;
+    state.tickId = setInterval(function () {
+      if (document.visibilityState !== 'visible') return;
+      state.countdown--;
+      if (state.countdown <= 0) {
+        state.countdown = 30;
+        loadDashboard(true);
+      }
+      updateAutoVisual();
+    }, 1000);
+  }
+
+  function updateAutoVisual() {
+    if ($('autoBtn')) {
+      $('autoBtn').textContent = state.autoRefresh ? ('⏱ تلقائي: ' + state.countdown + 's') : '⏱ تلقائي: متوقف';
+    }
+    if ($('autoBarFill')) {
+      $('autoBarFill').style.transform = state.autoRefresh ? ('scaleX(' + (state.countdown / 30) + ')') : 'scaleX(0)';
     }
   }
 
   async function loadDashboard(silent) {
-    if (!silent && $('refreshBtn')) $('refreshBtn').textContent = '⏳ جاري التحديث...';
+    if (!silent && $('refreshBtn')) $('refreshBtn').textContent = '⏳ تحديث...';
     try {
       var data = await fetchAdmin();
+      state.prevOv = state.data ? state.data.overview : null;
       state.data = data;
       $('lockScreen').hidden = true;
       $('dash').hidden = false;
       renderAll();
-      scheduleAuto();
+      startAutoTicker();
     } catch (err) {
       if (err && err.message === 'AUTH_FAILED') {
         sessionStorage.removeItem('gx-adm-u');
         sessionStorage.removeItem('gx-adm-p');
         state.user = '';
         state.pass = '';
+        if (state.tickId) clearInterval(state.tickId);
         $('dash').hidden = true;
         $('lockScreen').hidden = false;
         $('lockErr').textContent = 'اسم المستخدم أو كلمة السر غير صحيحة.';
@@ -430,30 +580,49 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
         $('metaLine').textContent = 'تعذر تحميل البيانات (' + (err.message || 'Error') + ')';
       }
     } finally {
-      if ($('refreshBtn')) $('refreshBtn').textContent = '↻ تحديث الآن';
+      if ($('refreshBtn')) $('refreshBtn').textContent = '↻ تحديث';
     }
+  }
+
+  function applyTabFilter() {
+    var sections = document.querySelectorAll('[data-sec]');
+    sections.forEach(function (sec) {
+      var name = sec.getAttribute('data-sec');
+      var show = state.tab === 'all' || state.tab === name;
+      sec.classList.toggle('is-hidden', !show);
+    });
+  }
+
+  function deltaTag(cur, prev) {
+    if (prev == null || cur == null) return '';
+    var d = Number(cur) - Number(prev);
+    if (d <= 0) return '';
+    return '<span class="kpi-delta">+' + fmt(d) + '</span>';
   }
 
   function renderAll() {
     var d = state.data;
     if (!d) return;
     var ov = d.overview;
+    var pv = state.prevOv;
     var rangeTxt = d.meta.days === 0 ? 'كل الأوقات' : ('آخر ' + d.meta.days + ' يوم (من ' + d.meta.startDay + ')');
-    $('metaLine').textContent = 'آخر تحديث: ' + new Date(d.meta.generatedAt).toLocaleTimeString('ar-EG') + ' · توقيت القاهرة: ' + d.meta.cairoDay + ' (' + String(d.meta.cairoHour).padStart(2, '0') + ':00) · النطاق: ' + rangeTxt;
+    $('metaLine').textContent = 'آخر تحديث: ' + new Date(d.meta.generatedAt).toLocaleTimeString('ar-EG') + ' · القاهرة: ' + d.meta.cairoDay + ' (' + String(d.meta.cairoHour).padStart(2, '0') + ':00) · النطاق: ' + rangeTxt;
 
-    // Online breakdown chips
+    renderHighlights();
+
     var onlineChips = Object.entries(ov.onlineBySubject || {}).filter(function (e) { return e[1] > 0; })
       .map(function (e) { return '<span class="online-chip">' + esc(SUBJ_NAMES[e[0]] || e[0]) + ': ' + e[1] + '</span>'; }).join('');
     if (ov.onlineHome > 0) onlineChips += '<span class="online-chip">الرئيسية: ' + ov.onlineHome + '</span>';
 
     $('kpiGrid').innerHTML =
-      '<div class="kpi"><div class="kpi-lbl"><i class="dot"></i>أونلاين الآن (المواد)</div><div class="kpi-val c-green">' + fmt(ov.onlineTotal) + '</div><div class="kpi-sub">الكل مع الرئيسية: ' + fmt(ov.onlineAllActive) + (onlineChips ? '<div class="online-chips">' + onlineChips + '</div>' : '') + '</div></div>' +
-      '<div class="kpi"><div class="kpi-lbl">إجمالي زيارات المنصة</div><div class="kpi-val c-gold">' + fmt(ov.totalVisits) + '</div><div class="kpi-sub">منها +' + fmt(ov.liveSiteVisits) + ' زيارة حية في D1</div></div>' +
-      '<div class="kpi"><div class="kpi-lbl">المستخدمون الفريدون</div><div class="kpi-val c-cyan">' + fmt(ov.trackedUniqueUsers) + '</div><div class="kpi-sub">العائدون (2+ يوم): ' + fmt(ov.returningUsers) + ' (' + ov.returningRatePct + '%)</div></div>' +
-      '<div class="kpi"><div class="kpi-lbl">الاختبارات المُسلَّمة</div><div class="kpi-val">' + fmt(ov.totalSubmissions) + '</div><div class="kpi-sub">إجمالي كل المواد</div></div>' +
-      '<div class="kpi"><div class="kpi-lbl">الأسئلة المحلولة</div><div class="kpi-val c-gold">' + fmt(ov.totalAnswers) + '</div><div class="kpi-sub">أسئلة تم تسليمها</div></div>' +
-      '<div class="kpi"><div class="kpi-lbl">متوسط الدرجات العام</div><div class="kpi-val c-green">' + (ov.overallAvgScorePct != null ? ov.overallAvgScorePct + '%' : '—') + '</div><div class="kpi-sub">متوسط الدقة عبر كل الاختبارات</div></div>';
+      '<div class="kpi" style="animation-delay:.02s"><div class="kpi-top"><span class="kpi-lbl"><span class="radar ' + (ov.onlineAllActive > 0 ? 'live' : '') + '"><i></i></span>أونلاين الآن</span></div><div class="kpi-val-row"><div class="kpi-val c-green" data-count="' + ov.onlineTotal + '">0</div>' + deltaTag(ov.onlineTotal, pv && pv.onlineTotal) + '</div><div class="kpi-sub">مع الرئيسية: ' + fmt(ov.onlineAllActive) + (onlineChips ? '<div class="online-chips">' + onlineChips + '</div>' : '') + '</div></div>' +
+      '<div class="kpi" style="animation-delay:.07s"><div class="kpi-top"><span class="kpi-lbl">🌐 إجمالي الزيارات</span></div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + ov.totalVisits + '">0</div>' + deltaTag(ov.totalVisits, pv && pv.totalVisits) + '</div><div class="kpi-sub">حي في D1: +' + fmt(ov.liveSiteVisits) + '</div></div>' +
+      '<div class="kpi" style="animation-delay:.12s"><div class="kpi-top"><span class="kpi-lbl">👥 مستخدمون فريدون</span></div><div class="kpi-val-row"><div class="kpi-val c-cyan" data-count="' + ov.trackedUniqueUsers + '">0</div>' + deltaTag(ov.trackedUniqueUsers, pv && pv.trackedUniqueUsers) + '</div><div class="kpi-sub">عائدون (2+ يوم): ' + fmt(ov.returningUsers) + ' (' + ov.returningRatePct + '%)</div></div>' +
+      '<div class="kpi" style="animation-delay:.17s"><div class="kpi-top"><span class="kpi-lbl">✅ اختبارات مُسلَّمة</span></div><div class="kpi-val-row"><div class="kpi-val c-violet" data-count="' + ov.totalSubmissions + '">0</div>' + deltaTag(ov.totalSubmissions, pv && pv.totalSubmissions) + '</div><div class="kpi-sub">عبر كل المواد</div></div>' +
+      '<div class="kpi" style="animation-delay:.22s"><div class="kpi-top"><span class="kpi-lbl">🧠 أسئلة محلولة</span></div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + ov.totalAnswers + '">0</div>' + deltaTag(ov.totalAnswers, pv && pv.totalAnswers) + '</div><div class="kpi-sub">إجمالي الإجابات المسجّلة</div></div>' +
+      '<div class="kpi" style="animation-delay:.27s"><div class="kpi-top"><span class="kpi-lbl">🎯 متوسط الدرجات</span></div><div class="kpi-val-row"><div class="kpi-val c-green"' + (ov.overallAvgScorePct != null ? (' data-count="' + ov.overallAvgScorePct + '" data-suffix="%"') : '') + '>' + (ov.overallAvgScorePct != null ? ov.overallAvgScorePct + '%' : '—') + '</div></div><div class="kpi-sub">دقة الإجابات الكلية</div></div>';
 
+    animateNumbers($('kpiGrid'));
     renderDailyChart();
     renderHourlyChart();
     renderSubjectsTable();
@@ -461,12 +630,29 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     renderHardQuestions();
     renderFeatures();
     renderInsights();
+    applyTabFilter();
+  }
+
+  function renderHighlights() {
+    var d = state.data;
+    var topSubj = (d.subjects || []).slice().sort(function (a, b) { return b.visits - a.visits; })[0];
+    var peakHr = (d.hourly || []).reduce(function (best, r) { return r.hits > best.hits ? r : best; }, { hour: 0, hits: 0 });
+    var hardQ = (d.hardestQuestions || [])[0];
+    var dev = (d.insights && d.insights.devices) || {};
+    var totDev = (dev.mobile || 0) + (dev.desktop || 0);
+    var mobPct = totDev ? Math.round(((dev.mobile || 0) / totDev) * 100) : null;
+
+    $('highlightsBar').innerHTML =
+      '<div class="hl-item"><div class="hl-ico">🏆</div><div class="hl-txt"><strong>الأكثر دراسة: ' + esc(topSubj ? (SUBJ_NAMES[topSubj.key] || topSubj.key) : '—') + '</strong><span>' + (topSubj ? fmt(topSubj.visits) + ' جلسة مذاكرة' : '—') + '</span></div></div>' +
+      '<div class="hl-item"><div class="hl-ico">⚡</div><div class="hl-txt"><strong>ساعة الذروة: ' + (peakHr.hits > 0 ? String(peakHr.hour).padStart(2, '0') + ':00 بتوقيت القاهرة' : 'قيد التجميع') + '</strong><span>' + (peakHr.hits > 0 ? fmt(peakHr.hits) + ' جلسة في هذه الساعة' : 'تظهر تلقائيًا مع الاستخدام') + '</span></div></div>' +
+      '<div class="hl-item"><div class="hl-ico">🔥</div><div class="hl-txt"><strong>أصعب سؤال: ' + (hardQ ? esc((SUBJ_NAMES[hardQ.subject] || hardQ.subject) + ' · Q' + (hardQ.qIdx + 1)) : 'لا يوجد بعد') + '</strong><span>' + (hardQ ? ('نسبة الخطأ ' + hardQ.errorRatePct + '% (' + hardQ.attempts + ' محاولة)') : 'يظهر بعد أول تسليم') + '</span></div></div>' +
+      '<div class="hl-item"><div class="hl-ico">📱</div><div class="hl-txt"><strong>نسبة الموبايل: ' + (mobPct != null ? mobPct + '%' : 'قيد التجميع') + '</strong><span>' + (totDev ? (fmt(dev.mobile || 0) + ' موبايل · ' + fmt(dev.desktop || 0) + ' كمبيوتر') : 'تتجمع تلقائيًا مع نبضات v44') + '</span></div></div>';
   }
 
   function renderDailyChart() {
     var rows = (state.data && state.data.daily) || [];
     var m = state.dailyMetric;
-    if (!rows.length) { $('dailyChart').innerHTML = '<div class="empty">لا توجد بيانات يومية في هذا النطاق بعد.</div>'; return; }
+    if (!rows.length) { $('dailyChartBox').innerHTML = '<div class="empty">لا توجد بيانات يومية في هذا النطاق بعد.</div>'; return; }
     var vals = rows.map(function (r) {
       if (m === 'submissions') return r.submissions;
       if (m === 'answers') return r.answers;
@@ -475,36 +661,118 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     var maxV = Math.max.apply(null, vals.concat([1]));
     var sumV = vals.reduce(function (a, b) { return a + b; }, 0);
     $('dailySub').textContent = 'الإجمالي في النطاق: ' + fmt(sumV);
-    $('dailyChart').innerHTML = rows.map(function (r, idx) {
-      var v = vals[idx];
-      var hPct = Math.max(2, Math.round((v / maxV) * 100));
-      var lbl = r.day.slice(5);
-      return '<div class="bar-col" title="' + esc(r.day + ': ' + fmt(v)) + '">' +
-        (v > 0 ? '<span class="bar-val">' + fmt(v) + '</span>' : '') +
-        '<div class="bar-fill gold" style="height:' + hPct + '%"></div>' +
-        '<span class="bar-lbl">' + esc(lbl) + '</span></div>';
+
+    var W = Math.max(460, rows.length * 36), H = 200, padL = 18, padR = 18, padT = 22, padB = 28;
+    var plotW = W - padL - padR, plotH = H - padT - padB;
+    var step = rows.length > 1 ? plotW / (rows.length - 1) : plotW;
+
+    var grid = [0, .25, .5, .75, 1].map(function (f) {
+      var y = padT + plotH * (1 - f);
+      return '<line x1="' + padL + '" y1="' + y + '" x2="' + (W - padR) + '" y2="' + y + '"/>';
     }).join('');
+
+    var bodySvg = '';
+    var labelsSvg = '';
+    var labelEvery = Math.max(1, Math.ceil(rows.length / 10));
+
+    if (state.dailyChartStyle === 'area') {
+      var pts = rows.map(function (r, i) {
+        var x = rows.length === 1 ? (padL + plotW / 2) : (padL + i * step);
+        var y = padT + plotH * (1 - vals[i] / maxV);
+        return { x: x, y: y, r: r, v: vals[i] };
+      });
+      var pathD = pts.map(function (p, i) { return (i === 0 ? 'M' : 'L') + p.x.toFixed(1) + ',' + p.y.toFixed(1); }).join(' ');
+      var areaD = pathD + ' L' + pts[pts.length - 1].x.toFixed(1) + ',' + (padT + plotH) + ' L' + pts[0].x.toFixed(1) + ',' + (padT + plotH) + ' Z';
+      bodySvg = '<defs><linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0cc72" stop-opacity=".42"/><stop offset="100%" stop-color="#38bdf8" stop-opacity=".02"/></linearGradient></defs>' +
+        '<path d="' + areaD + '" fill="url(#areaGrad)"/>' +
+        '<path d="' + pathD + '" fill="none" stroke="#f0cc72" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>' +
+        pts.map(function (p) {
+          return '<circle class="svg-dot" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + (p.v > 0 ? 4.5 : 2.5) + '" fill="' + (p.v > 0 ? '#f0cc72' : '#64748b') + '" data-tip="' + esc(p.r.day + ' · ' + fmt(p.v)) + '"/>';
+        }).join('');
+      labelsSvg = pts.map(function (p, i) {
+        if (i % labelEvery !== 0 && i !== pts.length - 1) return '';
+        return '<text x="' + p.x.toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle">' + esc(p.r.day.slice(5)) + '</text>';
+      }).join('');
+    } else {
+      var barW = Math.min(26, Math.max(8, (plotW / Math.max(rows.length, 1)) * 0.62));
+      var slot = plotW / Math.max(rows.length, 1);
+      bodySvg = '<defs><linearGradient id="barGradGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0cc72"/><stop offset="100%" stop-color="#38bdf8" stop-opacity=".4"/></linearGradient></defs>' +
+        rows.map(function (r, i) {
+          var v = vals[i];
+          var bh = Math.max(3, (v / maxV) * plotH);
+          var x = padL + i * slot + (slot - barW) / 2;
+          var y = padT + plotH - bh;
+          return '<rect class="svg-bar" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="5" fill="url(#barGradGold)" data-tip="' + esc(r.day + ' · ' + fmt(v)) + '"/>';
+        }).join('');
+      labelsSvg = rows.map(function (r, i) {
+        if (i % labelEvery !== 0 && i !== rows.length - 1) return '';
+        var cx = padL + i * slot + slot / 2;
+        return '<text x="' + cx.toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle">' + esc(r.day.slice(5)) + '</text>';
+      }).join('');
+    }
+
+    $('dailyChartBox').innerHTML = '<svg class="svg-chart" viewBox="0 0 ' + W + ' ' + H + '"><g class="svg-grid">' + grid + '</g>' + bodySvg + '<g class="svg-axis">' + labelsSvg + '</g></svg>';
+    bindTips($('dailyChartBox'));
   }
 
   function renderHourlyChart() {
     var rows = (state.data && state.data.hourly) || [];
     var maxH = Math.max.apply(null, rows.map(function (r) { return r.hits; }).concat([1]));
     var peak = rows.reduce(function (best, r) { return r.hits > best.hits ? r : best; }, { hour: 0, hits: 0 });
+    var curH = state.data.meta.cairoHour;
     $('hourlySub').textContent = peak.hits > 0
-      ? ('ساعة الذروة: ' + String(peak.hour).padStart(2, '0') + ':00 (' + fmt(peak.hits) + ' جلسة)')
-      : 'لم تُسجّل جلسات ساعية بعد في هذا النطاق';
-    $('hourlyChart').innerHTML = rows.map(function (r) {
-      var hPct = Math.max(2, Math.round((r.hits / maxH) * 100));
-      var isPeak = peak.hits > 0 && r.hour === peak.hour;
-      return '<div class="bar-col" title="' + String(r.hour).padStart(2, '0') + ':00 — ' + fmt(r.hits) + '">' +
-        (r.hits > 0 ? '<span class="bar-val">' + fmt(r.hits) + '</span>' : '') +
-        '<div class="bar-fill ' + (isPeak ? 'peak' : '') + '" style="height:' + hPct + '%"></div>' +
-        '<span class="bar-lbl">' + String(r.hour).padStart(2, '0') + '</span></div>';
+      ? ('👑 الذروة: ' + String(peak.hour).padStart(2, '0') + ':00 (' + fmt(peak.hits) + ' جلسة) · الساعة الآن: ' + String(curH).padStart(2, '0') + ':00')
+      : ('الساعة الآن بتوقيت القاهرة: ' + String(curH).padStart(2, '0') + ':00');
+
+    var W = 540, H = 200, padL = 12, padR = 12, padT = 22, padB = 28;
+    var plotW = W - padL - padR, plotH = H - padT - padB;
+    var slot = plotW / 24, barW = slot * 0.66;
+    var grid = [0, .5, 1].map(function (f) {
+      var y = padT + plotH * (1 - f);
+      return '<line x1="' + padL + '" y1="' + y + '" x2="' + (W - padR) + '" y2="' + y + '"/>';
     }).join('');
+
+    var bars = rows.map(function (r, i) {
+      var bh = Math.max(4, (r.hits / maxH) * plotH);
+      var x = padL + i * slot + (slot - barW) / 2;
+      var y = padT + plotH - bh;
+      var isPeak = peak.hits > 0 && r.hour === peak.hour;
+      var isNow = r.hour === curH;
+      var fill = isPeak ? '#34d399' : isNow ? '#f0cc72' : '#38bdf8';
+      var op = r.hits > 0 ? 0.92 : 0.25;
+      return '<rect class="svg-bar" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="4" fill="' + fill + '" opacity="' + op + '" data-tip="' + esc(String(r.hour).padStart(2, '0') + ':00 — ' + fmt(r.hits) + ' جلسة' + (isPeak ? ' 👑 الذروة' : '') + (isNow ? ' (الآن)' : '')) + '"/>';
+    }).join('');
+
+    var lbls = rows.map(function (r, i) {
+      if (i % 2 !== 0) return '';
+      var cx = padL + i * slot + slot / 2;
+      return '<text x="' + cx.toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle">' + String(r.hour).padStart(2, '0') + '</text>';
+    }).join('');
+
+    $('hourlyChartBox').innerHTML = '<svg class="svg-chart" viewBox="0 0 ' + W + ' ' + H + '"><g class="svg-grid">' + grid + '</g>' + bars + '<g class="svg-axis">' + lbls + '</g></svg>';
+    bindTips($('hourlyChartBox'));
+  }
+
+  function bindTips(root) {
+    root.querySelectorAll('[data-tip]').forEach(function (el) {
+      el.addEventListener('mousemove', function (ev) { showTip(ev, el.getAttribute('data-tip')); });
+      el.addEventListener('mouseenter', function (ev) { showTip(ev, el.getAttribute('data-tip')); });
+      el.addEventListener('mouseleave', hideTip);
+    });
   }
 
   function renderSubjectsTable() {
-    var rows = (state.data && state.data.subjects) || [];
+    var rows = ((state.data && state.data.subjects) || []).slice().sort(function (a, b) { return b.visits - a.visits; });
+    var medals = ['🥇', '🥈', '🥉'];
+    $('podiumBox').innerHTML = rows.slice(0, 3).map(function (s, idx) {
+      return '<div class="pod rank-' + (idx + 1) + '">' +
+        '<div class="pod-medal">' + medals[idx] + '</div>' +
+        '<div class="pod-name">' + esc(SUBJ_NAMES[s.key] || s.key) + '</div>' +
+        '<div class="pod-val">' + fmt(s.visits) + '</div>' +
+        '<div class="pod-sub">جلسة مذاكرة · فريدون: ' + fmt(s.uniqueUsers) + '</div>' +
+      '</div>';
+    }).join('');
+
     $('subjBody').innerHTML = rows.map(function (s) {
       return '<tr>' +
         '<td><strong>' + esc(SUBJ_NAMES[s.key] || s.key) + '</strong></td>' +
@@ -530,9 +798,10 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
       if (state.testSort === 'avgScoreAsc') return (a.avgScorePct == null ? 999 : a.avgScorePct) - (b.avgScorePct == null ? 999 : b.avgScorePct);
       if (state.testSort === 'avgScoreDesc') return (b.avgScorePct == null ? -1 : b.avgScorePct) - (a.avgScorePct == null ? -1 : a.avgScorePct);
       if (state.testSort === 'completionDesc') return (b.completionRatePct == null ? -1 : b.completionRatePct) - (a.completionRatePct == null ? -1 : a.completionRatePct);
+      if (state.testSort === 'durDesc') return (b.avgDurationSec || 0) - (a.avgDurationSec || 0);
       return b.submissions - a.submissions || b.starts - a.starts;
     });
-    if (!rows.length) { $('testsBody').innerHTML = '<tr><td colspan="7" class="empty">لا توجد محاولات اختبارات مسجّلة بعد.</td></tr>'; return; }
+    if (!rows.length) { $('testsBody').innerHTML = '<tr><td colspan="7" class="empty">لا توجد محاولات اختبارات مسجّلة بعد — ستظهر فور بدء أو تسليم أي اختبار.</td></tr>'; return; }
     $('testsBody').innerHTML = rows.map(function (r) {
       return '<tr>' +
         '<td>' + esc(SUBJ_NAMES[r.subject] || r.subject) + '</td>' +
@@ -566,21 +835,30 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     if (!rows.length) { $('featuresBox').innerHTML = '<div class="empty">لا توجد ضغطات أزرار مسجّلة في هذا النطاق بعد.</div>'; return; }
     var maxC = Math.max.apply(null, rows.map(function (r) { return r.clicks; }).concat([1]));
     $('featuresBox').innerHTML = rows.map(function (r) {
-      var w = Math.max(4, Math.round((r.clicks / maxC) * 100));
+      var w = Math.max(5, Math.round((r.clicks / maxC) * 100));
       return '<div class="hbar-row">' +
         '<div class="hbar-top"><span>' + esc(FEAT_NAMES[r.feature] || r.feature) + '</span><span class="num">' + fmt(r.clicks) + '</span></div>' +
         '<div class="hbar-track"><div class="hbar-fill" style="width:' + w + '%"></div></div></div>';
     }).join('');
   }
 
-  function renderSplitCard(title, aLbl, aVal, bLbl, bVal) {
+  function donutCard(title, aLbl, aVal, aCol, bLbl, bVal, bCol) {
     var tot = (aVal || 0) + (bVal || 0);
     var aPct = tot ? Math.round((aVal / tot) * 100) : 0;
     var bPct = tot ? (100 - aPct) : 0;
+    var C = 2 * Math.PI * 44;
+    var dashA = (aPct / 100) * C;
     return '<div class="panel"><div class="p-head"><h2>' + esc(title) + '</h2></div>' +
-      '<div class="hbars">' +
-        '<div class="hbar-row"><div class="hbar-top"><span>' + esc(aLbl) + '</span><span class="num">' + fmt(aVal) + ' (' + aPct + '%)</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + aPct + '%"></div></div></div>' +
-        '<div class="hbar-row"><div class="hbar-top"><span>' + esc(bLbl) + '</span><span class="num">' + fmt(bVal) + ' (' + bPct + '%)</span></div><div class="hbar-track"><div class="hbar-fill" style="width:' + bPct + '%"></div></div></div>' +
+      '<div class="donut-wrap">' +
+        '<svg class="donut-svg" viewBox="0 0 116 116">' +
+          '<circle class="donut-track" cx="58" cy="58" r="44"/>' +
+          (tot > 0 ? '<circle class="donut-seg" cx="58" cy="58" r="44" stroke="' + bCol + '" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="0"/>' : '') +
+          (tot > 0 ? '<circle class="donut-seg" cx="58" cy="58" r="44" stroke="' + aCol + '" stroke-dasharray="' + dashA.toFixed(1) + ' ' + C.toFixed(1) + '" stroke-dashoffset="0"/>' : '') +
+        '</svg>' +
+        '<div class="donut-legend">' +
+          '<div class="leg-row"><span><i class="leg-dot" style="background:' + aCol + '"></i>' + esc(aLbl) + '</span><span class="num">' + fmt(aVal) + ' (' + aPct + '%)</span></div>' +
+          '<div class="leg-row"><span><i class="leg-dot" style="background:' + bCol + '"></i>' + esc(bLbl) + '</span><span class="num">' + fmt(bVal) + ' (' + bPct + '%)</span></div>' +
+        '</div>' +
       '</div></div>';
   }
 
@@ -589,18 +867,29 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     var dev = ins.devices || {}, th = ins.themes || {}, am = ins.answerModes || {};
     var ov = state.data.overview;
     $('insightsGrid').innerHTML =
-      renderSplitCard('📱 الأجهزة المستخدمة', 'موبايل', dev.mobile || 0, 'كمبيوتر', dev.desktop || 0) +
-      renderSplitCard('🎨 المظهر المفضّل', 'Dark Mode', th.dark || 0, 'Light Mode', th.light || 0) +
-      renderSplitCard('⚡ نظام التصحيح المفضّل', 'Real Exam Mode', am.exam || 0, 'Instant Answer Mode', am.instant || 0) +
-      '<div class="panel"><div class="p-head"><h2>✨ إحصائيات التفاعل والولاء</h2></div>' +
-        '<div class="hbars">' +
-          '<div class="hbar-top"><span>مثبّتو التطبيق (PWA)</span><span class="num c-gold">' + fmt(ins.pwaUsers || 0) + '</span></div>' +
-          '<div class="hbar-top"><span>متوسط أيام النشاط / طالب</span><span class="num c-cyan">' + (ins.avgDaysActive || 0) + ' يوم</span></div>' +
-          '<div class="hbar-top"><span>نسبة عودة الطلاب</span><span class="num c-green">' + ov.returningRatePct + '%</span></div>' +
+      donutCard('📱 الأجهزة', 'موبايل', dev.mobile || 0, '#38bdf8', 'كمبيوتر', dev.desktop || 0, '#f0cc72') +
+      donutCard('🎨 المظهر', 'Dark Mode', th.dark || 0, '#a78bfa', 'Light Mode', th.light || 0, '#fbbf24') +
+      donutCard('⚡ نظام التصحيح', 'Real Exam', am.exam || 0, '#34d399', 'Instant Mode', am.instant || 0, '#fb7185') +
+      '<div class="panel"><div class="p-head"><h2>✨ الولاء والتطبيق</h2></div>' +
+        '<div class="hbars" style="margin-top:8px">' +
+          '<div class="hbar-top"><span>📲 مثبّتو التطبيق (PWA)</span><span class="num c-gold">' + fmt(ins.pwaUsers || 0) + '</span></div>' +
+          '<div class="hbar-top"><span>📅 متوسط أيام النشاط</span><span class="num c-cyan">' + (ins.avgDaysActive || 0) + ' يوم</span></div>' +
+          '<div class="hbar-top"><span>🔁 نسبة عودة الطلاب</span><span class="num c-green">' + ov.returningRatePct + '%</span></div>' +
+          '<div class="hbar-top"><span>🌟 التقديري الكلي للفريدين</span><span class="num c-violet">' + fmt(ov.estimatedTotalUniqueUsers) + '</span></div>' +
         '</div></div>';
   }
 
-  // Events
+  function downloadFile(name, content, mime) {
+    var blob = new Blob([content], { type: mime });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+  }
+
+  /* Bind Events */
   $('loginForm').addEventListener('submit', function (e) {
     e.preventDefault();
     $('lockErr').textContent = '';
@@ -616,7 +905,7 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     sessionStorage.removeItem('gx-adm-p');
     state.user = '';
     state.pass = '';
-    if (state.timer) clearInterval(state.timer);
+    if (state.tickId) clearInterval(state.tickId);
     $('dash').hidden = true;
     $('lockScreen').hidden = false;
     $('pInput').value = '';
@@ -627,8 +916,29 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
   $('autoBtn').addEventListener('click', function () {
     state.autoRefresh = !state.autoRefresh;
     $('autoBtn').setAttribute('aria-pressed', String(state.autoRefresh));
-    $('autoBtn').textContent = state.autoRefresh ? '⏱ تحديث تلقائي: يعمل' : '⏱ تحديث تلقائي: متوقف';
-    scheduleAuto();
+    startAutoTicker();
+  });
+
+  $('exportJsonBtn').addEventListener('click', function () {
+    if (!state.data) return;
+    downloadFile('golden-exams-stats-' + state.data.meta.cairoDay + '.json', JSON.stringify(state.data, null, 2), 'application/json');
+  });
+
+  $('exportCsvBtn').addEventListener('click', function () {
+    if (!state.data) return;
+    var lines = ['Subject,Online,TotalVisits,LiveVisits,UniqueUsers,Starts,Submissions,CompletionPct,Answers,AvgScorePct'];
+    (state.data.subjects || []).forEach(function (s) {
+      lines.push([s.key, s.online, s.visits, s.liveVisits, s.uniqueUsers, s.starts, s.submissions, s.completionRatePct ?? '', s.answers, s.avgScorePct ?? ''].join(','));
+    });
+    downloadFile('golden-exams-subjects-' + state.data.meta.cairoDay + '.csv', '\uFEFF' + lines.join('\n'), 'text/csv;charset=utf-8');
+  });
+
+  $('viewTabs').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-tab]');
+    if (!b) return;
+    state.tab = b.getAttribute('data-tab');
+    $('viewTabs').querySelectorAll('.vtab').forEach(function (t) { t.classList.toggle('active', t === b); });
+    applyTabFilter();
   });
 
   $('dayPills').addEventListener('click', function (e) {
@@ -660,6 +970,11 @@ tbody tr:hover{background:rgba(148,163,184,.07)}
     if (!b) return;
     state.dailyMetric = b.getAttribute('data-m');
     $('dailyMetricPills').querySelectorAll('.pill').forEach(function (p) { p.classList.toggle('active', p === b); });
+    renderDailyChart();
+  });
+
+  $('chartStyleBtn').addEventListener('click', function () {
+    state.dailyChartStyle = state.dailyChartStyle === 'area' ? 'bar' : 'area';
     renderDailyChart();
   });
 
