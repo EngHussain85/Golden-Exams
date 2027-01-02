@@ -172,6 +172,95 @@
     }
   }
 
+  function detectDevice() {
+    try {
+      var ua = navigator.userAgent || '';
+      if (/Mobi|Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return 'mobile';
+      if (window.innerWidth && window.innerWidth <= 820) return 'mobile';
+    } catch (e) {}
+    return 'desktop';
+  }
+
+  function detectTheme() {
+    try {
+      if (document.documentElement.classList.contains('light-mode')) return 'light';
+      if (safeGet(localStorage, 'gx-theme') === 'light') return 'light';
+    } catch (e) {}
+    return 'dark';
+  }
+
+  function detectAnswerMode() {
+    var m = safeGet(localStorage, 'gx-answer-mode');
+    return m === 'instant' ? 'instant' : 'exam';
+  }
+
+  function detectPwa() {
+    try {
+      if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return true;
+      if (typeof navigator !== 'undefined' && navigator.standalone === true) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  function sendEvent(payload) {
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+    try {
+      fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        cache: 'no-store',
+        keepalive: true,
+        body: JSON.stringify(payload)
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  window.GX_STATS = {
+    trackStart: function (kid, title) {
+      if (IS_HOME || !kid) return;
+      var k = 'gx-started-' + SUBJECT + '-' + kid;
+      if (safeGet(sessionStorage, k) === '1') return;
+      safeSet(sessionStorage, k, '1');
+      sendEvent({ event: 'test_start', subject: SUBJECT, kid: String(kid), title: String(title || '') });
+    },
+    trackSubmit: function (info) {
+      if (IS_HOME || !info || !info.kid) return;
+      sendEvent({
+        event: 'test_submit',
+        subject: SUBJECT,
+        kid: String(info.kid),
+        title: String(info.title || ''),
+        correct: Number(info.correct) || 0,
+        total: Number(info.total) || 0,
+        durationSec: Number(info.durationSec) || 0,
+        results: Array.isArray(info.results) ? info.results : []
+      });
+    },
+    trackClick: function (feature) {
+      if (!feature) return;
+      sendEvent({ event: 'click', subject: SUBJECT, feature: String(feature) });
+    }
+  };
+
+  function bindClickTracking() {
+    document.addEventListener('click', function (ev) {
+      var t = ev.target;
+      if (!t || !t.closest) return;
+      if (t.closest('a[href*="drive.google.com"]')) { window.GX_STATS.trackClick('drive'); return; }
+      if (t.closest('#vidBtn, #allVidBtn')) { window.GX_STATS.trackClick('videos'); return; }
+      if (t.closest('#secVidBtn')) { window.GX_STATS.trackClick('sec_videos'); return; }
+      if (t.closest('#startTimer')) { window.GX_STATS.trackClick('timer_start'); return; }
+      var mBtn = t.closest('#modeSwitch button[data-m]');
+      if (mBtn) { window.GX_STATS.trackClick('mode_' + mBtn.getAttribute('data-m')); return; }
+      if (t.closest('#themeToggle, #homeThemeToggle')) { window.GX_STATS.trackClick('theme_toggle'); return; }
+      if (t.closest('#guideBtn')) { window.GX_STATS.trackClick('guide'); return; }
+      if (t.closest('.telegram-suggestion')) { window.GX_STATS.trackClick('telegram'); return; }
+      if (t.closest('.hdr-split-github')) { window.GX_STATS.trackClick('github'); return; }
+      if (t.closest('.hdr-split-linkedin')) { window.GX_STATS.trackClick('linkedin'); return; }
+      if (t.closest('[data-offline-btn], .offline-btn, #offlineBtn, #homeOfflineAll')) { window.GX_STATS.trackClick('offline_download'); return; }
+    }, { passive: true });
+  }
+
   function ping() {
     if (document.visibilityState === 'hidden') { schedule(); return; }
     if (typeof navigator !== 'undefined' && navigator.onLine === false) { schedule(); return; }
@@ -191,11 +280,16 @@
       cache: 'no-store',
       signal: ctrl ? ctrl.signal : undefined,
       body: JSON.stringify({
+        event: 'ping',
         uid: getUid(),
         sid: getSid(),
         subject: SUBJECT,
         isNewSiteVisit: isNewSiteVisit,
-        isNewSubjectVisit: isNewSubjectVisit
+        isNewSubjectVisit: isNewSubjectVisit,
+        device: detectDevice(),
+        theme: detectTheme(),
+        answerMode: detectAnswerMode(),
+        isPwa: detectPwa()
       })
     })
       .then(function (r) { return r && r.ok ? r.json() : null; })
@@ -220,6 +314,7 @@
 
   function init() {
     ensureUI();
+    bindClickTracking();
     ping();
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'visible') ping();

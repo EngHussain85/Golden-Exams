@@ -758,12 +758,14 @@
     }
   }
 
+  var testOpenedAt = Date.now();
+
   function showResults(restore) {
     if (restore === undefined) restore = false;
     if (window.__flushQuestions) window.__flushQuestions();
     var answers = getAnswers();
     var items = activeQuestions();
-    var points = 0, answered = 0, wrongIndices = [];
+    var points = 0, answered = 0, wrongIndices = [], qResults = [];
 
     items.forEach(function (q, qi) {
       var fb = $('fb' + qi);
@@ -772,6 +774,7 @@
       var hasAnswer = isAnswered(q, chosen);
       if (hasAnswer) answered++;
       var ok = isCorrectAnswer(q, chosen);
+      if (hasAnswer) qResults.push({ i: qi, ok: ok });
       if (ok) points++;
       else {
         wrongIndices.push(qi);
@@ -846,7 +849,20 @@
     quiz.querySelectorAll('input').forEach(function (inp) { inp.disabled = true; });
     done = true;
     if (customSession) customSession.done = true;
-    else safeSet(submittedKey(active), '1');
+    else {
+      safeSet(submittedKey(active), '1');
+      if (!restore && window.GX_STATS && window.GX_STATS.trackSubmit) {
+        var durSec = Math.max(1, Math.round((Date.now() - testOpenedAt) / 1000));
+        window.GX_STATS.trackSubmit({
+          kid: kidOf(active),
+          title: (TESTS[active] && TESTS[active].title) || kidOf(active),
+          correct: points,
+          total: items.length,
+          durationSec: durSec,
+          results: qResults
+        });
+      }
+    }
     $('submit').disabled = true;
     startBtn.disabled = true;
     startBtn.textContent = 'Submitted';
@@ -1201,7 +1217,13 @@
 
   function renderNow() {
     clearInterval(tick);
-    if (!customSession) active = Number(select.value) || 0;
+    if (!customSession) {
+      active = Number(select.value) || 0;
+      testOpenedAt = Date.now();
+      if (window.GX_STATS && window.GX_STATS.trackStart && TESTS[active]) {
+        window.GX_STATS.trackStart(kidOf(active), TESTS[active].title);
+      }
+    }
     done = isDone();
     quiz.innerHTML = '';
     scoreBox.className = 'score';
