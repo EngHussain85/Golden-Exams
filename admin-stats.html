@@ -118,6 +118,39 @@ html.light-mode .custom-range input,html.light-mode .custom-range select{backgro
 .vtab:hover{border-color:var(--card-hb);color:var(--txt);transform:translateY(-2px)}
 .vtab.active{background:linear-gradient(135deg,rgba(56,189,248,.2),rgba(240,204,114,.2));border-color:var(--gold);color:var(--txt);box-shadow:0 12px 26px -16px rgba(240,204,114,.7)}
 
+/* Clickable KPI Drill-Down & Detail Modal */
+.kpi.is-clickable{cursor:pointer;position:relative;transition:transform .18s cubic-bezier(.16,1,.3,1),border-color .18s,box-shadow .18s}
+.kpi.is-clickable:hover{transform:translateY(-3px);border-color:var(--gold)!important;box-shadow:0 16px 32px -16px rgba(240,204,114,.5)}
+.kpi-drill{position:absolute;top:11px;left:12px;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--cyan);border:1px solid rgba(56,189,248,.28);transition:background .16s}
+.kpi.is-clickable:hover .kpi-drill{background:rgba(240,204,114,.2);color:var(--gold);border-color:rgba(240,204,114,.5)}
+.dm-backdrop{position:fixed;inset:0;z-index:9950;background:rgba(2,6,23,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:18px;animation:fadeUp .2s ease-out both}
+.dm-card{width:min(980px,100%);max-height:88vh;display:flex;flex-direction:column;background:linear-gradient(160deg,rgba(15,24,45,.98),rgba(8,14,28,.98));border:1px solid rgba(240,204,114,.38);border-radius:22px;box-shadow:0 32px 72px -16px rgba(0,0,0,.9);overflow:hidden}
+html.light-mode .dm-card{background:#ffffff;border-color:rgba(180,83,9,.32)}
+.dm-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--card-b)}
+.dm-head h2{margin:0;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dm-body{padding:18px 20px;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.dm-stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.dm-mini{padding:12px 14px;border-radius:14px;background:rgba(148,163,184,.07);border:1px solid var(--card-b)}
+.dm-mini strong{display:block;font-size:1.35rem;font-weight:800;font-variant-numeric:tabular-nums}
+.dm-mini span{font-size:.78rem;color:var(--muted);font-weight:700}
+.mini-bars-24{display:grid;grid-template-columns:repeat(24,1fr);gap:4px;align-items:end;height:120px;padding:10px 6px 2px;background:rgba(148,163,184,.05);border-radius:14px;border:1px solid var(--card-b);direction:ltr}
+.mb24-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px}
+.mb24-bar{width:100%;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,var(--cyan),var(--gold));min-height:3px;transition:height .3s ease}
+.mb24-lbl{font-size:.62rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.mb24-val{font-size:.64rem;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+
+/* Collapsible Subject Accordion for Tests */
+.subj-acc-list{display:flex;flex-direction:column;gap:10px}
+.subj-acc{border:1px solid var(--card-b);border-radius:16px;background:rgba(148,163,184,.04);overflow:hidden;transition:border-color .18s}
+.subj-acc[open]{border-color:rgba(240,204,114,.35)}
+.subj-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 16px;font-weight:800;user-select:none;transition:background .15s}
+.subj-acc summary::-webkit-details-marker{display:none}
+.subj-acc summary:hover{background:rgba(148,163,184,.08)}
+.subj-acc-title{display:flex;align-items:center;gap:9px;font-size:.96rem}
+.subj-acc-dot{width:10px;height:10px;border-radius:999px;flex:0 0 auto}
+.subj-acc-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.subj-acc-body{padding:0 12px 12px;border-top:1px solid var(--card-b)}
+
 /* Smart Highlights */
 .highlights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:16px}
 .hl-item{background:linear-gradient(135deg,rgba(56,189,248,.1),rgba(240,204,114,.09));border:1px solid var(--card-b);border-radius:15px;padding:12px 14px;display:flex;align-items:center;gap:11px;font-size:.82rem;transition:transform .18s,border-color .18s;animation:fadeUp .4s cubic-bezier(.16,1,.3,1) both}
@@ -940,11 +973,11 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   <section class="panel" data-sec="subjects">
     <div class="p-head">
       <div>
-        <h2>🧪 أداء الاختبارات التفصيلي</h2>
-        <div class="p-sub">متوسط الدرجات، معدل الإكمال، ومتوسط مدة الحل</div>
+        <h2>🧪 أداء الاختبارات التفصيلي (مُجمّع حسب المادة)</h2>
+        <div class="p-sub">اضغط على أي مادة لعرض كل اختباراتها — متوسط الدرجات، معدل الإكمال، ومدة الحل</div>
       </div>
       <div class="custom-range">
-        <input id="testSearch" type="search" placeholder="بحث باسم الاختبار..." style="width:190px">
+        <input id="testSearch" type="search" placeholder="بحث باسم الاختبار..." style="width:185px">
         <select id="testSort" aria-label="ترتيب الاختبارات">
           <option value="submissions">الأكثر تسليمًا</option>
           <option value="starts">الأكثر فتحًا</option>
@@ -953,24 +986,11 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
           <option value="completionDesc">الأعلى إكمالًا</option>
           <option value="durDesc">الأطول مدة</option>
         </select>
+        <button id="expandAllTestsBtn" class="btn" type="button" style="padding:6px 10px;font-size:.78rem">⬇ فتح الكل</button>
+        <button id="collapseAllTestsBtn" class="btn" type="button" style="padding:6px 10px;font-size:.78rem">⬆ طيّ الكل</button>
       </div>
     </div>
-    <div class="tbl-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>المادة</th>
-            <th>الاختبار</th>
-            <th class="num">مرات الفتح</th>
-            <th class="num">التسليمات</th>
-            <th class="num">معدل الإكمال</th>
-            <th class="num">متوسط الدرجة</th>
-            <th class="num">متوسط المدة</th>
-          </tr>
-        </thead>
-        <tbody id="testsBody"></tbody>
-      </table>
-    </div>
+    <div id="testsAccordion" class="subj-acc-list"></div>
   </section>
 
   <section class="grid-2" data-sec="questions">
@@ -1125,6 +1145,16 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
   </section>
 
   <section class="grid-4" id="insightsGrid" data-sec="audience"></section>
+
+  <div id="detailModal" class="dm-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="dmTitle">
+    <div class="dm-card">
+      <div class="dm-head">
+        <h2 id="dmTitle">تفاصيل الإحصائيات</h2>
+        <button id="dmCloseBtn" class="btn danger" type="button" style="padding:6px 12px">إغلاق ✕</button>
+      </div>
+      <div id="dmBody" class="dm-body"></div>
+    </div>
+  </div>
 </main>
 
 <script>
@@ -1515,13 +1545,14 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       .map(function (e) { return '<span class="online-chip">' + esc(SUBJ_NAMES[e[0]] || e[0]) + ': ' + e[1] + '</span>'; }).join('');
     if (ov.onlineHome > 0) onlineChips += '<span class="online-chip">الرئيسية: ' + ov.onlineHome + '</span>';
 
+    var pk = d.peakOnline || { subjectsPeak: ov.onlineTotal, allPeak: ov.onlineAllActive };
     $('kpiGrid').innerHTML =
-      '<div class="kpi" style="animation-delay:.02s"><div class="kpi-lbl"><span class="radar ' + (ov.onlineAllActive > 0 ? 'live' : '') + '"><i></i></span>أونلاين الآن</div><div class="kpi-val-row"><div class="kpi-val c-green" data-count="' + ov.onlineTotal + '">0</div>' + deltaTag(ov.onlineTotal, pv && pv.onlineTotal) + '</div><div class="kpi-sub">مع الرئيسية: ' + fmt(ov.onlineAllActive) + (onlineChips ? '<div class="online-chips">' + onlineChips + '</div>' : '') + '</div></div>' +
-      '<div class="kpi" style="animation-delay:.07s"><div class="kpi-lbl">🌐 إجمالي الزيارات</div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + ov.totalVisits + '">0</div>' + deltaTag(ov.totalVisits, pv && pv.totalVisits) + '</div><div class="kpi-sub">حي في D1: +' + fmt(ov.liveSiteVisits) + '</div></div>' +
-      '<div class="kpi" style="animation-delay:.12s"><div class="kpi-lbl">👥 مستخدمون فريدون</div><div class="kpi-val-row"><div class="kpi-val c-cyan" data-count="' + ov.trackedUniqueUsers + '">0</div>' + deltaTag(ov.trackedUniqueUsers, pv && pv.trackedUniqueUsers) + '</div><div class="kpi-sub">عائدون (2+ يوم): ' + fmt(ov.returningUsers) + ' (' + ov.returningRatePct + '%)</div></div>' +
-      '<div class="kpi" style="animation-delay:.17s"><div class="kpi-lbl">✅ اختبارات مُسلَّمة</div><div class="kpi-val-row"><div class="kpi-val c-violet" data-count="' + ov.totalSubmissions + '">0</div>' + deltaTag(ov.totalSubmissions, pv && pv.totalSubmissions) + '</div><div class="kpi-sub">عبر كل المواد</div></div>' +
-      '<div class="kpi" style="animation-delay:.22s"><div class="kpi-lbl">🧠 أسئلة محلولة</div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + ov.totalAnswers + '">0</div>' + deltaTag(ov.totalAnswers, pv && pv.totalAnswers) + '</div><div class="kpi-sub">إجمالي الإجابات المسجّلة</div></div>' +
-      '<div class="kpi" style="animation-delay:.27s"><div class="kpi-lbl">🎯 متوسط الدرجات</div><div class="kpi-val-row"><div class="kpi-val c-green"' + (ov.overallAvgScorePct != null ? (' data-count="' + ov.overallAvgScorePct + '" data-suffix="%"') : '') + '>' + (ov.overallAvgScorePct != null ? ov.overallAvgScorePct + '%' : '—') + '</div></div><div class="kpi-sub">دقة الإجابات الكلية</div></div>';
+      '<div class="kpi is-clickable" data-kpi="online" style="animation-delay:.02s"><span class="kpi-drill">🔍 تفاصيل</span><div class="kpi-lbl"><span class="radar ' + (ov.onlineAllActive > 0 ? 'live' : '') + '"><i></i></span>أونلاين الآن</div><div class="kpi-val-row"><div class="kpi-val c-green" data-count="' + ov.onlineTotal + '">0</div>' + deltaTag(ov.onlineTotal, pv && pv.onlineTotal) + '</div><div class="kpi-sub">مع الرئيسية: ' + fmt(ov.onlineAllActive) + ' · البيك: <strong class="c-gold">' + fmt(pk.allPeak || ov.onlineAllActive) + '</strong>' + (onlineChips ? '<div class="online-chips">' + onlineChips + '</div>' : '') + '</div></div>' +
+      '<div class="kpi is-clickable" data-kpi="visits" style="animation-delay:.07s"><span class="kpi-drill">🔍 تفاصيل</span><div class="kpi-lbl">🌐 إجمالي الزيارات</div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + ov.totalVisits + '">0</div>' + deltaTag(ov.totalVisits, pv && pv.totalVisits) + '</div><div class="kpi-sub">حي في D1: +' + fmt(ov.liveSiteVisits) + ' زيارة مضافة</div></div>' +
+      '<div class="kpi is-clickable" data-kpi="unique" style="animation-delay:.12s"><span class="kpi-drill">🔍 تفاصيل</span><div class="kpi-lbl">👥 مستخدمون فريدون</div><div class="kpi-val-row"><div class="kpi-val c-cyan" data-count="' + ov.trackedUniqueUsers + '">0</div>' + deltaTag(ov.trackedUniqueUsers, pv && pv.trackedUniqueUsers) + '</div><div class="kpi-sub">اليوم: <strong class="c-green">+' + fmt(ov.uniqueToday || 0) + '</strong> · عائدون: ' + fmt(ov.returningUsers) + ' (' + ov.returningRatePct + '%)</div></div>' +
+      '<div class="kpi is-clickable" data-kpi="submissions" style="animation-delay:.17s"><span class="kpi-drill">🔍 تفاصيل</span><div class="kpi-lbl">✅ اختبارات مُسلَّمة</div><div class="kpi-val-row"><div class="kpi-val c-violet" data-count="' + ov.totalSubmissions + '">0</div>' + deltaTag(ov.totalSubmissions, pv && pv.totalSubmissions) + '</div><div class="kpi-sub">اضغط لتفصيل كل مادة</div></div>' +
+      '<div class="kpi is-clickable" data-kpi="answers" style="animation-delay:.22s"><span class="kpi-drill">🔍 تفاصيل</span><div class="kpi-lbl">🧠 أسئلة محلولة</div><div class="kpi-val-row"><div class="kpi-val c-gold" data-count="' + ov.totalAnswers + '">0</div>' + deltaTag(ov.totalAnswers, pv && pv.totalAnswers) + '</div><div class="kpi-sub">اضغط لتفصيل كل مادة</div></div>' +
+      '<div class="kpi is-clickable" data-kpi="score" style="animation-delay:.27s"><span class="kpi-drill">🔍 تفاصيل</span><div class="kpi-lbl">🎯 متوسط الدرجات</div><div class="kpi-val-row"><div class="kpi-val c-green"' + (ov.overallAvgScorePct != null ? (' data-count="' + ov.overallAvgScorePct + '" data-suffix="%"') : '') + '>' + (ov.overallAvgScorePct != null ? ov.overallAvgScorePct + '%' : '—') + '</div></div><div class="kpi-sub">دقة الإجابات الكلية</div></div>';
 
     animateNumbers($('kpiGrid'));
     renderBackfill();
@@ -1763,10 +1794,127 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       if (state.testSort === 'durDesc') return (b.avgDurationSec || 0) - (a.avgDurationSec || 0);
       return b.submissions - a.submissions || b.starts - a.starts;
     });
-    if (!rows.length) { $('testsBody').innerHTML = '<tr><td colspan="7" class="empty">لا توجد محاولات اختبارات مسجّلة بعد — ستظهر فور بدء أو تسليم أي اختبار.</td></tr>'; return; }
-    $('testsBody').innerHTML = rows.map(function (r) {
-      return '<tr><td>' + esc(SUBJ_NAMES[r.subject] || r.subject) + '</td><td><strong>' + esc(r.title) + '</strong></td><td class="num">' + fmt(r.starts) + '</td><td class="num">' + fmt(r.submissions) + '</td><td class="num">' + pctBadge(r.completionRatePct, false) + '</td><td class="num">' + pctBadge(r.avgScorePct, false) + '</td><td class="num">' + fmtDur(r.avgDurationSec) + '</td></tr>';
+    var box = $('testsAccordion');
+    if (!rows.length) { box.innerHTML = '<div class="empty">لا توجد محاولات اختبارات مسجّلة بعد — ستظهر فور بدء أو تسليم أي اختبار.</div>'; return; }
+
+    var groups = {};
+    var order = [];
+    rows.forEach(function (r) {
+      if (!groups[r.subject]) {
+        groups[r.subject] = { subject: r.subject, tests: [], starts: 0, submissions: 0, sumScoreW: 0, scoreCnt: 0 };
+        order.push(r.subject);
+      }
+      var g = groups[r.subject];
+      g.tests.push(r);
+      g.starts += r.starts;
+      g.submissions += r.submissions;
+      if (r.avgScorePct != null) { g.sumScoreW += r.avgScorePct; g.scoreCnt++; }
+    });
+
+    box.innerHTML = order.map(function (sk, idx) {
+      var g = groups[sk];
+      var col = SUBJ_COLORS[sk] || '#f0cc72';
+      var avgS = g.scoreCnt ? (g.sumScoreW / g.scoreCnt).toFixed(1) : null;
+      var openAttr = (idx < 2 || q) ? ' open' : '';
+      var bodyRows = g.tests.map(function (r) {
+        return '<tr><td><strong>' + esc(r.title) + '</strong></td><td class="num">' + fmt(r.starts) + '</td><td class="num">' + fmt(r.submissions) + '</td><td class="num">' + pctBadge(r.completionRatePct, false) + '</td><td class="num">' + pctBadge(r.avgScorePct, false) + '</td><td class="num">' + fmtDur(r.avgDurationSec) + '</td></tr>';
+      }).join('');
+      return '<details class="subj-acc"' + openAttr + '>' +
+        '<summary>' +
+          '<span class="subj-acc-title"><i class="subj-acc-dot" style="background:' + col + '"></i>' + esc(SUBJ_NAMES[sk] || sk) + ' <span class="badge b-info">' + g.tests.length + ' اختبار</span></span>' +
+          '<span class="subj-acc-meta"><span>فتح: <strong>' + fmt(g.starts) + '</strong></span><span>· تسليم: <strong class="c-violet">' + fmt(g.submissions) + '</strong></span>' + (avgS != null ? ('<span>· متوسط: ' + pctBadge(Number(avgS), false) + '</span>') : '') + '</span>' +
+        '</summary>' +
+        '<div class="subj-acc-body"><div class="tbl-wrap"><table><thead><tr><th>الاختبار</th><th class="num">الفتح</th><th class="num">التسليمات</th><th class="num">الإكمال</th><th class="num">المتوسط</th><th class="num">المدة</th></tr></thead><tbody>' + bodyRows + '</tbody></table></div></div>' +
+      '</details>';
     }).join('');
+  }
+
+  function openKpiDetail(kind) {
+    var d = state.data;
+    if (!d) return;
+    var ov = d.overview;
+    var titleEl = $('dmTitle'), bodyEl = $('dmBody');
+    if (kind === 'online') {
+      var pk = d.peakOnline || { subjectsPeak: 0, subjectsPeakAt: 0, allPeak: 0, allPeakAt: 0 };
+      var users = d.onlineUsers || [];
+      titleEl.innerHTML = '🟢 تفصيل الطلاب الأونلاين الآن (' + fmt(users.length) + ' طالب)';
+      var rowsHtml = users.length ? users.map(function (u, i) {
+        var loc = u.subject === 'home' ? '🏠 الصفحة الرئيسية' : ('📚 ' + (SUBJ_NAMES[u.subject] || u.subject));
+        var dev = (u.device === 'mobile' ? '📱' : '🖥️') + ' ' + [u.os, u.browser].filter(Boolean).join(' · ');
+        var mode = u.answerMode === 'instant' ? '⚡ Instant' : (u.answerMode === 'exam' ? '📝 Exam' : '—');
+        return '<tr><td class="num">' + (i + 1) + '</td><td class="num" style="direction:ltr">' + esc(u.uid) + '</td><td><strong>' + esc(loc) + '</strong>' + (u.lastTest ? '<div style="font-size:.76rem;color:var(--muted)">' + esc(u.lastTest) + '</div>' : '') + '</td><td>' + esc(dev) + (u.isPwa ? ' <span class="badge b-info">PWA</span>' : '') + '</td><td>' + esc(mode) + '</td><td class="num">' + fmt(u.subjCnt) + '</td><td class="num">' + fmt(u.daysActive) + ' يوم</td><td class="num c-green">منذ ' + fmt(u.secAgo) + ' ث</td></tr>';
+      }).join('') : '<tr><td colspan="8" class="empty">لا يوجد طلاب أونلاين في هذه اللحظة.</td></tr>';
+      bodyEl.innerHTML =
+        '<div class="dm-stats-row">' +
+          '<div class="dm-mini"><strong class="c-green">' + fmt(ov.onlineTotal) + '</strong><span>داخل المواد الآن</span></div>' +
+          '<div class="dm-mini"><strong class="c-cyan">' + fmt(ov.onlineAllActive) + '</strong><span>الإجمالي مع الرئيسية</span></div>' +
+          '<div class="dm-mini"><strong class="c-gold">' + fmt(pk.allPeak) + '</strong><span>🏆 البيك (أعلى عدد معًا)' + (pk.allPeakAt ? (' · ' + new Date(pk.allPeakAt).toLocaleString('ar-EG')) : '') + '</span></div>' +
+          '<div class="dm-mini"><strong class="c-violet">' + fmt(pk.subjectsPeak) + '</strong><span>🏆 بيك داخل المواد' + (pk.subjectsPeakAt ? (' · ' + new Date(pk.subjectsPeakAt).toLocaleString('ar-EG')) : '') + '</span></div>' +
+        '</div>' +
+        '<div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>المعرف</th><th>المكان والاختبار الحالي</th><th>الجهاز والمتصفح</th><th>النظام</th><th class="num">المواد</th><th class="num">الأيام</th><th class="num">آخر نشاط</th></tr></thead><tbody>' + rowsHtml + '</tbody></table></div>';
+    } else if (kind === 'visits') {
+      titleEl.innerHTML = '🌐 تفصيل الزيارات والجلسات لكل مادة';
+      var subjs = (d.subjects || []).slice().sort(function (a, b) { return b.visits - a.visits; });
+      var sumSubj = subjs.reduce(function (s, r) { return s + r.visits; }, 0) || 1;
+      var sRows = subjs.map(function (s) {
+        var pct = ((s.visits / sumSubj) * 100).toFixed(1);
+        return '<tr><td><strong>' + esc(SUBJ_NAMES[s.key] || s.key) + '</strong></td><td class="num">' + fmt(s.baseVisits) + '</td><td class="num c-green">+' + fmt(s.liveVisits) + '</td><td class="num c-gold"><strong>' + fmt(s.visits) + '</strong></td><td class="num">' + pct + '%</td><td class="num">' + fmt(s.uniqueUsers) + '</td></tr>';
+      }).join('');
+      bodyEl.innerHTML =
+        '<div class="dm-stats-row">' +
+          '<div class="dm-mini"><strong class="c-gold">' + fmt(ov.totalVisits) + '</strong><span>إجمالي زيارات المنصة</span></div>' +
+          '<div class="dm-mini"><strong class="c-cyan">' + fmt(ov.baseSiteVisits) + '</strong><span>الأساس التاريخي (Cloudflare)</span></div>' +
+          '<div class="dm-mini"><strong class="c-green">+' + fmt(ov.liveSiteVisits) + '</strong><span>زيارات D1 الحية المضافة</span></div>' +
+        '</div>' +
+        '<div class="tbl-wrap"><table><thead><tr><th>المادة</th><th class="num">الأساس التاريخي</th><th class="num">المضاف حيًا (D1)</th><th class="num">الإجمالي</th><th class="num">الحصة</th><th class="num">فريدون</th></tr></thead><tbody>' + sRows + '</tbody></table></div>';
+    } else if (kind === 'unique') {
+      var hrs = d.uniqueUsersHourly || [];
+      var maxH = Math.max.apply(null, hrs.map(function (r) { return r.count; }).concat([1]));
+      var pkH = d.peakUniqueHour || { hour: 0, count: 0 };
+      var pkOnline = d.peakOnline || { allPeak: 0 };
+      titleEl.innerHTML = '👥 تفصيل المستخدمين الفريدين والإضافات لكل ساعة';
+      var barsHtml = hrs.map(function (r) {
+        var hPct = r.count > 0 ? Math.max(8, Math.round((r.count / maxH) * 100)) : 3;
+        return '<div class="mb24-col" title="الساعة ' + String(r.hour).padStart(2, '0') + ':00 — ' + r.count + ' مستخدم فريد جديد">' +
+          '<span class="mb24-val">' + (r.count > 0 ? r.count : '') + '</span>' +
+          '<div class="mb24-bar" style="height:' + hPct + '%;opacity:' + (r.count > 0 ? 1 : .2) + '"></div>' +
+          '<span class="mb24-lbl">' + String(r.hour).padStart(2, '0') + '</span>' +
+        '</div>';
+      }).join('');
+      var recUsers = d.recentUsers || [];
+      var uRows = recUsers.map(function (u, i) {
+        var dev = (u.device === 'mobile' ? '📱' : '🖥️') + ' ' + [u.os, u.browser].filter(Boolean).join(' · ');
+        return '<tr><td class="num">' + (i + 1) + '</td><td class="num" style="direction:ltr">' + esc(u.uid) + '</td><td>' + esc(dev) + '</td><td class="num">' + fmt(u.subjCnt) + '</td><td>' + esc(u.lastSubject ? (SUBJ_NAMES[u.lastSubject] || u.lastSubject) : '—') + (u.lastTest ? '<div style="font-size:.75rem;color:var(--muted)">' + esc(u.lastTest) + '</div>' : '') + '</td><td class="num">' + fmt(u.daysActive) + '</td><td class="num">' + esc(formatAgoAr(u.lastSeen)) + '</td></tr>';
+      }).join('');
+      bodyEl.innerHTML =
+        '<div class="dm-stats-row">' +
+          '<div class="dm-mini"><strong class="c-cyan">' + fmt(ov.trackedUniqueUsers) + '</strong><span>إجمالي الفريدين في D1</span></div>' +
+          '<div class="dm-mini"><strong class="c-green">+' + fmt(ov.uniqueToday || 0) + '</strong><span>فريدون جدد اليوم</span></div>' +
+          '<div class="dm-mini"><strong class="c-gold">' + String(pkH.hour).padStart(2, '0') + ':00 (' + fmt(pkH.count) + ')</strong><span>🏆 أعلى ساعة إضافة فريدين</span></div>' +
+          '<div class="dm-mini"><strong class="c-violet">' + fmt(pkOnline.allPeak) + '</strong><span>⚡ أعلى عدد فريدين معًا في نفس اللحظة</span></div>' +
+        '</div>' +
+        '<div><div class="p-sub" style="margin-bottom:6px;font-weight:800">📊 عدد المستخدمين الفريدين الجدد المُضافين في كل ساعة (توقيت القاهرة):</div><div class="mini-bars-24">' + barsHtml + '</div></div>' +
+        '<div><div class="p-sub" style="margin-bottom:6px;font-weight:800">🕒 أحدث 30 طالبًا نشطًا في قاعدة البيانات:</div><div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>المعرف</th><th>الجهاز والمتصفح</th><th class="num">المواد</th><th>آخر مادة واختبار</th><th class="num">أيام النشاط</th><th class="num">آخر ظهور</th></tr></thead><tbody>' + uRows + '</tbody></table></div></div>';
+    } else {
+      var bf = d.backfill || { answers: 0, submissions: 0 };
+      titleEl.innerHTML = kind === 'submissions' ? '✅ تفصيل الاختبارات المُسلّمة' : (kind === 'answers' ? '🧠 تفصيل الأسئلة المحلولة' : '🎯 تفصيل الدرجات والدقة');
+      var subjs2 = (d.subjects || []).slice().sort(function (a, b) { return b.answers - a.answers; });
+      var tRows = subjs2.map(function (s) {
+        return '<tr><td><strong>' + esc(SUBJ_NAMES[s.key] || s.key) + '</strong></td><td class="num">' + fmt(s.starts) + '</td><td class="num c-violet">' + fmt(s.submissions) + '</td><td class="num">' + pctBadge(s.completionRatePct, false) + '</td><td class="num c-gold">' + fmt(s.answers) + '</td><td class="num">' + pctBadge(s.avgScorePct, false) + '</td></tr>';
+      }).join('');
+      bodyEl.innerHTML =
+        '<div class="dm-stats-row">' +
+          '<div class="dm-mini"><strong class="c-violet">' + fmt(ov.totalSubmissions) + '</strong><span>إجمالي التسليمات (منها ' + fmt(bf.submissions) + ' مستردة)</span></div>' +
+          '<div class="dm-mini"><strong class="c-gold">' + fmt(ov.totalAnswers) + '</strong><span>إجمالي الأسئلة (منها ' + fmt(bf.answers) + ' مستردة)</span></div>' +
+          '<div class="dm-mini"><strong class="c-green">' + (ov.overallAvgScorePct != null ? ov.overallAvgScorePct + '%' : '—') + '</strong><span>متوسط الدقة الكلي</span></div>' +
+        '</div>' +
+        '<div class="tbl-wrap"><table><thead><tr><th>المادة</th><th class="num">بدء</th><th class="num">تسليمات</th><th class="num">الإكمال</th><th class="num">أسئلة محلولة</th><th class="num">متوسط الدرجة</th></tr></thead><tbody>' + tRows + '</tbody></table></div>';
+    }
+    $('detailModal').hidden = false;
+  }
+
+  function closeKpiDetail() {
+    $('detailModal').hidden = true;
   }
 
   function formatAgoAr(tsMs) {
@@ -1970,6 +2118,32 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     saveCred(state.user, state.pass, $('rememberChk').checked);
     loadDashboard(false);
   });
+
+  if ($('kpiGrid')) {
+    $('kpiGrid').addEventListener('click', function (e) {
+      var card = e.target.closest('.kpi[data-kpi]');
+      if (card) openKpiDetail(card.getAttribute('data-kpi'));
+    });
+  }
+  if ($('dmCloseBtn')) $('dmCloseBtn').addEventListener('click', closeKpiDetail);
+  if ($('detailModal')) {
+    $('detailModal').addEventListener('click', function (e) {
+      if (e.target === $('detailModal')) closeKpiDetail();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && $('detailModal') && !$('detailModal').hidden) closeKpiDetail();
+  });
+  if ($('expandAllTestsBtn')) {
+    $('expandAllTestsBtn').addEventListener('click', function () {
+      document.querySelectorAll('#testsAccordion details').forEach(function (d) { d.open = true; });
+    });
+  }
+  if ($('collapseAllTestsBtn')) {
+    $('collapseAllTestsBtn').addEventListener('click', function () {
+      document.querySelectorAll('#testsAccordion details').forEach(function (d) { d.open = false; });
+    });
+  }
 
   if ($('clearErrorsBtn')) {
     $('clearErrorsBtn').addEventListener('click', function () {

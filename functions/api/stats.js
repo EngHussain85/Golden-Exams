@@ -167,6 +167,29 @@ async function readPublicStats(db, now) {
   const cMap = {};
   for (const r of (counterRows.results || [])) cMap[r.key] = Number(r.value || 0);
 
+  // Track peak concurrent online students automatically
+  const onlineAllActive = onlineTotal + onlineHome;
+  const peakStmts = [];
+  if (onlineTotal > (cMap.peak_online_subjects || 0)) {
+    cMap.peak_online_subjects = onlineTotal;
+    cMap.peak_online_subjects_at = now;
+    peakStmts.push(
+      db.prepare("INSERT INTO counters (key, value) VALUES ('peak_online_subjects', ?) ON CONFLICT(key) DO UPDATE SET value = MAX(value, excluded.value)").bind(onlineTotal),
+      db.prepare("INSERT INTO counters (key, value) VALUES ('peak_online_subjects_at', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").bind(now)
+    );
+  }
+  if (onlineAllActive > (cMap.peak_online_all || 0)) {
+    cMap.peak_online_all = onlineAllActive;
+    cMap.peak_online_all_at = now;
+    peakStmts.push(
+      db.prepare("INSERT INTO counters (key, value) VALUES ('peak_online_all', ?) ON CONFLICT(key) DO UPDATE SET value = MAX(value, excluded.value)").bind(onlineAllActive),
+      db.prepare("INSERT INTO counters (key, value) VALUES ('peak_online_all_at', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").bind(now)
+    );
+  }
+  if (peakStmts.length) {
+    try { await db.batch(peakStmts); } catch (e) {}
+  }
+
   const totalVisits = BASE_SITE_VISITS + (cMap.site_visits || 0);
   const subjectVisits = {};
   for (const [subj, base] of Object.entries(BASE_SUBJECT_VISITS)) {
@@ -216,7 +239,10 @@ async function readAdminStats(db, now, days, subjectFilter) {
     featureRows,
     backfillAgg,
     perfRows,
-    errorRows
+    errorRows,
+    onlineDetailRows,
+    firstSeenRows,
+    recentUserRows
   ] = await Promise.all([
     db.prepare('SELECT COUNT(*) AS total, SUM(CASE WHEN days_active >= 2 THEN 1 ELSE 0 END) AS returning_cnt, SUM(CASE WHEN is_pwa = 1 THEN 1 ELSE 0 END) AS pwa_cnt, SUM(CASE WHEN offline_ready = 1 THEN 1 ELSE 0 END) AS offline_cnt, AVG(days_active) AS avg_days FROM unique_users').first(),
     db.prepare('SELECT subject, COUNT(*) AS cnt FROM subject_users GROUP BY subject').all(),
@@ -236,7 +262,10 @@ async function readAdminStats(db, now, days, subjectFilter) {
     db.prepare(`SELECT feature, SUM(clicks) AS clicks FROM feature_clicks ${featWhere} GROUP BY feature ORDER BY clicks DESC`).bind(...featParams).all(),
     db.prepare('SELECT COUNT(*) AS devices, COALESCE(SUM(answers_cnt), 0) AS answers, COALESCE(SUM(submissions_cnt), 0) AS submissions, COALESCE(SUM(tests_cnt), 0) AS tests, MAX(synced_at) AS last_synced_at FROM backfill_log').first(),
     db.prepare(`SELECT subject, device, SUM(samples) AS samples, SUM(sum_load_ms) AS sum_load_ms, SUM(sum_dom_ms) AS sum_dom_ms FROM perf_stats ${featWhere} GROUP BY subject, device`).bind(...featParams).all(),
-    db.prepare('SELECT id, ts, subject, kind, message, source, device, browser FROM client_errors ORDER BY id DESC LIMIT 50').all()
+    db.prepare('SELECT id, ts, subject, kind, message, source, device, browser FROM client_errors ORDER BY id DESC LIMIT 50').all(),
+    db.prepare(`SELECT a.uid, a.subject, MAX(a.last_seen) AS last_seen, u.device, u.os, u.browser, u.theme, u.answer_mode, u.days_active, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = a.uid) AS subj_cnt FROM active_sessions a LEFT JOIN unique_users u ON u.uid = a.uid WHERE a.last_seen >= ? GROUP BY a.uid ORDER BY last_seen DESC LIMIT 120`).bind(now - ACTIVE_WINDOW_MS).all(),
+    db.prepare('SELECT first_seen FROM unique_users').all(),
+    db.prepare('SELECT u.uid, u.first_seen, u.last_seen, u.days_active, u.device, u.os, u.browser, u.theme, u.answer_mode, u.last_subject, u.last_test, u.is_pwa, (SELECT COUNT(*) FROM subject_users su WHERE su.uid = u.uid) AS subj_cnt FROM unique_users u ORDER BY u.last_seen DESC LIMIT 30').all()
   ]);
 
   const trackedUniqueUsers = Number(userSummary?.total || 0);
@@ -446,6 +475,64 @@ async function readAdminStats(db, now, days, subjectFilter) {
     lastSyncedAt: Number(backfillAgg?.last_synced_at || 0)
   };
 
+  const maskUid = (u) => {
+    const s = String(u || '');
+    return s.length > 8 ? ('#' + s.slice(0, 4) + '…' + s.slice(-3)) : ('#' + s);
+  };
+
+  const onlineUsers = (onlineDetailRows.results || []).map((r) => ({
+    uid: maskUid(r.uid),
+    subject: r.subject || 'home',
+    lastSeen: Number(r.last_seen || 0),
+    secAgo: Math.max(0, Math.floor((now - Number(r.last_seen || now)) / 1000)),
+    device: r.device || 'unknown',
+    os: r.os || '',
+    browser: r.browser || '',
+    theme: r.theme || '',
+    answerMode: r.answer_mode || '',
+    daysActive: Number(r.days_active || 1),
+    lastTest: r.last_test || '',
+    isPwa: Number(r.is_pwa || 0) === 1,
+    subjCnt: Number(r.subj_cnt || 0)
+  }));
+
+  const uniqueHourly = Array.from({ length: 24 }, (_, h) => ({ hour: h, count: 0 }));
+  const uniqueDailyMap = {};
+  let uniqueToday = 0;
+  for (const r of (firstSeenRows.results || [])) {
+    const fs = Number(r.first_seen || 0);
+    if (!fs) continue;
+    const p = getCairoDateParts(fs);
+    if (p.hour >= 0 && p.hour < 24) uniqueHourly[p.hour].count++;
+    uniqueDailyMap[p.day] = (uniqueDailyMap[p.day] || 0) + 1;
+    if (p.day === cairoDay) uniqueToday++;
+  }
+  const peakUniqueHour = uniqueHourly.reduce((best, r) => (r.count > best.count ? r : best), { hour: 0, count: 0 });
+  const uniqueDaily = Object.entries(uniqueDailyMap).map(([day, count]) => ({ day, count })).sort((a, b) => a.day.localeCompare(b.day));
+
+  const recentUsers = (recentUserRows.results || []).map((r) => ({
+    uid: maskUid(r.uid),
+    firstSeen: Number(r.first_seen || 0),
+    lastSeen: Number(r.last_seen || 0),
+    daysActive: Number(r.days_active || 1),
+    device: r.device || 'unknown',
+    os: r.os || '',
+    browser: r.browser || '',
+    theme: r.theme || '',
+    answerMode: r.answer_mode || '',
+    lastSubject: r.last_subject || '',
+    lastTest: r.last_test || '',
+    isPwa: Number(r.is_pwa || 0) === 1,
+    subjCnt: Number(r.subj_cnt || 0)
+  }));
+
+  const peakOnline = {
+    subjectsPeak: Math.max(Number(cMap.peak_online_subjects || 0), pub.onlineTotal),
+    subjectsPeakAt: Number(cMap.peak_online_subjects_at || 0),
+    allPeak: Math.max(Number(cMap.peak_online_all || 0), pub.onlineTotal + pub._onlineHome),
+    allPeakAt: Number(cMap.peak_online_all_at || 0)
+  };
+
   return {
     meta: {
       generatedAt: new Date(now).toISOString(),
@@ -465,6 +552,7 @@ async function readAdminStats(db, now, days, subjectFilter) {
       baseSiteVisits: BASE_SITE_VISITS,
       liveSiteVisits: cMap.site_visits || 0,
       trackedUniqueUsers,
+      uniqueToday,
       suggestedBaseUsers: SUGGESTED_BASE_USERS,
       estimatedTotalUniqueUsers: SUGGESTED_BASE_USERS + trackedUniqueUsers,
       returningUsers,
@@ -473,6 +561,12 @@ async function readAdminStats(db, now, days, subjectFilter) {
       totalAnswers: cMap.total_answers || 0,
       overallAvgScorePct: grandTotal > 0 ? Number(((grandCorrect / grandTotal) * 100).toFixed(1)) : null
     },
+    peakOnline,
+    onlineUsers,
+    uniqueUsersHourly: uniqueHourly,
+    uniqueUsersDaily: uniqueDaily,
+    peakUniqueHour,
+    recentUsers,
     backfill,
     subjects,
     tests,
