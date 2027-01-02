@@ -82,6 +82,10 @@ function sanitizeAlert(raw) {
   const sigDecor = Array.isArray(raw.sigDecor)
     ? Array.from(new Set(raw.sigDecor.map(x => String(x || '').toLowerCase()).filter(x => ALLOWED_DECOR.has(x)))).slice(0, 12)
     : [];
+  const themeRaw = String(raw.cardTheme || 'default').toLowerCase();
+  const cardTheme = ['default', 'aurora', 'emerald', 'crimson', 'midnight', 'royal', 'sunset', 'frost'].includes(themeRaw) ? themeRaw : 'default';
+  const shapeRaw = String(raw.cardShape || 'rounded').toLowerCase();
+  const cardShape = ['rounded', 'pill', 'sharp', 'double', 'neon'].includes(shapeRaw) ? shapeRaw : 'rounded';
   const pages = Array.isArray(raw.pages) && raw.pages.length
     ? raw.pages.map(p => String(p || '').trim()).filter(Boolean).slice(0, 20)
     : ['*'];
@@ -119,6 +123,8 @@ function sanitizeAlert(raw) {
     sigFont,
     sigUnderline,
     sigDecor,
+    cardTheme,
+    cardShape,
     image: sanitizeImage(raw.image),
     actionText: String(raw.actionText || '').trim().slice(0, 80),
     actionUrl,

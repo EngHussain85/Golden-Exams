@@ -169,6 +169,18 @@
       '.gx-la-card.t-warning{--la-accent:#f59e0b;--la-accent-2:#fbbf24;--la-border:rgba(245,158,11,.55);--la-title:#fcd34d}' +
       '.gx-la-card.t-urgent{--la-accent:#ef4444;--la-accent-2:#f97316;--la-border:rgba(239,68,68,.6);--la-title:#fca5a5}' +
       '.gx-la-card.t-success{--la-accent:#10b981;--la-accent-2:#22c55e;--la-border:rgba(16,185,129,.55);--la-title:#6ee7b7}' +
+      '.gx-la-card.th-aurora{background:radial-gradient(circle at 85% 0%,rgba(56,189,248,.28),transparent 52%),radial-gradient(circle at 15% 100%,rgba(167,139,250,.28),transparent 52%),linear-gradient(150deg,#081226,#131032)!important;border-color:rgba(125,211,252,.55)!important}' +
+      '.gx-la-card.th-emerald{background:radial-gradient(circle at 80% 0%,rgba(16,185,129,.26),transparent 50%),linear-gradient(155deg,#041d18,#082a23)!important;border-color:rgba(52,211,153,.55)!important}' +
+      '.gx-la-card.th-crimson{background:radial-gradient(circle at 85% 0%,rgba(244,63,94,.28),transparent 50%),linear-gradient(155deg,#240812,#14060d)!important;border-color:rgba(251,113,133,.6)!important}' +
+      '.gx-la-card.th-midnight{background:linear-gradient(155deg,#050608,#11131a)!important;border-color:rgba(240,204,114,.62)!important}' +
+      '.gx-la-card.th-royal{background:radial-gradient(circle at 80% 0%,rgba(168,85,247,.28),transparent 52%),linear-gradient(155deg,#180c30,#0c071b)!important;border-color:rgba(192,132,252,.55)!important}' +
+      '.gx-la-card.th-sunset{background:radial-gradient(circle at 85% 0%,rgba(251,146,60,.28),transparent 52%),linear-gradient(155deg,#271207,#160a0e)!important;border-color:rgba(251,191,36,.6)!important}' +
+      '.gx-la-card.th-frost{background:linear-gradient(155deg,#ffffff,#f1f5f9)!important;color:#0f172a!important;border-color:rgba(217,119,6,.5)!important}' +
+      '.gx-la-card.th-frost .gx-la-body{color:#0f172a!important}.gx-la-card.th-frost .gx-la-title{color:#b45309!important}.gx-la-card.th-frost .gx-la-sig{color:#b45309!important}' +
+      '.gx-la-card.sh-pill{border-radius:30px!important}' +
+      '.gx-la-card.sh-sharp{border-radius:4px!important}' +
+      '.gx-la-card.sh-double{border-width:4px!important;border-style:double!important;border-color:rgba(240,204,114,.75)!important}' +
+      '.gx-la-card.sh-neon{border-color:#38bdf8!important;box-shadow:0 0 0 1px rgba(56,189,248,.6),0 0 28px rgba(56,189,248,.45),0 28px 60px -16px rgba(0,0,0,.9)!important}' +
       '.gx-la-card.is-closing{opacity:0;transform:translateY(12px) scale(.98)}' +
       '.gx-la-wrap.is-top .gx-la-card.is-closing{transform:translateY(-12px) scale(.98)}' +
       '@keyframes gxLaIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}' +
@@ -281,7 +293,8 @@
     var key = id + '|' + String(data.title || '') + '|' + String(data.body || '') + '|' +
       String(data.signature || '') + '|' + String(data.sigSub || '') + '|' + String(data.sigIcon || '') + '|' +
       String(data.sigFont || '') + '|' + String(data.sigUnderline || '') + '|' +
-      (Array.isArray(data.sigDecor) ? data.sigDecor.join(',') : '') + '|' + String(data.type || '') + '|' +
+      (Array.isArray(data.sigDecor) ? data.sigDecor.join(',') : '') + '|' +
+      String(data.cardTheme || '') + '|' + String(data.cardShape || '') + '|' + String(data.type || '') + '|' +
       String(data.actionUrl || '') + '|' + String(data.position || '') + '|' +
       String(data.hideClose || '') + '|' + String((data.image || '').length);
     if (currentKey === key) return;
@@ -309,7 +322,9 @@
     if (type !== 'warning' && type !== 'urgent' && type !== 'success') type = 'info';
 
     var card = document.createElement('section');
-    card.className = 'gx-la-card t-' + type;
+    var cTheme = String(data.cardTheme || 'default').toLowerCase();
+    var cShape = String(data.cardShape || 'rounded').toLowerCase();
+    card.className = 'gx-la-card t-' + type + (cTheme && cTheme !== 'default' ? (' th-' + cTheme) : '') + (cShape && cShape !== 'rounded' ? (' sh-' + cShape) : '');
     card.setAttribute('dir', dir);
     card.setAttribute('lang', dir === 'rtl' ? 'ar' : 'en');
 

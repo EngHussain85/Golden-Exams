@@ -201,6 +201,18 @@ html.light-mode #liveAlertStudio select option{background:#ffffff;color:#0f172a}
 .la-prev-card.t-success{border-color:rgba(16,185,129,.55)}
 .la-prev-card.t-warning{border-color:rgba(245,158,11,.6)}
 .la-prev-card.t-urgent{border-color:rgba(239,68,68,.65)}
+.la-prev-card.th-aurora{background:radial-gradient(circle at 85% 0%,rgba(56,189,248,.28),transparent 52%),radial-gradient(circle at 15% 100%,rgba(167,139,250,.28),transparent 52%),linear-gradient(150deg,#081226,#131032);border-color:rgba(125,211,252,.55)}
+.la-prev-card.th-emerald{background:radial-gradient(circle at 80% 0%,rgba(16,185,129,.26),transparent 50%),linear-gradient(155deg,#041d18,#082a23);border-color:rgba(52,211,153,.55)}
+.la-prev-card.th-crimson{background:radial-gradient(circle at 85% 0%,rgba(244,63,94,.28),transparent 50%),linear-gradient(155deg,#240812,#14060d);border-color:rgba(251,113,133,.6)}
+.la-prev-card.th-midnight{background:linear-gradient(155deg,#050608,#11131a);border-color:rgba(240,204,114,.62)}
+.la-prev-card.th-royal{background:radial-gradient(circle at 80% 0%,rgba(168,85,247,.28),transparent 52%),linear-gradient(155deg,#180c30,#0c071b);border-color:rgba(192,132,252,.55)}
+.la-prev-card.th-sunset{background:radial-gradient(circle at 85% 0%,rgba(251,146,60,.28),transparent 52%),linear-gradient(155deg,#271207,#160a0e);border-color:rgba(251,191,36,.6)}
+.la-prev-card.th-frost{background:linear-gradient(155deg,#ffffff,#f1f5f9);color:#0f172a;border-color:rgba(217,119,6,.5)}
+.la-prev-card.th-frost .la-prev-body{color:#0f172a}.la-prev-card.th-frost .la-prev-head,.la-prev-card.th-frost .la-prev-sig{color:#b45309}
+.la-prev-card.sh-pill{border-radius:30px}
+.la-prev-card.sh-sharp{border-radius:4px}
+.la-prev-card.sh-double{border-width:4px;border-style:double;border-color:rgba(240,204,114,.75)}
+.la-prev-card.sh-neon{border-color:#38bdf8;box-shadow:0 0 0 1px rgba(56,189,248,.6),0 0 28px rgba(56,189,248,.45)}
 .la-prev-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid rgba(148,163,184,.2);font-weight:800;color:#fbbf24}
 .la-prev-img{display:block;width:100%;max-height:220px;object-fit:contain;border-radius:12px;margin-bottom:10px;border:1px solid rgba(148,163,184,.2)}
 .la-prev-body{font-size:.92rem;line-height:1.85;white-space:pre-line;text-align:center;color:#f1f5f9}
@@ -612,6 +624,29 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
                   <option value="success">أخضر (إضافة جديدة / نجاح)</option>
                   <option value="warning">برتقالي (تنبيه مهم)</option>
                   <option value="urgent">أحمر (عاجل جدًا)</option>
+                </select>
+              </div>
+              <div>
+                <label class="flbl" for="laCardTheme">خلفية وثيم التنبيه (8 خلفيات)</label>
+                <select id="laCardTheme">
+                  <option value="default">🌌 كحلي ملكي ذهبي (الافتراضي)</option>
+                  <option value="aurora">🌠 شفق قطبي (أزرق وبنفسجي)</option>
+                  <option value="emerald">🌿 زمردي فاخر</option>
+                  <option value="crimson">🔥 قرمزي عاجل</option>
+                  <option value="midnight">🖤 أسود ليلي فاخر</option>
+                  <option value="royal">👑 بنفسجي ملكي</option>
+                  <option value="sunset">🌅 غروب ذهبي دافئ</option>
+                  <option value="frost">❄️ أبيض ثلجي أنيق</option>
+                </select>
+              </div>
+              <div>
+                <label class="flbl" for="laCardShape">شكل وإطار التنبيه (5 أشكال)</label>
+                <select id="laCardShape">
+                  <option value="rounded">⬜ مستدير ناعم (الافتراضي)</option>
+                  <option value="pill">💊 حواف دائرية جدًا</option>
+                  <option value="sharp">📐 هندسي حاد عصري</option>
+                  <option value="double">🏛️ إطار ذهبي مزدوج فخم</option>
+                  <option value="neon">⚡ إطار نيون مضيء</option>
                 </select>
               </div>
               <div>
@@ -1816,6 +1851,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       sigFont: $('laSigFont').value,
       sigUnderline: 'none',
       sigDecor: getSelectedDecor(),
+      cardTheme: $('laCardTheme').value,
+      cardShape: $('laCardShape').value,
       image: laImageData,
       actionText: actText,
       actionUrl: actUrl,
@@ -1844,6 +1881,8 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     $('laSigIcon').value = cfg.sigIcon || '';
     $('laSigFont').value = cfg.sigFont || 'ruqaa';
     setSelectedDecor(cfg.sigDecor, cfg.sigUnderline);
+    $('laCardTheme').value = cfg.cardTheme || 'default';
+    $('laCardShape').value = cfg.cardShape || 'rounded';
     $('laType').value = cfg.type || 'info';
     $('laPos').value = cfg.position || 'modal';
     $('laBackdrop').checked = cfg.backdrop !== false && (cfg.position === 'modal' || !!cfg.backdrop);
@@ -1888,8 +1927,10 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
       ? ('<span class="la-prev-sig-box"><span class="la-prev-sig f-' + esc(cfg.sigFont || 'ruqaa') + (decCls ? (' ' + esc(decCls)) : '') + '">' + esc((cfg.sigIcon ? (cfg.sigIcon + ' ') : '') + cfg.signature + wingsEnd) + '</span>' + (cfg.sigSub ? ('<span class="la-prev-sig-sub">' + esc(cfg.sigSub) + '</span>') : '') + '</span>')
       : '';
     var footHtml = (footBtn || footSig) ? ('<div class="la-prev-foot">' + footBtn + footSig + '</div>') : '';
+    var thCls = cfg.cardTheme && cfg.cardTheme !== 'default' ? (' th-' + esc(cfg.cardTheme)) : '';
+    var shCls = cfg.cardShape && cfg.cardShape !== 'rounded' ? (' sh-' + esc(cfg.cardShape)) : '';
     stage.innerHTML =
-      '<div class="la-prev-card t-' + esc(cfg.type) + '" dir="' + esc(cfg.dir === 'auto' ? 'rtl' : cfg.dir) + '">' +
+      '<div class="la-prev-card t-' + esc(cfg.type) + thCls + shCls + '" dir="' + esc(cfg.dir === 'auto' ? 'rtl' : cfg.dir) + '">' +
         '<div class="la-prev-head"><span>● ' + esc(cfg.title || 'بدون عنوان') + '</span>' + closeHtml + '</div>' +
         imgHtml + bodyHtml + footHtml +
       '</div>';
@@ -2141,7 +2182,7 @@ tbody tr:hover{background:rgba(240,204,114,.07)}
     renderAlertPreview();
   });
 
-  ['laTitle', 'laBody', 'laSig', 'laSigSub', 'laSigIcon', 'laSigFont', 'laType', 'laPos', 'laBackdrop', 'laHideClose', 'laTimer', 'laDir', 'laActionText', 'laActionUrl'].forEach(function (id) {
+  ['laTitle', 'laBody', 'laSig', 'laSigSub', 'laSigIcon', 'laSigFont', 'laCardTheme', 'laCardShape', 'laType', 'laPos', 'laBackdrop', 'laHideClose', 'laTimer', 'laDir', 'laActionText', 'laActionUrl'].forEach(function (id) {
     $(id).addEventListener('input', renderAlertPreview);
     $(id).addEventListener('change', renderAlertPreview);
   });
